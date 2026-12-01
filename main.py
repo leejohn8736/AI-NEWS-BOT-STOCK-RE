@@ -47,7 +47,10 @@ KEYWORDS = list(dict.fromkeys(BASE_KEYWORDS))
 
 SENT_LINKS_FILE = "sent_links.txt"
 RUN_COUNT_FILE = "run_count.txt"
-MAX_SENT_LINKS = 2000   # 전송 기록은 최근 2000개만 유지 (파일이 계속 커지는 것 방지)
+ODD_ARTICLES_FILE = "odd_articles.json"   # 홀수 회차가 보낸 기사를 짝수 회차에 넘겨주는 파일
+MAX_SENT_LINKS = 2000                     # 전송 기록은 최근 2000개만 유지
+ODD_SEND_LIMIT = 10                       # 홀수 회차에 보내는 기사 개수
+MAX_ODD_AGE_SECONDS = 3 * 3600            # 홀수 기사가 3시간보다 오래되면 짝수는 새로 수집
 SPLIT_MARK = "===SPLIT==="
 
 
@@ -104,13 +107,48 @@ def save_sent_links(sent_links):
         print("❌ 전송 기록 저장 오류 발생")
 
 
+def save_odd_articles(articles, run_number):
+    """홀수 회차에서 실제로 발송한 기사를 짝수 회차가 쓸 수 있게 저장"""
+    try:
+        payload = {
+            "saved_at": datetime.now(timezone.utc).isoformat(),
+            "run": run_number,
+            "articles": articles,
+        }
+        with open(ODD_ARTICLES_FILE, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False, indent=1)
+        print(f"💾 홀수 기사 {len(articles)}건 저장 완료 (짝수 회차용)")
+        return True
+    except Exception as e:
+        print(f"❌ 홀수 기사 저장 오류: {mask_sensitive_info(str(e))}")
+        return False
+
+
+def load_odd_articles():
+    """저장된 홀수 기사와 저장 후 경과 시간(초)을 돌려줌. 없으면 (None, None)"""
+    if not os.path.exists(ODD_ARTICLES_FILE):
+        return None, None
+    try:
+        with open(ODD_ARTICLES_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        articles = data.get("articles") or []
+        if not articles:
+            return None, None
+        saved_at = datetime.fromisoformat(data["saved_at"])
+        age = (datetime.now(timezone.utc) - saved_at).total_seconds()
+        return articles, age
+    except Exception as e:
+        print(f"⚠️ 홀수 기사 파일 읽기 실패: {mask_sensitive_info(str(e))}")
+        return None, None
+
+
 def send_telegram_msg(text):
     if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
         return False
 
     url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
 
-    # 안전장치: 각 메시지는 아래 함수들에서 미리 길이를 맞추므로 보통 여기서 잘리지 않음
+    # 안전장치: 각 메시지는 미리 길이를 맞추므로 보통 여기서 잘리지 않음
     if len(text) > 4000:
         text = text[:4000]
 
@@ -199,6 +237,25 @@ def fetch_rss_news(keyword):
     return articles
 
 
+def collect_articles(sent_set, include_sent=False):
+    """키워드를 섞어서 돌며 키워드당 새 기사 1개씩 모으고, 모은 기사도 섞어서 돌려줌"""
+    collected = []
+    shuffled_keywords = list(KEYWORDS)
+    random.shuffle(shuffled_keywords)
+
+    # 429 방지를 위해 0.4초 간격
+    for keyword in shuffled_keywords:
+        articles = fetch_rss_news(keyword)
+        for article in articles:
+            if include_sent or article['link'] not in sent_set:
+                collected.append(article)
+                break
+        time.sleep(0.4)
+
+    random.shuffle(collected)
+    return collected
+
+
 def build_prompt(articles_list):
     news_text_block = ""
     for idx, item in enumerate(articles_list[:15], 1):
@@ -206,19 +263,25 @@ def build_prompt(articles_list):
         news_text_block += f"{idx}. [{item['keyword']}] {item['title']} ({safe_src}, {item['pub_time']})\n"
 
     return f"""
-다음은 다양한 분야에서 수집된 실시간 시장 뉴스 목록입니다. 이 데이터를 바탕으로 간결하고 핵심만 담긴 투자 브리핑 리포트를 작성해 주세요.
+다음은 직전 홀수 회차에서 텔레그램으로 발송된 실시간 뉴스 목록입니다. 이 뉴스들의 내용을 토대로 투자 브리핑을 작성해 주세요.
 
 [뉴스 목록]
 {news_text_block}
 
 [작성 조건]
-1. 특정 테마에 치우치지 말고 AI, 반도체, 바이오, 방산, 철강, 사이버보안, 증권 등 다양한 분야의 핵심 이슈를 골고루 [테마] 및 [섹터]별 동향과 포인트를 요약할 것.
-2. 테마/섹터 요약이 끝나면 한 줄에 {SPLIT_MARK} 만 단독으로 적고, 그 아래에 [시장 수혜주 추천] 섹션을 작성할 것.
-3. 시가총액 상위 대형주는 철저히 제외하고, 성장성 있는 일반 중소형주 위주로 선정할 것:
-   - [코스피 수혜주] (주도주/1등주 5개, 추격주/파생주 5개)
-   - [코스닥 수혜주] (주도주/1등주 5개, 추격주/파생주 5개)
-4. 텔레그램 전송용이므로 분량이 너무 길어지지 않게 핵심만 압축해서 작성할 것.
-5. 마크다운 기호(**, #, ```)와 HTML 태그는 쓰지 말고 일반 텍스트와 이모지, 줄바꿈만 사용할 것.
+1. 먼저 "테마 및 섹터별 주요 동향"을 작성할 것. 위 뉴스에서 읽히는 테마/섹터별로 핵심 동향과 투자 포인트를 짧게 요약하고, 뉴스에 없는 내용은 지어내지 말 것.
+2. 동향 요약이 끝나면 한 줄에 {SPLIT_MARK} 만 단독으로 적고, 그 아래에 "시장 수혜주 추천 및 상세"를 작성할 것.
+3. 시장 수혜주는 반드시 아래 4개 항목을 모두 포함하고, 각 항목마다 정확히 5종목씩 총 20종목을 적을 것:
+   [코스피 수혜주]
+   - 주도주 / 1등주 (5개)
+   - 추격주 / 파생주 (5개)
+   [코스닥 수혜주]
+   - 주도주 / 1등주 (5개)
+   - 추격주 / 파생주 (5개)
+4. 각 종목은 한 줄로 "종목명 - 수혜 이유(위 뉴스와 연결, 25자 내외)" 형식으로 쓸 것. 종목코드는 정확하지 않을 수 있으니 쓰지 말 것.
+5. 시가총액 상위 대형주는 제외하고, 성장성 있는 일반 중소형주 위주로 선정할 것.
+6. 텔레그램 전송용이므로 분량이 너무 길어지지 않게 핵심만 압축해서 작성할 것.
+7. 마크다운 기호(**, #, ```)와 HTML 태그는 쓰지 말고 일반 텍스트와 이모지, 줄바꿈만 사용할 것.
 """
 
 
@@ -289,7 +352,7 @@ def split_ai_report(ai_content):
     if SPLIT_MARK in ai_content:
         p1, p2 = ai_content.split(SPLIT_MARK, 1)
         return p1, p2
-    idx = ai_content.find("[시장 수혜주 추천]")
+    idx = ai_content.find("[코스피 수혜주]")
     if idx != -1:
         return ai_content[:idx], ai_content[idx:]
     mid = len(ai_content) // 2
@@ -306,11 +369,13 @@ def build_news_list_message(title_line, articles, limit=10):
 
 
 def build_link_footer(articles, limit=5):
-    footer = "\n\n<b>📌 주요 기사 링크:</b>\n"
+    footer = "\n\n<b>📌 분석에 사용한 주요 기사:</b>\n"
     for item in articles[:limit]:
-        safe_title = html.escape(item['title'])
+        short_title = item['title'][:45] + ("…" if len(item['title']) > 45 else "")
+        safe_title = html.escape(short_title)
         safe_kw = html.escape(item['keyword'])
         footer += f"• [{safe_kw}] <a href='{item['link']}'>{safe_title}</a>\n"
+    footer += "\n※ AI가 뉴스 제목을 보고 정리한 참고용 의견이며 투자 판단과 책임은 본인에게 있습니다."
     return footer
 
 
@@ -345,77 +410,98 @@ def main():
         is_odd = (current_run % 2 != 0)
 
     run_label = "테스트" if IS_TEST else f"{current_run}회차"
-    print(f"ℹ️ 실행: {run_label} ({'홀수: 순수 기사/링크 모음' if is_odd else '짝수: AI 브리핑 + 수혜주 2분할 발송'})")
+    print(f"ℹ️ 실행: {run_label} ({'홀수: 순수 기사/링크 모음' if is_odd else '짝수: 홀수 기사 기반 AI 브리핑 + 수혜주'})")
 
     sent_links = load_sent_links()          # 순서 유지 리스트 (저장용)
     sent_set = set(sent_links)              # 빠른 중복 확인용
-    collected_articles = []
 
-    # 키워드 셔플
-    shuffled_keywords = list(KEYWORDS)
-    random.shuffle(shuffled_keywords)
-
-    # 429 방지를 위해 0.4초 간격
-    for keyword in shuffled_keywords:
-        articles = fetch_rss_news(keyword)
-        for article in articles:
-            # 테스트 모드는 이미 보낸 기사도 포함해서 확인 가능하게 함
-            if IS_TEST or article['link'] not in sent_set:
-                collected_articles.append(article)
-                break
-        time.sleep(0.4)
-
-    if not collected_articles:
-        print("ℹ️ 수집된 신규 뉴스가 없습니다.")
-        return
-
-    # 기사 셔플
-    random.shuffle(collected_articles)
-    success_all = False
-
+    # ------------------------------------------------------------------
+    # [홀수 회차] 새 기사 수집 → 10개 발송 → 발송한 기사를 짝수 회차용으로 저장
+    # ------------------------------------------------------------------
     if is_odd:
+        collected = collect_articles(sent_set, include_sent=IS_TEST)
+
+        if not collected:
+            print("ℹ️ 수집된 신규 뉴스가 없습니다.")
+            return
+
+        shown = collected[:ODD_SEND_LIMIT]
         message = build_news_list_message(
             f"🚨 <b>[실시간 신규 뉴스 모음 ({run_label})]</b>",
-            collected_articles
+            shown,
+            limit=ODD_SEND_LIMIT
         )
-        success_all = send_telegram_msg(message)
-    else:
-        ai_content = generate_ai_integrated_report(collected_articles)
 
-        if ai_content:
-            raw1, raw2 = split_ai_report(ai_content)
-            part1_text = f"🤖 <b>[AI 실시간 뉴스 & 테마/섹터 분석 ({run_label} - 1/2부)]</b>\n\n{to_telegram_html(raw1, 3500)}"
-            # 2부는 뒤에 기사 링크가 붙으므로 AI 글을 먼저 줄여서 총 길이를 맞춤
-            part2_text = f"📈 <b>[시장 수혜주 추천 및 상세 ({run_label} - 2/2부)]</b>\n\n{to_telegram_html(raw2, 2700)}"
-            part2_text += build_link_footer(collected_articles)
+        if send_telegram_msg(message):
+            # 짝수 회차가 이 기사들을 쓰도록 저장 (테스트 odd도 저장)
+            save_odd_articles(shown, current_run)
 
-            print("📤 짝수 1부(브리핑) 전송 중...")
-            res1 = send_telegram_msg(part1_text)
-            if res1:
-                time.sleep(1)
-                print("📤 짝수 2부(수혜주) 전송 중...")
-                res2 = send_telegram_msg(part2_text)
-                if res2:
-                    success_all = True
+            # 실제로 보낸 기사만 '전송 완료'로 기록 (테스트는 기록하지 않음)
+            if not IS_TEST:
+                for item in shown:
+                    if item['link'] not in sent_set:
+                        sent_links.append(item['link'])
+                        sent_set.add(item['link'])
+                save_sent_links(sent_links)
+            print(f"🎉 {run_label}(홀수) 발송 완료했습니다.")
         else:
-            message = build_news_list_message(
-                f"🚨 <b>[실시간 신규 뉴스 모음 (AI 일시 장애 대체 / {run_label})]</b>",
-                collected_articles
-            )
-            message += build_link_footer(collected_articles)
-            success_all = send_telegram_msg(message)
+            print("⚠️ 텔레그램 전송 중 오류가 발생했습니다.")
+        return
 
-    if success_all:
-        # 테스트 모드는 전송 기록을 저장하지 않음 (실제 운영 기사 소진 방지)
-        if not IS_TEST:
-            for item in collected_articles:
-                if item['link'] not in sent_set:
-                    sent_links.append(item['link'])
-                    sent_set.add(item['link'])
-            save_sent_links(sent_links)   # 저장할 때 최근 2000개만 남김
-        print(f"🎉 {run_label}({'홀수' if is_odd else '짝수'}) 발송 완료했습니다.")
+    # ------------------------------------------------------------------
+    # [짝수 회차] 홀수 회차 기사 불러오기 → AI 브리핑(1부) + 수혜주(2부) 발송
+    # ------------------------------------------------------------------
+    odd_articles, age = load_odd_articles()
+    use_odd = False
+
+    if odd_articles:
+        if IS_TEST or age <= MAX_ODD_AGE_SECONDS:
+            use_odd = True
+        else:
+            print(f"⚠️ 홀수 기사가 {int(age // 60)}분 전 것이라 오래되어 새로 수집합니다.")
     else:
-        print("⚠️ 텔레그램 전송 중 오류가 발생했습니다.")
+        print("⚠️ 저장된 홀수 기사가 없어 새로 수집합니다.")
+
+    if use_odd:
+        articles = odd_articles
+        basis_note = f"📰 직전 홀수 회차 뉴스 {len(articles)}건 기준"
+        print(f"📥 홀수 회차 기사 {len(articles)}건 사용 (저장 후 {int(age // 60)}분 경과)")
+    else:
+        articles = collect_articles(sent_set, include_sent=IS_TEST)
+        basis_note = f"📰 새로 수집한 뉴스 {len(articles)}건 기준 (홀수 기사 없음)"
+        if not articles:
+            print("ℹ️ 분석할 뉴스가 없습니다.")
+            return
+
+    ai_content = generate_ai_integrated_report(articles)
+
+    if not ai_content:
+        send_telegram_msg(f"⚠️ <b>[AI 일시 장애 ({run_label})]</b>\n이번 짝수 회차 브리핑은 건너뜁니다. 다음 회차에 다시 시도합니다.")
+        print("⚠️ AI 생성 실패로 짝수 브리핑을 건너뛰었습니다.")
+        return
+
+    raw1, raw2 = split_ai_report(ai_content)
+    part1_text = (
+        f"🤖 <b>[테마 및 섹터별 주요 동향 ({run_label} - 1/2부)]</b>\n"
+        f"{html.escape(basis_note)}\n\n"
+        f"{to_telegram_html(raw1, 3300)}"
+    )
+    # 2부는 뒤에 기사 링크가 붙으므로 AI 글을 먼저 줄여서 총 길이를 맞춤
+    part2_text = (
+        f"📈 <b>[시장 수혜주 추천 및 상세 ({run_label} - 2/2부)]</b>\n\n"
+        f"{to_telegram_html(raw2, 2500)}"
+    )
+    part2_text += build_link_footer(articles)
+
+    print("📤 짝수 1부(테마/섹터 동향) 전송 중...")
+    if send_telegram_msg(part1_text):
+        time.sleep(1)
+        print("📤 짝수 2부(수혜주) 전송 중...")
+        if send_telegram_msg(part2_text):
+            print(f"🎉 {run_label}(짝수) 발송 완료했습니다.")
+            return
+
+    print("⚠️ 텔레그램 전송 중 오류가 발생했습니다.")
 
 
 if __name__ == '__main__':
