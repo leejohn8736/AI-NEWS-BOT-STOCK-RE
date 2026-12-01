@@ -14,8 +14,8 @@ TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 
-# 2. 감시할 키워드 목록 (요청하신 철강, 보안, 해킹, 외교, 안보, 사이버보안 추가 완료)
-KEYWORDS = [
+# 2. 감시할 키워드 목록 (원본 뒤에 추가 키워드를 이어 붙임)
+BASE_KEYWORDS = [
     "삼성전자", "증권", "금", "전쟁", "항공",
     "AI", "부동산", "구리", "에너지", "유가",
     "생성형 AI", "금리", "통신", "화학", "석유",
@@ -24,11 +24,18 @@ KEYWORDS = [
     "반도체", "SK하이닉스", "제약주", "트럼프 대통령", "게임",
     "배터리", "한국항공우주", "바이오", "젠슨황",
     "2차전지", "방산", "데이터 센터", "엔비디아",
-    "원전", "조선", "철강", "외교", "안보", "사이버보안"
+    "원전", "조선", "철강", "외교", "안보", "사이버보안",
+    # 추가 키워드 (요청 순서, 맨 뒤)
+    "FOMC", "남북", "카카오", "네이버", "헬스케어", "여행",
+    "자율주행", "피지컬 AI", "비트코인", "토큰", "의료", "기아자동차", "기아차",
 ]
+
+# 순서 유지 + 중복 제거
+KEYWORDS = list(dict.fromkeys(BASE_KEYWORDS))
 
 SENT_LINKS_FILE = "sent_links.txt"
 RUN_COUNT_FILE = "run_count.txt"
+
 
 def mask_sensitive_info(text):
     if not text:
@@ -39,6 +46,7 @@ def mask_sensitive_info(text):
         text = text.replace(GEMINI_API_KEY, "[SECRET_KEY]")
     return text
 
+
 def load_run_count():
     if os.path.exists(RUN_COUNT_FILE):
         try:
@@ -48,12 +56,14 @@ def load_run_count():
             pass
     return 0
 
+
 def save_run_count(count):
     try:
         with open(RUN_COUNT_FILE, "w", encoding="utf-8") as f:
             f.write(str(count))
     except Exception:
         pass
+
 
 def load_sent_links():
     if os.path.exists(SENT_LINKS_FILE):
@@ -64,6 +74,7 @@ def load_sent_links():
             pass
     return set()
 
+
 def save_sent_links(sent_links):
     try:
         with open(SENT_LINKS_FILE, "w", encoding="utf-8") as f:
@@ -72,12 +83,13 @@ def save_sent_links(sent_links):
     except Exception:
         print("❌ 전송 기록 저장 오류 발생")
 
+
 def send_telegram_msg(text):
     if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
         return False
-    
+
     url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
-    
+
     if len(text) > 3800:
         text = text[:3800] + "\n\n...(내용이 길어 생략됩니다)"
 
@@ -87,10 +99,10 @@ def send_telegram_msg(text):
         "parse_mode": "HTML",
         "disable_web_page_preview": True
     }
-    
+
     data = json.dumps(payload).encode('utf-8')
     req = urllib.request.Request(url, data=data, headers={'Content-Type': 'application/json'})
-    
+
     try:
         with urllib.request.urlopen(req, timeout=10) as response:
             return True
@@ -98,40 +110,41 @@ def send_telegram_msg(text):
         print(f"❌ 텔레그램 발송 오류: {mask_sensitive_info(str(e))}")
         return False
 
+
 def fetch_rss_news(keyword):
     encoded_keyword = urllib.parse.quote(keyword)
     rss_url = f"https://news.google.com/rss/search?q={encoded_keyword}&hl=ko&gl=KR&ceid=KR:ko"
-    
+
     req = urllib.request.Request(rss_url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'})
     articles = []
     kst = timezone(timedelta(hours=9))
     now_kst = datetime.now(kst)
-    
+
     try:
         with urllib.request.urlopen(req, timeout=10) as response:
             xml_data = response.read().decode('utf-8')
             items = xml_data.split('<item>')
-            
+
             for item in items[1:]:
                 pub_date_str = ""
                 if '<pubDate>' in item and '</pubDate>' in item:
                     pub_date_str = item.split('<pubDate>')[1].split('</pubDate>')[0].strip()
-                
+
                 is_within_time_range = False
                 pub_formatted = ""
-                
+
                 if pub_date_str:
                     try:
                         dt = parsedate_to_datetime(pub_date_str).astimezone(kst)
                         pub_formatted = dt.strftime("%H:%M")
                         time_diff_seconds = (now_kst - dt).total_seconds()
-                        
+
                         # 최근 90분 이내 뉴스 수집
                         if 0 <= time_diff_seconds <= 5400:
                             is_within_time_range = True
                     except Exception:
                         pass
-                
+
                 if not is_within_time_range:
                     continue
 
@@ -139,14 +152,17 @@ def fetch_rss_news(keyword):
                 if '<title>' in item and '</title>' in item:
                     title = item.split('<title>')[1].split('</title>')[0]
                     title = title.replace('<![CDATA[', '').replace(']]>', '').strip()
-                
+
                 link = ""
                 if '<link>' in item and '</link>' in item:
                     link = item.split('<link>')[1].split('</link>')[0].strip()
-                
+
                 source = "언론사 미상"
                 if '<source' in item and '</source>' in item:
-                    source = item.split('>')[1].split('</source>')[0].strip()
+                    try:
+                        source = item.split('<source')[1].split('>')[1].split('</source>')[0].strip()
+                    except Exception:
+                        pass
 
                 if link:
                     articles.append({
@@ -158,8 +174,9 @@ def fetch_rss_news(keyword):
                     })
     except Exception as e:
         print(f"⚠️ [{keyword}] 뉴스 수집 지연/차단 무시: {mask_sensitive_info(str(e))}")
-        
+
     return articles
+
 
 def generate_ai_integrated_report(articles_list):
     if not GEMINI_API_KEY:
@@ -186,10 +203,10 @@ def generate_ai_integrated_report(articles_list):
 """
 
     client = genai.Client(api_key=GEMINI_API_KEY)
-    
-    # 💡 503 또는 서버 과부하 대비 모델 다중 시도 (폴백: 3.6-flash -> 2.5-flash)
+
+    # 503 또는 서버 과부하 대비 모델 다중 시도
     models_to_try = ['gemini-3.6-flash', 'gemini-2.5-flash']
-    
+
     for model_name in models_to_try:
         try:
             response = client.models.generate_content(
@@ -202,15 +219,32 @@ def generate_ai_integrated_report(articles_list):
             print(f"⚠️ 모델 {model_name} 호출 실패: {mask_sensitive_info(str(e))}")
             time.sleep(1)
             continue
-            
+
     return None
+
+
+def build_news_list_message(title_line, articles, limit=10):
+    message = f"{title_line}\n\n"
+    for item in articles[:limit]:
+        safe_title = html.escape(item['title'])
+        safe_kw = html.escape(item['keyword'])
+        message += f"<b>[{safe_kw}]</b> {safe_title}\n🔗 <a href='{item['link']}'>기사 보기</a>\n\n"
+    return message
+
+
+def build_link_footer(articles, limit=5):
+    footer = "\n\n<b>📌 주요 기사 링크:</b>\n"
+    for item in articles[:limit]:
+        safe_title = html.escape(item['title'])
+        safe_kw = html.escape(item['keyword'])
+        footer += f"• [{safe_kw}] <a href='{item['link']}'>{safe_title}</a>\n"
+    return footer
+
 
 def main():
     kst = timezone(timedelta(hours=9))
     now_kst = datetime.now(kst)
-    current_hour = now_kst.hour
-    current_minute = now_kst.minute
-    current_total_minutes = current_hour * 60 + current_minute
+    current_total_minutes = now_kst.hour * 60 + now_kst.minute
 
     start_minutes = 4 * 60          # 새벽 4시
     end_minutes = 23 * 60 + 50      # 밤 11시 50분
@@ -231,11 +265,12 @@ def main():
 
     sent_links = load_sent_links()
     collected_articles = []
-    
+
+    # 키워드 셔플 (매번 다른 순서로 수집)
     shuffled_keywords = list(KEYWORDS)
     random.shuffle(shuffled_keywords)
 
-    # 💡 429 에러 방지를 위해 키워드 수집 시 0.4초 간격 대기
+    # 429 에러 방지를 위해 키워드 수집 시 0.4초 간격 대기
     for keyword in shuffled_keywords:
         articles = fetch_rss_news(keyword)
         for article in articles:
@@ -248,27 +283,27 @@ def main():
         print("ℹ️ 수집된 신규 뉴스가 없습니다.")
         if len(sent_links) > 500:
             sent_links.clear()
+            save_sent_links(sent_links)
         return
 
+    # 기사 셔플 (전송할 기사가 매번 다르게 뽑힘)
     random.shuffle(collected_articles)
     success_all = False
 
     if is_odd:
         # [홀수 회차]: 순수 기사 및 링크 목록 단일 발송
-        message = f"🚨 <b>[실시간 신규 뉴스 모음 ({current_run}회차)]</b>\n\n"
-        for item in collected_articles[:10]:
-            safe_title = html.escape(item['title'])
-            safe_kw = html.escape(item['keyword'])
-            message += f"<b>[{safe_kw}]</b> {safe_title}\n🔗 <a href='{item['link']}'>기사 보기</a>\n\n"
-        
+        message = build_news_list_message(
+            f"🚨 <b>[실시간 신규 뉴스 모음 ({current_run}회차)]</b>",
+            collected_articles
+        )
         success_all = send_telegram_msg(message)
     else:
         # [짝수 회차]: Gemini AI 종합 리포트 생성 및 2분할 발송
         ai_content = generate_ai_integrated_report(collected_articles)
-        
+
         if ai_content:
             parts = ai_content.split("📈 <b>[시장 수혜주 추천]</b>")
-            
+
             if len(parts) == 2:
                 part1_text = f"🤖 <b>[AI 실시간 뉴스 & 테마/섹터 분석 ({current_run}회차 - 1/2부)]</b>\n\n{parts[0].strip()}"
                 part2_text = f"📈 <b>[시장 수혜주 추천 및 상세 ({current_run}회차 - 2/2부)]</b>\n\n{parts[1].strip()}"
@@ -277,12 +312,7 @@ def main():
                 part1_text = f"🤖 <b>[AI 실시간 뉴스 & 테마/섹터 분석 ({current_run}회차 - 1/2부)]</b>\n\n{ai_content[:mid_idx]}"
                 part2_text = f"📈 <b>[시장 수혜주 추천 및 상세 ({current_run}회차 - 2/2부)]</b>\n\n{ai_content[mid_idx:]}"
 
-            if collected_articles:
-                part2_text += "\n\n<b>📌 주요 기사 링크:</b>\n"
-                for item in collected_articles[:5]:
-                    safe_title = html.escape(item['title'])
-                    safe_kw = html.escape(item['keyword'])
-                    part2_text += f"• [{safe_kw}] <a href='{item['link']}'>{safe_title}</a>\n"
+            part2_text += build_link_footer(collected_articles)
 
             print("📤 짝수 회차 1부 전송 중...")
             res1 = send_telegram_msg(part1_text)
@@ -294,29 +324,21 @@ def main():
                     success_all = True
         else:
             # AI 실패 시 안전하게 대체 뉴스 모음 발송
-            message = f"🚨 <b>[실시간 신규 뉴스 모음 (일시적 AI 과부하 대체 / {current_run}회차)]</b>\n\n"
-            for item in collected_articles[:10]:
-                safe_title = html.escape(item['title'])
-                safe_kw = html.escape(item['keyword'])
-                message += f"<b>[{safe_kw}]</b> {safe_title}\n🔗 <a href='{item['link']}'>기사 보기</a>\n\n"
-            
-            if collected_articles:
-                message += "\n\n<b>📌 주요 기사 링크:</b>\n"
-                for item in collected_articles[:5]:
-                    safe_title = html.escape(item['title'])
-                    safe_kw = html.escape(item['keyword'])
-                    message += f"• [{safe_kw}] <a href='{item['link']}'>{safe_title}</a>\n"
-
+            message = build_news_list_message(
+                f"🚨 <b>[실시간 신규 뉴스 모음 (일시적 AI 과부하 대체 / {current_run}회차)]</b>",
+                collected_articles
+            )
+            message += build_link_footer(collected_articles)
             success_all = send_telegram_msg(message)
 
     if success_all:
-        if collected_articles:
-            for item in collected_articles:
-                sent_links.add(item['link'])
-            save_sent_links(sent_links)
+        for item in collected_articles:
+            sent_links.add(item['link'])
+        save_sent_links(sent_links)
         print(f"🎉 {current_run}회차({'홀수' if is_odd else '짝수'}) 발송 완료했습니다.")
     else:
         print("⚠️ 텔레그램 전송 중 오류가 발생했습니다.")
+
 
 if __name__ == '__main__':
     main()
