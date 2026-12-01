@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "실행 모드 선택 (even = AI 브리핑 + 수혜주 테스트)"
+        description: "실행 모드 선택 (odd = 기사 모음 / even = AI 브리핑 + 수혜주)"
         required: true
         default: "auto"
         type: choice
@@ -44,7 +44,7 @@ jobs:
             ls -la
             exit 1
           fi
-          if ! grep -q "generate_ai_integrated_report" main.py; then
+          if ! grep -q "load_odd_articles" main.py; then
             echo "❌ main.py가 아직 옛날 코드입니다. 새 파이썬 전체 코드를 붙여넣고 Commit changes를 눌러 주세요."
             exit 1
           fi
@@ -60,9 +60,8 @@ jobs:
         run: python main.py
 
       - name: Commit state files
-        if: ${{ (github.event.inputs.mode || 'auto') == 'auto' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add run_count.txt sent_links.txt || true
+          git add run_count.txt sent_links.txt odd_articles.json || true
           git diff --cached --quiet || (git commit -m "update state" && git push)
