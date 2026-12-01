@@ -44,7 +44,15 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           RUN_MODE: ${{ github.event.inputs.mode || 'auto' }}
-        run: python bot.py
+        run: |
+          SCRIPT=$(grep -rl "generate_ai_integrated_report" --include="*.py" . | head -n 1)
+          if [ -z "$SCRIPT" ]; then
+            echo "❌ 봇 파이썬 파일을 찾지 못했습니다. 저장소 파일 목록:"
+            ls -la
+            exit 1
+          fi
+          echo "▶ 실행 파일: $SCRIPT"
+          python "$SCRIPT"
 
       - name: Commit state files
         if: ${{ (github.event.inputs.mode || 'auto') == 'auto' }}
