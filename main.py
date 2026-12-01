@@ -2,6 +2,7 @@ import os
 import json
 import html
 import random
+import re
 import time
 import urllib.request
 import urllib.parse
@@ -13,6 +14,18 @@ from google import genai
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
+OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY")  # 없으면 OpenRouter 단계는 건너뜀
+
+# 실행 모드: auto(회차 자동 홀/짝) | odd(기사 모음 테스트) | even(AI 브리핑+수혜주 테스트)
+RUN_MODE = (os.environ.get("RUN_MODE") or "auto").strip().lower()
+IS_TEST = RUN_MODE in ("odd", "even")
+
+# AI 모델 설정 (모델명은 각 콘솔/사이트에서 사용 가능한 이름인지 확인 후 바꾸세요)
+GEMINI_MODELS = ['gemini-3.6-flash', 'gemini-2.5-flash']
+OPENROUTER_MODELS = [
+    "meta-llama/llama-3.3-70b-instruct:free",
+    "google/gemini-2.0-flash-exp:free",
+]
 
 # 2. 감시할 키워드 목록 (원본 뒤에 추가 키워드를 이어 붙임)
 BASE_KEYWORDS = [
@@ -30,20 +43,23 @@ BASE_KEYWORDS = [
     "자율주행", "피지컬 AI", "비트코인", "토큰", "의료", "기아자동차", "기아차",
 ]
 
-# 순서 유지 + 중복 제거
 KEYWORDS = list(dict.fromkeys(BASE_KEYWORDS))
 
 SENT_LINKS_FILE = "sent_links.txt"
 RUN_COUNT_FILE = "run_count.txt"
+SPLIT_MARK = "===SPLIT==="
 
 
 def mask_sensitive_info(text):
     if not text:
         return text
-    if TELEGRAM_BOT_TOKEN and TELEGRAM_BOT_TOKEN in text:
-        text = text.replace(TELEGRAM_BOT_TOKEN, "[SECRET_TOKEN]")
-    if GEMINI_API_KEY and GEMINI_API_KEY in text:
-        text = text.replace(GEMINI_API_KEY, "[SECRET_KEY]")
+    for secret, label in (
+        (TELEGRAM_BOT_TOKEN, "[SECRET_TOKEN]"),
+        (GEMINI_API_KEY, "[SECRET_KEY]"),
+        (OPENROUTER_API_KEY, "[SECRET_OPENROUTER]"),
+    ):
+        if secret and secret in text:
+            text = text.replace(secret, label)
     return text
 
 
@@ -178,49 +194,98 @@ def fetch_rss_news(keyword):
     return articles
 
 
-def generate_ai_integrated_report(articles_list):
-    if not GEMINI_API_KEY:
-        return None
-
+def build_prompt(articles_list):
     news_text_block = ""
     for idx, item in enumerate(articles_list[:15], 1):
         safe_src = html.escape(item['source'])
         news_text_block += f"{idx}. [{item['keyword']}] {item['title']} ({safe_src}, {item['pub_time']})\n"
 
-    prompt = f"""
+    return f"""
 다음은 다양한 분야에서 수집된 실시간 시장 뉴스 목록입니다. 이 데이터를 바탕으로 간결하고 핵심만 담긴 투자 브리핑 리포트를 작성해 주세요.
 
 [뉴스 목록]
 {news_text_block}
 
 [작성 조건]
-1. 특정 테마에 치우치지 말고 AI, 반도체, 바이오, 방산, 철강, 사이버보안, 증권 등 다양한 분야의 핵심 이슈를 골고루 **[테마] 및 [섹터]**별 동향과 포인트를 요약할 것.
-2. 하단에 📈 <b>[시장 수혜주 추천]</b> 섹션을 추가할 것.
+1. 특정 테마에 치우치지 말고 AI, 반도체, 바이오, 방산, 철강, 사이버보안, 증권 등 다양한 분야의 핵심 이슈를 골고루 [테마] 및 [섹터]별 동향과 포인트를 요약할 것.
+2. 테마/섹터 요약이 끝나면 한 줄에 {SPLIT_MARK} 만 단독으로 적고, 그 아래에 [시장 수혜주 추천] 섹션을 작성할 것.
 3. 시가총액 상위 대형주는 철저히 제외하고, 성장성 있는 일반 중소형주 위주로 선정할 것:
-   - **[코스피 수혜주]** (주도주/1등주 5개, 추격주/파생주 5개)
-   - **[코스닥 수혜주]** (주도주/1등주 5개, 추격주/파생주 5개)
+   - [코스피 수혜주] (주도주/1등주 5개, 추격주/파생주 5개)
+   - [코스닥 수혜주] (주도주/1등주 5개, 추격주/파생주 5개)
 4. 텔레그램 전송용이므로 분량이 너무 길어지지 않게 핵심만 압축해서 작성할 것.
+5. 마크다운 기호(**, #, ```)와 HTML 태그는 쓰지 말고 일반 텍스트와 이모지, 줄바꿈만 사용할 것.
 """
 
-    client = genai.Client(api_key=GEMINI_API_KEY)
 
-    # 503 또는 서버 과부하 대비 모델 다중 시도
-    models_to_try = ['gemini-3.6-flash', 'gemini-2.5-flash']
+def call_openrouter(prompt, model_name):
+    body = json.dumps({
+        "model": model_name,
+        "messages": [{"role": "user", "content": prompt}],
+        "temperature": 0.5,
+    }).encode('utf-8')
+    req = urllib.request.Request(
+        "https://openrouter.ai/api/v1/chat/completions",
+        data=body,
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {OPENROUTER_API_KEY}",
+            "User-Agent": "Mozilla/5.0 (compatible; NewsBot/1.0)",
+            "X-Title": "News Briefing Bot",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=90) as resp:
+        data = json.loads(resp.read().decode('utf-8'))
+    return data["choices"][0]["message"]["content"]
 
-    for model_name in models_to_try:
-        try:
-            response = client.models.generate_content(
-                model=model_name,
-                contents=prompt,
-            )
-            if response and response.text:
-                return response.text
-        except Exception as e:
-            print(f"⚠️ 모델 {model_name} 호출 실패: {mask_sensitive_info(str(e))}")
-            time.sleep(1)
-            continue
+
+def generate_ai_integrated_report(articles_list):
+    prompt = build_prompt(articles_list)
+
+    # 1단계: Gemini 모델들 순서대로 시도
+    if GEMINI_API_KEY:
+        client = genai.Client(api_key=GEMINI_API_KEY)
+        for model_name in GEMINI_MODELS:
+            try:
+                response = client.models.generate_content(model=model_name, contents=prompt)
+                if response and response.text:
+                    print(f"✅ AI 생성 성공: {model_name}")
+                    return response.text
+            except Exception as e:
+                print(f"⚠️ 모델 {model_name} 호출 실패: {mask_sensitive_info(str(e))}")
+                time.sleep(1)
+
+    # 2단계: OpenRouter 예비 호출 (모델 목록 순서대로)
+    if OPENROUTER_API_KEY:
+        for model_name in OPENROUTER_MODELS:
+            try:
+                text = call_openrouter(prompt, model_name)
+                if text:
+                    print(f"✅ AI 생성 성공: OpenRouter {model_name}")
+                    return text
+            except Exception as e:
+                print(f"⚠️ OpenRouter {model_name} 호출 실패: {mask_sensitive_info(str(e))}")
+                time.sleep(1)
 
     return None
+
+
+def to_telegram_html(text):
+    """AI 결과를 텔레그램 HTML에 안전하게 변환 (특수문자 이스케이프, **굵게** 처리)"""
+    text = html.escape(text.strip())
+    text = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", text)
+    text = re.sub(r"^#+\s*", "", text, flags=re.MULTILINE)
+    return text
+
+
+def split_ai_report(ai_content):
+    if SPLIT_MARK in ai_content:
+        p1, p2 = ai_content.split(SPLIT_MARK, 1)
+        return p1, p2
+    idx = ai_content.find("[시장 수혜주 추천]")
+    if idx != -1:
+        return ai_content[:idx], ai_content[idx:]
+    mid = len(ai_content) // 2
+    return ai_content[:mid], ai_content[mid:]
 
 
 def build_news_list_message(title_line, articles, limit=10):
@@ -249,93 +314,97 @@ def main():
     start_minutes = 4 * 60          # 새벽 4시
     end_minutes = 23 * 60 + 50      # 밤 11시 50분
 
-    if not (start_minutes <= current_total_minutes <= end_minutes):
+    # 테스트(수동 odd/even)는 운영 시간과 관계없이 실행
+    if not IS_TEST and not (start_minutes <= current_total_minutes <= end_minutes):
         print(f"😴 현재 시각({now_kst.strftime('%H:%M')})은 운영 시간(04:00 ~ 23:50)이 아닙니다. 대기합니다.")
         return
 
-    print("🚀 실시간 뉴스 수집 및 홀수/짝수 분리 봇 실행...")
+    print(f"🚀 실시간 뉴스 수집 봇 실행... (RUN_MODE={RUN_MODE})")
     if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
         print("🚨 필수 보안 설정: TELEGRAM_BOT_TOKEN 또는 TELEGRAM_CHAT_ID 환경 변수가 설정되지 않았습니다.")
         return
 
-    current_run = load_run_count() + 1
-    save_run_count(current_run)
-    is_odd = (current_run % 2 != 0)
-    print(f"ℹ️ 현재 실행 회차: {current_run}회차 ({'홀수: 순수 기사/링크 모음' if is_odd else '짝수: AI 종합 리포트 2분할 발송'})")
+    # 회차 결정: 테스트는 회차를 올리지 않고 선택한 모드로 고정
+    if RUN_MODE == "even":
+        current_run = load_run_count()
+        is_odd = False
+    elif RUN_MODE == "odd":
+        current_run = load_run_count()
+        is_odd = True
+    else:
+        current_run = load_run_count() + 1
+        save_run_count(current_run)
+        is_odd = (current_run % 2 != 0)
+
+    run_label = "테스트" if IS_TEST else f"{current_run}회차"
+    print(f"ℹ️ 실행: {run_label} ({'홀수: 순수 기사/링크 모음' if is_odd else '짝수: AI 브리핑 + 수혜주 2분할 발송'})")
 
     sent_links = load_sent_links()
     collected_articles = []
 
-    # 키워드 셔플 (매번 다른 순서로 수집)
+    # 키워드 셔플
     shuffled_keywords = list(KEYWORDS)
     random.shuffle(shuffled_keywords)
 
-    # 429 에러 방지를 위해 키워드 수집 시 0.4초 간격 대기
+    # 429 방지를 위해 0.4초 간격
     for keyword in shuffled_keywords:
         articles = fetch_rss_news(keyword)
         for article in articles:
-            if article['link'] not in sent_links:
+            # 테스트 모드는 이미 보낸 기사도 포함해서 확인 가능하게 함
+            if IS_TEST or article['link'] not in sent_links:
                 collected_articles.append(article)
                 break
         time.sleep(0.4)
 
     if not collected_articles:
         print("ℹ️ 수집된 신규 뉴스가 없습니다.")
-        if len(sent_links) > 500:
+        if not IS_TEST and len(sent_links) > 500:
             sent_links.clear()
             save_sent_links(sent_links)
         return
 
-    # 기사 셔플 (전송할 기사가 매번 다르게 뽑힘)
+    # 기사 셔플
     random.shuffle(collected_articles)
     success_all = False
 
     if is_odd:
-        # [홀수 회차]: 순수 기사 및 링크 목록 단일 발송
         message = build_news_list_message(
-            f"🚨 <b>[실시간 신규 뉴스 모음 ({current_run}회차)]</b>",
+            f"🚨 <b>[실시간 신규 뉴스 모음 ({run_label})]</b>",
             collected_articles
         )
         success_all = send_telegram_msg(message)
     else:
-        # [짝수 회차]: Gemini AI 종합 리포트 생성 및 2분할 발송
         ai_content = generate_ai_integrated_report(collected_articles)
 
         if ai_content:
-            parts = ai_content.split("📈 <b>[시장 수혜주 추천]</b>")
-
-            if len(parts) == 2:
-                part1_text = f"🤖 <b>[AI 실시간 뉴스 & 테마/섹터 분석 ({current_run}회차 - 1/2부)]</b>\n\n{parts[0].strip()}"
-                part2_text = f"📈 <b>[시장 수혜주 추천 및 상세 ({current_run}회차 - 2/2부)]</b>\n\n{parts[1].strip()}"
-            else:
-                mid_idx = len(ai_content) // 2
-                part1_text = f"🤖 <b>[AI 실시간 뉴스 & 테마/섹터 분석 ({current_run}회차 - 1/2부)]</b>\n\n{ai_content[:mid_idx]}"
-                part2_text = f"📈 <b>[시장 수혜주 추천 및 상세 ({current_run}회차 - 2/2부)]</b>\n\n{ai_content[mid_idx:]}"
-
+            raw1, raw2 = split_ai_report(ai_content)
+            part1_text = f"🤖 <b>[AI 실시간 뉴스 & 테마/섹터 분석 ({run_label} - 1/2부)]</b>\n\n{to_telegram_html(raw1)}"
+            part2_text = f"📈 <b>[시장 수혜주 추천 및 상세 ({run_label} - 2/2부)]</b>\n\n{to_telegram_html(raw2)}"
             part2_text += build_link_footer(collected_articles)
 
-            print("📤 짝수 회차 1부 전송 중...")
+            print("📤 짝수 1부(브리핑) 전송 중...")
             res1 = send_telegram_msg(part1_text)
             if res1:
                 time.sleep(1)
-                print("📤 짝수 회차 2부 전송 중...")
+                print("📤 짝수 2부(수혜주) 전송 중...")
                 res2 = send_telegram_msg(part2_text)
                 if res2:
                     success_all = True
         else:
-            # AI 실패 시 안전하게 대체 뉴스 모음 발송
             message = build_news_list_message(
-                f"🚨 <b>[실시간 신규 뉴스 모음 (일시적 AI 과부하 대체 / {current_run}회차)]</b>",
+                f"🚨 <b>[실시간 신규 뉴스 모음 (AI 일시 장애 대체 / {run_label})]</b>",
                 collected_articles
             )
             message += build_link_footer(collected_articles)
             success_all = send_telegram_msg(message)
 
     if success_all:
-        for item in collected_articles:
-            sent_links.add(item['link'])
-        save_sent_links(sent_links)
-        print(f"🎉 {current_run}회차({'홀수' if is_odd else '짝수'}) 발송 완료했습니다.")
+        # 테스트 모드는 전송 기록을 저장하지 않음 (실제 운영 기사 소진 방지)
+        if not IS_TEST:
+            for item in collected_articles:
+                sent_links.add(item['link'])
+            save_sent_links(sent_links)
+        print(f"🎉 {run_label}({'홀수' if is_odd else '짝수'}) 발송 완료했습니다.")
     else:
         print("⚠️ 텔레그램 전송 중 오류가 발생했습니다.")
 
