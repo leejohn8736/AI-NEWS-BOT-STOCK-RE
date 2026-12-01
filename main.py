@@ -5,6 +5,7 @@ import random
 import re
 import time
 import urllib.request
+import urllib.error
 import urllib.parse
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
@@ -20,12 +21,12 @@ OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY")  # 없으면 OpenRoute
 RUN_MODE = (os.environ.get("RUN_MODE") or "auto").strip().lower()
 IS_TEST = RUN_MODE in ("odd", "even")
 
-# AI 모델 설정 (모델명은 각 콘솔/사이트에서 사용 가능한 이름인지 확인 후 바꾸세요)
-GEMINI_MODELS = ['gemini-3.6-flash', 'gemini-2.5-flash']
-OPENROUTER_MODELS = [
-    "meta-llama/llama-3.3-70b-instruct:free",
-    "google/gemini-2.0-flash-exp:free",
-]
+# AI 모델 설정
+# Gemini: 위에서부터 차례로 시도. 모델 이름은 자주 바뀌니 오류(404)가 나면 여기만 고치세요.
+GEMINI_MODELS = ['gemini-3.8-flash', 'gemini-3.6-flash']
+GEMINI_RETRIES = 3          # 503(서버 바쁨)일 때 같은 모델을 최대 몇 번 시도할지
+OPENROUTER_AUTO_COUNT = 4   # OpenRouter 무료 모델을 자동으로 몇 개까지 시도할지
+# OpenRouter 모델을 직접 정하고 싶으면 환경 변수 OPENROUTER_MODEL에 쉼표로 적으세요 (비우면 자동 선택)
 
 # 2. 감시할 키워드 목록 (원본 뒤에 추가 키워드를 이어 붙임)
 BASE_KEYWORDS = [
@@ -285,6 +286,60 @@ def build_prompt(articles_list):
 """
 
 
+def call_gemini(client, model_name, prompt):
+    """Gemini 호출. 503(서버 바쁨)이면 잠깐 쉬었다가 다시 시도, 404 등은 바로 포기"""
+    for attempt in range(1, GEMINI_RETRIES + 1):
+        try:
+            response = client.models.generate_content(model=model_name, contents=prompt)
+            if response and response.text:
+                return response.text
+            print(f"⚠️ 모델 {model_name}: 빈 응답")
+            return None
+        except Exception as e:
+            msg = str(e)
+            print(f"⚠️ 모델 {model_name} 호출 실패 ({attempt}/{GEMINI_RETRIES}): {mask_sensitive_info(msg)}")
+            is_busy = ("503" in msg) or ("UNAVAILABLE" in msg)
+            if is_busy and attempt < GEMINI_RETRIES:
+                wait = 5 * attempt
+                print(f"   ⏳ 서버가 바쁩니다. {wait}초 뒤 다시 시도합니다.")
+                time.sleep(wait)
+                continue
+            return None
+    return None
+
+
+def get_openrouter_models():
+    """OpenRouter에서 지금 쓸 수 있는 무료 텍스트 모델을 자동으로 고름 (직접 지정하면 그것을 우선 사용)"""
+    manual = (os.environ.get("OPENROUTER_MODEL") or "").strip()
+    if manual:
+        return [m.strip() for m in manual.split(",") if m.strip()]
+
+    try:
+        req = urllib.request.Request(
+            "https://openrouter.ai/api/v1/models",
+            headers={"User-Agent": "Mozilla/5.0 (compatible; NewsBot/1.0)"},
+        )
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode('utf-8'))
+
+        free_models = []
+        for m in data.get("data", []):
+            model_id = m.get("id", "")
+            pricing = m.get("pricing") or {}
+            modality = (m.get("architecture") or {}).get("modality", "")
+            is_free = str(pricing.get("prompt")) == "0" and str(pricing.get("completion")) == "0"
+            if model_id.endswith(":free") and is_free and modality.endswith("->text"):
+                free_models.append((m.get("context_length") or 0, model_id))
+
+        free_models.sort(reverse=True)  # 문맥 길이가 큰 모델부터
+        chosen = [mid for _, mid in free_models[:OPENROUTER_AUTO_COUNT]]
+        print(f"🔎 OpenRouter 무료 모델 자동 선택: {chosen}")
+        return chosen
+    except Exception as e:
+        print(f"⚠️ OpenRouter 모델 목록 조회 실패: {mask_sensitive_info(str(e))}")
+        return []
+
+
 def call_openrouter(prompt, model_name):
     body = json.dumps({
         "model": model_name,
@@ -301,8 +356,16 @@ def call_openrouter(prompt, model_name):
             "X-Title": "News Briefing Bot",
         },
     )
-    with urllib.request.urlopen(req, timeout=90) as resp:
-        data = json.loads(resp.read().decode('utf-8'))
+    try:
+        with urllib.request.urlopen(req, timeout=90) as resp:
+            data = json.loads(resp.read().decode('utf-8'))
+    except urllib.error.HTTPError as e:
+        # 오류 이유(본문)를 같이 보여줌
+        try:
+            detail = e.read().decode('utf-8', errors='ignore')[:300]
+        except Exception:
+            detail = ""
+        raise RuntimeError(f"HTTP {e.code} {detail}")
     return data["choices"][0]["message"]["content"]
 
 
@@ -313,26 +376,27 @@ def generate_ai_integrated_report(articles_list):
     if GEMINI_API_KEY:
         client = genai.Client(api_key=GEMINI_API_KEY)
         for model_name in GEMINI_MODELS:
-            try:
-                response = client.models.generate_content(model=model_name, contents=prompt)
-                if response and response.text:
-                    print(f"✅ AI 생성 성공: {model_name}")
-                    return response.text
-            except Exception as e:
-                print(f"⚠️ 모델 {model_name} 호출 실패: {mask_sensitive_info(str(e))}")
-                time.sleep(1)
+            text = call_gemini(client, model_name, prompt)
+            if text:
+                print(f"✅ AI 생성 성공: {model_name}")
+                return text
+    else:
+        print("⚠️ GEMINI_API_KEY가 비어 있어 Gemini를 건너뛰었습니다.")
 
-    # 2단계: OpenRouter 예비 호출 (모델 목록 순서대로)
+    # 2단계: OpenRouter 예비 호출 (무료 모델 자동 선택)
     if OPENROUTER_API_KEY:
-        for model_name in OPENROUTER_MODELS:
+        for model_name in get_openrouter_models():
             try:
                 text = call_openrouter(prompt, model_name)
                 if text:
                     print(f"✅ AI 생성 성공: OpenRouter {model_name}")
                     return text
+                print(f"⚠️ OpenRouter {model_name}: 빈 응답")
             except Exception as e:
                 print(f"⚠️ OpenRouter {model_name} 호출 실패: {mask_sensitive_info(str(e))}")
                 time.sleep(1)
+    else:
+        print("⚠️ OPENROUTER_API_KEY가 비어 있어 OpenRouter를 건너뛰었습니다.")
 
     return None
 
