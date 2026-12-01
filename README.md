@@ -1,4 +1,4 @@
-#  AI-NEWS-BOT-STOCK-RE
+#  AI-NEWS-BOT-STOCK-RE ( 크론 조브 설정 1시간 마다 설정함 )
 
 ## 1 회 차에 기사 발송후  2회 차에  주도주 수혜주 발송 
 
