@@ -10,6 +10,7 @@ import urllib.parse
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from google import genai
+from google.genai import types
 
 # 1. 환경 변수에서 설정값 불러오기
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
@@ -25,8 +26,14 @@ IS_TEST = RUN_MODE in ("odd", "even")
 # Gemini: 위에서부터 차례로 시도. 모델 이름은 자주 바뀌니 오류(404)가 나면 여기만 고치세요.
 GEMINI_MODELS = ['gemini-3.8-flash', 'gemini-3.6-flash']
 GEMINI_RETRIES = 3          # 503(서버 바쁨)일 때 같은 모델을 최대 몇 번 시도할지
-OPENROUTER_AUTO_COUNT = 4   # OpenRouter 무료 모델을 자동으로 몇 개까지 시도할지
+GEMINI_TIMEOUT_MS = 60000   # Gemini 1회 호출 최대 대기 시간 (밀리초, 60초)
+OPENROUTER_AUTO_COUNT = 2   # OpenRouter 무료 모델을 자동으로 몇 개까지 시도할지
+OPENROUTER_TIMEOUT = 45     # OpenRouter 1회 호출 최대 대기 시간 (초)
 # OpenRouter 모델을 직접 정하고 싶으면 환경 변수 OPENROUTER_MODEL에 쉼표로 적으세요 (비우면 자동 선택)
+
+# 시간 상한 (워크플로 15분 제한 안에서 끝나도록)
+COLLECT_MAX_SECONDS = 240   # 뉴스 수집 최대 4분
+AI_TOTAL_BUDGET_SECONDS = 420  # AI 생성 전체 최대 7분
 
 # 2. 감시할 키워드 목록 (원본 뒤에 추가 키워드를 이어 붙임)
 BASE_KEYWORDS = [
@@ -238,14 +245,19 @@ def fetch_rss_news(keyword):
     return articles
 
 
-def collect_articles(sent_set, include_sent=False):
-    """키워드를 섞어서 돌며 키워드당 새 기사 1개씩 모으고, 모은 기사도 섞어서 돌려줌"""
+def collect_articles(sent_set, include_sent=False, max_seconds=COLLECT_MAX_SECONDS):
+    """키워드를 섞어서 돌며 키워드당 새 기사 1개씩 모으고, 모은 기사도 섞어서 돌려줌
+    max_seconds를 넘기면 거기까지 모은 기사로 진행"""
     collected = []
     shuffled_keywords = list(KEYWORDS)
     random.shuffle(shuffled_keywords)
+    start = time.time()
 
     # 429 방지를 위해 0.4초 간격
     for keyword in shuffled_keywords:
+        if time.time() - start > max_seconds:
+            print(f"⏱️ 수집 시간 {max_seconds}초 초과, 지금까지 모은 기사 {len(collected)}건으로 진행합니다.")
+            break
         articles = fetch_rss_news(keyword)
         for article in articles:
             if include_sent or article['link'] not in sent_set:
@@ -286,9 +298,13 @@ def build_prompt(articles_list):
 """
 
 
-def call_gemini(client, model_name, prompt):
-    """Gemini 호출. 503(서버 바쁨)이면 잠깐 쉬었다가 다시 시도, 404 등은 바로 포기"""
+def call_gemini(client, model_name, prompt, deadline):
+    """Gemini 호출. 503(서버 바쁨)이면 잠깐 쉬었다가 다시 시도, 404 등은 바로 포기.
+    deadline(시각)을 넘기면 더 시도하지 않음"""
     for attempt in range(1, GEMINI_RETRIES + 1):
+        if time.time() > deadline:
+            print(f"⏱️ AI 시간 예산 초과, 모델 {model_name} 시도를 중단합니다.")
+            return None
         try:
             response = client.models.generate_content(model=model_name, contents=prompt)
             if response and response.text:
@@ -357,7 +373,7 @@ def call_openrouter(prompt, model_name):
         },
     )
     try:
-        with urllib.request.urlopen(req, timeout=90) as resp:
+        with urllib.request.urlopen(req, timeout=OPENROUTER_TIMEOUT) as resp:
             data = json.loads(resp.read().decode('utf-8'))
     except urllib.error.HTTPError as e:
         # 오류 이유(본문)를 같이 보여줌
@@ -371,12 +387,18 @@ def call_openrouter(prompt, model_name):
 
 def generate_ai_integrated_report(articles_list):
     prompt = build_prompt(articles_list)
+    deadline = time.time() + AI_TOTAL_BUDGET_SECONDS
 
     # 1단계: Gemini 모델들 순서대로 시도
     if GEMINI_API_KEY:
-        client = genai.Client(api_key=GEMINI_API_KEY)
+        client = genai.Client(
+            api_key=GEMINI_API_KEY,
+            http_options=types.HttpOptions(timeout=GEMINI_TIMEOUT_MS),
+        )
         for model_name in GEMINI_MODELS:
-            text = call_gemini(client, model_name, prompt)
+            if time.time() > deadline:
+                break
+            text = call_gemini(client, model_name, prompt, deadline)
             if text:
                 print(f"✅ AI 생성 성공: {model_name}")
                 return text
@@ -386,6 +408,9 @@ def generate_ai_integrated_report(articles_list):
     # 2단계: OpenRouter 예비 호출 (무료 모델 자동 선택)
     if OPENROUTER_API_KEY:
         for model_name in get_openrouter_models():
+            if time.time() > deadline:
+                print("⏱️ AI 시간 예산 초과, OpenRouter 시도를 중단합니다.")
+                break
             try:
                 text = call_openrouter(prompt, model_name)
                 if text:
