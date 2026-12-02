@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-02T04:15:25.176070+00:00",
- "run": 403,
+ "saved_at": "2026-12-02T06:06:16.316129+00:00",
+ "run": 405,
  "articles": [
   {
-   "keyword": "FOMC",
-   "title": "[금리·물가 예측] 10년물 5% 뚫자 ‘빅스텝’ 확률 5%…하루 3%p 뛰었다 - 코인리더스",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBLTFZkZ2o0ci1POUEtdkF5NUd3WEt2em80UG5rNFdSWHl6blBDRkl6U2ZZYmtIMlJvd05MVjRhVXRTZzlCeUstRy1B?oc=5",
-   "source": "코인리더스</source",
-   "pub_time": "13:04"
+   "keyword": "유가",
+   "title": "호르무즈 해협 수송 불안 등에 12월1일 국제유가 상승 - 에너지신문",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fR2Roa2NPLS04N3NzUGU1RTZOVzVLazhhMXRhdUY0NHo3dlhoOElhVnpQMXh0YnVVTTlWZEU3X2lRMWUxUHYxZXRsRkVQa0JWa2lGYldZb05CTld5Ti1XQzJGUTVCMXludS1RTlhxaXlsUQ?oc=5",
+   "source": "에너지신문</source",
+   "pub_time": "13:42"
+  },
+  {
+   "keyword": "여행",
+   "title": "'임신' 김지민, 김준호와 노천탕서 밀착…제주도 태교여행 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KR2dsVlQyekJrRjRXdFlOdVhoQm94aGV3Rk5uT1ZyYi1DSWtrVncyNXpSX09FcGRXV09MaG1nVFhYNlVVVFRDb29WY0JsMjFhalhTMzNZdERQbHVXNTN1M9IBeEFVX3lxTE56eEVqZS1tZnZ6eV9xQmVoNk1tVnlmUlJNZy1CNE1aYzZlSFV5cjFLLURia1dPeEw4S3pLUzN6VzN5UmstMWw4TGRGcjc2VzY3eExZSEFCdlNWOWxQSG9CWEtKT0lEd2tDdjVZYWkxU0Mtbnp0ektQWA?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "14:18"
+  },
+  {
+   "keyword": "비트코인",
+   "title": "[영상] 비트코인 바닥은 어디일까? 반감기 956일째 0.93배, 하방 지도로 본 제 판정 - 네이버 프리미엄콘텐츠",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSVJWSFZjbFhPS09fcEEzcjZtZURBclF1cjYxbklFQXNuNVVFVkNIbDhYOFo0aHlzTWVmdkhRX1BsV0txQ0RRWmt1VHFCNVNKcUlESHJzZklQTm5GQWM4MklmczF4cERIMTE2NzZ2ZVNMdG5iZ1k3Q3hzLXNYMTd5dEZQWlpiVVJXd3liVHBPUXZ2MXJv?oc=5",
+   "source": "네이버 프리미엄콘텐츠</source",
+   "pub_time": "13:46"
+  },
+  {
+   "keyword": "의료",
+   "title": "횡성군보건소, 사전연명의료의향서 운영 우수사례 최우수상 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BSHNCRjhLRDF4SmtPZ0Vwc1BHX3RkaDVjQ3RiUjRVNnpfZGdybF9HaTZCRExJalphUWl1RG1aZy1Ib1FlZUk2dW5uSEprUVI0MW5jc01YOHlGa3PSAWBBVV95cUxPNEFIRVRUNEJZRWk1TUdLSS12Sk1OZ2RlRVI1dGRlS2dUQnAyYWJlcnNuSHJWVXVJb0stdTBNSlhqRDJhM1dUM0Z6VVM4akdac0VqUU9LbnF2WUxoV1JRWEQ?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "14:45"
+  },
+  {
+   "keyword": "구리",
+   "title": "치매 막던 ‘단백질 방패’, 구리 만나 무너지는 과정 밝혔다 - 헬로티",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DSWhPeUVOa1RhZVV3dDVlcWFuTHlBVExwdzNYYXJXNFdyYy1lTll1Tk9IRTNCU2dGTUg2WXotZFphMjVvTHFYZXJuUE52TzlsYmhsWEtab3lXQy1CRmVV?oc=5",
+   "source": "헬로티</source",
+   "pub_time": "14:14"
+  },
+  {
+   "keyword": "한국항공우주",
+   "title": "전북대·한국항공대, K-방산 항공우주연구소 개소 기념 국제세미나 개최 - 외교저널",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKLVFyY1JFN2xZVG1iSmQwUGs1NWVLYlE0ZDh2X05zMW9QRmNHMmFGX3NDNEVtQjItY3BUV1U4ZDctTk1YWnA4d0c0TnFFVTAzcG5ZLU1NUzlzVzk1Y0doOUthRk4?oc=5",
+   "source": "외교저널</source",
+   "pub_time": "14:59"
+  },
+  {
+   "keyword": "데이터 센터",
+   "title": "오텍캐리어, 구미 AI데이터센터에 냉동기 1000억 수주…역대 최대 계약 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fNV81dHRLSmFXbUpuM29Xd0ViRkpBOXVJZjBRSmVxbmFDQzhWRk1meE9vTUFKMmVVMW5sQVpBYlFyOG9FeEswdVJSRHktMGZlQ2N0blBRNDBIYlVMUXNkcEYyM1lveC1HQkHSAW9BVV95cUxQbTB4dDE3OU5NeXhGNlFOY01HUk15b1F4Zi1HbGRSdHFjclVteWgwSmVzV3hlT0R6bk9XX0Fob1lST1FZT01uQ18xRFlKaEtiWWVUdnVmRDFreGxmcUlsWDZScjhhQlZQRXhrUllfUDg?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "14:59"
+  },
+  {
+   "keyword": "보안",
+   "title": "“설계 단계부터 보안 고려하는 개발자로 성장하고 싶어요” - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUV29obHB4RUhKRFdzWnppamhOQmRnLVJXWmNFd1k4VUdOaGZHaXp2YzV1eEwzRVBkMWJLWWY0cjE5Y1MxdjF2YXdjTGpCOUF2YXJHU3ZjZjRQWTc5QVBGYzJDVFhoc1Myemc?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "14:52"
   },
   {
    "keyword": "철강",
-   "title": "철강 상장기업 2026년 12월 브랜드평판...포스코홀딩스, 현대제철, 동국산업 順 - 에너지신문",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Rb2NLSWRrcWhKUjB5VHM5LVVmSjRVV1pISWJYYUlzS1QxUUxCc1ZESzdDeEx1MTJLaGFVSy1ua0tybzhkdUswcUFITDIzRTIwRnFCR3JyekJoNDR5Y1VSZGpieC1qc2oyWFhFY1NDcUxuZw?oc=5",
-   "source": "에너지신문</source",
-   "pub_time": "12:08"
+   "title": "철강수요의 무게중심이 바뀐다! 2027년 세계 철강수요 전망 - 포스코그룹 뉴스룸",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SaDlvdUExY0tBUEZjUGZMSXloZ3dOZXR3UGgzeFBKWHhxWmZMUmxCeHVNUXNGN0duamRaUnFKUlN4YmY5NnNDMXBhdVdlM1lG?oc=5",
+   "source": "포스코그룹 뉴스룸</source",
+   "pub_time": "13:55"
   },
   {
-   "keyword": "로봇",
-   "title": "기계연, '채혈 자동화' 구현...AI·로봇이 정맥 찾아 바늘 제어 - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBISFVFTjd5WFhFTm4zZUhhUTVzUk4tcE02T2FsdEk1bThtajRfclVuUlN4NGtDalhsdDlicmFNdXZjd2I0bVdZZl9JUTUwUQ?oc=5",
-   "source": "전자신문</source",
-   "pub_time": "11:51"
-  },
-  {
-   "keyword": "게임",
-   "title": "카카오게임즈 '도깨비의세계', 신규 서버 '이세' 오픈 - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lVjR5TnhFbnIxbmRlMW5WVm5YWTdBdmg2T0FDcjFoR1prN2Y3MHN6ckpielAwTE01aWVoNnBEM3FET3d5cHhBckh6alNpUQ?oc=5",
-   "source": "전자신문</source",
-   "pub_time": "12:14"
-  },
-  {
-   "keyword": "SK하이닉스",
-   "title": "SK하이닉스(SK hynix), 반도체 양산 인프라 개방…소부장 기술 경쟁력이 미래 성장동력으로 - Korea IT Times",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NUktVUTdQRTZObzZkRTh0WnNEYl9JdXlIMEZic0ZzV2lXTmtDb25kWlR3ZVFWQkcxY0RCWUFqaW9Td1hrNElCZ1lwbmZWeENrX3Z2NWVicnllV1VnTTU4WHlZNi1SODJFbkt6bTBqVQ?oc=5",
-   "source": "Korea IT Times</source",
-   "pub_time": "12:27"
-  },
-  {
-   "keyword": "피지컬 AI",
-   "title": "'전북 피지컬AI 밸리(가칭)' 명칭 공모전 최우수 선정 - 국제뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VNmtQY01Va3BMT2Zjd0FWMENzeUtQZThwYWVORjE3VnFkcnpJcE5wUlVkbUtLd1FYZnRqaDZobFlPZERCRjdqc0gwa3ViNTF3TXV0UE5xYkhncUtURlZQU0ZrQmw1R21Cc3JJRDV3?oc=5",
-   "source": "국제뉴스</source",
-   "pub_time": "12:01"
-  },
-  {
-   "keyword": "배터리",
-   "title": "양수발전은 '면제', 배터리는 '통행료'…엇박자에 발목잡힌 K-ESS - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPT2pBTE9RTmxya1dHOHpyQUlpeGtxaUhfdVVYQVo0NnBraWVhUllkZDd3ZVN2bF85MkRGSDhZaHUtakVBeUdUQ3MwQmx6cjNWa2xpZk8xNFh4UQ?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "12:32"
-  },
-  {
-   "keyword": "인공지능",
-   "title": "정부, 12월 15일부터 ‘공공 AI’ 공식 런칭 - 뉴스타운",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pWm14LWJQMktWWjBsN3hDMkZIMVBSelE5Y0xzeTN0SGpHM3FEYWIyZ3UtSkF3RkxDenRjSXFJbktrTUpCaVBOUFFoREJsdGlwcDloTFZRSllnWVJhSlpPMC0ydllfNVk4U0pEcFlB?oc=5",
-   "source": "뉴스타운</source",
-   "pub_time": "11:51"
-  },
-  {
-   "keyword": "부동산",
-   "title": "현대해상, 성수동 업무용 부동산 721억원 매입 - PRESS9",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5aURSUXZqWW0zSEJ6N2p3RUVGak1CY3FVNkMwM0dvQUJwcGtCd0VmVjgwalNMRzBlX1d1OTI1WC1Zd1JEQUNOMDNlWFA4MldHRjB4U1RzNndNVGFldzdON3ZJU20?oc=5",
-   "source": "PRESS9</source",
-   "pub_time": "12:56"
-  },
-  {
-   "keyword": "원전",
-   "title": "최기영 봉화군수, 전국 원전인근지역 동맹 행정협의회 부회장 선임 - 프레시안",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05MXNYTHhxQi1EUEI2WkhIX0NMTnBfNmdhWEowMHZteXhsRHEyTkFWZnhPMUdIODJpbXJIUTRHanpUT2NHX2xHZWdjbV82cWJkSEdXZGpYa19FQnhDQ2ZRZ01FNGVxS2pqUHVN?oc=5",
-   "source": "프레시안</source",
-   "pub_time": "13:06"
+   "keyword": "현대차",
+   "title": "\"SUV 호조\" 기아, 11월 美 판매 역대 최대…현대차·제네시스 제치고 그룹 1위 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zMXhtWWgtOWEzUDF0dGtZbjlZMUlvd3FVYnBPWkVXMEt6ZHp5MF9ObTRMeE1XLU5FT2JfSkpWdnNVaDJibDRCT3NnbXQ5SVJaTVVBZGt0c201Y2pfZ1U1UNIBeEFVX3lxTE5OQWIyajlaV3ZHNFg5R2xFMjJxbDZ0VHh2eXZXSjNOSEVpQk41TmYwNU1veGFRdHQwWEJiQkRTVGNKdFphVzFmM2pnV3REbG5EeEtVTi1yaUtnYUZhQlgya3ltZVo5Rm5TbmlWb01aXzhNX1huT1VrbQ?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "14:56"
   }
  ]
 }
