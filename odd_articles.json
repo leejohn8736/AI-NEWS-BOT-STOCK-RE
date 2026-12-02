@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-02T14:06:29.617946+00:00",
- "run": 413,
+ "saved_at": "2026-12-02T20:06:33.754509+00:00",
+ "run": 415,
  "articles": [
   {
-   "keyword": "피지컬 AI",
-   "title": "구루이엔티, 美 아이노스 AI와 피지컬 AI 공동 개발…산업안전부터 산림복원까지 글로벌 사업 확대 - 인공지능신문",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iTTZsX0JuemFtLUx2Z3dQMDFjQTBQU0NseERmUS1UbHowSk1qUzNlN0FDaVNEUHFpY3VCRTV3RE91U2d6QnlBTVFJbmpfUF8xSUN5NWFVbXM5clRfQjE2dC1EaFhqdTg?oc=5",
-   "source": "인공지능신문</source",
-   "pub_time": "21:50"
+   "keyword": "비트코인",
+   "title": "미국 NSA, 양자내성 암호 즉각 요구…비트코인 영향은 - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82NDFyd1VXaFgzU0s3TFFyeWFrSS00Ri1XZ2dQMmZZVjF3MVl6X2c2ckRQM0N4OGV0Q1pKUm9Jem13NUI2aENVZ3pfanVXRW4xTmFabHIwbUpnRDJKZUNtN2xrRTA1R0xxY3ZjUHBxSVl4dHRtT09Na0hCVQ?oc=5",
+   "source": "BeInCrypto</source",
+   "pub_time": "03:56"
   },
   {
-   "keyword": "현대차",
-   "title": "기아, 11월 미국 판매 역대최다…현대차와 희비 - 이데일리",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqYlRMVUhEYUhYTER5OG1namRzN2RPRjY4eC1DZGlrcTRIekQyWGstTlFTTWxUOWZiMTd5LUJSVHRvSkRaWGNzV3VTWTJzdFJQQ0Nha2t1dTVKN0pIRFBtelNycWhSRG5CMjA0TUpZMDBGYkFD?oc=5",
-   "source": "이데일리</source",
-   "pub_time": "22:27"
+   "keyword": "에너지",
+   "title": "유럽연합, AI 데이터센터 3배 확장 시 에너지 비용 최대 730억 유로 추가 경고 - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZV9aQTVFMm1rRGUzd1QwVU0yS0N1MThzcDlXTkNuSV82OHE5ZHBfbE8yVm9pTE5RbFJqYWVON2dtd1ZxZF9RcFcwbVVWbDdvYk5rSXJacFZ6ZlRpVEV4U1lPYURMODZJM2JSMHU0d1dxZnlPT3JrU0F2WGtkNndDcG9ZM1Zya3Fy?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "03:40"
   },
   {
-   "keyword": "석유",
-   "title": "걸프 산유국 11월 석유 수출 소폭 감소…유조선 공격 영향 - 로이터 - Investing.com 한국어",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53WHRjeWhiRUFYQWRzdUE4LXI2VFBGQ01YR202UWtvNmpTUzRURlhPSUM4TzRHd1B1QzhIUnBkckk5d0d2Q3BIckYyZ3hrZHhQWFExUF9KZDhPbDFXRWVpMXF2RDhhRkx0RHNEZ29vaw?oc=5",
-   "source": "Investing.com 한국어</source",
-   "pub_time": "22:22"
+   "keyword": "부동산",
+   "title": "[기자수첩] 임차인에겐 아직 먼 '부동산 정상화' - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fa3ZOSTdPQ1RJN01BU0ZqdEl0SlJXWW52dmZ4Vkl0RzBTam0teVliMzlNTWxOSUZTdzNwU0FSdHFNNC1SbXhaM19kREQ0Q3R5czJpOU05RzQyQmtnVTlvT1Fqd2NOT1hleUl30gFwQVVfeXFMTkZ5MXdoN3l0Q0RRT3NsY2NaLVk2cTZGTTBZaEkxNFNUaUFGaHVZMkVHLWMzUDYtSFFlSzJzTjRWQXRGMUhiYXpCNDZKMUU4ZFBiQ01XMjhNdTdrTkVtNVp5WGZPcGpnaTlKVUV1NW1kcw?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "05:00"
   },
   {
-   "keyword": "로봇",
-   "title": "한국토지주택공사, 로봇이 230m 자율 순찰…악취·안전 실시간 감시 - 뉴스타운",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oRUJfal9LSEFHaVNEYndWTmJjNjZ1NFhiZGlnWnU0STcwSzdPOHI3MmxVTlZERFNTZGVPNFgzc3dFbERkSlQ3aVNaczcteXlCaVJYRjFubWdIbTFWSnRPX0pHYVhZR1hUY1YzMkx3?oc=5",
-   "source": "뉴스타운</source",
-   "pub_time": "21:42"
+   "keyword": "금리",
+   "title": "\"금리라는 칼날은 모두를 벨 것\"…고금리 시대 내 집 마련 '비관론' 눈길 - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83bDZNZzNQUVRTY3JVVmxCbkVPeWlBVVhGRm1ORlBWZnhhdWQ4bjZzVVJXaFB0UDNqa2pfMjlSc1piRE04RlduWEE3czNZNDNTbGJ6Y2tmNWtsNFE?oc=5",
+   "source": "뉴스1</source",
+   "pub_time": "04:55"
   },
   {
-   "keyword": "보안",
-   "title": "금감원, IT검사국에 10명 파견 … 금융권 해킹 점검 - 세이프머니",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jdjZ0VWZ0UXhJN3FkM1R3cV8zN1RUeFJEaVdwWkVZcnRZaVY3MnZFaHNRYW1TanRER2F4WFBpcnRSOHE4Uy1MOGFJckFxNUU2Ym9Gcm5QamRiaGJPVTdDTnJXRTVtdG12SVlaTV93?oc=5",
-   "source": "세이프머니</source",
-   "pub_time": "22:13"
+   "keyword": "반도체",
+   "title": "美법무 \"반도체 불법 판매 여러 건 수사…엔비디아는 포함 안 돼\" - 연합인포맥스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZcUZkMnM5SHR5Wm56TGwzNVd2dHVnS2trcFl1alJadzF6YmdMM0lZM05tazVoMmlOalZNVy1KYzQ1dDIzNmFjbDZPNW9WSHhLLUN2UUlqRVVXdUJZUWdwbW5xYzZaNlNSX1JLTDZrZzk?oc=5",
+   "source": "연합인포맥스</source",
+   "pub_time": "04:09"
   },
   {
-   "keyword": "기아자동차",
-   "title": "기아, 11월 미국 판매 역대최다…현대차와 희비 - 이데일리",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqYlRMVUhEYUhYTER5OG1namRzN2RPRjY4eC1DZGlrcTRIekQyWGstTlFTTWxUOWZiMTd5LUJSVHRvSkRaWGNzV3VTWTJzdFJQQ0Nha2t1dTVKN0pIRFBtelNycWhSRG5CMjA0TUpZMDBGYkFD?oc=5",
-   "source": "이데일리</source",
-   "pub_time": "22:27"
+   "keyword": "AI 반도체",
+   "title": "연방 법무부, 중국 AI 반도체 밀반출 의혹 수사…엔비디아에 소환장 발부 - 라디오코리아",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ja0tzRjUyX1cxLUNQVTdxdWVfaGRzVlAzTkdvbmo2eUFKb2hRN21KTENxaVlxM3g5Rll1QWdaaFRvRnozM3RhTU5WRWJsSGFHX2JkaU51SHlCaGt5YXFN?oc=5",
+   "source": "라디오코리아</source",
+   "pub_time": "04:50"
   },
   {
-   "keyword": "유가",
-   "title": "캐나다달러 소폭 상승…유가 강세가 미국 달러 강세 상쇄 - Investing.com 한국어",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53a0huOXdZVGQ0Q3N5ZXZtdXpuR3FDU3h1bHNHLUNiRzFoN1o2ZmxGdlFmQ252MU5PZGxvSWxqQ09oQm1VaUlPS0YzQlR1N3JidkJOc0FtODdHRTdFbnNlbkltNjhLbDA?oc=5",
-   "source": "Investing.com 한국어</source",
-   "pub_time": "22:38"
+   "keyword": "항공",
+   "title": "AI 도입 서두르지 않았더니 더 빨라졌다…델타항공·콕스의 역발상 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jb1BXLVdZVXVuV3RIQTlIR2NZbnNpcG9Gc0FWdXAtLVdnc3lQUXd0OVJ5Zno1MFdSYS0yclRBZm1pRzROeWFzb0ZMOWt5dmt4VzlHanln?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "04:18"
   },
   {
-   "keyword": "남북",
-   "title": "태권도, 남북이 ‘함께 지킬 유산’이다[기고/조성균] - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USjNNN1RBUjR5SUdFWS1MQm9pQW0xV3lOSWtrUVNEWlZrNEZwd3duR2VuSHFMbUFsT0FvTVIwUGRuMkpROGFBX0NrclJxOWZ2b1FSdlF2QU42czl6XzFfNEJHZk9uSk5JRl9DRERkMURzX2pXNGfSAWZBVV95cUxOalJrSWZENHNXdVZsb1NLNWc2bERGaTlPRU5vWG1SdXZndjFoaEktZ0tYTjVxVDZZQjhsUElNV2hfRnYzUXlOb0RKSER0WjRMQ2JTWEZzRkVvTlFRaEFheEFhT3owOFE?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "23:00"
+   "keyword": "안보",
+   "title": "청문회 질타 의식했나…젠슨황, GTC 깜짝등장해 국가안보 강조 - 매일경제 마켓",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvLWFoNmlOWl81MWlsWlVBRXRQOWtoaHoxbVlXMXhLeTA1TGFRVHBxZVFNMlg4Q1lPUENxejctYm5adXhENm1ST0FYRmRjd2dENFE?oc=5",
+   "source": "매일경제 마켓</source",
+   "pub_time": "04:42"
   },
   {
-   "keyword": "금",
-   "title": "[오늘 금시세] 12월 1일 순금 1돈 얼마? - 금강일보",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01UkJQRjc4bUdTRHdBZzJ4WmROeVJ0V2JNZjdDYjBuR0NqcFE4SzVYazhXMUFETk1rTk5qc0JiWmVrTXRrZXVUS0U3ZFMxTXlJU3ZSODg1anZMdkF1NVVUaE84OHRMelBGaFE?oc=5",
-   "source": "금강일보</source",
-   "pub_time": "22:24"
+   "keyword": "외교",
+   "title": "또 사라진 비핵화…시험대 오른 북핵 외교 - 노컷뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpdDJ3WEl5REFUazFGRXVjU3B4Z0Z6eEhmSmE1Zmx4bDlhUUFIWXNpTVI1dzFUU25TVzltZHE0X0dTb0FyVFZDWVJhZEp5WWFMenc?oc=5",
+   "source": "노컷뉴스</source",
+   "pub_time": "05:00"
   },
   {
-   "keyword": "토큰",
-   "title": "XRP 75% 빠졌는데 ‘28달러’ 전망…관건은 토큰화 - 코인리더스",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fblJlUDM0RUlKU0ZQT1AxemlfUlBEbmpmYmVlaE05dHdBVHNpdUcyaFFJdXpHNlE1RVZfMm9Kc0U3Slk1QlZvNGdB?oc=5",
-   "source": "코인리더스</source",
-   "pub_time": "21:52"
+   "keyword": "철강",
+   "title": "[단독] 中 HGI 공세에 철강업계 '공동전선'…HS코드 분리 정부 건의 - 철강금속신문",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pdmNLZktwX2tRX0JlTmpDb0VIVExWeG1NREcyWjBZa05yZTZsOFhkQ1E1Mmhjam9MWnFjY1lnSHJ2N3d6cmU0VXVDaW80Mm1iV0g4RGtMdDAtZnNpcURKYmJuOXk5UHhyRGc?oc=5",
+   "source": "철강금속신문</source",
+   "pub_time": "05:00"
   }
  ]
 }
