@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-02T20:06:33.754509+00:00",
- "run": 415,
+ "saved_at": "2026-12-02T22:06:27.501901+00:00",
+ "run": 417,
  "articles": [
   {
-   "keyword": "비트코인",
-   "title": "미국 NSA, 양자내성 암호 즉각 요구…비트코인 영향은 - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82NDFyd1VXaFgzU0s3TFFyeWFrSS00Ri1XZ2dQMmZZVjF3MVl6X2c2ckRQM0N4OGV0Q1pKUm9Jem13NUI2aENVZ3pfanVXRW4xTmFabHIwbUpnRDJKZUNtN2xrRTA1R0xxY3ZjUHBxSVl4dHRtT09Na0hCVQ?oc=5",
-   "source": "BeInCrypto</source",
-   "pub_time": "03:56"
+   "keyword": "자율주행",
+   "title": "현대차 모셔널, 우버와 손잡고 라스베이거스서 로보택시 운행 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92UHQ0SEZqRElMN2pETExldHFSUi1UVDVKZ0pfQ1ZzQ2FOdHpTSGp1eGJCbmhCTExqQ3ZCRGs3MEFkdTJVZFZmajI2UnlDdUJvMVktX3lCYm56b0XSAWBBVV95cUxPSlpqcERYVnN3TlNCaUNFNldVZVBDM2Q4RnNSTkNRclo2b19MbE83X1VuaDZaVmdlc3lMSWt5THYtc3NPWjRkajNpd0dWeDBjZ0w2RU9oWnd1ZmNyTS1YZHo?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "06:14"
+  },
+  {
+   "keyword": "헬스케어",
+   "title": "[속보]엔비디아 빠지고 헬스케어 올랐다…다우 0.7%↑ - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUHd3RVE5eEVIV25xeWVwb1FNRV9PSTZEWkRhSWFmeko0b2tuSFdJUnVHZWI2MW5sWjRPTF82ODhha3R5NXRva0JONTFhNExaMTUxcTlxWnJUbFdFc2dPTmZEX05kQzZOWWEtTTU5SDdFbmg0Tlp2aHBDZ24zZzFRTg?oc=5",
+   "source": "이데일리</source",
+   "pub_time": "06:04"
   },
   {
    "keyword": "에너지",
-   "title": "유럽연합, AI 데이터센터 3배 확장 시 에너지 비용 최대 730억 유로 추가 경고 - 글로벌이코노믹",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZV9aQTVFMm1rRGUzd1QwVU0yS0N1MThzcDlXTkNuSV82OHE5ZHBfbE8yVm9pTE5RbFJqYWVON2dtd1ZxZF9RcFcwbVVWbDdvYk5rSXJacFZ6ZlRpVEV4U1lPYURMODZJM2JSMHU0d1dxZnlPT3JrU0F2WGtkNndDcG9ZM1Zya3Fy?oc=5",
-   "source": "글로벌이코노믹</source",
-   "pub_time": "03:40"
-  },
-  {
-   "keyword": "부동산",
-   "title": "[기자수첩] 임차인에겐 아직 먼 '부동산 정상화' - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fa3ZOSTdPQ1RJN01BU0ZqdEl0SlJXWW52dmZ4Vkl0RzBTam0teVliMzlNTWxOSUZTdzNwU0FSdHFNNC1SbXhaM19kREQ0Q3R5czJpOU05RzQyQmtnVTlvT1Fqd2NOT1hleUl30gFwQVVfeXFMTkZ5MXdoN3l0Q0RRT3NsY2NaLVk2cTZGTTBZaEkxNFNUaUFGaHVZMkVHLWMzUDYtSFFlSzJzTjRWQXRGMUhiYXpCNDZKMUU4ZFBiQ01XMjhNdTdrTkVtNVp5WGZPcGpnaTlKVUV1NW1kcw?oc=5",
-   "source": "머니투데이</source",
-   "pub_time": "05:00"
-  },
-  {
-   "keyword": "금리",
-   "title": "\"금리라는 칼날은 모두를 벨 것\"…고금리 시대 내 집 마련 '비관론' 눈길 - 뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83bDZNZzNQUVRTY3JVVmxCbkVPeWlBVVhGRm1ORlBWZnhhdWQ4bjZzVVJXaFB0UDNqa2pfMjlSc1piRE04RlduWEE3czNZNDNTbGJ6Y2tmNWtsNFE?oc=5",
+   "title": "오늘부터 '에너지경비 연동제' 전면 시행…비용 비중·미연동 합의 과제 - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UWUJPTG4tZkZ0Vzd3SEtTTzJZMXVVLWZYN040cDloZ2RrZElPTlFSQ0g3aE95M2pxdkVwU3JmVTh6UmRRZzY5SnVKVDZHY3JDRkN5TGZNaEZlYnZW?oc=5",
    "source": "뉴스1</source",
-   "pub_time": "04:55"
+   "pub_time": "06:00"
   },
   {
-   "keyword": "반도체",
-   "title": "美법무 \"반도체 불법 판매 여러 건 수사…엔비디아는 포함 안 돼\" - 연합인포맥스",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZcUZkMnM5SHR5Wm56TGwzNVd2dHVnS2trcFl1alJadzF6YmdMM0lZM05tazVoMmlOalZNVy1KYzQ1dDIzNmFjbDZPNW9WSHhLLUN2UUlqRVVXdUJZUWdwbW5xYzZaNlNSX1JLTDZrZzk?oc=5",
-   "source": "연합인포맥스</source",
-   "pub_time": "04:09"
+   "keyword": "원전",
+   "title": "[노트북 너머] 체코 원전, 선수보다 규칙을 돌아볼 때 - 이투데이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ydVlNclpJNzlGSW82N280YWRtR2h1WVJKQzRiSFJfd0JtWGhXYUl0QzlXLWFUbDFpLWQ3bDBiaUo4TGlmWXRGaG1ucWx6SmpGNzlxMQ?oc=5",
+   "source": "이투데이</source",
+   "pub_time": "06:00"
   },
   {
-   "keyword": "AI 반도체",
-   "title": "연방 법무부, 중국 AI 반도체 밀반출 의혹 수사…엔비디아에 소환장 발부 - 라디오코리아",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ja0tzRjUyX1cxLUNQVTdxdWVfaGRzVlAzTkdvbmo2eUFKb2hRN21KTENxaVlxM3g5Rll1QWdaaFRvRnozM3RhTU5WRWJsSGFHX2JkaU51SHlCaGt5YXFN?oc=5",
-   "source": "라디오코리아</source",
-   "pub_time": "04:50"
+   "keyword": "여행",
+   "title": "여행지 선택부터 후기 작성까지…NOL이 그리는 'AI 여행' [현장] - 아이뉴스24",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UZEFaQ1RWNnJ1Y3JMVFpRTWxna0VGSFpjVVdNa3I4VjVNd1JtR0F4bFlvcjU0VTdxemVtbXBRMzRwQWg3Vm5LS3h1bw?oc=5",
+   "source": "아이뉴스24</source",
+   "pub_time": "06:00"
   },
   {
-   "keyword": "항공",
-   "title": "AI 도입 서두르지 않았더니 더 빨라졌다…델타항공·콕스의 역발상 - 지디넷코리아",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jb1BXLVdZVXVuV3RIQTlIR2NZbnNpcG9Gc0FWdXAtLVdnc3lQUXd0OVJ5Zno1MFdSYS0yclRBZm1pRzROeWFzb0ZMOWt5dmt4VzlHanln?oc=5",
-   "source": "지디넷코리아</source",
-   "pub_time": "04:18"
+   "keyword": "증권",
+   "title": "증안펀드 '11조 실탄' 채웠는데 증권주 주춤…얼어붙은 거래대금 - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OQmFZeFlMeFc2NFp4R21vZUswNXdZTEZWT2E5Ml9ZaC1CRGxoaUFoZmktYzRRVVlLTWFqY0p4bklNakE5cmxZeVNvX2lqSEs0cXFYRmpMU0o1OWktRTE4?oc=5",
+   "source": "뉴스1</source",
+   "pub_time": "06:00"
   },
   {
-   "keyword": "안보",
-   "title": "청문회 질타 의식했나…젠슨황, GTC 깜짝등장해 국가안보 강조 - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvLWFoNmlOWl81MWlsWlVBRXRQOWtoaHoxbVlXMXhLeTA1TGFRVHBxZVFNMlg4Q1lPUENxejctYm5adXhENm1ST0FYRmRjd2dENFE?oc=5",
-   "source": "매일경제 마켓</source",
-   "pub_time": "04:42"
+   "keyword": "SK하이닉스",
+   "title": "마이크론은 서울서, SK하이닉스는 이천서…HBM 인재 쟁탈전 - 쿠키뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56eWprUzhfRnR2M0JwRHI5ZXlaSmxyeGMyNVZUcGNaTl9KTVdySjkxakkwa2kwTERudGJmM29VUjFUMDBXdWFFWXp6dHcyYnkzYTVDYmp3VXgxRkN2NTlhMEJZdw?oc=5",
+   "source": "쿠키뉴스</source",
+   "pub_time": "06:00"
   },
   {
-   "keyword": "외교",
-   "title": "또 사라진 비핵화…시험대 오른 북핵 외교 - 노컷뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpdDJ3WEl5REFUazFGRXVjU3B4Z0Z6eEhmSmE1Zmx4bDlhUUFIWXNpTVI1dzFUU25TVzltZHE0X0dTb0FyVFZDWVJhZEp5WWFMenc?oc=5",
-   "source": "노컷뉴스</source",
-   "pub_time": "05:00"
+   "keyword": "트럼프 대통령",
+   "title": "WSJ, 트럼프 ’엔비디아 지분 인수’ 구상 비판…“美혁신 저해“ - 연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzM3dIQ0EtY3JXWEpMdXcxckpvZmhCWWNvcUF3aTlLSmhrVXVSak1Mc2xGeXFqRkpwNV96ZjdJSXRIRjQtUVhIa3pIRkg1al9DUzBPTlJUSE0zOVI2cEwyQ0VLUDVpV1U?oc=5",
+   "source": "연합뉴스TV</source",
+   "pub_time": "05:45"
   },
   {
-   "keyword": "철강",
-   "title": "[단독] 中 HGI 공세에 철강업계 '공동전선'…HS코드 분리 정부 건의 - 철강금속신문",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pdmNLZktwX2tRX0JlTmpDb0VIVExWeG1NREcyWjBZa05yZTZsOFhkQ1E1Mmhjam9MWnFjY1lnSHJ2N3d6cmU0VXVDaW80Mm1iV0g4RGtMdDAtZnNpcURKYmJuOXk5UHhyRGc?oc=5",
-   "source": "철강금속신문</source",
-   "pub_time": "05:00"
+   "keyword": "유가",
+   "title": "[속보] 국제유가, 상승⋯WTI 0.67% ↑ - 이투데이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RQzZMRUUzQW9yZjN1aGVZdjlITkRPOFNKeXQ5MWtVNzJvbi05SkVVYXFGeURtMktmRE4zR0ZpX19NYndGWVg0R0toOXFXRDJSOVJ5Yw?oc=5",
+   "source": "이투데이</source",
+   "pub_time": "06:04"
+  },
+  {
+   "keyword": "카카오",
+   "title": "카카오·케이뱅크 전세대출 감소율 5대 은행의 두 배…사업자대출로 눈 돌려 - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvel9PcjJsOVZzbjAtX0FWTGtxY19EM3lYM2NGc3dhUlFVcEpvOHdJUk5OdE1neXY3UldWbTVFYXM4ZUt3OUNhT25hSjgyUVRQbjJr?oc=5",
+   "source": "뉴스1</source",
+   "pub_time": "06:30"
   }
  ]
 }
