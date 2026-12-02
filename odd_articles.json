@@ -1,62 +1,13 @@
 {
- "saved_at": "2026-12-02T03:42:45.272910+00:00",
+ "saved_at": "2026-12-02T04:15:25.176070+00:00",
  "run": 403,
  "articles": [
   {
-   "keyword": "데이터 센터",
-   "title": "미 하원, 발전소·데이터센터 ‘인허가 단축법’ 가결 - KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hc2xkbG5lX1NxdGlVTXVneEpQVVQxRFlCeE54bGpIYVN3dWEtTHV3bW1NY2lla3VrRUxweThsTlFTQ0t6US12Z1U2NjJWN1dFaGRsdUg3N1FXZzQ?oc=5",
-   "source": "KBS 뉴스</source",
-   "pub_time": "11:49"
-  },
-  {
-   "keyword": "금리",
-   "title": "日 국채금리, 전 구간 상승…10년물 5bp 넘게 올라 2.72%(상보) - 연합인포맥스",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LeGxJUENIdEF6NUZGWlA1QXJTZ2NvMm1FT3ZBMVNOTzZTaXRqNGZHQlE1aUx3dzV1Q0RqejlwcmdIWDJYRWZGaTBsWXZsdm1CQndHdUl1bzhHLTF0dTNmb1VVeTh2ME12b3doYVNTN0U?oc=5",
-   "source": "연합인포맥스</source",
-   "pub_time": "12:19"
-  },
-  {
-   "keyword": "토큰",
-   "title": "[인터뷰] 신한투자증권 “토큰증권은 시작…블록체인이 바꾸는 증권업” - 바이라인네트워크",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UaU5WZ1FVWE1tSVFyWG1ycGplNFJPM29QMDl2ZGd2ZmcybEQzRVd0b1QzdmxpUHcyRkV2VGs2eVhNb0RoeVBHbWR1bmdEWW8?oc=5",
-   "source": "바이라인네트워크</source",
-   "pub_time": "11:15"
-  },
-  {
-   "keyword": "삼성전자",
-   "title": "버핏이 사랑했던 韓 주식은?… 포스코·삼성전자부터 대한제분까지 - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWElfMjVnRmVPakZiQzBOaHp1VFNTSFhKbTQybnJPMnA1RXBCSlJ2NUFTX2FSck03REJiWnVuMVFUU1RjUU0tUzV4SzNndUdkMHV5TnpVS2M4cnIwamVKUzRxR1NaOWJFYi1NQlp4RnZlMFB1bVo3TndsSGpGZTdZdm9hUUNrUTVR0gGcAUFVX3lxTE1jenBhcEw3TVp4ZThlU3Z5MzF3YUxVUFFET29wdU1KbU9HMmxhQ2MxR0VlNnk3NlIwUlA0TnYtOGtIMXptX0cyX0FNZ01BbkVSTkI5ZjdweUFseWJRaS1veEttdzdNNGxjTFlZZGV3VWc1RkxLejAzVkRzSklaYmVaOXViOXFCU2FCYnJhTzBnMm51b18zZnVlMXdhaA?oc=5",
-   "source": "Chosunbiz</source",
-   "pub_time": "11:55"
-  },
-  {
-   "keyword": "피지컬 AI",
-   "title": "장동혁 “AI 산업 논의 뒷전”…피지컬 AI 규제 정비 촉구 - 일간투데이",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90bGhVSlJ5cy1MQkYwU3pqTFBLLVZycW9WelR3Q1FrSEJrSU5ZNEZrMnBiNVlNSzQzNGsyMkJqTG1MLU04dTUtMXBoOTQ5RHEwLXhVZ055cEp6YzlKRnl4MWpJR0pKS0VYVE13?oc=5",
-   "source": "일간투데이</source",
-   "pub_time": "11:33"
-  },
-  {
-   "keyword": "네이버",
-   "title": "줄어드는 원유 재고, 깊어지는 백워데이션 - 네이버페이 머니스토리",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xeEZnVnFsaTZxVHk2UHI4cXBTbTkxWlBfMGFQZ1F5aWsySkNhUUFGQV9jY1FlSHl6THozeGU4cm4yNUk0bl8yUGFHREF6X0UzdTc3VXVOV18zZw?oc=5",
-   "source": "네이버페이 머니스토리</source",
-   "pub_time": "12:40"
-  },
-  {
-   "keyword": "의료",
-   "title": "민간 의료기관 없는 읍·면 547곳···‘이동형 병원’ 개발하고도 제도에 발목 - 경향신문",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EMmwyN25ZS3MyMl9vX1k2Y2UyQWZpTFItLUx3dmFOenk3MklqRG95R2wtS2RnalBxb2N6VU15SVJHODVhaG45d2FGRDJsV0ZURzNwd1FjRk0td9IBX0FVX3lxTFB0RnVOUnFqamRtdkUtOFQ2OE1PUWVENU1OSE5oV2FiNUpqVzliOFI1bmREd29jakxKZXpBbkF0NlFMb19HUlFSNVIzckNPb1lLUzN0Skpmc2xISEhfZFd3?oc=5",
-   "source": "경향신문</source",
-   "pub_time": "11:51"
-  },
-  {
-   "keyword": "외교",
-   "title": "李대통령 \"대외무역이 경제 근간…외교 조직·인력·예산 늘려야\" - 연합인포맥스",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DSWZtUmZuOHk1UXVLZGtSbnBjVUdPY2hxOGdnUzE5d3V5NnZyNjFadTFoOVhhbzZjNTh2cG03U1VyNmJ1S2ZyWDlSOFg0VkdiR2VyOTJPOWtsSHhnSjdLUld0ZjNWWXRUY3VRR0pzZ2Y?oc=5",
-   "source": "연합인포맥스</source",
-   "pub_time": "11:50"
+   "keyword": "FOMC",
+   "title": "[금리·물가 예측] 10년물 5% 뚫자 ‘빅스텝’ 확률 5%…하루 3%p 뛰었다 - 코인리더스",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBLTFZkZ2o0ci1POUEtdkF5NUd3WEt2em80UG5rNFdSWHl6blBDRkl6U2ZZYmtIMlJvd05MVjRhVXRTZzlCeUstRy1B?oc=5",
+   "source": "코인리더스</source",
+   "pub_time": "13:04"
   },
   {
    "keyword": "철강",
@@ -66,11 +17,60 @@
    "pub_time": "12:08"
   },
   {
-   "keyword": "통신",
-   "title": "SKT, 통신 인프라 앞세워 '모두의 AI' 대중화 속도 - 위키리크스한국",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMbXlkdlBRQWV3OE90dmJpa25JVDhrZFRwSm9DU0UzSFI2SUp5SFRjQl8zUEtsOU1Na0J2cXJCbmM5cERQQWhxVjkyeFFpcEZ6VFB2SGoyUmJBQjhSOFdyYW9NaFRhX29ZVlBVS21Fazk?oc=5",
-   "source": "위키리크스한국</source",
-   "pub_time": "11:18"
+   "keyword": "로봇",
+   "title": "기계연, '채혈 자동화' 구현...AI·로봇이 정맥 찾아 바늘 제어 - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBISFVFTjd5WFhFTm4zZUhhUTVzUk4tcE02T2FsdEk1bThtajRfclVuUlN4NGtDalhsdDlicmFNdXZjd2I0bVdZZl9JUTUwUQ?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "11:51"
+  },
+  {
+   "keyword": "게임",
+   "title": "카카오게임즈 '도깨비의세계', 신규 서버 '이세' 오픈 - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lVjR5TnhFbnIxbmRlMW5WVm5YWTdBdmg2T0FDcjFoR1prN2Y3MHN6ckpielAwTE01aWVoNnBEM3FET3d5cHhBckh6alNpUQ?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "12:14"
+  },
+  {
+   "keyword": "SK하이닉스",
+   "title": "SK하이닉스(SK hynix), 반도체 양산 인프라 개방…소부장 기술 경쟁력이 미래 성장동력으로 - Korea IT Times",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NUktVUTdQRTZObzZkRTh0WnNEYl9JdXlIMEZic0ZzV2lXTmtDb25kWlR3ZVFWQkcxY0RCWUFqaW9Td1hrNElCZ1lwbmZWeENrX3Z2NWVicnllV1VnTTU4WHlZNi1SODJFbkt6bTBqVQ?oc=5",
+   "source": "Korea IT Times</source",
+   "pub_time": "12:27"
+  },
+  {
+   "keyword": "피지컬 AI",
+   "title": "'전북 피지컬AI 밸리(가칭)' 명칭 공모전 최우수 선정 - 국제뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VNmtQY01Va3BMT2Zjd0FWMENzeUtQZThwYWVORjE3VnFkcnpJcE5wUlVkbUtLd1FYZnRqaDZobFlPZERCRjdqc0gwa3ViNTF3TXV0UE5xYkhncUtURlZQU0ZrQmw1R21Cc3JJRDV3?oc=5",
+   "source": "국제뉴스</source",
+   "pub_time": "12:01"
+  },
+  {
+   "keyword": "배터리",
+   "title": "양수발전은 '면제', 배터리는 '통행료'…엇박자에 발목잡힌 K-ESS - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPT2pBTE9RTmxya1dHOHpyQUlpeGtxaUhfdVVYQVo0NnBraWVhUllkZDd3ZVN2bF85MkRGSDhZaHUtakVBeUdUQ3MwQmx6cjNWa2xpZk8xNFh4UQ?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "12:32"
+  },
+  {
+   "keyword": "인공지능",
+   "title": "정부, 12월 15일부터 ‘공공 AI’ 공식 런칭 - 뉴스타운",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pWm14LWJQMktWWjBsN3hDMkZIMVBSelE5Y0xzeTN0SGpHM3FEYWIyZ3UtSkF3RkxDenRjSXFJbktrTUpCaVBOUFFoREJsdGlwcDloTFZRSllnWVJhSlpPMC0ydllfNVk4U0pEcFlB?oc=5",
+   "source": "뉴스타운</source",
+   "pub_time": "11:51"
+  },
+  {
+   "keyword": "부동산",
+   "title": "현대해상, 성수동 업무용 부동산 721억원 매입 - PRESS9",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5aURSUXZqWW0zSEJ6N2p3RUVGak1CY3FVNkMwM0dvQUJwcGtCd0VmVjgwalNMRzBlX1d1OTI1WC1Zd1JEQUNOMDNlWFA4MldHRjB4U1RzNndNVGFldzdON3ZJU20?oc=5",
+   "source": "PRESS9</source",
+   "pub_time": "12:56"
+  },
+  {
+   "keyword": "원전",
+   "title": "최기영 봉화군수, 전국 원전인근지역 동맹 행정협의회 부회장 선임 - 프레시안",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05MXNYTHhxQi1EUEI2WkhIX0NMTnBfNmdhWEowMHZteXhsRHEyTkFWZnhPMUdIODJpbXJIUTRHanpUT2NHX2xHZWdjbV82cWJkSEdXZGpYa19FQnhDQ2ZRZ01FNGVxS2pqUHVN?oc=5",
+   "source": "프레시안</source",
+   "pub_time": "13:06"
   }
  ]
 }
