@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-02T12:06:17.988617+00:00",
- "run": 411,
+ "saved_at": "2026-12-02T14:06:29.617946+00:00",
+ "run": 413,
  "articles": [
   {
+   "keyword": "피지컬 AI",
+   "title": "구루이엔티, 美 아이노스 AI와 피지컬 AI 공동 개발…산업안전부터 산림복원까지 글로벌 사업 확대 - 인공지능신문",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iTTZsX0JuemFtLUx2Z3dQMDFjQTBQU0NseERmUS1UbHowSk1qUzNlN0FDaVNEUHFpY3VCRTV3RE91U2d6QnlBTVFJbmpfUF8xSUN5NWFVbXM5clRfQjE2dC1EaFhqdTg?oc=5",
+   "source": "인공지능신문</source",
+   "pub_time": "21:50"
+  },
+  {
+   "keyword": "현대차",
+   "title": "기아, 11월 미국 판매 역대최다…현대차와 희비 - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqYlRMVUhEYUhYTER5OG1namRzN2RPRjY4eC1DZGlrcTRIekQyWGstTlFTTWxUOWZiMTd5LUJSVHRvSkRaWGNzV3VTWTJzdFJQQ0Nha2t1dTVKN0pIRFBtelNycWhSRG5CMjA0TUpZMDBGYkFD?oc=5",
+   "source": "이데일리</source",
+   "pub_time": "22:27"
+  },
+  {
+   "keyword": "석유",
+   "title": "걸프 산유국 11월 석유 수출 소폭 감소…유조선 공격 영향 - 로이터 - Investing.com 한국어",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53WHRjeWhiRUFYQWRzdUE4LXI2VFBGQ01YR202UWtvNmpTUzRURlhPSUM4TzRHd1B1QzhIUnBkckk5d0d2Q3BIckYyZ3hrZHhQWFExUF9KZDhPbDFXRWVpMXF2RDhhRkx0RHNEZ29vaw?oc=5",
+   "source": "Investing.com 한국어</source",
+   "pub_time": "22:22"
+  },
+  {
    "keyword": "로봇",
-   "title": "“SMR 제조 경쟁력 확보” 창원에 로봇 기반 제작지원센터 - 에너지신문",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpLVE0RXRDNm5SWjMtd3NIR05LUGVNcy1LbDNndXpQVFJlUG1JX2x3UVQ1MmR0WXp2emNYQjlLMG4ySFpFeWhBYU9QaURXakI3Um1fM3RlU3R2aWdoZGlad2F2NE1VakYyNXZERXhHdXhWUQ?oc=5",
-   "source": "에너지신문</source",
-   "pub_time": "20:03"
+   "title": "한국토지주택공사, 로봇이 230m 자율 순찰…악취·안전 실시간 감시 - 뉴스타운",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oRUJfal9LSEFHaVNEYndWTmJjNjZ1NFhiZGlnWnU0STcwSzdPOHI3MmxVTlZERFNTZGVPNFgzc3dFbERkSlQ3aVNaczcteXlCaVJYRjFubWdIbTFWSnRPX0pHYVhZR1hUY1YzMkx3?oc=5",
+   "source": "뉴스타운</source",
+   "pub_time": "21:42"
   },
   {
    "keyword": "보안",
-   "title": "“보안 위험 두려워 말라”…AI 시대 생존법은? - 채널A",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzTFhKTDFGM2U0em9VaFJLdU9aSXdUMUVVMmdfNmFwXzZJOFZ4MVRINkJ4MGpSMVh2M1VQSTBNQ3Y2bnlFRVhkNVV0SFpKNTV5M2hTOC1VWnJLZExBR1E?oc=5",
-   "source": "채널A</source",
-   "pub_time": "19:51"
+   "title": "금감원, IT검사국에 10명 파견 … 금융권 해킹 점검 - 세이프머니",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jdjZ0VWZ0UXhJN3FkM1R3cV8zN1RUeFJEaVdwWkVZcnRZaVY3MnZFaHNRYW1TanRER2F4WFBpcnRSOHE4Uy1MOGFJckFxNUU2Ym9Gcm5QamRiaGJPVTdDTnJXRTVtdG12SVlaTV93?oc=5",
+   "source": "세이프머니</source",
+   "pub_time": "22:13"
   },
   {
-   "keyword": "에너지",
-   "title": "[기고]재생에너지가 늘수록 원전과의 ‘조화’는 깨진다 - 경향신문",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEWlhvT1Z5RUtTQjhQVEM3TS1ibk10OVNfZThTdXR2RDZxUWJvNHh0UHhad0xXM1pHQ29NYmVMMEdUdEloSVRyNWJJU0hoVnNwdjlKQlVFcUtMQdIBX0FVX3lxTE4xcGMwRkd6V18ydFdncmpSNUtrQXpPbGhZVnk0SUtMUkFFc3d1Y3R6c2UzdEVrd3pMR3ZRcXVxUXE1UnVSR2xyTXBpR25rMW9SZ0RTaGJJMFBjckVWSkRR?oc=5",
-   "source": "경향신문</source",
-   "pub_time": "20:11"
+   "keyword": "기아자동차",
+   "title": "기아, 11월 미국 판매 역대최다…현대차와 희비 - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqYlRMVUhEYUhYTER5OG1namRzN2RPRjY4eC1DZGlrcTRIekQyWGstTlFTTWxUOWZiMTd5LUJSVHRvSkRaWGNzV3VTWTJzdFJQQ0Nha2t1dTVKN0pIRFBtelNycWhSRG5CMjA0TUpZMDBGYkFD?oc=5",
+   "source": "이데일리</source",
+   "pub_time": "22:27"
   },
   {
-   "keyword": "통신",
-   "title": "성신여대, 한국통신학회 하계종합학술발표회 우수논문상 수상 - 매일일보",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NbWVNTWFROHhxdlpieVU1OEg2b19oeWdsYjhzcnNZNVBrOVRZd2dZUzRKYlhJVWRPM2dPVXdzU3gyQmJONVNsZ1ZNY212ak9hMlYwcUVxb1ZpcXdzc0IyVjlvVm4?oc=5",
-   "source": "매일일보</source",
-   "pub_time": "20:21"
+   "keyword": "유가",
+   "title": "캐나다달러 소폭 상승…유가 강세가 미국 달러 강세 상쇄 - Investing.com 한국어",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53a0huOXdZVGQ0Q3N5ZXZtdXpuR3FDU3h1bHNHLUNiRzFoN1o2ZmxGdlFmQ252MU5PZGxvSWxqQ09oQm1VaUlPS0YzQlR1N3JidkJOc0FtODdHRTdFbnNlbkltNjhLbDA?oc=5",
+   "source": "Investing.com 한국어</source",
+   "pub_time": "22:38"
   },
   {
-   "keyword": "카카오",
-   "title": "카카오, 스타트업 9곳 데모데이 실증 성과 공유…이브이앤솔루션 대상 - 위런치",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oSDJYZEI0M0pPaDc2NzdMY0ZxcU80cnZMREctVWY3LXJfdVYyU1o5ek5DS3RfVEt6bUMwazl6SzNIM0JFRHZ3Z1k4d2U1cUFlczlOd1F3UDlaNUowU24xNmZDb00?oc=5",
-   "source": "위런치</source",
-   "pub_time": "20:09"
+   "keyword": "남북",
+   "title": "태권도, 남북이 ‘함께 지킬 유산’이다[기고/조성균] - 동아일보",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USjNNN1RBUjR5SUdFWS1MQm9pQW0xV3lOSWtrUVNEWlZrNEZwd3duR2VuSHFMbUFsT0FvTVIwUGRuMkpROGFBX0NrclJxOWZ2b1FSdlF2QU42czl6XzFfNEJHZk9uSk5JRl9DRERkMURzX2pXNGfSAWZBVV95cUxOalJrSWZENHNXdVZsb1NLNWc2bERGaTlPRU5vWG1SdXZndjFoaEktZ0tYTjVxVDZZQjhsUElNV2hfRnYzUXlOb0RKSER0WjRMQ2JTWEZzRkVvTlFRaEFheEFhT3owOFE?oc=5",
+   "source": "동아일보</source",
+   "pub_time": "23:00"
   },
   {
-   "keyword": "한국항공우주",
-   "title": "A220 엔진 스톨 우려 확산…한화에어로스페이스·한국항공우주 주목 - 핀포인트뉴스",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtb0pubHg4bHgzRGU3VkVjeU9JUU9JVGdQTENOR0NpeVZoZXVaWTVZLVNmU2VTTGlIVXhoLU9iUUl4QTNJc3hyRlZicVRzcFJydk1RT2VqWTVuNUxhamdTMHBWdDIyNUdqSVB4ZFZFYU9ZeVXSAXdBVV95cUxOb3JVeTh5ZlF2Y2h2NWd2UUJZejJra2RNcHpMNVNtWUxFNndHY2wyZHJaS2JXTGVWV3U5XzI2a01mWGcwQzlYVjQ2Znk3S3d6cGRtOUdVeWZpRkMweW1LUE15ZWI2ZkpvOGhERnpjSjhxaXdRVEM2WQ?oc=5",
-   "source": "핀포인트뉴스</source",
-   "pub_time": "20:10"
+   "keyword": "금",
+   "title": "[오늘 금시세] 12월 1일 순금 1돈 얼마? - 금강일보",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01UkJQRjc4bUdTRHdBZzJ4WmROeVJ0V2JNZjdDYjBuR0NqcFE4SzVYazhXMUFETk1rTk5qc0JiWmVrTXRrZXVUS0U3ZFMxTXlJU3ZSODg1anZMdkF1NVVUaE84OHRMelBGaFE?oc=5",
+   "source": "금강일보</source",
+   "pub_time": "22:24"
   },
   {
-   "keyword": "SK하이닉스",
-   "title": "[EBN 오늘(2일) 이슈 종합] SK하이닉스, AI발 메모리 공급난, 현대차 인도법인, '수익성 한파' 등 - www.ebn.co.kr",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KLWtZZW9VZ1pKYVY0enVIWUt5ZkpSQ0FGWlVTQlRncWNSVV94d0J5cVFDTzB3LVBvYzdTWU01dTRrZmRqQ0RMQzFDd2htUng1QzlOd1VhV1QzUmtkU0RoSjhUd3plUkc1?oc=5",
-   "source": "www.ebn.co.kr</source",
-   "pub_time": "19:59"
-  },
-  {
-   "keyword": "생성형 AI",
-   "title": "OXMV — 생성형 AI 환각방지 기술과 소버린 AI의 새로운 신뢰 기반 - Korea IT Times",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoRG90ZUJmaWx6UUxCZXhDOElfOExIQklqNHNEcVVaTzR5YXR0eFd0RmNGdkhyYUcyZDRxS1c2bzU4VGU0QlVjN2dGSmMyN1RZZjQ0aExOdDhocnhVYXdGYkFpU3RXV3VZS09kRnJyaw?oc=5",
-   "source": "Korea IT Times</source",
-   "pub_time": "20:57"
-  },
-  {
-   "keyword": "화장품",
-   "title": "K뷰티에 꽂힌 글로벌 ‘큰손’들…맥쿼리·중동 자본까지 韓 화장품 베팅 [중기+] - 헤럴드경제",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tRFNWQ0hNTzIzYVFVdmJEZ005VHVqRzFjLTU4MG9ZQWg3OERsSEY3Y2hHNmVmUHNuVldvdENDa2JNT3BGSHJhT2pPUGZmV3I0MlYySU53?oc=5",
-   "source": "헤럴드경제</source",
-   "pub_time": "20:30"
-  },
-  {
-   "keyword": "전쟁",
-   "title": "루비오 美국무, 우크라 전쟁 나토 영토로 확산 가능성 경고 - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BcVFjMzlpSzJHWTdtS2RJa1BZblI5SmhITnZvOVJaRFNRbHp3aWpvMjNFLURPMFlKVVlHZ25rcDVoVEp5V3k0aXRVLUlGcWdfMjF1Y0VpTUFOUQ?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "20:21"
+   "keyword": "토큰",
+   "title": "XRP 75% 빠졌는데 ‘28달러’ 전망…관건은 토큰화 - 코인리더스",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fblJlUDM0RUlKU0ZQT1AxemlfUlBEbmpmYmVlaE05dHdBVHNpdUcyaFFJdXpHNlE1RVZfMm9Kc0U3Slk1QlZvNGdB?oc=5",
+   "source": "코인리더스</source",
+   "pub_time": "21:52"
   }
  ]
 }
