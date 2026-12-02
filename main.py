@@ -27,7 +27,8 @@ IS_TEST = RUN_MODE in ("odd", "even")
 GEMINI_MODELS = ['gemini-3.8-flash', 'gemini-3.6-flash']
 GEMINI_RETRIES = 3          # 503(서버 바쁨)일 때 같은 모델을 최대 몇 번 시도할지
 GEMINI_TIMEOUT_MS = 60000   # Gemini 1회 호출 최대 대기 시간 (밀리초, 60초)
-OPENROUTER_AUTO_COUNT = 2   # OpenRouter 무료 모델을 자동으로 몇 개까지 시도할지
+GEMINI_AUTO_EXTRA = 3       # 위 목록이 모두 실패하면 계정에서 쓸 수 있는 flash 모델을 자동으로 최대 몇 개 더 시도할지
+OPENROUTER_AUTO_COUNT = 3   # OpenRouter 무료 모델을 자동으로 몇 개까지 시도할지
 OPENROUTER_TIMEOUT = 45     # OpenRouter 1회 호출 최대 대기 시간 (초)
 # OpenRouter 모델을 직접 정하고 싶으면 환경 변수 OPENROUTER_MODEL에 쉼표로 적으세요 (비우면 자동 선택)
 
@@ -324,6 +325,30 @@ def call_gemini(client, model_name, prompt, deadline):
     return None
 
 
+def get_gemini_models(client):
+    """지정한 모델 + 계정에서 실제로 쓸 수 있는 flash 모델을 자동으로 추가 (모델마다 하루 한도가 따로 있음)"""
+    models = list(GEMINI_MODELS)
+    try:
+        bad = ("image", "tts", "live", "audio", "embed", "native", "robotics",
+               "computer", "vision", "imagen", "veo", "gemma", "learnlm")
+        found = []
+        for m in client.models.list():
+            name = (getattr(m, "name", "") or "").replace("models/", "")
+            actions = getattr(m, "supported_actions", None) or []
+            if "flash" not in name or any(b in name for b in bad):
+                continue
+            if actions and "generateContent" not in actions:
+                continue
+            if name not in models:
+                found.append(name)
+        found.sort(reverse=True)  # 이름이 큰(최신) 모델부터
+        models += found[:GEMINI_AUTO_EXTRA]
+        print(f"🔎 Gemini 시도 순서: {models}")
+    except Exception as e:
+        print(f"⚠️ Gemini 모델 목록 조회 실패(기본 목록만 사용): {mask_sensitive_info(str(e))}")
+    return models
+
+
 def get_openrouter_models():
     """OpenRouter에서 지금 쓸 수 있는 무료 텍스트 모델을 자동으로 고름 (직접 지정하면 그것을 우선 사용)"""
     manual = (os.environ.get("OPENROUTER_MODEL") or "").strip()
@@ -344,6 +369,9 @@ def get_openrouter_models():
             pricing = m.get("pricing") or {}
             modality = (m.get("architecture") or {}).get("modality", "")
             is_free = str(pricing.get("prompt")) == "0" and str(pricing.get("completion")) == "0"
+            bad_words = ("toolcall", "embed", "moderation", "guard", "safeguard", "tts", "image", "audio", "whisper", "rerank")
+            if any(b in model_id.lower() for b in bad_words):
+                continue
             if model_id.endswith(":free") and is_free and modality.endswith("->text"):
                 free_models.append((m.get("context_length") or 0, model_id))
 
@@ -395,7 +423,7 @@ def generate_ai_integrated_report(articles_list):
             api_key=GEMINI_API_KEY,
             http_options=types.HttpOptions(timeout=GEMINI_TIMEOUT_MS),
         )
-        for model_name in GEMINI_MODELS:
+        for model_name in get_gemini_models(client):
             if time.time() > deadline:
                 break
             text = call_gemini(client, model_name, prompt, deadline)
