@@ -1,9 +1,10 @@
 name: News Bot
 
 on:
-  # 외부 크론잡을 쓰고 계시면 아래 schedule 2줄을 통째로 삭제하세요
-  schedule:
-    - cron: "5 * * * *"   # 매시 5분, 1시간마다
+  # 외부 크론(cron-job.org)이 보내는 신호로 실행 (event_type: wake_up)
+  repository_dispatch:
+    types: [wake_up]
+  # 수동 실행 (Actions 탭 > Run workflow)
   workflow_dispatch:
     inputs:
       mode:
