@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-03T14:06:35.237425+00:00",
- "run": 433,
+ "saved_at": "2026-12-03T20:06:31.400990+00:00",
+ "run": 435,
  "articles": [
   {
-   "keyword": "구리",
-   "title": "구리시의 미래 지도 바꿀 7대 핵심 현안, 신동화 구리시장의 광폭행보에 변화 감지 - CNB뉴스",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZEptdHB6RW5ua1paR1plMndtZlJSSzJ2ZHg2eFV2SWFuVndfZGpaalJVUXZSaHgxX09ZMldZZnpXWnk1ZHpnbVVWZXNXQTRsNUMtdmlKZ3FwQTBxeDdNYlFJMnJCczk2MjBr?oc=5",
-   "source": "CNB뉴스</source",
-   "pub_time": "22:18"
-  },
-  {
-   "keyword": "의료",
-   "title": "라메디텍·솔루미랩, 광조사 의료기기 개발 계약 - 메디포뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQQjV5eUNWN0ZLdVBkRVNId3h1TzFNYVFBOEp1OVJkQVVHY2JNcGU4WVVhOW1VSjZsYk1aQ1BmalpfcVcxWGlJeDdqQzhaczdEUjQzM0FBaTRJbEFEYlU0SDFLRVM?oc=5",
-   "source": "메디포뉴스</source",
-   "pub_time": "22:15"
-  },
-  {
-   "keyword": "항공",
-   "title": "통합 대한항공, 항공편 1.5배로…인천 환승·화물 시너지 노린다 - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBTDIzendaQkZHYkNFYmo1ajk5TFQxZHlNNGJDLV90M3M0WUFzWHdhQmVMSW9WWnFWbVoxY2N3LUxMb2x5YlF1c1RxSWRXYmpFY0tXdEQ1NGhJZw?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "22:21"
-  },
-  {
-   "keyword": "AI 반도체",
-   "title": "中 샤오펑, 전기차 넘어 AI 제국 노린다 - OBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50enlTYWJZdG1mZHozR0d0bWRSWC1HM2trYzNVdGR0WmJieXVRU2oxekEyMHE5eWpNeXRtSXJVY0ZqakFQUkNpQ01UbEdnbDRnR2pRVjJubXo2VVJKRXJJaXoyODJzWTF2VHc?oc=5",
-   "source": "OBC 뉴스</source",
-   "pub_time": "21:58"
-  },
-  {
-   "keyword": "부동산",
-   "title": "부산 부동산 거래 위법 의심 135건 적발 - KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hY0ZpV0NwTW1nRXFvOFBFWmFaNTFXWG9pU2p5QUJyWW5Xb002SDJJSkNwa3k5MUFaeWNWNmt1OGthU3hlUW0zYlBNTXJiQ29tT1l4R2RuNmtveFN3dkNROGVfS3pfakN5RzI3UzVB?oc=5",
-   "source": "KBS 뉴스</source",
-   "pub_time": "22:16"
-  },
-  {
-   "keyword": "게임",
-   "title": "[K-게임, 반도체 잇는 ‘수출 엔진’ ②] 오래된 IP가 '생산설비'…넥슨·엔씨·컴투스, 불황 속 ‘역주행’ - 뉴스투데이",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MNnRiZUxsUVJINzk1aEF0UzRTMnJTUlFVTVIwd3dHTDgzYjgtUEVEUzloZE82bVNDdFBJdG83M28ybG1OLXhuYWZ5MU9LRTdhdjhOekxPeGVHY1YzWHc?oc=5",
-   "source": "뉴스투데이</source",
-   "pub_time": "22:16"
-  },
-  {
-   "keyword": "데이터 센터",
-   "title": "SK, 반도체·AI 데이터센터 조직 확대… 신규 임원 112명 - 시사매거진",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15RjVnNXAtQVZNTWxTUWo0TGNBVDRYc2I1MVh5OEQwWW5xZ2NKM3pyNFVralIxOW1nVVozeGV3b3BzY0ZmWG9GVTlGVER5bjV6cjhGSXd3WXpncmtnU0RfX0xR?oc=5",
-   "source": "시사매거진</source",
-   "pub_time": "21:49"
-  },
-  {
-   "keyword": "증권",
-   "title": "BG Gold, C$5,240만 IPO 완료…토론토증권거래소서 BGG로 거래 시작 - Investing.com 한국어",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FcER6T0ZmS0h5ZG5JQ2lST2dlNC1WdTBEdmswcUktY2xvYlRvU1FITjdyTVI3eGpGUkp4aDUxSnRQdFhlM3NaZi1OOFIwYk9EWmppTXRuWDU0eTQxWEJjNC1wVHF3NVFUemQtQTM2azVOdC1MVEstMw?oc=5",
-   "source": "Investing.com 한국어</source",
-   "pub_time": "22:43"
-  },
-  {
    "keyword": "화학",
-   "title": "LG화학, 협력사와 환경안전 상생협력 - 매일일보",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MSE9uRGFPVmFiM1Y5RmdMVms0Vkg3U01ENjVtbWVJdThod0hDODJDR3lNMTJnY3U3ZWZwbC01Y1VIcEpJdE9fdTlfWExVQnVjbmxkNEhkMFpJZ3ozYnloaGxlSzQ?oc=5",
-   "source": "매일일보</source",
-   "pub_time": "22:42"
+   "title": "LG화학, 엔솔 지분 70%까지 팔아도 빚 부담…본업 회복이 관건 - 이투데이",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lelN0bC1zUVJ5eW1Jdld1bXdOQnRTaWYtbV9od0NjVEEtcGk5WDZUQTBJSnZLWC1vSl9sSVJUVGVOdTZNWllNdjYtdXRZNU9nTTdURlExa0ZLcW5OajR5M3JzeHJUQzJXcUljX0U5OU03RGNZ?oc=5",
+   "source": "이투데이</source",
+   "pub_time": "05:00"
   },
   {
-   "keyword": "화장품",
-   "title": "‘2026 K-뷰티 글로벌 B2B 비즈니스 데이’ 개최... 7개 해외 거점 상담회에 150개사 몰려 - 코스인코리아닷컴",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OVzdtZndJcUJ3MDZyRXNsclE5NkdLazdtcHY4T1JvMmJvRXRFZUhyZnpwUDhHcE9zYS1RUjMyV0NFX3VLbThTY1pfeWhXSVhaMkxxWEFqdUszaFdod3JwYm9FaGxHQQ?oc=5",
-   "source": "코스인코리아닷컴</source",
-   "pub_time": "21:51"
+   "keyword": "남북",
+   "title": "태권도, 남북 유네스코 공동등재 결국 무산…韓 등재 가능성은? - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aOExkTnNGWnlQMDhlUzdxRjl3OFlOUjNqUG8tbGJKazQ3MlJ4eDNfYWNfQjFEdjBsSzFmYmVCMy1DcC1OQTB0WlNFZ192U01pd1p3eXNPd0V6SzNZWjRPY9IBeEFVX3lxTE44TlhrMHNUbHpUeTljTUQ3NjlPR1l3aldYRG5hVVlneDhnMVZMMEE5SU5SOEhyVGw2cldyTF9XNDBxMGw3QUpMWUZmcTJyY2VTcWNXU1h2dXk0Rjk1LU9YWVFYeWxPMnFLMzg0VkhvakIxeVVSMHl0TA?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "05:00"
+  },
+  {
+   "keyword": "로봇",
+   "title": "로봇·자율주행 AI 모델 하나로…오디세이, '월드 모델' 공개 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tZ1RjT2p3R3p4UnA3QTV1WFYwT043Zmd6M0xEZ0VJd0VPMFhPMmpIc0ExNVhnbUxxLUExRGZma2dkaW0wVElnSGsyaDZFWkJSN0FyZUp3?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "03:52"
+  },
+  {
+   "keyword": "조선",
+   "title": "잘 구워서, 일주일에 ‘두 번’ 드세요… “심장 튼튼해집니다” - 헬스조선",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCY0xGSW5QREpFeF81cGpiLURhSUo2TkpVTWVuYUQ2akRLcC1BMlctYXNpY1h0RnhqWHNDejlxR0ctSDFGaFFtbWVqZ0hna1FRUG1hRHJlWnYyaktmOEMwOUZkU09yVGNLbVRqcGxwZVVtVUs1TURfNm9XVGdZOGs?oc=5",
+   "source": "헬스조선</source",
+   "pub_time": "04:00"
+  },
+  {
+   "keyword": "사이버보안",
+   "title": "AI 위협에 암호화 개편 촉구…사이버보안주 급등, 가상자산·은행주 급락｜Global Money Club - 중앙일보",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RcjlGYTg5dmU3SGZoeDk2emtHX3JsOUtjbDh2cXRZRmtjTXYybUMyXzFQdjJuWXNITUtaWXdocUNMUTlieGpJRFFzSkE4M1hHT2RwcDI2QVI3dG8?oc=5",
+   "source": "중앙일보</source",
+   "pub_time": "03:42"
+  },
+  {
+   "keyword": "뷰티",
+   "title": "티포르, 겨울 피부 장벽을 탄탄하게 - 우먼스토리뉴스",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VLTZaQm5UYU9WTFpxeHJGSU1BdFRHTzIwMWlkNFYzTlBBMjJQY3FmbC05Y0RZMXBqeTVoT2RzMjFTbGY3MlVTRXMtMjdIdVNaMUNHVXZsekwzM2dqUG54RDRienlFUVZNRGtxYzRqZw?oc=5",
+   "source": "우먼스토리뉴스</source",
+   "pub_time": "03:41"
+  },
+  {
+   "keyword": "에너지",
+   "title": "[기고] 석탄이 떠난 자리, 새로운 도약의 시작 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50SkY2U3dMQXhQQm1EdUtDbjRMWTlnMEJjcWMzVU5FS0VjYkEwX1l1TDJuOUt5NEtnRkd6VmJpMWZvblFaWW9SQWphWnhDU2tNbU02UlQyOFBmX1JQYWpzSmd1MmR2VVZONS1V0gFwQVVfeXFMTVVLN084cExhdDdXQXpVU24yc1pua0tkQ1RTNjVyZEpDVjZiUU5SZjZvMEtjY2ItVHZ0UEtWQlJ0TmNyN21keE42Zms4elBpS3dhd1NudlF6VklwTEhXSnpQV1pRSDNldWtpaXQzQURkSQ?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "05:00"
+  },
+  {
+   "keyword": "자율주행",
+   "title": "로봇·자율주행 AI 모델 하나로…오디세이, '월드 모델' 공개 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tZ1RjT2p3R3p4UnA3QTV1WFYwT043Zmd6M0xEZ0VJd0VPMFhPMmpIc0ExNVhnbUxxLUExRGZma2dkaW0wVElnSGsyaDZFWkJSN0FyZUp3?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "03:52"
+  },
+  {
+   "keyword": "안보",
+   "title": "獨 사이버안보 수장 \"AI 활용 사이버 공격 대비 불충분\" - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GdDkta2VKYlhocnJjQ0xOQ3F0WXhxd0diV01rV0ZCRW1qeTR1WGx3S255cmw2NmdIblRoSzAtWUxYcnU4ckhib2N3eGtDQ0NRdUVB?oc=5",
+   "source": "뉴스1</source",
+   "pub_time": "04:40"
+  },
+  {
+   "keyword": "전쟁",
+   "title": "호르무즈, 사실상 이란 손 안에? 해협에서 피격된 상선, 전쟁 이후 가장 많아 - 프레시안",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaZWE4bFZuYkZsNV9nV05Tc2xFME1rMnBPX0VxUjlGTjI1YUcwYWdPMGhSUzN6WVNTYk9SWEZpUnZiSUN6RmNuMWczeXEzdGJPaWRVejYteUhVWkU0N2lNa0c5ZGRmd3hPY2U0?oc=5",
+   "source": "프레시안</source",
+   "pub_time": "04:06"
   }
  ]
 }
