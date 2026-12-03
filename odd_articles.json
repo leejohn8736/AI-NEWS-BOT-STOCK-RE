@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-03T08:06:17.952750+00:00",
- "run": 427,
+ "saved_at": "2026-12-03T10:06:23.268696+00:00",
+ "run": 429,
  "articles": [
   {
-   "keyword": "원전",
-   "title": "원전 탄력운전·AI·로봇까지…한수원, 20대 핵심기술 선포 - 전기신문",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZSnZfY3VIRDVfTFVuMTNJdUowam9JTmlzN0QxUlpoeFhiNEdWQk42WE9CT3drMkJERkQtZDVGOXhDTUQ2Y1lwX3VnYllKclZSclJjakdRR0Z3dWw5WVhkek9IWWttVU5ZUzVsTtIBcEFVX3lxTE1TM1NTUzFwUzFMNXFHeHdPSjJDSDRRV0dhMlMyQzNJdmtBZ091cjJTZENCNUw4eS0ycnlkQXZzRk10SHNtYkNETkhMR0p0TjRkeDRCVk5DQmI3X213eGNEZkFXaFNVaGp2MGhoZXA0X1o?oc=5",
-   "source": "전기신문</source",
-   "pub_time": "16:36"
-  },
-  {
-   "keyword": "뷰티",
-   "title": "화해글로벌, 쇼핑 중심 벗어나 '글로벌 뷰티레이징 컴퍼니'로…K뷰티 생태계 키운다 - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IM0huWXZkUl9lZVpINTJBc3Q3MXczV2JTY2Fpekpxb1ZCd0ZSQjY4b2Q0QlZJVGNQTklXYngxOExxNWJQVmg0Rm9TeTJGUQ?oc=5",
-   "source": "전자신문</source",
-   "pub_time": "15:43"
-  },
-  {
-   "keyword": "SK하이닉스",
-   "title": "SK하이닉스 김주선 사장, 스톡옵션 행사…자사주 459주 취득 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHdnVRT2tCSmNoZERIakdJODZzYnNBTk40MUFJWXdBWlRyc0I2UjFWRXRSSE5yRG9NenFGQWpEVzdNMEtLbm0wZHR4MmMtTXk2N01hWGE1ZVZsb2vSAWBBVV95cUxNdEVkdEZXQ1laNlVyb1RsRDdpa3VKVnFZdDVUT0VtbFFvOUpXTDc0QlR6SExRZFA0bnZQUGEwSmp5TEdnZU5ZaEVVRGVocy03blMxaWxhQ1dxaVpBbXd5WHg?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "16:55"
-  },
-  {
-   "keyword": "사이버보안",
-   "title": "인공지능 시대, 사이버 보안 해법 찾는다 - 지금제주",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hX2xhenpRRUh5dlpqZXpzMnlTTXVHUFVYVGFyWlV6MnhfbjFYMDF3M0c2MHA4X3BodmFoZE1Rcl9fb0o4Qms3UG5rUWF6NElWOWV3TjFXY2NHN0FQV2ZpVEFKUVYtek82MnF5UXd3?oc=5",
-   "source": "지금제주</source",
-   "pub_time": "16:35"
-  },
-  {
-   "keyword": "외교",
-   "title": "北 '균형외교'·中 '한반도 영향력'...북중 관계 복원 속도 - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NdV9NdHZwX25LbGtpaXBEV2NQQUpVaTJKZ1Q5XzNaRlVIaWVHXzJLY1ZGQ1JCc3ZFYnpudmJKb0UwVzVXR1ZqdTE3RkxyS2ZOX0I2NEVIdTdGVTlpc2hwNXlNc1hINDZULU9aedIBckFVX3lxTFBLendZLWl1UG5QbGNfZWNBd1NBcWZLMVJVMWx1dFgxWGUyX2dUeDFDV3Y2bUc2d1pwWElqUG9jMVktUmZJdXRJX25zczZ5WlZ0cFNETnIxOXhMS2NrTkhIOFFRdVNrbFpBS1pldlFmQmFoUQ?oc=5",
-   "source": "머니투데이</source",
-   "pub_time": "17:02"
-  },
-  {
-   "keyword": "수혜",
-   "title": "美 호르무즈 유조선 호위에 정작 中 최대 수혜…원유 수입 회복 - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14cnNJRmtuWndZNk5SOUYxc1pVZjVzWUFITHhwMmhBdm5uZEtYdG9xQWRaMDhxQXktZGxvUVBndE9famRta1c2LVF5YmZIemZVUGc?oc=5",
-   "source": "매일경제 마켓</source",
-   "pub_time": "15:52"
-  },
-  {
    "keyword": "통신",
-   "title": "방송미디어통신위원회, 전기통신사업자 이용자 보호업무 평가 제도 운영 개선안 발표 - 법률신문",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNVzl2ZV9RSlBsUHRQR3Ayc3d3YVVNS3A3Qzl2QjFRcUJNMVoyLUp2aGpNS3RtaG0yc202QjQ5QVp6d0k1VUhoUVlKem0tcTRSX2xUN3JHMW95MlE2dG5zNGNXN1REX21QT0RUWXNR0gFyQVVfeXFMTzhmM0N3YkxGVGxXWVozeWI3UFI4R1Jja0dlVnVkelNlekRma3c4OG43YmVCQUs4UUkzV3ZCSmg2UnpWclF0YWFjTW5lck5icVBvVnoyMGRQZENpaVlxOUpIUDVvWTRmeUg5UlZydGUxSEZR?oc=5",
-   "source": "법률신문</source",
-   "pub_time": "15:49"
+   "title": "SKT, 따로 돌던 '성장기어' 하나로…통신-AI 묶어 성장 가속 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81cEE3WGo5VmJBY3RLTWJqanhPdEluLTgyS2EwMDhNTzBETHVfV3g3SDF1d2pnRjVtdmxqN1k5cm9aU3Q3alNlUlE3QVdTOEJMV0R6RVJn?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "18:46"
   },
   {
-   "keyword": "배터리",
-   "title": "美 GM, 피엔티에 나트륨 배터리 '러브콜'…샘플 받았다 - 디일렉",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kYWdyVm9Kbk9OeTQ2QWFwVFRha2I0STdMeWZya3BXZUs1d0kxZUdZLTh5N0tOQ1oxcGhlNmZFdEhaQVc4ZkRqSDBTUDZoM1g4aldOQzV0a05wellGWXF1V1NvbkhVUQ?oc=5",
-   "source": "디일렉</source",
-   "pub_time": "16:40"
-  },
-  {
-   "keyword": "생성형 AI",
-   "title": "광양경자청 “생성형 AI로 행정 혁신 이끌고 소통으로 조직 결속 다진다” - 비즈월드",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwSDNZb0hZV3hKLUF2Q2oyRUxVb1VrdEFfSDB4ZXZwaERTa3R1V2xObjV4VDYtR1g2MU41ZWRQaDd4UElmOE1UTGRibjhONWN3cjJKZl9FSkk4Q2duQjhIRXlOdm1CNmhlcWc?oc=5",
-   "source": "비즈월드</source",
-   "pub_time": "15:57"
+   "keyword": "석유",
+   "title": "내년에도 정유주 유망…석유화학은 '옥석 가리기' 필요 - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XRDlNa1ZsUC1zLUFjT2tDc3daV1hZQ0NVWW5pek1xMXo3N2NUaTB0NnZXUVcxcE9kTTJrd3hpdU9mTDY5dDhDU1JmWEdRMkRmN0ZpWjNaWFFIQQ?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "17:44"
   },
   {
    "keyword": "한국항공우주",
-   "title": "KAI 1.5조원 투자를 지렛대로…경남, 우주항공·방산 초광역특구 1호 도전 - 아시아투데이",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzZEp0NFpJTXctdmdXUEZPRllEVUF5dWxBZS0ySGhWaGNwUS15aWctcVdRdDFqd29EVnlqNnhDS1BBVFM5OEZWcktIXzRlOWVtaXI3WDEzT2NDR3JQVllkMU5nUTUtakQyUVhIdkJ3?oc=5",
-   "source": "아시아투데이</source",
-   "pub_time": "15:42"
+   "title": "경남·부산·울산, 우주항공·방산 초광역특구 1호 지정 추진 - 경남뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85OGRSSjBLM19SYzhiLUkxQlJoNnpYS3g2T3djNjRJTHktTW1RR3RwNXFkZ0twcjNyYmlHWWkyZmNXWXY5b0NjNklHQ0ZHVDNNbm1NbzEzcllwS0FXZW40UDgtWnpXQWo3?oc=5",
+   "source": "경남뉴스</source",
+   "pub_time": "17:58"
+  },
+  {
+   "keyword": "뷰티",
+   "title": "[현장] 화해글로벌, 13년 만에 플랫폼 개편…K-뷰티 해외 진출 돕는다 - 에너지경제신문",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43U19kUzRjMTg3cUpqcFhoOFdxSmJHaFVqS0t1bFRaU19Ed25saHQ4OHpESC05T2k4SEVIRmhpVmVaR01MNnJMVm12X3ByY1FOV1d1NUFUZXdybGs?oc=5",
+   "source": "에너지경제신문</source",
+   "pub_time": "18:01"
+  },
+  {
+   "keyword": "금리",
+   "title": "FX스와프, 혼조세…1년물은 국고채 금리 따라 상승 - 연합인포맥스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vclZRcWJKaXhUUUZuUVRzdW5BU1JTcXFoMENHQ3FCMDMxck5ELVZaWW03Rm1UT1J0VnpfUW9WUkpxSDRtWkhrX1lTcE0tVzMwNmxuU3EyNktCTU9YQml4Wm13VXZuTDJOS0xMeVhqQ1_SAXRBVV95cUxPSElOUTVhbTJQOU10aGZjRlg2X1dxa21CMC1LYVJfUDlXejRIMVBnNXNkckhvY0g3RUY3WVI3Z2w4aXFqV1NkVURMX2lNVzhvSFg3bmFRS1VmSkZ1TlpHUFFFRDhLdHVIbTZlVldLb1lmTkxlVg?oc=5",
+   "source": "연합인포맥스</source",
+   "pub_time": "18:19"
+  },
+  {
+   "keyword": "SK하이닉스",
+   "title": "김주선 SK하이닉스 사장, 스톡옵션 행사…자사주 459주 취득 - 마켓인",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzY3dvMC1DSllTQmZCb3FRTXVGNExoUDNMR3dxazB3Nnk1UGotU0o4dzZ5LWhqN1d4aWljWnNnZjB5b3B2MmNlWEVCQ0V6SE55dTl5OHlvWDd4SDhZcWc1YXp6X2htWjdrdU82emFHZDl4bVk?oc=5",
+   "source": "마켓인</source",
+   "pub_time": "17:53"
+  },
+  {
+   "keyword": "토큰",
+   "title": "KT, 오픈라우터서 AI 토큰 5000억개 처리…추론 시장서 기술력 입증 - 스포츠조선",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NeXF6NUZVWTh6QjBMM1AzYUtTbVNrbkFKWnRIOXRTNVRrUlI3OXFuVGhZOG1LQk9idVVRd2phbmNnZlNJeUtSZDJOUjZfdEo1Qm52eUc1ZkQ0Q1FQQUhmZ19RSmRjMkJjX21iYkdvbVNJd1dPWW1JaQ?oc=5",
+   "source": "스포츠조선</source",
+   "pub_time": "18:14"
+  },
+  {
+   "keyword": "외교",
+   "title": "외교차관보, 조지아 외교차관 면담…교역·투자 협력 논의 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82cHoySFVXdHl3T1hjMERETFhOTnVWRmV0S1daMnhfS0Q1VU05RkJqSEZhU2NvOUlYbWotaUYtdEh5VDlIWXVuS1htZ0w1MmtLbTdaakhEdTRIRmfSAWBBVV95cUxQc00xRHFjSnBIc2N4RnprbEktQ1ZNOUZRWjZpZkc2SkxhQzUySXhkSHphbmtITHJwQzJNU21NZkFlMjhGSGkxWXdJQkpyNG1GMmlQTmh2UGl2VWxKMUlfRzA?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "18:00"
+  },
+  {
+   "keyword": "생성형 AI",
+   "title": "용인시청소년미래재단 동천청소년문화의집, 생성형 AI와 미래직업을 잇는 ‘Media of 동천’ 성료 - 뉴스파이어",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RN2J5OXd1XzdyWnVBX0xhNU0wOXBQeGtwUlM0MUNRZnFVZlhfb3pLdWcyRFVHcDBtT2xWZG9BLUJJNDlPZzFyTUxoeklEZlNLb0h5cjg2LVBqZDdaMUluU3pJUGZfZUhXa1AzdFlSUQ?oc=5",
+   "source": "뉴스파이어</source",
+   "pub_time": "17:42"
+  },
+  {
+   "keyword": "네이버",
+   "title": "“우리만 안전해선 부족” 네이버, 중소 파트너·수탁사 보안 챙긴다 - 보안뉴스",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95YURCdE0zektlRk41alRxeXlWMkd6UG1BWjlvMVhaLW5SaXVlTTN6SEc3bmNJczljd0ZPMk16Y1ZPTVR5azh2ZlhSTExSMHEwR2dnRVdnQWotWGtfT3dpREl1bW10MDVrcG53?oc=5",
+   "source": "보안뉴스</source",
+   "pub_time": "18:12"
   }
  ]
 }
