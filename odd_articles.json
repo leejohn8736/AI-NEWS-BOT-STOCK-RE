@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-04T02:06:24.184292+00:00",
- "run": 441,
+ "saved_at": "2026-12-04T04:06:20.775092+00:00",
+ "run": 443,
  "articles": [
   {
-   "keyword": "생성형 AI",
-   "title": "셀리업, 생성형 AI·국산 NPU 결합 ‘크로스보더 커머스’ 솔루션 고도화 - 데이터넷",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYS04wZzAyRHp4T3A5WFNHZ1M4Nm8xVnBzTVZkODVCTDdVVC1IY0RTdXFXcUhLbG5oaW0xLVNDM0h4YndiVTRKYXhHZl9zVHd2RXBub2Z0S3JkdW1pQUs0SDdIMXBHOFBjQTVqcg?oc=5",
-   "source": "데이터넷</source",
-   "pub_time": "10:04"
-  },
-  {
-   "keyword": "화학",
-   "title": "화학물질안전원, 개정된 유해화학물질 취급시설 기준 해설서 발간 - 전기신문",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kZWRWUk1DSzNsQkZsc0NhZHpUeDUwa2wtUGN6RU0wbTRuaC1SV1AyMlhwYUdYZ19zSk5Pa0t5NUlNWFhuOW92aERpT0hEYjhfdnJ1dmJMbDBmeUpPalI4RlJnLTF3OHFrcjVYUNIBcEFVX3lxTE5HRFNKZTlQWXJoMWFDUFBnR1ROR2RXVm1ISlE1MWllQm1XaFdkNERiZDFRLTE1aWRWSm1RcF9qS0FaNHZ3cHRyTFhrWXd6SWp2Umdzc0NQLWJRZ054Z2I1SFh3Und4N1ZwSGpHV0Q3THE?oc=5",
-   "source": "전기신문</source",
-   "pub_time": "10:05"
-  },
-  {
-   "keyword": "FOMC",
-   "title": "트럼프, 워시 연준의장과 통화…다음주 FOMC 앞두고 금리 인하 촉구 - 아주경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KREgtbVo3OWJmaXd0Rk83aVdvNmpWUEFCOWVSemlMRWp2SGFWYkJIOVJGbXppejFXV25rSV9MUjR6dzdQZ0FDRExyTDZjRjFrclhYVU9mcUJpd9IBWEFVX3lxTE94RXdTbUVOamdPUzdONHp0ZndVejJKNzFzc0d0d0RpZ1FYMkhqZVRSSHgtdTFyZUVOVXlsQVZzTk9aV3JmYUdpVy1iUzlISlhILVNzc3MxZFQ?oc=5",
-   "source": "아주경제</source",
-   "pub_time": "10:13"
-  },
-  {
-   "keyword": "유가",
-   "title": "[국제유가] 美 재고 늘고 산유량 또 최고치…WTI 3% 하락한 84.36달러 - 굿모닝경제",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnb0t2bkktZUFWMDY3UHJ4SEtTNFc0ZUpiaEFHcHN6em42NFA3Y1pRYkhnUkxOdmFZRWZUYzhQcWFMVk9FYUlob0RiMXp4R09ZOFlKNHFjYmhvNXpVWTRZazQ5cUNQZFdhQmIyWQ?oc=5",
-   "source": "굿모닝경제</source",
-   "pub_time": "10:03"
-  },
-  {
-   "keyword": "구리",
-   "title": "[말말말] 신동화 구리시장, 12·3 국민주권의 날 기념식 참석…\"시민의 뜻 시정에 담을 것\" - 경인매일",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nazNRYXRObE81MXZJNENrNHVHRTVySnFhWFJkUmdyRjltTHlqcGVjYU84R2ozR2draWZDWUVvM0hJSm05ZU9OZ2xSNmN0c1NiMHJ3ZUFYTmVFaWNRQlo0bUs4amtnd2xv?oc=5",
-   "source": "경인매일</source",
-   "pub_time": "10:10"
-  },
-  {
-   "keyword": "젠슨황",
-   "title": "젠슨 황, 엔비디아칩 중국 밀반입 첫 인정…앨리스 황 ‘구명’ 시도까지 - 한겨레",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jYVBaV1ZUQTFHRnkwb3J6aDBTOC1KZFNGYjQ0UjY5MlZaTm5LcXRVVHl3bTZ2clEwT2ZTSEVDVjd2TkNYYmZoaEtmdE04cXJDNDQ3NFBsMzdvSWV4bjVpRHFUOFRkVnFCR3k3UTIzQQ?oc=5",
-   "source": "한겨레</source",
-   "pub_time": "10:02"
-  },
-  {
    "keyword": "화장품",
-   "title": "[동정] 닥터지, 올리브영 온·오프라인 프로모션 - 주간신문씨엠엔",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nczhRUGFoZ3QtRjVxeGgyeHVEQTZuOVhtT2JCWWZUT3Ewb1haMWV2VHZFLU92dk91OUpxYjYyQXp0WV9OOGxVUURVU0F4M3E5ZXM4VUotT2lzbkZ5Skc1VDRQVVpLVGlmUnVn?oc=5",
-   "source": "주간신문씨엠엔</source",
-   "pub_time": "09:49"
+   "title": "지역 화장품기업과 소비자를 잇다…남원 ‘춘향미인’, 개점 100일 판로 확대 나서 - 더펜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2VXNDaGIyM0RraTQ1Mk5ab2lMWTY0a0FOemRRYXZrU0F4b1V1MTdPSk54MUpmQng0YmlQQ082aS02OWQ0X1R5LW5sZlY1RGpqejBQMjd1X09Mc3MyeVVVRFp3VQ?oc=5",
+   "source": "더펜뉴스</source",
+   "pub_time": "11:47"
+  },
+  {
+   "keyword": "헬스케어",
+   "title": "AI주 팔고 헬스케어 매수…S&amp;P·나스닥 나흘만에 하락[뉴욕마감] - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14Ql9mNnBBZ1YzOHFCeS1XYWVMZzFvZ1NFTzBZUVVTdS11QXA3YktmWFhmMzM4ZEJPZWlZU0lycmxxRUMxY29CTGc5c2FobU90TlRmTEdabnhSLTFmMzVjT3pEUjZNMDhq0gFuQVVfeXFMUEY5b3FZdXY0WDZVNkcwSVFlWTdRa2J4UmdUcTg4Wk1aYnRNRE05ckxzWVVGenNBWl96ZmJkbFBuMW4zdEQ3VlZvZFhkRF9MVUVLMTNWTmtlWldNbS1heU1KT2pFTFFBTUUxTGlaa2c?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "12:04"
+  },
+  {
+   "keyword": "반도체",
+   "title": "“더는 일방적 희생 못 참아”…여주지역 사회, SK용인반도체 용수 공급 ‘배수진’ - 경기일보",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yRW9rbFE0SVZFNWhfR2htZ1dFcTk1MExhcXBPNnFzUDZzamlUUFIwelFRRlJhN2RkbjdjRTBfRzNxVzJ2bHQ2NDFia2Z6clFzZURjeFpMcDJJM0E?oc=5",
+   "source": "경기일보</source",
+   "pub_time": "11:48"
+  },
+  {
+   "keyword": "바이오",
+   "title": "\"무엇을 확보했냐가 아닌 성과를 어떻게 내느냐\"…내년 바이오 화두는 '실행력' - 뉴스웍스",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OQkR2ZWNFdFJGRnM1dl8xY094dDdZbjZ5ajJlX2x0MXlZMnRqQ21vdnJ0NHVRcklGUDAtQVJGcC16LTBLeFZodmlIdHk0emllM0huNzBiUmRrWmw3RkpMaThlREZzcEFwOXY0SGppSdIBc0FVX3lxTE1Ic2t3cTZuYWszUFZqWHJGdXd1cDZIWE10Z19SUDV4WTNiRHNKSzJyRDNkM1VNNDVPYzl2dWdRR21vTG0yaVNwcXYxUmdLMVY5R29GSFctQUdZZVY5NUhfbGdWZDhZWEo4M2hsZ0ZpOTROUE0?oc=5",
+   "source": "뉴스웍스</source",
+   "pub_time": "11:49"
+  },
+  {
+   "keyword": "원전",
+   "title": "미국원자력학회 CEO \"한국과 원자력 협력 확대해야, 원전 건설 경험과 제조기반 강력\" - 비즈니스포스트",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5laHM1WjNfSUpHSV9TbVlhM0l6SmprNmxKaklFZG9DVkd0RHg2Z3MwRWYxNlRSYzhtREo4eXcxUFF6eFQ0dTFEbTJMcVpkUUdVSTA4a2tjbUdkclA5RnJfM01Ncm1ZU2JFWjlHenNvVkNFdTg?oc=5",
+   "source": "비즈니스포스트</source",
+   "pub_time": "11:50"
+  },
+  {
+   "keyword": "외교",
+   "title": "李대통령 \"실용적 국익 외교 이어갈 것\" - 매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Welp1bm95cHllU1dsZDRhVGM4LVpQZjhfV3JmR1U0ZThNWkttQUU2REJEcTdzTmZ3RktGeWJTNE9zbldGNFRIWnd2WkxsWlRjT1JvOXh6U08zMDRaR1NyeDM4NGU?oc=5",
+   "source": "매일일보</source",
+   "pub_time": "11:54"
+  },
+  {
+   "keyword": "현대차",
+   "title": "운전자 없는 현대차 로보택시, 美 누빈다 - 문화일보",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JNVFVUHN2VTFCb3hWaTJPazhjZkE2Y3lxUG0tRXZoYXUzdXpYYm5JWHEzTEp2REYxTDVBaFVmQm1YQm54UEFjQVRrNG5INXhh?oc=5",
+   "source": "문화일보</source",
+   "pub_time": "12:04"
   },
   {
    "keyword": "사이버보안",
-   "title": "[김혁준의 침해대응] 운이 나빴다고?...사이버보안 과학화해야 - 지디넷코리아",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96VThGYW5rN1JnWTJTQWk0bFRMSnRNOFpQLUtVc04zTVFSMHBtVC0zaWhKS1U4dm52el9uUHZKLWhmVjBrb2dYRTdpcm1ZcXl5bGp5eTBn?oc=5",
+   "title": "전 NSA 국장, AI발 RSA 붕괴설 반박 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPcmgwbEw5WGkzUlNQX05PM3Z4eTZuWjVEdTg5d2xnNy02NWpldWlBXzh2Skd5Z0hsM2RlaEczNUJHMVkxUGxYQUlUcE5rZ09tWFFaT0pB?oc=5",
    "source": "지디넷코리아</source",
-   "pub_time": "09:57"
+   "pub_time": "11:43"
   },
   {
-   "keyword": "삼성전자",
-   "title": "[속보]SK하이닉스 5%↑, 140만원대 회복…삼성전자도 3%↑ - 문화일보",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55eGZ6R0pPSDVvZHE4WmFfVXItbTdoTW8xbUpSTFhzSmd6WUlBYThRQ0ZtZFlmMVFvdkRlcjM5Sm9fdm5BVDd6Q2pQbzdPWXln?oc=5",
-   "source": "문화일보</source",
-   "pub_time": "10:57"
+   "keyword": "안보",
+   "title": "전 NSA 국장, AI발 RSA 붕괴설 반박 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPcmgwbEw5WGkzUlNQX05PM3Z4eTZuWjVEdTg5d2xnNy02NWpldWlBXzh2Skd5Z0hsM2RlaEczNUJHMVkxUGxYQUlUcE5rZ09tWFFaT0pB?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "11:43"
   },
   {
-   "keyword": "뷰티",
-   "title": "EOA, 전용 세럼으로 뷰티 디바이스 연계 제품군 확대 - 한국섬유신문",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnaWloU1A4UU1QSXVzNHVCVi11cTdrMVZiTVFxdThyd20wN0FPYVRWLWJUTk9Yc01tSC1wbWluY2N6Q3RrekcxZW15VUUzejhoblRhOGJNeFpVSmxSM0JJWG1xWVljdWM?oc=5",
-   "source": "한국섬유신문</source",
-   "pub_time": "10:40"
+   "keyword": "금",
+   "title": "㈜다산조경, 나주시 금남동에 ‘사랑의 백미’ 기탁 - 뉴스21 통신",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sX0VOMXZYS2pzSW83clhLdXVRd1hranhvS05nR3Z3MEJyNFF1elRYQUE2MEVqbk9lT3k1d0swR0RNd3hEcWczc3ZRTl9zX0IyaDJxUkJ3?oc=5",
+   "source": "뉴스21 통신</source",
+   "pub_time": "13:03"
   }
  ]
 }
