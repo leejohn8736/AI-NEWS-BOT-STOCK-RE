@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-04T00:06:20.659000+00:00",
- "run": 439,
+ "saved_at": "2026-12-04T02:06:24.184292+00:00",
+ "run": 441,
  "articles": [
   {
-   "keyword": "석유",
-   "title": "중동 석유·가스 기업 해외로…수익성보다 공급망 안정 - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LZC0tVzUxNGM1ekRkbjJLamcwdXJvVTkwaFZfeFVseVZZNERUeHJCMkN0bVQ3SkJrQTUtN3RFMG8yZG4xZWxETWFVVjVPMllaYzN6WjVXZlJqUQ?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "08:03"
-  },
-  {
-   "keyword": "원전",
-   "title": "[단독] 엑스에너지 'Xe-100', 영국 차세대 원전 프로젝트 선정…DL이앤씨·두산에너빌 수혜 기대감 - 더구루",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBITlYtRmJGRzBycG9HSEtKN2RtcDRCVWJ1SDV1RkpBQURwWERDb1JpM2loWW5GNm1TWWpXYkl0VlRjUjZUWjJETXVsWlFwU2JCS241bmc3UnR1TUw0NkE?oc=5",
-   "source": "더구루</source",
-   "pub_time": "08:15"
-  },
-  {
-   "keyword": "전쟁",
-   "title": "입시판 '쩐의 전쟁'에 개미들 '들썩'…학생 줄어도 돈 번다 [입시 새판짜기] - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uY3NfV2lTZVNxenJoZXJvSHpWaExuYTNkOG15V240QmxlLWtWc1QtOGdEZFZ1cU03SWhTN3pxWHBua2VlZG1ZYTA0bG80VTEtZHRTQTBIckQwUQ?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "09:00"
-  },
-  {
-   "keyword": "방산",
-   "title": "대신증권 \"내년 한·독 국방예산 증액…K방산 기회 넓어진다\" - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZ0s5UERHc0lsRWJpMHh4YnhmYkJkUGJTTmJDNmVvYlRmSnZJS2JLMXduRUM1N3FGT0xFSFhYUTRFbmFqVjBzLVVLbG8tTzUwRHUwZ3JfTUpTOGvSAWBBVV95cUxNcGhldFN1dkxGYk1NejVKaHJFZ2FJZlc3NVZMdUo3YzBJUW0zUXNESHFWcTNNQkFYNkpBb044Wm9kMGpKelRwU0N6aXlmUHE4cGZxUjBTMlVja01fNmlJbFY?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "08:49"
-  },
-  {
-   "keyword": "수혜",
-   "title": "신한증권 \"이마트 등, 홈플러스 반사수혜…'비중확대' 유지\" - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FQlJQZ3FrODFmNlN2TG85XzdaUGt0ZTJMMXZEVktqU2QyNW1VNUQ2VUJuZXNpSV9xX1NvNEdJYXNLTnZKeC1CamRZZWZSVFk2MWpHbXhUS1M2SHfSAWBBVV95cUxQUG5qNkNMMkRxOEo4dnZfWHoyOEtSV3lwOVJacXNscGdzRjRYUEhKeTZfenlEZFZzaTF4bFhSeTVfdWhPaU9hbHRlSm5RSzhySjNrYUQ2cXExYUNJOXNxWXo?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "08:27"
-  },
-  {
-   "keyword": "기아자동차",
-   "title": "[소비자의 선택] 투싼·스포티지 판매 호조…현대차·기아, 수상 행진 이어가 - 컨슈머타임스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mYnlKMVVSYVd1dktqV194M204V1FKck90Wm1GT3ZDd2dqdGhSakwwc0RJOE9SVXRKYS0xQ19vY0tCaWVvRjhEbFByS2oxN1VZejBZVnlzMzQzMVRtTTQ0UGhyRlRkc0NFLWc?oc=5",
-   "source": "컨슈머타임스</source",
-   "pub_time": "08:04"
-  },
-  {
-   "keyword": "비트코인",
-   "title": "시간외 비트코인 폭락 주식시장 연쇄 파장 우려는 - 연합인포맥스",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96WllJd2JoQklaQ3pLdmdDd3RNZTV3N252bGY4cmFqRlg2aVFPNDdGWFd3SkNyVVhuUTRNN3BLZDN1NnNZdHhhTWhCcTdHSmRaRXNlS2pkMTZ6Z25qYUFybDNBWENLOUxNTEg5M2NZMFTSAXRBVV95cUxQbDJGTHVobFV4OHZZVXJlSDJyMmVTVExKMm1SdjFBem1tX1ZkRzh3Q3Z0LTVjT0lVVmVWblFDRjZRYWk1dGN2TFYweUQ4TDBvckdRU0U0Vkx3RUNWTTNuNm9iM2psRzY0eG1peUx1NWRzRXE4Uw?oc=5",
-   "source": "연합인포맥스</source",
-   "pub_time": "08:46"
-  },
-  {
-   "keyword": "데이터 센터",
-   "title": "다 짓기 전 순차 가동…AI수요 급증에 데이터센터 서둘러 돌린다 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJTFRCRnVLR0dmbVVIYmxBWnhLUTgyYjhDWnBpRUp2R0o2ZHJOS0R3dVhza09ieFRYV3VKV2VqVnBESy1aNEdQQ1IwR1RLQ0txMGUyVWRFQld6QzTSAWBBVV95cUxONFNQRlRLWjlVWS16aS0yX0FSZEVKTWhXbjQ3dnV1ZVRIc29OZXh6X0dQV1U2dEo4RWYwT3hIUnIwYkxkWTlIMlRqYllTOHFWQ2FiX0R4RWo5VWMtUUpScmc?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "07:47"
-  },
-  {
-   "keyword": "금리",
-   "title": "트럼프 \"케빈 워시 연준 의장과 통화...금리 내려야\" - YTN",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fbjV1U2lMNmVEd1NCSVNXZE5USlFSczZ5MzdBcmdTcnNrei1mX3RXNlpWaVBCUzBRbXc2ZVNpQnY5c0xlOWYzRkpyNUcwbGd6cUhkZTE2NnpwM00tSXc?oc=5",
-   "source": "YTN</source",
-   "pub_time": "07:45"
-  },
-  {
    "keyword": "생성형 AI",
-   "title": "함샤우트 글로벌 공인희 본부장, 광고산업 발전 유공 문화체육관광부 장관 표창 수상 - 매드타임스",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LbUl3eXBIV21BR0tBd2ZlcUdDa09PVG5PVm1ZVkhzaFZiYXUwS3ZubklPeW9kUnE5ZWswbUtJdHpFZXpCdUlOVklYcGNKU0xMbkJZYk5oVkR2bFlGOVNqQlotbEM3QTRYNlM3NQ?oc=5",
-   "source": "매드타임스</source",
-   "pub_time": "08:37"
+   "title": "셀리업, 생성형 AI·국산 NPU 결합 ‘크로스보더 커머스’ 솔루션 고도화 - 데이터넷",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYS04wZzAyRHp4T3A5WFNHZ1M4Nm8xVnBzTVZkODVCTDdVVC1IY0RTdXFXcUhLbG5oaW0xLVNDM0h4YndiVTRKYXhHZl9zVHd2RXBub2Z0S3JkdW1pQUs0SDdIMXBHOFBjQTVqcg?oc=5",
+   "source": "데이터넷</source",
+   "pub_time": "10:04"
+  },
+  {
+   "keyword": "화학",
+   "title": "화학물질안전원, 개정된 유해화학물질 취급시설 기준 해설서 발간 - 전기신문",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kZWRWUk1DSzNsQkZsc0NhZHpUeDUwa2wtUGN6RU0wbTRuaC1SV1AyMlhwYUdYZ19zSk5Pa0t5NUlNWFhuOW92aERpT0hEYjhfdnJ1dmJMbDBmeUpPalI4RlJnLTF3OHFrcjVYUNIBcEFVX3lxTE5HRFNKZTlQWXJoMWFDUFBnR1ROR2RXVm1ISlE1MWllQm1XaFdkNERiZDFRLTE1aWRWSm1RcF9qS0FaNHZ3cHRyTFhrWXd6SWp2Umdzc0NQLWJRZ054Z2I1SFh3Und4N1ZwSGpHV0Q3THE?oc=5",
+   "source": "전기신문</source",
+   "pub_time": "10:05"
+  },
+  {
+   "keyword": "FOMC",
+   "title": "트럼프, 워시 연준의장과 통화…다음주 FOMC 앞두고 금리 인하 촉구 - 아주경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KREgtbVo3OWJmaXd0Rk83aVdvNmpWUEFCOWVSemlMRWp2SGFWYkJIOVJGbXppejFXV25rSV9MUjR6dzdQZ0FDRExyTDZjRjFrclhYVU9mcUJpd9IBWEFVX3lxTE94RXdTbUVOamdPUzdONHp0ZndVejJKNzFzc0d0d0RpZ1FYMkhqZVRSSHgtdTFyZUVOVXlsQVZzTk9aV3JmYUdpVy1iUzlISlhILVNzc3MxZFQ?oc=5",
+   "source": "아주경제</source",
+   "pub_time": "10:13"
+  },
+  {
+   "keyword": "유가",
+   "title": "[국제유가] 美 재고 늘고 산유량 또 최고치…WTI 3% 하락한 84.36달러 - 굿모닝경제",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnb0t2bkktZUFWMDY3UHJ4SEtTNFc0ZUpiaEFHcHN6em42NFA3Y1pRYkhnUkxOdmFZRWZUYzhQcWFMVk9FYUlob0RiMXp4R09ZOFlKNHFjYmhvNXpVWTRZazQ5cUNQZFdhQmIyWQ?oc=5",
+   "source": "굿모닝경제</source",
+   "pub_time": "10:03"
+  },
+  {
+   "keyword": "구리",
+   "title": "[말말말] 신동화 구리시장, 12·3 국민주권의 날 기념식 참석…\"시민의 뜻 시정에 담을 것\" - 경인매일",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nazNRYXRObE81MXZJNENrNHVHRTVySnFhWFJkUmdyRjltTHlqcGVjYU84R2ozR2draWZDWUVvM0hJSm05ZU9OZ2xSNmN0c1NiMHJ3ZUFYTmVFaWNRQlo0bUs4amtnd2xv?oc=5",
+   "source": "경인매일</source",
+   "pub_time": "10:10"
+  },
+  {
+   "keyword": "젠슨황",
+   "title": "젠슨 황, 엔비디아칩 중국 밀반입 첫 인정…앨리스 황 ‘구명’ 시도까지 - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jYVBaV1ZUQTFHRnkwb3J6aDBTOC1KZFNGYjQ0UjY5MlZaTm5LcXRVVHl3bTZ2clEwT2ZTSEVDVjd2TkNYYmZoaEtmdE04cXJDNDQ3NFBsMzdvSWV4bjVpRHFUOFRkVnFCR3k3UTIzQQ?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "10:02"
+  },
+  {
+   "keyword": "화장품",
+   "title": "[동정] 닥터지, 올리브영 온·오프라인 프로모션 - 주간신문씨엠엔",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nczhRUGFoZ3QtRjVxeGgyeHVEQTZuOVhtT2JCWWZUT3Ewb1haMWV2VHZFLU92dk91OUpxYjYyQXp0WV9OOGxVUURVU0F4M3E5ZXM4VUotT2lzbkZ5Skc1VDRQVVpLVGlmUnVn?oc=5",
+   "source": "주간신문씨엠엔</source",
+   "pub_time": "09:49"
+  },
+  {
+   "keyword": "사이버보안",
+   "title": "[김혁준의 침해대응] 운이 나빴다고?...사이버보안 과학화해야 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96VThGYW5rN1JnWTJTQWk0bFRMSnRNOFpQLUtVc04zTVFSMHBtVC0zaWhKS1U4dm52el9uUHZKLWhmVjBrb2dYRTdpcm1ZcXl5bGp5eTBn?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "09:57"
+  },
+  {
+   "keyword": "삼성전자",
+   "title": "[속보]SK하이닉스 5%↑, 140만원대 회복…삼성전자도 3%↑ - 문화일보",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55eGZ6R0pPSDVvZHE4WmFfVXItbTdoTW8xbUpSTFhzSmd6WUlBYThRQ0ZtZFlmMVFvdkRlcjM5Sm9fdm5BVDd6Q2pQbzdPWXln?oc=5",
+   "source": "문화일보</source",
+   "pub_time": "10:57"
+  },
+  {
+   "keyword": "뷰티",
+   "title": "EOA, 전용 세럼으로 뷰티 디바이스 연계 제품군 확대 - 한국섬유신문",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnaWloU1A4UU1QSXVzNHVCVi11cTdrMVZiTVFxdThyd20wN0FPYVRWLWJUTk9Yc01tSC1wbWluY2N6Q3RrekcxZW15VUUzejhoblRhOGJNeFpVSmxSM0JJWG1xWVljdWM?oc=5",
+   "source": "한국섬유신문</source",
+   "pub_time": "10:40"
   }
  ]
 }
