@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-04T08:06:16.368967+00:00",
- "run": 447,
+ "saved_at": "2026-12-04T10:06:22.985185+00:00",
+ "run": 449,
  "articles": [
   {
-   "keyword": "사이버보안",
-   "title": "美와 전쟁 중 이란 해커, AI 붙인 해킹 시스템 만들었다…\"차원이 달라\" - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxRjFUb0czcjhCR0VqRlZkMmxwRFIyNG1acVpzSUpSc3V2TjNfMzZpZkFGdnB2WHhZTEVtRk5mQ1JFbE1sZVpQYi11MlpSUktURUg3NFhBX2FzTDZGcXNkQ9IBeEFVX3lxTE5GZjRKYmYxZFdfeW1EZ1E3QjNOejVIUU10YkN3clVJUjFnZXhDWXVEYUo4SUdTYmJjM1l3a01NZElMZmVRbkNoZEJMOFJVNVBHNFV1UDVxdUltMlUyTUdEMk9RV1dFTzBRTDg4eWpwamVKb0stR3dKLQ?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "16:36"
+   "keyword": "방산",
+   "title": "경기남부경찰청, 방산안보 연구토론회 개최…기술유출 대응 역량 강화 - 경기일보",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwQmJOeUE2cWthMEloY1d2QnNxVUdNLTJCTVlWNDc1YW52TVFTUDFoZ29HRGgzdE5TQW5qSkZ2NXp6S0g5bm9mbUZkTFFSMnI3cFVYUGJ1WUp5Z2c?oc=5",
+   "source": "경기일보</source",
+   "pub_time": "18:01"
   },
   {
-   "keyword": "화장품",
-   "title": "신세계인터내셔날 비디비치 '글로벌 색조' 진격, 허민호 '웨이크메이크' 성공 공식 다시 쓰나 - 비즈니스포스트",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tb0Z1R1JNeE00dHpuc2VZUTdCdWh4ZjEtNVZTQ0x5M0JyaXlVcTFuVURpY29IcEh6WERub19kMEs2UVhZZHdsQnI3S3FtVWVUbXVwc3NlUUNyRzNDVzdZV0w5T1N0SE5tdlVPZGZVcnlsSGs?oc=5",
-   "source": "비즈니스포스트</source",
-   "pub_time": "15:53"
+   "keyword": "인공지능",
+   "title": "유럽 13개국 \"AI기업이 창작자에 보상토록 EU 저작권법 손봐야\" - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lSkNOSXlDX3IxNG5UNXVOeEtma0tLanlpWmlEM1JyOTJNNFM4a0ViRnBtLVNVNU85U0pVWVAweEhid05ua1RJN1hlTlBpcW83X3I0c0JCRmpONVnSAWBBVV95cUxQa1NpSXVjNHRObWphSEJWclhjWWFCNWc0dFYyMFB3UVRnOGd0MldvcGtTZU44VlU1Z29UYnoxd3QyUVY0X19CUEtpQ0FzN0xBMmlGS3FSUjdDckhSVUpXSVc?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "18:53"
   },
   {
-   "keyword": "에너지",
-   "title": "[단독] 국산 태양광 부품 시장 열린다…햇빛소득마을서 셀 국산화 의무 - 기후에너지데이터뱅크",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90RkdBVDViTWxlamtibW9JZTNnbnVQWVRGUkJWWGhZNzdsWHA2a2dveTlScFNpX2FFZFhRb0tJZkMyZ0xUQ2JETE02eDllQmREWTBlZ2lCOWVhSjVIaFE?oc=5",
-   "source": "기후에너지데이터뱅크</source",
-   "pub_time": "16:10"
+   "keyword": "젠슨황",
+   "title": "\"주식 줄게, 떠나지 마\" 젠슨황 복귀에도 불안한 엔비디아…인재 이탈 방어 - 이코노미스트",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WcGpEWWtkeTdhalJwOVY1c3prVTBZN1JXNUxWbjFKQUcwTUlndDhBYUFMWFhyWXZ5UU4tcDVteVBlTjlxWkZHWVdCQUMyT20yVUJoNDhtSzhZbmRLcGhfNVhn?oc=5",
+   "source": "이코노미스트</source",
+   "pub_time": "17:43"
   },
   {
-   "keyword": "AI",
-   "title": "21만원 찍었던 삼전 18만원대로 추락…'오픈AI 쇼크'에 코스피 5% 급락 - 주간조선",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXYU1Yb21YbW9sWUhEWGxERDJ3RkFUMDlGUUtDbnhhT0g5cnc0R2NGVWJHcHRBWTJ0NDMzd3hlcmhiTUEtWmpBZXE4bXBCeVpzUklWU1Y5QTluVEhsM3VnbmkyRVdUNjF0blJN?oc=5",
-   "source": "주간조선</source",
-   "pub_time": "16:32"
+   "keyword": "반도체",
+   "title": "\"AIDC 세액공제, 반도체 수준으로 높여야\" - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZWFpkdUF1UkNmNWNDRmFhT1I3ZkFsSldpOEN1NnViOVpmbk5pX1htdE0xZGpLdVpONk9FNk1PU3lqdTcxWDdjeU5ZcUhIQzUtRUMxOUlR?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "18:12"
+  },
+  {
+   "keyword": "화학",
+   "title": "화학물질 취급 중소사업장 현장 가이드북 발간 - 국토일보",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02UHRPbEV6UkxDY3pzSDhoT1lUaWd5QTJfVnJQNTlqNXhHWGVjWVFiNDU1OUtvX1NrdmxzQmxhS3lEMm9IdWtLbHl4MVZ5cWJBaEJXMmRPTEl2c1dSVEE1N1lnOA?oc=5",
+   "source": "국토일보</source",
+   "pub_time": "17:53"
   },
   {
    "keyword": "현대차",
-   "title": "현대자동차, 연말연시 캠페인 현대 위시 테일 시작 | HMG TV | 현대자동차그룹 - Hyundai Motor Group",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaHVSREgyUzlDRnd6N3gwdm9TUXBBVTRJR0NfN01OZFZYaFI3T280bDJFQjVrcUtTeVI0cGVaV3Z3Y0dsTE1GY3pySEZzN21jTTlRXzZnY1pjcWtXM1VvcFlFbjAwNGFaNTAtQnlacC14S1ZQUHBHUEsyaU8xbk9hbGdXMkpSUFpHTXlTd0djbWg1cjg?oc=5",
-   "source": "Hyundai Motor Group</source",
-   "pub_time": "15:37"
+   "title": "로봇이 배터리 장착…현대차, 30년 만에 국내 완성차 공장 세워 - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sUUk4Z2pQRk84NFc0MTZrRER0eVBUY3R3S3J2TlVTMlZYQ3NDWnBZUlJDb3hzdmtGMWxHVmZ2aTdXRG0xWUgtQUhpc1pfZEd6RTZsX182OU9Ucy1ubWx5UURMU09mZkxjMEE?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "17:55"
   },
   {
-   "keyword": "여행",
-   "title": "일본 유후인 호텔 예약 415.8% 증가…올겨울 한국인이 주목하는 온천마을 - 여행레저신문",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51NlJSZU1QdGp4WFpzTFdFSFZhQ3ZvQkw0YnBuNG9hOXpqZ09uWkk3amM1eFp0RnYzMFRiWFBKajVXd1RfWjlHM2twODlRNnRUMEhfd3hYdTRVcjZrWTFNV0twcUhYT0tXT0p3cTFMTGVwOGdWNURKQw?oc=5",
-   "source": "여행레저신문</source",
-   "pub_time": "16:31"
+   "keyword": "한국항공우주",
+   "title": "엔진 차질에 LAH 예산 결국 삭감… KAI, 연내 납품 위해 최종 시험비행 나서 - 녹색경제신문",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QLVdCcXc4Z2x5Mk90QU9UN2JmTlBjYngzYnJOMXM1UlEwbzJTQ3NtUFBja2ZJX2JGMThYMFd6VTFOQzk5R2FRMU5RbHprODdfcmlNb2xSV1U0ZnlpM1ZRbEQ0eFl2MTRD?oc=5",
+   "source": "녹색경제신문</source",
+   "pub_time": "18:26"
   },
   {
-   "keyword": "의료",
-   "title": "구글, 실시간 음성·의료 AI 고도화…신규 모델 3종 공개 - 지디넷코리아",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iNW5rLS1ITnpBSElWMW0xcTljTGN6dHdJV08zOUNlb3l5ZTNaRm02NWQ4N2I5RE9aZ0ZGTzFOYjBzci13dS10RTFKOTE5dFRZZzNsODhR?oc=5",
-   "source": "지디넷코리아</source",
-   "pub_time": "16:03"
+   "keyword": "사이버보안",
+   "title": "AI 보안 우려에 … 비트코인 가격, 2년 만에 최저치 - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzcnRuelF4UU1OVWNnME5fZWI3V05HRnJMbmROZjNBc1IwYTRHeVRMMTlSbVdRa3d6MElhbXlBdTB2Y3pGOEZQYlRsVmpMaEdodzNkelZTME43VUstNmc?oc=5",
+   "source": "BBC</source",
+   "pub_time": "17:48"
   },
   {
-   "keyword": "구리",
-   "title": "구리시 \"GTX-E노선 정차, 6호선 구리·남양주 연장 환영\"[국가철도망] - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0eWVMVkFJT09NWDlfZ1FLSHNBYWtEamlhX2tka2tJeHFKNkt4T3luQlpPVDBDVzUxUXpDYnJrbVczOWpLeW5kbW1jVGlIdmlxd3VzSUExcGx5VW5kVUxrLdIBeEFVX3lxTE9CQUNyNFhZWWIwUFpIV184NmhhekNOajRENm5WZ0FOVVoxNFl3eEZnWjVvQktzUlh4b09GM2xWaWt3Ql9DUlM3QTcwZXBlSXluZjFjQnhpblFJSUFkYVNZUnlRbXRaVy1RQmZSRW5kYlJiam4wMDlaUA?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "16:53"
+   "keyword": "로봇",
+   "title": "로봇이 배터리 장착…현대차, 30년 만에 국내 완성차 공장 세워 - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sUUk4Z2pQRk84NFc0MTZrRER0eVBUY3R3S3J2TlVTMlZYQ3NDWnBZUlJDb3hzdmtGMWxHVmZ2aTdXRG0xWUgtQUhpc1pfZEd6RTZsX182OU9Ucy1ubWx5UURMU09mZkxjMEE?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "17:55"
   },
   {
-   "keyword": "SK하이닉스",
-   "title": "삼전닉스, 4~7%대 급등하다 6% 급락…7일만 상승세 꺾여(종합) - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJMEt4Qkp6a0lXOFRLenB5T19MdWw4Q3VrYnVvRXhESk1GNUZwSGk5MnB2WDZHbWY5LVFGcVpoTjQxeENCZ3VkaEFSaEM5Mmo1NVh1WEFqR2w2R2fSAWBBVV95cUxOY2o5b2JjdGRRSXNSUVQ4RGlPM0g4blNkWG1NaWhORThINXNqUmxLQjNRZmNlcG9xN0g1dnpNa190Q2FGYnVvLV9BanRFVWd2RUdZQ05yUFhpS2NDZElmeGY?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "15:55"
-  },
-  {
-   "keyword": "주식",
-   "title": "LS ELECTRIC \"엘에스파워솔루션 주식 592억원에 추가취득\" - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91eE9KWTExSnZLclozSHlLU2tpLTJ2c2NzMjBfSXlsRmNSQVdYUGVFam9yUDlUaUlYa05pTTVDaXpZbmo4TnU1Z05pWGIwUjNDX19pVkRLQklRSlnSAWBBVV95cUxPX0dtOXFzOGdFRld4LWRvN2dwMUxTY2xOcVgteVJmTzZhVjZwVTdqbldWd2ItZVFPNklBV21VNU5VdXNlZVhGQkx4RzFZU2ZuZzBvbExKZkNGN2ZFa01xNlc?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "16:51"
+   "keyword": "증권",
+   "title": "LS증권, 220억 규모 부당이득금 반환 1심 패소 - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX2NpeUVmX0VwVG1McjdyeWxBWFpibURaOW95SUs3SFE5WTRETkhOT3JLc2ltdkI0S1FPSXlnbHhwOG4tZEFhMEZpV2VhNFh5WHROazlMU2hldmdZQlJfYUpxZGk2cHFlVERGOVl4el9OVkVoY21CUGQyZXRPMGM5SA?oc=5",
+   "source": "이데일리</source",
+   "pub_time": "18:15"
   }
  ]
 }
