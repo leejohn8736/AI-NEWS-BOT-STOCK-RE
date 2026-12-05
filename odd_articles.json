@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-05T14:06:22.756823+00:00",
- "run": 473,
+ "saved_at": "2026-12-05T20:06:21.396850+00:00",
+ "run": 475,
  "articles": [
   {
-   "keyword": "해킹",
-   "title": "[빅테크칼럼] 몇 분 만에 권한 장악…AI 해킹 도구 '아르텍스'가 바꾼 공격의 속도 - 뉴스스페이스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Uak5nWXlLQ0FpaXVRaUNUelZQQkpXTHljdEdwcnFuN1p2X0JsNVJQdmpKbnJMWmt6MDU5RWU4YWVBcUpjZ1RMeEZhMlp6Wk5JTFdrZ2lXMlhob0xlYUk5Mg?oc=5",
-   "source": "뉴스스페이스</source",
-   "pub_time": "22:07"
+   "keyword": "보안",
+   "title": "\"AI가 기업 소프트웨어 보안 취약점 찾아내고 교차 검증\"…오픈AI·인튜이트, ‘나이트팔콘’ 오픈소스 공개 - 인공지능신문",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RV1VYMmlOeUFxbzMxY0dqX2k1cVlrTXFOVUFrNnRrUEpiY0czUVdLQktXaHNPM2gtTlhkQzU3dk4xRTRmNGc4LWlaX3Boa2ZnRFd1enZiVlBxc0VUcWdmVHZONnR5a00?oc=5",
+   "source": "인공지능신문</source",
+   "pub_time": "04:23"
   },
   {
-   "keyword": "인공지능",
-   "title": "퇴사하고 싶어 AI에 13만원 주고 돈 벌라 했더니…10개월 만에 매출 4억 - 주간조선",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rWGZULXU3NWl0VzBNNHNRVzR4elhVd2R3MWwwU1gtWTBOa1RJVWNMYWxUcnJsbXh3V0dTM1BkYjd6dkZrZTY2X01zUDdIMEpUWm83NTJxNjJNMC1Ia0NNVWl1UUN3SzgyZDBZ?oc=5",
-   "source": "주간조선</source",
-   "pub_time": "22:05"
-  },
-  {
-   "keyword": "피지컬 AI",
-   "title": "전주시, 내년 국가예산 2조3676억 확보…피지컬AI·문화산업 육성 속도 - 한스경제",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1U1R2SXp6dU54TG55TFUwbGdDRHB2YkZsekdWZl9UNi13T3FGcHFJOEc3S0p1OEQ3Z2E5Qlp5SW5mMkZrNUlncnNtay1MdEhwV1FYVzdlYXpTdm9Oc3I5RVhzVVhybVd2Snow0gFvQVVfeXFMT3BVYmdVT1ZnS3lJaHlSazA0VkZGaEZmRWJPVGNhTnMtbTdwWDhVQnNqRXIxbjdvVVE0YVZybFd1d1p1dmhQMHRlSjBzZGJBTW1OTEdPWV9DR2VaY3JKQVI4TnZ4Vl9ld2cyc05WM0Zv?oc=5",
-   "source": "한스경제</source",
-   "pub_time": "22:41"
-  },
-  {
-   "keyword": "여행",
-   "title": "[연말연시 여행 특집] “전국 반값 여행의 시발점, 남도 답사 1번지 강진으로” - 무등뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CeFN5R0lrbVRwOXBLeHpSOFU3MmFPVWExR3RFU1pOcDBSYVp4NG1sVkJXUWdEeU0wMlpNWUhPelVDWDJjRHlxTG12QTV2dnhseEMzajhaUTliLVY2UllXMUhBSnQxSFE?oc=5",
-   "source": "무등뉴스</source",
-   "pub_time": "22:01"
-  },
-  {
-   "keyword": "원전",
-   "title": "KINS, 원전·SMR 구조부지 안전성 강화 나서 - 에너지안전신문",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05SmpWY2hlS3FBQTNUcnFXaTlhMV9Gcm9MbGVPZ0VBNDY5N2ZzVzdMNnJ2TlVGUlhQM3lEM1prbGV4bENZREYzb0VYOTJhWnNES0xsMldubGUxSjhiaVp5b1JxNGY?oc=5",
-   "source": "에너지안전신문</source",
-   "pub_time": "22:17"
-  },
-  {
-   "keyword": "유가",
-   "title": "브라질 11월 무역흑자 76.6억＄·33%↑…유가 상승에 원유 수출 급증 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ESE5Fd0ZjWEhVWjZaM3FXWkt4SkVsS25YUUJlX1F6dHpQLU1rcHBwbGk3UHJVV0lHU2pieDE3VFBnczFfSjVOZHRCRFNwOHI3U0t0OHlpRExzX0NLQjVaZdIBeEFVX3lxTE1GZ0dHTnFXWVBOdExycDMxZmJxR0hyTlRQNUhsdlB5V19GMXBIUlE5c3VFMExkc1JPOWYxckhJUGpLa0xEQ3BjNmFBOGdmY0Q0M3dROWlyeVRzZXJhZ3JRTUpZVjRVQXMwZC1WbGFSMHJoQmw0b1dfUg?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "22:02"
+   "keyword": "게임",
+   "title": "레지던트 이블 베로니카는 12월 10일 더 게임 어워드에서 공식 공개될 예정입니다. - GameGPU",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORk5nbFNoVjAwX3ZBaDFnVXM0MGpEbTg1U1BMQjdvbkZlNGRRZGVOQ2J5T1htRFFLZy1OWlpkRWpzdTk4MTh3YjBfY3ZER2NLQW1BeEdCU2cxNlF5WjI2QmJnM0h6VTVKdU9kUHpobEotb1RTUnFmMHBDLVlrZ0ZJd3Yydk9DM19iVnlmY3RvS1dvTElsamM4bFp1VUpKbUNoeFFiUExKOEk2bFNtZzVYa2pxNkh0Qm9X?oc=5",
+   "source": "GameGPU</source",
+   "pub_time": "04:12"
   },
   {
    "keyword": "AI",
-   "title": "퇴사하고 싶어 AI에 13만원 주고 돈 벌라 했더니…10개월 만에 매출 4억 - 주간조선",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rWGZULXU3NWl0VzBNNHNRVzR4elhVd2R3MWwwU1gtWTBOa1RJVWNMYWxUcnJsbXh3V0dTM1BkYjd6dkZrZTY2X01zUDdIMEpUWm83NTJxNjJNMC1Ia0NNVWl1UUN3SzgyZDBZ?oc=5",
+   "title": "축구도 AI는 피할 수 없다 - 주간조선",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DaE83UkJhRHl4bnFoN0hzdkRSd1lUYzRJR05aeUlzTk9fVGFRaVBhaVVPeTB5R2NDUlJCcnJMdmx5MTRiYjFmRWhOSzVQUndhUk5oTnVEYUY3OWFlSVZMNmJoSDZJT1hWUjNv?oc=5",
    "source": "주간조선</source",
-   "pub_time": "22:05"
+   "pub_time": "04:00"
   },
   {
-   "keyword": "비트코인",
-   "title": "OKX, 비트코인·이더리움 테더 결제형 심플 옵션 추가 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12TVFuNTBNU05WQmlpX0xSMF9uNDRvTjhKeHpaQzdBelF2dlpQdm5sSFdLWU1GSXl1WFJtTzgzS04ta1FiclJRWmllaUlJZXZCMjNPSDE2SWNMcDVfNkI3OXFIcEdQdw?oc=5",
+   "keyword": "배터리",
+   "title": "현대차, 중국 전략 전기차 '머큐리 콘셉트'로 100초 배터리 교환 승부수 - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSzVoODRYUzEwSWRZcWIxemkzYVR4cGZHdzF3QVp0WkhyaHdidGM5dW0xQ3JxOEhRSEVXTDkwM2k3VGNYZkNrVnNNWTJTT2psT2JLLU5KTlVNcVVXRXNFRUo4U3RnaEtDb3RZYWs3Skdsd25veWhSd1lQX1drQ25TTndZOG0?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "03:50"
+  },
+  {
+   "keyword": "헬스케어",
+   "title": "AI 기반 미국 건강보험사 안티도트헬스, 2억 달러 시리즈B 투자유치 - 와우테일",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YeTlYTGU3RThocHdSSDFxdUFyT0VZQVdKcjNRY1RNN0plRnlNTFFnZF9GMkI5X2txYlBsY2NDUEpYeE5FSGhzVWJSWEJHZXM?oc=5",
+   "source": "와우테일</source",
+   "pub_time": "03:52"
+  },
+  {
+   "keyword": "전쟁",
+   "title": "샐러리캡 전쟁: MLB 직장폐쇄가 가른 구단과 선수의 이해관계 - 유스연합",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YS24tMDRzWVBVdVI3cmNuc0FzWVNBUUJvSDVoNTJxTDJ2TVdSY0k0ME9nenljRzJVZ0VJbHFGNmdDTzJoZXBQdVROWkdvVkNfM2hr?oc=5",
+   "source": "유스연합</source",
+   "pub_time": "03:56"
+  },
+  {
+   "keyword": "의료",
+   "title": "한중일, 치매 돌봄·의료 AI 협력 논의…감염병 조기경보도 의제 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xNDRKZG9VekNXRmpYQl9SN1oyVTFNYVVOVndzQzQ0d195NU5VNTE2Ui04azByREI5NmNkSXpOSWFiU2dMR3RJNVZHcWpxbV90aEFUN0hsTG9Ea3pPMGtJWU5LUnlZdw?oc=5",
    "source": "제민일보</source",
-   "pub_time": "22:08"
+   "pub_time": "04:26"
   },
   {
-   "keyword": "데이터 센터",
-   "title": "삼성전자, 美 데이터센터 냉각기업 모덱서스 현금 인수 막바지 협상 - 위런치",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBldWstWnJCanhLQ1dGQUVTaUJHcTI1ZDd1OWVac0VONVNLdWRxVEVxZUM5NWxzdFhmUnU5RWF5a0pDb3BUVE15WTBMUlduOHlQRkwtTU5PRXdITC1oUDZFS3p1b2k?oc=5",
-   "source": "위런치</source",
-   "pub_time": "21:38"
+   "keyword": "현대차",
+   "title": "현대차, 중국 전략 전기차 '머큐리 콘셉트'로 100초 배터리 교환 승부수 - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSzVoODRYUzEwSWRZcWIxemkzYVR4cGZHdzF3QVp0WkhyaHdidGM5dW0xQ3JxOEhRSEVXTDkwM2k3VGNYZkNrVnNNWTJTT2psT2JLLU5KTlVNcVVXRXNFRUo4U3RnaEtDb3RZYWs3Skdsd25veWhSd1lQX1drQ25TTndZOG0?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "03:50"
   },
   {
-   "keyword": "토큰",
-   "title": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기 - GeekNews",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGbUJTU3Z0N0otOW9ack9SdjhqaGptRVNPZ1Z6ZHNXTzZYVGN2emdTYmtQeFNlaTFEeVVhUGNkRVZjdEwwQ1FtOFBnQQ?oc=5",
-   "source": "GeekNews</source",
-   "pub_time": "22:00"
+   "keyword": "조선",
+   "title": "축구도 AI는 피할 수 없다 - 주간조선",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DaE83UkJhRHl4bnFoN0hzdkRSd1lUYzRJR05aeUlzTk9fVGFRaVBhaVVPeTB5R2NDUlJCcnJMdmx5MTRiYjFmRWhOSzVQUndhUk5oTnVEYUY3OWFlSVZMNmJoSDZJT1hWUjNv?oc=5",
+   "source": "주간조선</source",
+   "pub_time": "04:00"
+  },
+  {
+   "keyword": "자율주행",
+   "title": "테슬라 자율주행 EU 승인에 프랑스 찬성…15일 표결 주목 - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVGozUGNDNUpxc3J6enM3bVo5MV9jWWFTUVdEN3c4dEJ2N2thdkxHNjliaVdQZ1pFUXpEZ25ta1hhRjQ5VUNlYnJhaDlNUWc1clJLeGdXZmdsblE3bHNvR0YwZEhuRzJldlBfY3lYdnpUZmpENnJDOUFZWWtLempHVmxB?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "04:00"
   }
  ]
 }
