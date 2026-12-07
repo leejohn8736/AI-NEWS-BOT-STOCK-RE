@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-07T10:06:18.911587+00:00",
- "run": 509,
+ "saved_at": "2026-12-07T12:06:19.241868+00:00",
+ "run": 511,
  "articles": [
   {
-   "keyword": "통신",
-   "title": "[대한민국 AI 혁신 리더] 한국방송통신전파진흥원, AI 전환 가속…공공 AX 혁신 선도 - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPVkc5dUg3RVZiaVBtR1dkNk5KYUxyUkNNWkF0czR5TVBrZ0l5S29Dcm9WMzVlVWc3ZmdUbURGeHF2RWpKQmcxQmRsdW5BQQ?oc=5",
+   "keyword": "뷰티",
+   "title": "‘뷰티 직업 꿈꿔요’ 중고생 희망 3위…의사 선호도 하락 - 경향신문",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHbWtHNjFxRE1ybW5DaDh3WlJiaW9PeTJKQmF6WlItaktFc21ZcXFJM1d4SXQzZndrVF9CbGJkX2JoOU5ka2VOQ2I2T29idkE1NzlYRlA1bUZfQdIBX0FVX3lxTE1HbWtzRjFTZjhUZkljWnFxdzlsQmIxemFRVjJCSlc3WlVVRXJLOVBPQXl0WjlqT053ODFLN21ZYkwwRG9TcWVGa3lUcnZwNGlOSzlMeFJHRmxZZ2FYS3FR?oc=5",
+   "source": "경향신문</source",
+   "pub_time": "20:36"
+  },
+  {
+   "keyword": "화학",
+   "title": "[뉴스탑 인사이트] 여수산단 석유화학 구조조정 첫발…롯데·한화·DL 통합법인 출범 ‘속도’ - 뉴스탑전남",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nTERWeld5d3k2clBzQ0owSk1tZ2ZJZ0FRMTdBS2RYYlZBQjR1ZlZ0dkV5SmdsVEh1UExHeUZKbmNpOG9wWExtRmtEYVFYeFFmd0RYOFUyS3dSdTZXUUZDeVlWRUJvZw?oc=5",
+   "source": "뉴스탑전남</source",
+   "pub_time": "19:50"
+  },
+  {
+   "keyword": "인공지능",
+   "title": "오썸피아, '제3회 대한민국 인공지능 혁신대상' 수상 - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11RjB0N3Z0MGlZZHktZ0lNem0wTTdQdFBaSVdlUHpYZEtDRGVFUnNfS1lwN01uQTNid2VUbG4wb3JxTU14d3loYV9ZRkJwdw?oc=5",
    "source": "전자신문</source",
-   "pub_time": "18:00"
+   "pub_time": "20:05"
   },
   {
-   "keyword": "배터리",
-   "title": "\"전기차 폐배터리 쏟아진다\"…美·中, 회수망 구축에 사활 - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjaE5GRkQzVFN2UXN6ZEtBU1NLdFJ2VjlUZ0dkbnd4ajVfenhGeXIzYXF2bkI2R3NCdUVtM2Q4X1dtUGlxOEs3ZnREbzRZMTVua0dpejlEQVFwZw?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "18:09"
+   "keyword": "전쟁",
+   "title": "[만물상] 네타냐후의 전쟁 흥망사 - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSXo2WEpuZDVrM3ZFTlVEdHRqOVFGUEdPakNJTkNoWlgtZThOMExVUG9Eb3Uwdm5FRUZaN0h4X21MVFN2Y3NEckZ0NW04VE5ZQ0xXY3BJMjlNOEtoZVpDc3N0S29CQm1JVllXQ2lEY3JWUVY1aFRZNnU1VFFuNHhLOHRUNm9vWU0?oc=5",
+   "source": "조선일보</source",
+   "pub_time": "20:35"
   },
   {
-   "keyword": "항공",
-   "title": "대한항공, 6년 만의 통합 출범 눈앞…경영진 재편하고 글로벌 경쟁력 강화 - 위키리크스한국",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwekhWVVZHMjExclp6M1pQNFBZMms2LWpXbTNHUmc0bm9MVEZXRWNHMTY0eXZPdmFGcGZQc1V1al82VVZnSTcwZWo4MjFmWkZJQkhhQVhSTUpiSWZfZmlEdGkxQjlnZnNpZkxjemxkMA?oc=5",
-   "source": "위키리크스한국</source",
-   "pub_time": "17:40"
+   "keyword": "유가",
+   "title": "[세계] 러시아, 국방 17조 루블 예산법 서명…기준유가 50달러로 낮추고 광산업체엔 ‘초과이윤세’ 30% - https://www.sisaworld.kr/",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SR01fV05WNzZCVUFDeTEwdy1GN0g2R2RyT2loZU5EYTg0VVRMZkl1Z2Z6WHpSLUE1b2hXLXRtZUEzdjVsTmRtMXRVc0c5WFdpOV9QMlF1SnloMkQ3Vnp1RGVmMnkwc3ZuQ0E?oc=5",
+   "source": "https://www.sisaworld.kr/</source",
+   "pub_time": "19:45"
   },
   {
-   "keyword": "에너지",
-   "title": "SB선보 ‘7000만불 수출 탑’…친환경 에너지 기술 빛났다 - 국제신문",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX2VxQlBtcnMzbFRIcFVOSlhWRm5Za0c3WVp4ZVZVQWJDM1Zyb192NmlBTHg1STRpUlBPYk5MdkR2emU2MUNwTHdhTnp0dEhTV2pjb2lHU21SZTN5Tl9CcU1HRTFvYWp6MVFTZmVpaGJkZEV4blo3R0JzNk5obG1tczc1bGlTV3FoV3VqVkxR?oc=5",
-   "source": "국제신문</source",
-   "pub_time": "18:57"
+   "keyword": "게임",
+   "title": "인천시의회 강순화 의원, 게임산업 성장기반·방역현장 심리회복 제도화 - 뉴스21 통신",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WUWlvc3Z1eHBDZTFiWWVoMUdPcGMtOFpsRHI4V25tU1AtT2ZreFYyRjF1a3RBUWRndXpIdVBZdm4waTRGTV9XYXNoYi1Rb2Q4cExPMlBR?oc=5",
+   "source": "뉴스21 통신</source",
+   "pub_time": "20:08"
   },
   {
-   "keyword": "의료",
-   "title": "공공보건의료정책협의회 출범…지역 협력 강화 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqMEl1N29NYmVFNUhpWVN1MktUekdEMk8zZkwwRUJFMEgwYUoxUEhhYjVUZVYyV3hNVW5IcExtMnRXdXRBeXE4b05iUzBRQnNWcUdmNF96d0d1TFZ6dmd5QU9HSmZDNW8?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "17:43"
+   "keyword": "해킹",
+   "title": "파르나스호텔 해킹…식음 예약 고객 이름·전화번호 유출 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAycmFpWU5jMURKNDJaWkoxbnNqRmxjVjZxWnhadS12WVVkQjB3VW40aHpIdVBoWjhNRm1vc1V0b1VyOHBVSzJTWTlBaktLUU85M2tlZFh3?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "19:45"
   },
   {
-   "keyword": "토큰",
-   "title": "“월 토큰 사용 5천억개 돌파”…AI 업계는 KT 보도자료가 왜 황당할까 [테크 자잘자잘] - 한겨레",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BUW9RazdpMGZtMHROYlJIS1psVEZvMWFaY0E4SlJuY001cTlsaDRmaGZ4blRjdVk2RjdqT1lqWnJRbi1VX2NXM09ISC1hQWl3a2Y0TEVGQmtfd3dLTkVKYw?oc=5",
-   "source": "한겨레</source",
-   "pub_time": "19:00"
-  },
-  {
-   "keyword": "구리",
-   "title": "윈난 허칭, 천년 구리 공예에 새 빛깔을 입히다 - 인민망 한국어판",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGbVdBeUwtN2Npa1hmNVhsYlhsbmJDMWk2dFNWMTBGWGpRZFI3MkpiTFBEajVaekJKSFlLUUFuZlBhWnI3NWZFMUtLMHM1SFF4S3pwd283MHhKX3B3ZGozVXFCektaRkJ1a2tz?oc=5",
-   "source": "인민망 한국어판</source",
-   "pub_time": "18:10"
-  },
-  {
-   "keyword": "AI",
-   "title": "“AI가 우리를 멈추기 전에…” 거리로 터져 나온 불안과 ‘인류멸망’ 경고 [이런뉴스] - KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlTF9yT1VDZ3lORmJJemVDQk5kUFVEbG5NUmlGY3lnZzdiTjFJakR0cnJKNjVVaklrLTBSVUhEUDRYNkM4T2tPZEtpWFNKZmdqQmFEenZYTlRuMVk?oc=5",
-   "source": "KBS 뉴스</source",
-   "pub_time": "18:39"
+   "keyword": "네이버",
+   "title": "첨단산업 육성 VC에…IBK 1500억 출자 - Naver Blog",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTzV5RFVSOGlObERDN2tqZDZZb29TdVBBaTRKelFJTXBDc21VM0VxYXhVeHJHRXhEVHI1REViQ3IyYVRHNFRVcURkQTdyMThRaTdBU0ZQWkZIVF9SdlZDeG1Qa2lVaTBGYmxpeW9kTzJpNUIta2pGR1lDdnBVdHhtNVdTdHZlRnlmVW9tcDg4TQ?oc=5",
+   "source": "Naver Blog</source",
+   "pub_time": "20:30"
   },
   {
    "keyword": "금",
-   "title": "\"피해금 되찾아줄게\"…사기 피해자 두 번 울린 사기 전과자 징역 8년 - 연합뉴스TV",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yMnN2WnJBM3JGWUJTemE5Mm9aeG1BVnJkVzRXVF9PN1RGZk02TnBLWXhlMHM5UGxDdHhhajV3cWdZZXBxNGV6R013TjFEczZYbWlJWjhrb3pZV0hHNDh1RjdZaHlmTDg?oc=5",
-   "source": "연합뉴스TV</source",
-   "pub_time": "17:40"
+   "title": "Eldorado Gold, 그리스산 구리·금 정광 불가리아로 첫 선적 - Investing.com 한국어",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZT2swYk1VUjVULXlHdk1XTWFieXZVUTNPRlVqYl9STGRYa3NZOWpTajgtX2FHQno2d0FZRG41TDRLZEdBZGxmeHhoOXVYeDBUNURaUklFN29CN2ZKNkdJWlhTSHpxZzFwb1N2bVVBUnc?oc=5",
+   "source": "Investing.com 한국어</source",
+   "pub_time": "20:13"
   },
   {
-   "keyword": "피지컬 AI",
-   "title": "김용덕 변리사, “피지컬 AI 시대, 로봇은 어떻게 경험을 쌓는가?” - 인공지능신문",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ySGNHLWJQelRtajhWdVd0NTY2LWl6OWdBOXpoV012dzhYNGNWb3VaN29FaVU1WEgxNUtzbjRFX2J3Qmw0WW5NczlPczB3NkN2c0tLYnVoWjZrY0NKbHhlVEtMRldsMFk?oc=5",
-   "source": "인공지능신문</source",
-   "pub_time": "17:51"
+   "keyword": "보안",
+   "title": "정보 유출 넘어 생산 중단까지‥산업시설 '보안 비상' - MBC 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zOHA3SFVTTE05TmwxMUFKbzVDQUVZal94NnhMU1RoSHA4QTV0YkFXd1llZ1lYTy00ei1tY080SDd2Vzh6c2xodHVGQ1Nua0x0Y2w0WlBndE9FWmhNMVNrQmNKVnZTQmpMY0xHNjl2YWVMcDRZazhUbdIBeEFVX3lxTFA4Y3ItQ2ZpUkZhRTRUMFNzdmNGMFZ3cmZsOGRyN09OT3hma1lZZjdJVWVkWlRaMGU5NUdDWHdhRlVLQXQ2dW5Bd3FtTFNpNDVPRl92R2FCT3BaRWRhSThIeW1pSFBqXzVvUWlRYUsxY0x4dTY1aEFBNg?oc=5",
+   "source": "MBC 뉴스</source",
+   "pub_time": "19:48"
   }
  ]
 }
