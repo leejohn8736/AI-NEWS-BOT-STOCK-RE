@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-07T00:06:22.015190+00:00",
- "run": 499,
+ "saved_at": "2026-12-07T02:06:29.029916+00:00",
+ "run": 501,
  "articles": [
   {
-   "keyword": "금",
-   "title": "쇼트트랙 남자, 5000m 계주 금 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0MFMzYVJybUxDcFl3Q3lxUFNWWW1GT3ZpMFJoZmVWUWhTYVdqVFhPUlVSRTdnc3NZUGRnd1FGVF9uRnVaQ1VZU1ZMN0xxckRVQlBSa285WmpNTHRkTUxzVQ?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "07:48"
-  },
-  {
-   "keyword": "AI",
-   "title": "맥킨지, 피지컬·AI로보틱스 전문가 심원섭 신임 파트너 임명 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPY290QmllT2hYU0hINTNxVUdpNmpYd3paeU5LR2YzVUNIOFd3b1BMUXVaQU1acmY4MTdMd0ZGbzRlclJSYVJSTmRSTVVMUmg1anphMndhX1ByOWfSAWBBVV95cUxOdG5pVzhvckhSNTZzZzhYSTAxT0s1cENfUjVsSjJPWWlkNU1MNkEzalRKaC1kUE9CNHAyQjdSdG9wMU9Oc2FfOFBpbmZZc29BcC0yVkxQNlJHNm1JeXphZEM?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "08:21"
-  },
-  {
    "keyword": "증권",
-   "title": "하나증권 \"AI 암호 위협, 국내 클라우드 업체에 수혜 전망\" - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hVEhyYU9qd2dLSTVFek5PY1Fxb0kyNWNBWDlvQVpnNWpldWo5MW1jSEhhcHU1RWlOYmtVcENrdHNvUVlGTUtBSk5qb3VCcTNNR1E?oc=5",
-   "source": "매일경제 마켓</source",
-   "pub_time": "08:42"
+   "title": "신한투자증권, 금융 특화 AI 기술 3건 특허 확보 - 브릿지경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Fa2pKcDZYc09ON3NnbTAzVmtKLXMyMUNDUFdvYmdjQmItdWgzSE1qYVgtQ0xya0M5MlA0NVltZGEtS29oci1ObDc2b0RpM0ZISE04dUV2eE9kUQ?oc=5",
+   "source": "브릿지경제</source",
+   "pub_time": "10:32"
   },
   {
-   "keyword": "수혜",
-   "title": "하나증권 \"AI 암호 위협, 국내 클라우드 업체에 수혜 전망\" - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sY21KV253dDAySm90cGFsRi1SQm1TXzVaWG1Qb1habFhfcmZpcXhfaU5VbGNKS2FyX1ZKeENYTXB4eFEtMGRBRnl4S2FKZTkzazY0RzZFYkhXRm_SAWBBVV95cUxQUk9OR0M5Y05aY3dxSVgtZ2ZwOFduVFBqZG1LMVN0cUV5N3hQWFd0S0JhV2xQVWpqWGlrUjRORnR1UTYyLThlV21UVHhmczQ1M2Mwcm9mRE9Ka2JIN1RCRHU?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "08:42"
+   "keyword": "보안",
+   "title": "'양자컴' 공포에 비트코인 폭락…코인株 약세·보안株 급등 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ta0tVRzlQUWlKOVV1WG9tUl93LU4zcmNtTUFCOTBjWGZPWVQyQmpFWHhRdnpxd2twaFRjOXZyb3JrMU1tUFpHT0ZjZm1pUWZGZUU0Tkd6X0JJS3Z3UkNzYtIBeEFVX3lxTE02OEZzVEZjT2RNN3ZIZlpUZXRXaU1iaHNrUHg2SjMwb3JPODJ4SGRHQ0dadGd2MGZOS2drTThTM1dvRXNkUWRaekdobVA4aHV6OHJWSThKbWJTcTYza0FxeFZZdnd1SEdJTG8wT0RsUDRkWG45aDNlZw?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "10:01"
   },
   {
-   "keyword": "석유",
-   "title": "백악관, 베네수 마차도에 “미 석유 계약 건들지 말라” 경고 - KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ETjJ1Q2xvZGlXRFliY3BvTFEtVGQyQkpqbThPTkNLYnJ5N25YWkN6SGpvMDdkQ3JlajBYQkpfdDUtMExaZ2h3UkpWS2FCMFNnMHk3MldOWm1xWGs?oc=5",
-   "source": "KBS 뉴스</source",
-   "pub_time": "08:14"
+   "keyword": "로봇",
+   "title": "파버나인 \"경영권 매각설 사실 아냐… 내년 베트남 안정화·로봇 사업 본격화\" - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WVkd6dkJ3SnVoUkJNcUpkMHl0RmxXcXc2LWl4VzRqV3RoUjF6TE5TYlBvbVE2aE1yT1g4clBqRnlzb0l3QzFrcW5kdEtnV1dFanhzZjF4MzlyNGFFVTF5SkZZX3B4N3F00gFuQVVfeXFMUDBYZDhxakVXM2NuTi1kRk9ZNGU2NU1zS2Mtd3BMSTBUWjZKZDZYNlVXYnRLUk14UlRlbGswNldHblNrRGlvdUlnOC1YVzNHRnFqVDZiMjBzS2Q3akxJb3M1QTRsS2dSdDItcHQxYkE?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "10:27"
   },
   {
-   "keyword": "조선",
-   "title": "'한화 인수 추진' 오스탈 USA 바로 옆 43만평 조선·방산 클러스터 조성 - 더구루",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uYUc3LUhxNlBQeEszLWtPeGhjT2dQRXA1ZXFCSDN6em5DUjR6b1NJbDVudXJiU1JTMHBXU0pUdGsxNmZxMUQ5U29jbV8xZzBBcUl0bUs1NXp5cWUwSnc?oc=5",
-   "source": "더구루</source",
-   "pub_time": "08:59"
+   "keyword": "화장품",
+   "title": "코스맥스, 화장품 ODM 최초 '3억불 수출의 탑'…이경수 회장 금탑산업훈장 - 더팩트",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iN1ZkUjJoT1hHdkJXc3djZE9PXzFVX0FPUnhvUVVkRndyVFg5eGZLRkNMNy1HbW53QWw5M3BWaGRuWFRJcTM4NzlZdE5CWGtOVjBXYjVmNnVlUdIBVEFVX3lxTE1mQWtnVU5JaG1tcGhuT19VaWNrcUNhcm00RW92RklqUk9QTW84U3UyeEJIUXFHcHB0NU8xTTBmMnJCcG5tU1llWWhQQi1hOVhDVkFYUA?oc=5",
+   "source": "더팩트</source",
+   "pub_time": "10:26"
+  },
+  {
+   "keyword": "생성형 AI",
+   "title": "제이엘케이, 뇌졸중 영상분석 기술 기반 생성형 의료 AI 사업 확대 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ib0JLejQxTEd6LWhMeVBXa2RGTjNkZmpGeHpqNTV1aWwtVzN5M3lQd3lpWFZVTHRFNGYzNGQ3UjFiODlMX0pEMTZpYzMwdVFlbDIwVE9YdzMtbmJr?oc=5",
+   "source": "뉴스핌</source",
+   "pub_time": "10:41"
+  },
+  {
+   "keyword": "안보",
+   "title": "[전쟁과 경영]젠슨 황 스캔들이 남긴 AI시대 국가 안보문제 - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkWTVtRUpvcVNPaU9yYXpBQ0FmUXNlVUJPX1dtS3pJYnc5TGk2d2RxTWh1X0E0Slhhc3M4aTF0RDZfdjQ5ZzRCekI3eEV5REc1SWhKYjE3Zjd0T05iLVpudA?oc=5",
+   "source": "아시아경제</source",
+   "pub_time": "10:30"
+  },
+  {
+   "keyword": "여행",
+   "title": "해수부, '욕지도 풍경 담은 영상' 섬 여행 공모전 대상 선정 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YTnkyMWx4UWhYTGFBUEJMeUgtSHRoX1VKSEVFNUVxbG1pY25wZE9Db2NEbUJEZFFkQVhrdmRUMS1SRW1TQ2JmUlNaUlRHRDQzcFhlU08tZGZsOExkWFJISdIBeEFVX3lxTE1mNEpRNnJQQ3hNOEsyaVVBeThZSHBsTkRkWEpVNExQbEFNUThiZUd1U0YzTDdFWTNNN3g2TGJkTXlTRy0yWXdSeFlBVFFkM044azBkNEJJeUZFeVg2bEI3a05Id0tTanluS1E5bW02TUd2WGVNX3J5VA?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "11:00"
   },
   {
    "keyword": "토큰",
-   "title": "中 데이터센터, ‘AI 연산 토큰’ 수출 기지로 변신… 신흥국 디지털 영토 공략 - 글로벌이코노믹",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTjE4MGw5T0VDRzVuOFRoUUJseEQ1ZUd4ckk0dlh6OTlQSUVnNFBnRkVVUmxPN29OQS1WUmVQaFpnVDh0OXNzSzAwRXhtTWcwVWlCdDlMV1IweDI5S0FLU3RoTmlxTkVRYTQwUzJSWGcyQ0o2ckJNa1BIZjhIc19RY2xR?oc=5",
-   "source": "글로벌이코노믹</source",
-   "pub_time": "08:28"
-  },
-  {
-   "keyword": "배터리",
-   "title": "전기차보다 오래 사는 배터리…데이터센터·공장서 '제2의 수명' - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YSGZGM2VZcjhtTEtvMi1PR0FEVUNRVFpWeHp3VENXT3djMFJxRGR1Z1FIYVBPXzgzTFNfTnVaLVNkdGZRWXNXUEd6azN3bFFpYTNaOHRLQmZjdw?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "08:35"
-  },
-  {
-   "keyword": "방산",
-   "title": "'방산 전담팀' 꾸린 무보, 소부장 중기 해외 진출 첫 지원 - 연합인포맥스",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhTmJrWmc4VUM4S3N3M0huZTJ5N3Z5cXNDR0JUdTZjeWs4TFlaSWlpRUU3WTZCSDA2NFFGc3FQYWhyX2I4MHN3QXI0eUJxSVc3UFhFd1ZSZXpnR0RZS2NsTUhEd0NVSlA0X0RoQ2pZU0M?oc=5",
-   "source": "연합인포맥스</source",
-   "pub_time": "08:32"
-  },
-  {
-   "keyword": "철강",
-   "title": "현대제철, 키자니아 체험 이벤트로 '철강 자원순환' 알려 - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2VENyTWZwdTNrcWd3aUJ6RjNMdHQ0anhHRXEwbmQwcFI0Um1SVmVmeDJxWXpnUTBfbkp5Sm11aVAxUjBLS05IYjdkSjAxaEVNVFhoRW4tMzh5a3FJckhJZ1pOczgxLVVlNXloYtIBckFVX3lxTE8wWEctdFY4TTBiUjFBckhXZklnT1pkdm5IcHRnZ3pFbC1PbzN6OU10TU9vcUNJV0hJZm5IZlk5THp4YVpGcFhNTDltY3hyZER0cHZfczA5bDducHlOS1FMdkM4dU1meXlGODlFLTVsS0NTZw?oc=5",
+   "title": "한화운용, 美 시큐리타이즈와 토큰화 상품 협력 MOU 체결 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82Z3ZpQl8wOEFRc2U1RHR2TzRKc2VsazVXU0Y1M2pJUkFuRDJSUDRuZ0Z1OEZUd0JBZWhJMGZXVGlXNGgtcjNtYUl2QVBreVYyZnZTZHdtdnVuTlBNZWFQang0UVQ2UGR60gFuQVVfeXFMTjhYWlhsa2JqaTlkZVcxUEVkT0JKaURSbkFzTDBmX3o2aDdMR0VIbFgxRTBQRUtDaWJLWGU4YW9xNUJDbkVrbXExYy1mSTk2dkZvTkhEWlgtNjlYUGU4WVdpaGlMbU1Hbnk2c21GZlE?oc=5",
    "source": "머니투데이</source",
-   "pub_time": "08:42"
+   "pub_time": "09:52"
+  },
+  {
+   "keyword": "네이버",
+   "title": "네이버 노조, 계열사 통합교섭 재심 청구…지노위 결정에 불복 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4SFR5MHpZNzR4d09GY0t4OFBQaktwQ1ZsVTJGRUZ6UDRYS1I3ckhmRGhvSnpCMXg1QTBxdHlUdWs3dThjbWR5MkYtVVZKemkySmpiRURkSjBkd2vSAWBBVV95cUxNWmZORTJ3VzRkWUxRVlFFc0dLVk9naVdpNWM2Tjd0dHRlR254OTI4bWNaVXhxeU5LbE9lQUU1MXZSWGxMN1NIeU9Ec0JWbmR2bE0xRmRUTnhFbzdPa05vbFg?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "10:36"
+  },
+  {
+   "keyword": "현대차",
+   "title": "[단독] ‘중국산 부품 무단 납품 의혹’ 현대차 정의선 회장 등 9명 고발 - 세계일보",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkOUhESDVpSnM3dVJaUEtvUWc0OVI3aF9aVnVvTl9SOXFfVm01bDdiaHBreFplYjgtSy0xTUtwc003aXdzVWNkV1JHemRKcDlyZlc5TUVfU1TSAVRBVV95cUxNYV84RUU1VTNreVkxcjl1UHl6Q25uWjlQR1EtaW9sUDRxUmdIUTVlbzdCdEZ2bzZVczlGR2tTM2tITEJVZnZkRGpJeFBOeFBaWlhSOTc?oc=5",
+   "source": "세계일보</source",
+   "pub_time": "09:57"
   }
  ]
 }
