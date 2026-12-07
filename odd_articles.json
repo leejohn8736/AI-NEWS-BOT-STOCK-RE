@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-07T08:06:19.091460+00:00",
- "run": 507,
+ "saved_at": "2026-12-07T10:06:18.911587+00:00",
+ "run": 509,
  "articles": [
   {
-   "keyword": "화학",
-   "title": "LG화학, 100원 팔아 쥔 현금 16원→4원…신용등급 ‘경고등’ - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04Z053Q0x3aG5vbUg0T0lDbVNWN3A2RjRlemVkLVdXNDRaeVRDeGF1elUtN2FFTDBzcEJGSTlzazFHd2xvRGxaT0RPYUxUYThPdjZ6UlVaWDdMSEFtZG12THlQcS1oX04xVWFPNWlPRjlJZw?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "15:59"
+   "keyword": "통신",
+   "title": "[대한민국 AI 혁신 리더] 한국방송통신전파진흥원, AI 전환 가속…공공 AX 혁신 선도 - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPVkc5dUg3RVZiaVBtR1dkNk5KYUxyUkNNWkF0czR5TVBrZ0l5S29Dcm9WMzVlVWc3ZmdUbURGeHF2RWpKQmcxQmRsdW5BQQ?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "18:00"
   },
   {
-   "keyword": "토큰",
-   "title": "한화자산운용, 美 시큐리타이즈와 MOU 맞손…금융상품 토큰화 추진 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aNlRMeTNFS3FSeHhrLXhmVHdISDd2alludmVxRUhnMU96WU1ybWMxWXBYaW93TWRTMWFBU3FvVUt6TTI0NXhkdzNnRElBaUNzWjFxTGI3WXdTRG94ckxUN9IBeEFVX3lxTE5WQmhuVkhKbHk4aWhEVTNBNWpwSU4xQ2s0d2lFSHNoUUNYS0FSeGRzUnlEU2FZdnRyZEpVOGhheFhsVGZEdzB6Y21XaDQ4UUIzVVFCRnBIdTh2NGdCMHBRSEZNNkN4cWxFUG94bG5YVlZrYmZBUU9ueg?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "16:12"
+   "keyword": "배터리",
+   "title": "\"전기차 폐배터리 쏟아진다\"…美·中, 회수망 구축에 사활 - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjaE5GRkQzVFN2UXN6ZEtBU1NLdFJ2VjlUZ0dkbnd4ajVfenhGeXIzYXF2bkI2R3NCdUVtM2Q4X1dtUGlxOEs3ZnREbzRZMTVua0dpejlEQVFwZw?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "18:09"
+  },
+  {
+   "keyword": "항공",
+   "title": "대한항공, 6년 만의 통합 출범 눈앞…경영진 재편하고 글로벌 경쟁력 강화 - 위키리크스한국",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwekhWVVZHMjExclp6M1pQNFBZMms2LWpXbTNHUmc0bm9MVEZXRWNHMTY0eXZPdmFGcGZQc1V1al82VVZnSTcwZWo4MjFmWkZJQkhhQVhSTUpiSWZfZmlEdGkxQjlnZnNpZkxjemxkMA?oc=5",
+   "source": "위키리크스한국</source",
+   "pub_time": "17:40"
   },
   {
    "keyword": "에너지",
-   "title": "재생에너지 보급 혁신 TF 2차 회의 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hQlF5MXpMV1lkSHVjNFF3UUR1a0xPNjE4eHFjRVBsclNIV0dCNGN3N19pZzUtRE1kN1pWa3B6Mlpvd1lFZ09ueko4cExtWDFZUHlWOFVPMlBjZHgxYTVxTG9fODFTUQ?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "16:29"
+   "title": "SB선보 ‘7000만불 수출 탑’…친환경 에너지 기술 빛났다 - 국제신문",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX2VxQlBtcnMzbFRIcFVOSlhWRm5Za0c3WVp4ZVZVQWJDM1Zyb192NmlBTHg1STRpUlBPYk5MdkR2emU2MUNwTHdhTnp0dEhTV2pjb2lHU21SZTN5Tl9CcU1HRTFvYWp6MVFTZmVpaGJkZEV4blo3R0JzNk5obG1tczc1bGlTV3FoV3VqVkxR?oc=5",
+   "source": "국제신문</source",
+   "pub_time": "18:57"
   },
   {
-   "keyword": "생성형 AI",
-   "title": "영남이공대, 생성형 AI 기반 학사 챗봇 도입…학생별 맞춤형 정보 안내 - 이뉴스투데이",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Vck56TFVXX3pmbjUzMW9WRm1ZaWpUcWlfLXlTd1JMZ0hLdS05QVpRdk1aUGlTOC0ySEYzcGMtNHVHMWdxVVZKRTFRU1FqMmZER0ZXNUt5aW5BM3h5UXkwamJyd0N0V01wNHNXT2ZKRWzSAXRBVV95cUxNOElIQ3lqNzN1amJUbjdwdUxlbnFEa3Vna3Q0b09xUXFwWjlNM0dOOVQ5LUVtcG04THlJVmM0OXRRazY1Ql8xOU55Y01nNXJuT1Fob0w0UUp5d3htZXdqNm1ZUU5Kem8waGNQMGoycGFSTWdCUg?oc=5",
-   "source": "이뉴스투데이</source",
-   "pub_time": "16:10"
+   "keyword": "의료",
+   "title": "공공보건의료정책협의회 출범…지역 협력 강화 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqMEl1N29NYmVFNUhpWVN1MktUekdEMk8zZkwwRUJFMEgwYUoxUEhhYjVUZVYyV3hNVW5IcExtMnRXdXRBeXE4b05iUzBRQnNWcUdmNF96d0d1TFZ6dmd5QU9HSmZDNW8?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "17:43"
   },
   {
-   "keyword": "부동산",
-   "title": "中, 내년 내수·고용에 방점…\"투자 감소 막고 부동산 안정화\" - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYZFVMZWpWQ3Y5YWt5ZVpCN1UtcWdKd3VuRUpJTl9CY2hObTdCdnQ1SVhQX05xTk1hMlhMX2ttcENJeWpYOXJMeGRjcEhOUm1fekxNaFV5UkZ1aVFBWWNIZ0NXR1ZkMUpZ0gFuQVVfeXFMT0VKR3A1LUVjREt1WFlKaTdYRXVQUjdGVmJTclJON1RHbElwMzhOdWpSbG1uQzZDRGZDN0FyYlcyUlJZUjJSX0YzTWN3ZjE5bzhWQWRWX3FYd3lrZDBwbEVtQ1libnFXNDU3MWVDUXc?oc=5",
-   "source": "머니투데이</source",
-   "pub_time": "16:32"
+   "keyword": "토큰",
+   "title": "“월 토큰 사용 5천억개 돌파”…AI 업계는 KT 보도자료가 왜 황당할까 [테크 자잘자잘] - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BUW9RazdpMGZtMHROYlJIS1psVEZvMWFaY0E4SlJuY001cTlsaDRmaGZ4blRjdVk2RjdqT1lqWnJRbi1VX2NXM09ISC1hQWl3a2Y0TEVGQmtfd3dLTkVKYw?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "19:00"
   },
   {
-   "keyword": "외교",
-   "title": "제4회 국민 공공외교 우수사례 시상식 개최 - 서울Pn",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwVV9odDBGSllYUFJTekRGcjdzaFMzczlvMTBFb3hMcXRHd25UZlJFOXZHRmJDb2tpRHo3RFdDVGFLVjktREh3UFh5eURxT1dSSXluMlk0SzlRR0ZsVmRTM1pB?oc=5",
-   "source": "서울Pn</source",
-   "pub_time": "17:01"
+   "keyword": "구리",
+   "title": "윈난 허칭, 천년 구리 공예에 새 빛깔을 입히다 - 인민망 한국어판",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGbVdBeUwtN2Npa1hmNVhsYlhsbmJDMWk2dFNWMTBGWGpRZFI3MkpiTFBEajVaekJKSFlLUUFuZlBhWnI3NWZFMUtLMHM1SFF4S3pwd283MHhKX3B3ZGozVXFCektaRkJ1a2tz?oc=5",
+   "source": "인민망 한국어판</source",
+   "pub_time": "18:10"
   },
   {
-   "keyword": "조선",
-   "title": "1830명 분석해보니… 흡연자가 독감 위험 확실히 컸다 - 헬스조선",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SYTJHQ2hFdi0zbHJBUXlkMVZmNGJrb253NWdwV1luZGFRakU5eWZuSVJfUzZESzFhWUU3SFMxQm5kMzhqMGx6U3dxcU1USF9aRldlWG84Y0ZHVThMQzFYbl9kY0Z4YU5JbE9BVkpoZjZiRUVMN0N0YmhzSTFUZ2c?oc=5",
-   "source": "헬스조선</source",
-   "pub_time": "16:00"
+   "keyword": "AI",
+   "title": "“AI가 우리를 멈추기 전에…” 거리로 터져 나온 불안과 ‘인류멸망’ 경고 [이런뉴스] - KBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlTF9yT1VDZ3lORmJJemVDQk5kUFVEbG5NUmlGY3lnZzdiTjFJakR0cnJKNjVVaklrLTBSVUhEUDRYNkM4T2tPZEtpWFNKZmdqQmFEenZYTlRuMVk?oc=5",
+   "source": "KBS 뉴스</source",
+   "pub_time": "18:39"
   },
   {
-   "keyword": "자율주행",
-   "title": "현대차그룹, 모셔널 앞세워 美 무인 로보택시 상용화…국내는 GPU·데이터 난항 - 녹색경제신문",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XMFd5RHl5Y3g0T3JnNVJQS0MtMWg0V1RUcE1yb1ZiZ0g3emVreDRhclRwRVNBOTNRREdZUE9HZU9Qd0l4Wm1sQlBWaFlZTDRJRmVzRlluejUzSDY1cFNfT1JvWHFXNjlZ?oc=5",
-   "source": "녹색경제신문</source",
-   "pub_time": "16:22"
+   "keyword": "금",
+   "title": "\"피해금 되찾아줄게\"…사기 피해자 두 번 울린 사기 전과자 징역 8년 - 연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yMnN2WnJBM3JGWUJTemE5Mm9aeG1BVnJkVzRXVF9PN1RGZk02TnBLWXhlMHM5UGxDdHhhajV3cWdZZXBxNGV6R013TjFEczZYbWlJWjhrb3pZV0hHNDh1RjdZaHlmTDg?oc=5",
+   "source": "연합뉴스TV</source",
+   "pub_time": "17:40"
   },
   {
-   "keyword": "SK하이닉스",
-   "title": "[특징주] AI 투심 불안에 삼전닉스, 각각 1%대 하락…2거래일 연속↓(종합) - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cmRlQkJKa2h5ZDU5bHd5WHpWb2pwN1hNVUlnRVVtVG1qcHV5UmlzSTlzTEp0S29vTS05Q2J5ZXh5THFHVFY2TFBNejI3UHdqaEhGU2lyMWw3T1nSAWBBVV95cUxPd3dlTV9VVndpV1lQc0NXSVZOcFVPLWEtVmpWdkw2QUZMdHYwN3c2UmFsOW0zQy1hd1dUd09RcGFWdFViZ1VtUXV5QTgzSmRDbkNVaXZtdC14T3R6UTkta0U?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "16:01"
-  },
-  {
-   "keyword": "남북",
-   "title": "트럼프 입 열 때마다 ‘롤러코스터’…남북경협주 위험한 급등락 - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OOGZUZWY1N3dob21xR1JXN2s3Umw4SHl1OGdPMWFhTF93SFYyeW9LR3VMMTVPV2FZYjFSejczQktpMXo5TFE5UWxST0xDSlJEVVVEcXJIZGZFZw?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "15:58"
+   "keyword": "피지컬 AI",
+   "title": "김용덕 변리사, “피지컬 AI 시대, 로봇은 어떻게 경험을 쌓는가?” - 인공지능신문",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ySGNHLWJQelRtajhWdVd0NTY2LWl6OWdBOXpoV012dzhYNGNWb3VaN29FaVU1WEgxNUtzbjRFX2J3Qmw0WW5NczlPczB3NkN2c0tLYnVoWjZrY0NKbHhlVEtMRldsMFk?oc=5",
+   "source": "인공지능신문</source",
+   "pub_time": "17:51"
   }
  ]
 }
