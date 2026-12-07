@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-07T14:06:22.706528+00:00",
- "run": 513,
+ "saved_at": "2026-12-07T22:06:24.569926+00:00",
+ "run": 517,
  "articles": [
   {
-   "keyword": "토큰",
-   "title": "구글, AI 에이전트 토큰 낭비 잡는 탐지 기능 공개 - 지디넷코리아",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11VEZYUzB3QXlvTm1aWUg4N2FjblRsR040b014eTNJMktqY1hVNGFtaU1lbFNEZUlLQ1QwZlpXQ0lyZi12RTdQbEtENGFGRjdibHZMeGd3?oc=5",
-   "source": "지디넷코리아</source",
-   "pub_time": "22:29"
-  },
-  {
-   "keyword": "헬스케어",
-   "title": "GE헬스케어·심초음파학회, 취약계층 심장검진 지원 - 보건신문",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iWmdia1lydnRsZWZjem90d09xR0lDRWdZSTZFSnZ3UjU3cVhHYmZxOEJGTGNIN2c0b0dsZ0FWTWdScFFvb0E0aXJRNTltNjdlYkJqUXBvckVldDNzcUtrSVhxRQ?oc=5",
-   "source": "보건신문</source",
-   "pub_time": "22:27"
+   "keyword": "반도체",
+   "title": "[서울데이터랩]미국 증시, 기술주와 반도체 약세에 일제히 하락 마감 - 서울신문",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fdU9QTF9sUzgwY2V5SGJtcG5PaDNIYVQ0MXN6VDlWRUl6R3RwaDRadzA3NzZyaHA3ckdoSHZBT1BIeFNoenZqYld4TzlpWE5hbnhrOVR1cUdfX1FUd1hGdndkOE03WWZDZGk0VVFyRTBYRTV2cElvRXFTVUJoQQ?oc=5",
+   "source": "서울신문</source",
+   "pub_time": "06:08"
   },
   {
    "keyword": "바이오",
-   "title": "화순전남대병원, 2026 화순바이오메디컬워크숍 개최 - MEDI:GATE NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0eGh6RldjLU5yakVYVkd1bG0xNTRXWUMxbTJ5Z05QT2VCZndyS3BFQVNDNkRub2RzWWgwRkpsN0JuM2c2RWxiNlBJZnRkZUF5SkNfZE5uVQ?oc=5",
-   "source": "MEDI:GATE NEWS</source",
-   "pub_time": "22:04"
-  },
-  {
-   "keyword": "인공지능",
-   "title": "AI 민원전화에 골머리…각 센터 가이드라인 내놔 - KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wOTlQOFZ3ZVprNG54UUl5dHFYeGN3TjdMUHdlRUNBeUl3VTdpSlp3NFpRVHM5WWJrRGRFTndKS2tYdlNHdlhUY0JBWWNBb3BONHB0Wi1ULS1EbTNmS1VER3RKSVJsUQ?oc=5",
-   "source": "KBS 뉴스</source",
-   "pub_time": "21:38"
-  },
-  {
-   "keyword": "뷰티",
-   "title": "‘이커머스 속도전’ 뛰어든 K-뷰티 자사몰… 아모레몰, ‘주 7일 배송·헌터 굿즈’로 연말 대전 승부수 - 지이코노미",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51Rk5Gc3hRZ2NaLVhWS1ZHU0dfT2dpRV85U3diUmJLOHNRWndmcjlEbmpsdk9YZ0gzcEVuTFg5dERTRkc2ZjVISFdQdmZTRTBwcUJUVE50cndhSlVwOFdhZ0JhRVUxck0?oc=5",
-   "source": "지이코노미</source",
-   "pub_time": "22:44"
-  },
-  {
-   "keyword": "금리",
-   "title": "금리 결정 앞두고 흔들리는 시장 [12/7 G브닝]｜Global Money Club - 중앙일보",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iVGFJQTY4bS1TbzR2VmhkbndDUl85TFg3eGVjS29ReERfLWtETERma1lSNVRHM0RDaVJoS0VxTndaTkxnQ2g2UmlXTU1TQlRlNVFVazhTUnRYVTg?oc=5",
-   "source": "중앙일보</source",
-   "pub_time": "21:46"
-  },
-  {
-   "keyword": "보안",
-   "title": "모든 학교에 전문 보안인력 배치… 사전 방문예약제 의무화 - 비알뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TY0FRTWR6T2dHMEJNUnM1RXlZT0tPalFSWWhLODJwM1lRdDhwNGhHenlPYmQxc0RrR3ZIZmNCZms0aG1ZS2t1R1phOFRnR2xzVzU0al9FODNHSTRpTGk2em1OMWctdDZSYWc?oc=5",
-   "source": "비알뉴스</source",
-   "pub_time": "22:24"
-  },
-  {
-   "keyword": "항공",
-   "title": "금산군, 중국 칭다오항공 교류 확대 및 협력 방안 논의 - 금산중앙신문방송",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLRjZJVG5oZWphdUV2d0VXbEt6RENVVThzdEpxSTdRTGI0Vy1PWmVKa3kzXzVuNlNoLU8zdDg3ZXZoNmRpMDRJem93YlpobU5LMmFkX2pORFVuT3VIajBYNVlMVFAxa1FCYy1fWnF3?oc=5",
-   "source": "금산중앙신문방송</source",
-   "pub_time": "22:23"
-  },
-  {
-   "keyword": "유가",
-   "title": "TSX 선물, 유가 반등에 상승…캐나다 중앙은행 금리 결정 주목 - Investing.com 한국어",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGNUVjMnNxU21KdmxVaEgzZG1USlM1ZnFRZG9qekswRWYyM1I1Z3dKN3lldUt0MWVmcUV6R1FIeE5saEt4MThxQ3Qzc0JxZExIY3BkeVN0dDVmdmFOWWxxRDVKaHNCdEdXOU1ENVBDeko?oc=5",
-   "source": "Investing.com 한국어</source",
-   "pub_time": "21:57"
+   "title": "연매출 2300억 제약사도 상장 철회…제약바이오 IPO '스톱' - 데일리팜",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xM2Fnank1VWRaX1Z2RVAzZjlFZmMxRFQwUzZ5WDBsSnFGR05YXzFURERuTG5WT3pyQ3ZNZWJPRHg1SGRiSTdFd01DNldmeHRH?oc=5",
+   "source": "데일리팜</source",
+   "pub_time": "06:30"
   },
   {
    "keyword": "생성형 AI",
-   "title": "\"생성형 AI 구독료, 대학교가 낸다\"…내년 3월부터 400억 원 지원 - 게임톡",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51d2l1SFp0THR3cUNhV1NaRnVnSG15cE5icHVvRjJQVHRXdWNLLVdEVFVBdXRVaE9LSnR3YUZGOFphMHUwdGZqRC10UnNQbVJoNmc5NHg4cjcybDZTYXd2YjMyWTlmMzlSa1p5bA?oc=5",
-   "source": "게임톡</source",
-   "pub_time": "21:40"
+   "title": "[전문가 기고] 바다의 프런티어_갑자기 나타난 AI는 누구인가? (1) - 부산경제",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91TXlMVzlJVS1NMU9yN0hvX1hkTVRNYXBVUTFEbkR0S3JPMERYMk11WEVpWUgwY1BURjZOVGpiUnFoMW1BaEM1UlRWeFFUNmUwUHVQU2JXT2lBTTNy?oc=5",
+   "source": "부산경제</source",
+   "pub_time": "05:48"
+  },
+  {
+   "keyword": "원전",
+   "title": "원전 사이버보안, '해커의 시선'으로 40개국 핵안보 지킨다 - 에너지안전신문",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwbUdJcVI3YTNCdUpCSkFvUHBFU2F0YjQtT3hncXJnR3N2RVRUdUNTSUxST0YzUkcyRVRSdmlTMHRXUUtwT1lnUHdNRzZ5V3FxQkt6TlphNV93NGp6T21kYlN3WnA?oc=5",
+   "source": "에너지안전신문</source",
+   "pub_time": "05:50"
+  },
+  {
+   "keyword": "카카오",
+   "title": "카카오페이손해보험, 영업 확대로 위험액 불자 K-ICS 비율 하락 - 뉴스투데이",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkUmVZQTJ2UnNrdDNsNE0xWlhQQWNRcDlsbFZVSTdqam1rMVV4ZkVFSnRETm1iLWloNHNWeFZRR085bHJoNTF0WlQ2eFhOSWVlUW9COU15a3hCMERMOUE?oc=5",
+   "source": "뉴스투데이</source",
+   "pub_time": "07:03"
+  },
+  {
+   "keyword": "구리",
+   "title": "신동화 구리시장, ‘2026 대한민국 민주공헌대상’ 행정부문 수상 - 문화일보",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBocEt0aEVfeXF2YTlyd0tBQmV0T0E0MWFUZzVoMHNOeUVPSENSdS1yak96b1E2cUFBUmZDSVRZangxaGpjTEliblVoVHBEalRl?oc=5",
+   "source": "문화일보</source",
+   "pub_time": "07:02"
+  },
+  {
+   "keyword": "금리",
+   "title": "돈 풀고 금리 올린 2022년…숙박·음식업 반등 짧고, 이자 부담 길었다 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EQ2pIR1B3OHRJQWtnT183YW5Vb0pKRTV6Qm1iQmNZbTFrWHJKUEdhYjc1Z1NybEw5Z2hxNGNHSXk1cmVGX1ozVlUzSFJaeUZXNUV4ZVRwTjNhNjBaYlBsRtIBeEFVX3lxTFBXb0ExVE1DOTY4X3NJYk5sOExIX2RNRXBXTm1CU1FUdzBFWHdhemRMVWdhQ0NIWHNHb29oMTQ4VVNqbUt1YlFVVjN4b1BQTE1tSmdsNjFKM1FTN29FcGh0NkN5cjVEU2JxZTRfSjJmVWVXdjBFOWh6eg?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "06:00"
+  },
+  {
+   "keyword": "외교",
+   "title": "이란 외무 \"선호하는 것은 외교…얼마 전부터 美와 직접 소통 안 해\" - 연합인포맥스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yRTM0Z0h4aG1MZkpvVjFoUlFxT1lvc0h3MzNHTzhveE01dVlac3NuYUhYeDI3eURDVHl2U2R4TmI3TUo2bEhXdVcyLXN1Wm9YLWp5MnZ1ZTZpZUJfc2lVTVhpcFhrX0tmbmYwR0lDSUg?oc=5",
+   "source": "연합인포맥스</source",
+   "pub_time": "06:23"
+  },
+  {
+   "keyword": "게임",
+   "title": "서울대 경제학부 수석 입학, 10대 게임 개발자와 140억 매출 일궜다 - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVHBFQzN6UVk3WHViN0wwSkhlc0U5Y0J6ZHQwSnNrM3dUUlJ2aDNnT1YwU2tXcjJia2N0cWctZkhSWElpbS1wRl9FYV91SHpDa2RXY3JYSC0tNmxTY3doTC1Fci0xd0ExTXA4Tnl2djJ5b1ljRGc4TU53cWZEbUNUS2Vqd3Q5M0pVaEg4?oc=5",
+   "source": "조선일보</source",
+   "pub_time": "06:04"
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "테슬라, 엔비디아, 쇼피파이 - 마켓인",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VOU9HeU16M0dPRXRXV0ZUTEs2RzBOcmJrcGRMSVp5ZFZndTBSMkNjR0U4Nk1EMTlwV2I4c0kwRkFvYk84R1JzZnk4VUlncmJIM2tBTTJBNDhCYWZUZmgzcG1lWHZzWkluc2dUYjNGSGpMOWM?oc=5",
+   "source": "마켓인</source",
+   "pub_time": "06:29"
   }
  ]
 }
