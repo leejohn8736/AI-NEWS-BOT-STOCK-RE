@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-08T20:06:36.940262+00:00",
- "run": 535,
+ "saved_at": "2026-12-08T22:06:22.769700+00:00",
+ "run": 537,
  "articles": [
   {
-   "keyword": "수혜",
-   "title": "뉴욕 증세안에 월가·부동산 시장 촉각…공공투자 수혜 업종은? - 핀포인트뉴스",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hLXYyd056SHNxWmg1eUZEamFidGNZZHFYcDBwOTJKR0dJbkttZ2JienlETnNDazNlT3BFck9kS09ieVVQRE5XZDBOTWFwSWVrQW5FZlpKc0V6YmhsWXo1bzlxX3pvaW9LMi1IUUh1UzN5UDjSAXdBVV95cUxPYTM5Rk9OU2hHMEotOGppOEhhZW02Q2NUNE1McERYZmVKazhYY1JNeGNScXFOUFVLWHBPaEtLLU52bWNFOFdRVms3SWdkYmZnbUdJWHd1OFBEajVPSWQ5S2ZfcWpkOU5Wa1Y4QVRYaEpRbl9RekJUQQ?oc=5",
-   "source": "핀포인트뉴스</source",
-   "pub_time": "04:17"
+   "keyword": "뷰티",
+   "title": "‘기술’로 넓히는 K-뷰티의 경쟁 무대 - 약업신문",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDLUo2a3NrS1o1MXJsZGxWMGN6NlQxcjRpU2V1N3lpcy1pTEY4X1JBY20wWnVabTZxUVUxczVzT2hkbnhRNGdNTEg0MDRITFVmTE8zeE9xU3JVLUlfTGhwU1Jjd0VrakdfTllhSkl1eWhUdw?oc=5",
+   "source": "약업신문</source",
+   "pub_time": "06:03"
+  },
+  {
+   "keyword": "유가",
+   "title": "[금/유가] 중동발 공급 차질 우려에 유가 상승...연준 회의 경계감 속 금값 소폭 하락 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XWDRMU2ZVSmcydDhqMm9HQUtqb01XcGNycERiaW1GMnllVUQ3S3VMX2NMbHRyNTVFVlVibmNwLXRsUXRfWmw3NGFQSzR2ZW95ZDZWTTFIRDZLTmZQ?oc=5",
+   "source": "뉴스핌</source",
+   "pub_time": "06:17"
   },
   {
    "keyword": "인공지능",
-   "title": "앤트로픽, AI로 암호 해독 기법 개발 금지…NSA \"늦추는 것 아냐\" - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RQ3FlVC1wMEpTeFc3bC1sbk9WOHhMSzBoOVRtYzVMZ1lDb3ZnZjQ0WFpmdG9sdWozUU54dG9mMXBUd0JRWTFYLXhwcms4c2dQMDAtUV9jc1BKR3ZXUVRzMU9FcVR0dEVXTWV4NXNYMy1aNVE?oc=5",
+   "title": "AI가 전문직 위협?…감평업계는 '낙관' - 마켓인",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53ZWEyTTBlN1ZWVW9DNVhEaUFIRmpteEpCMTdMMFBob2QteEhqaURTc192WXBRQ29vV3ZvNUtCWXNfTk1saW5iVlZYNXBiN2FYNlFKZ0w3MkJucnJnTzVDc1FqSmkwMmZCMFN1bXZmc1pCcTQ?oc=5",
    "source": "마켓인</source",
-   "pub_time": "04:46"
+   "pub_time": "06:00"
   },
   {
-   "keyword": "의료",
-   "title": "필수의료 분야 8개 과목 전공의 지원율 72.4%, 전년보다 7.7%p 상승 - 한국의약통신",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0MWM2RUIxdGVOSU9kSHhnbzlSMVVGcFFBVDQtV1ZmTjhOOUxQZnhWQTNKSkxGd3N2RTllcFpIV1hfeEItaFRaQ1ZOQUM2VE9PSDJ4cnB3bHF4b1B3cm5yd28wcWdhVTlxUE1N?oc=5",
-   "source": "한국의약통신</source",
-   "pub_time": "04:38"
+   "keyword": "여행",
+   "title": "'AI비서 무대'라던 여행 예약, 현실은 '차단'…여행사 대응 착수 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3SjdCNldVdnV1VktDbXYxem9BYnlfS3VQWHp1QjRSamkza1pnSjNHOU4waWVsSnMzTjVtLWhGVlU5YU9QcjRNRGR4eFlQQXZqcDVKWkwwMzdhZknSAWBBVV95cUxPYUpPWWpyU1hxUEJLbC1mSW11eko1ZFVhRmNPMGpIY0MxMnRka01jREE4clA5dTVoNExCQkRKTjM3REN4TVJoS3UwMmhxTzZVd0U0WTctdG4xcEJIRS1oVGk?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "06:03"
   },
   {
-   "keyword": "AI",
-   "title": "나라별 AI 특허 기준-작성법 한 권에 담았다 - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oZmFZM2haNVVoQ2VidXJmRk9YN3JpOVBKS1M2MkNPeTdkOS1waDliTDJsTlEyYkFLVTV6bTI1ak8xdHR1ZkowXzA1SUdRbjZ0b2ZQR2QtNC1YcTkyYWZpRVJveENFbWgwdkZ5Y0Ftd1pHNVFyZEHSAWZBVV95cUxQdW9VYjJDWkNhWWstajUwaWJhMXduVDk3SUlIVDQzQmZERklSZVQwbzY3ZDU2dkRjWkNQclpYM1dDdWlBNjNueUstemFfSmR2VFBTYnQ5cWxUOHNvNTNwY3FTZ093aGc?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "04:30"
+   "keyword": "피지컬 AI",
+   "title": "로봇 1000대 시대 병목 '데이터'…씨이랩, 디지털 트윈·합성데이터로 선점 나서 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DWEFmSkVCeWtHRFZGWFJIQVFFN2FkeFB6amJHSHQwenhBRk1jTTNwQ2xvWjI4R1hKT2FRVG9VZWJId2FQSERmNXF4ZXZZX05LbVUwUnRB?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "07:00"
   },
   {
-   "keyword": "에너지",
-   "title": "[칠벤타에서 만난 사람들] 김효엽 한국에너지기기산업진흥회 수석 - 콜드체인뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zREpaU3gwbElHYkYwcUhocWE3eVhJUkZORElXV2gxaUJCR0VTSXRnNDRZRzVCMXJZLXV6NWpxT3FxYTNMRi1GcWNjeWRSU3E1eVVlbER5YVUwZXlWMGNucTB5QzFmdw?oc=5",
-   "source": "콜드체인뉴스</source",
-   "pub_time": "03:43"
-  },
-  {
-   "keyword": "토큰",
-   "title": "토큰증권 시대 눈앞..값 매길 기준은 공백 - 이데일리",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONWdyTzlzTHBGTC1vYUtjOEg1SDVQbEkyWXYwTWZPRl8yRXlPbFlxb3NxWFdmVEhxX3oxVy13MHV1Tlo1N200T3R2OUNfTGtrMDI0VlhNNG1qdEdpNDFDbHJUM3RFb3VaUnhhMC1tV1kweUFJS1JrZWVkYUlGVmdzbA?oc=5",
-   "source": "이데일리</source",
-   "pub_time": "05:00"
-  },
-  {
-   "keyword": "헬스케어",
-   "title": "“발음 분석-청각 훈련… AI로 맞춤형 언어재활”[이진한 의사·기자의 따뜻한 의료기기 이야기] - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Rc3RfZVU3UzBsSjhIanliNVR2MHNsMmV6VXBGblFEZWFpM0lxZVRvTTM5Slc1c2xUVFFrMHVXRmZvY3NjaEk4YjlyMW9aUlhCSzJaWUdXd1FESTNzd0F2V1lxTTVZRFJzSEg2V0ZnSdIBZkFVX3lxTE1PNHNmaHRVTE9hSmxiaE94cnh1TmVBaEtEaEczYTNOQUloakhZMm9LY3VISzB1Tlk5dXRtSDJlNDRDT2hWdU91bjFKSFFmTzNHaXpOVWxyMHo2djB5ak5fTDdXMDRGQQ?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "04:30"
-  },
-  {
-   "keyword": "방산",
-   "title": "실리콘밸리 돈벼락 맞은 방산 스타트업, 정작 펜타곤 문턱에선 2.4%만 웃었다 - 글로벌이코노믹",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTW0zLVdSUUI5YXJFb2lMWndnTHpGVTNFVzRHeml4VjV5WWJhV0NlMzVQTTlFRDZleHFQRHJ6MnFvRUpjSG1SaHpOMmJESGlicWNFYTRBeFMwdl8zVU5sVF92NEVYc1ZURV9tXzRHUUxHQ2ZKV0pVbDJPTzlMdFdqaVBkTFM?oc=5",
-   "source": "글로벌이코노믹</source",
-   "pub_time": "05:00"
+   "keyword": "기아자동차",
+   "title": "현대차·기아 '엔진 또 발목'…캐나다 2차 합의 2월 2일 최종 심리 - 한국신용신문",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBydDJ1OWl0V3ZNZnNrRE9STHkxV1BkdVQwSkF2R2JZX2JXOEhxSHhIWXd1NUxIbGprZkZmZE0tWXlBeTZibExOUEl3ZjdWZi1aMjhoUG9fbUc3NnpTV2R5dmFlWDlGem43Tmxr?oc=5",
+   "source": "한국신용신문</source",
+   "pub_time": "06:06"
   },
   {
    "keyword": "화장품",
-   "title": "[빅데이터로본다] 비건화장품 2026년 12월 브랜드평판... 1위 러쉬, 2위 톤28, 3위 아로마티카 - 일간투데이",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mbmZtb29GVEhydURsWXN2akFNbTgxcTZlM0FJa3BQZXl2RHZ6bk9wZzNHaXBnaWoxbjJNS3E0UWpKNHJPY0xTMXUtTGZZdWxGOWJCc3YtSU1MVUJnWXBMeU5JYjZBYnVMdElF?oc=5",
-   "source": "일간투데이</source",
-   "pub_time": "04:19"
+   "title": "‘병원 화장품 1위’ 앞세웠던 제로이드, 지표 근거·채널 차별성 도마 위 - 의학신문",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JMWVjZkZlTWFCNmtHT0EtNWJtM1dMRUEwMVNQRFhTUzExb0RpOVBEQ0hJSmVsRFBnWUZEaTNaSVppRTFmZWFnMDFhNkgwX3RmNUlIY01xQjdzUWZJNzdCNHlTQUphOWVES2c?oc=5",
+   "source": "의학신문</source",
+   "pub_time": "06:00"
   },
   {
-   "keyword": "엔비디아",
-   "title": "엔비디아, 중국 H200 현지 검증 여부 불투명 - 글로벌이코노믹",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdmJ5RW9WOVdzeExMU1hvMnR5ekpfMkRJT1FseWd1WWp6SWEyVS1DckI3WFVMWnRlREtQODJSck9BeEtuUWdSREtkSk13Tno3bGJqQ1RMWXl3UzZmQ2dJZDVqLXYxYnc1QnNFSDNwdWp1R2tpZlhOTHFXVUltUTBBbjFR?oc=5",
+   "keyword": "트럼프 대통령",
+   "title": "트럼프 \"셧다운되면 일본과 한국 주둔 미군에도 영향 미쳐\" - SPN 서울평양뉴스",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xMmNuUmxhR2NCdTFnR093elBiaUIyWFU5aTlUUmdfOGkzNzFZcDJodmNEM0h0a0R6QzUwUjVoTjBORDA1NXZsTnp5cFhQR25vMmkyYVpNSUM1ODBwd0ZYRE56TEZadVN6bXdZ?oc=5",
+   "source": "SPN 서울평양뉴스</source",
+   "pub_time": "06:49"
+  },
+  {
+   "keyword": "젠슨황",
+   "title": "“폭락한 엔비디아, 지금 사도 되나요?” … 젠슨 황 스캔들이 바꾼 AI 투자 지도 - 매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wRDBXSWNZTjVpaVBjOVlrdDkzZTlvMzV4Zk9rMzhaUk53bWNtalU0bDRrNGJyWWxUMVlEZGhGR1VoN2RUb05xVjY4V0JheHR6eVE?oc=5",
+   "source": "매일경제</source",
+   "pub_time": "07:00"
+  },
+  {
+   "keyword": "AI 반도체",
+   "title": "가스구 “휴머노이드 로봇 성장이 ‘中 AI·제어 반도체 생태계’ 돌파구 열었다” - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOV9sVjg3d2MzYjRaTFhVMzVPVTBJcnJtX3JVNkM1NGF3NWh4SDgzUmROUDhBb01ObmZtblpUVjdSSExhN2pSamdnTm12TFVxV1I4NE9CV0I2eTVPMEdmN2xjUnJCV0VuNlc1VG8zNDJrV3J5YVlselh6aHZFN1pabEtB?oc=5",
    "source": "글로벌이코노믹</source",
-   "pub_time": "04:00"
+   "pub_time": "06:35"
   }
  ]
 }
