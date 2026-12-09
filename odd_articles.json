@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-09T06:06:24.782844+00:00",
- "run": 545,
+ "saved_at": "2026-12-09T08:06:18.500762+00:00",
+ "run": 547,
  "articles": [
   {
-   "keyword": "외교",
-   "title": "외교·통일장관 후보자도 북미·북일 수교 거론…대북정책 수정 기류 - 뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56OGZoenZmUW1ZUkFTYWRWd3RkVDMxQ1loUnExZGg0S2VQYlc4cmFOZ09tMTJqVnhSZE9hUWpabkFBTGh1T2NRcG91RW1DbjdzQTVzREUtNmpiMW1sUWRr?oc=5",
-   "source": "뉴스1</source",
-   "pub_time": "14:30"
+   "keyword": "안보",
+   "title": "연세대, 국제공동연구 자산 보호 ‘글로벌연구안보센터’ 개소 - 중앙일보",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43blRlcXJDeGdlLVc0WWpUaDFmc3lfM3pfRERseFhPUExLbEFIemJ5MFpwc1VCYVRBdXZSTGsyZG5jalUtR1dpVzdNWXFDYU5YdldCempn?oc=5",
+   "source": "중앙일보</source",
+   "pub_time": "16:30"
   },
   {
-   "keyword": "배터리",
-   "title": "테슬라 ’4680 배터리’ 총괄 수장 돌연 퇴사...셀 증산 전략 ’변수’ 발생 By The Guru - Investing.com 한국어",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIcEVxSG5vT2ZkUjZNOVNSNm9XMkxJTjJ3NUk5S2k4SmZxaGtWY3B3cElaekp6bjMzMVJtUWVqVVZTWHh1QTVYODM4U2s4b3ZFU2ZyWjJHOXhWR2g1VTZTNm1MZmhvcWRIZ21rcGYtTWc?oc=5",
-   "source": "Investing.com 한국어</source",
-   "pub_time": "14:41"
+   "keyword": "보안",
+   "title": "사이버 보안업체 엔키화이트햇 코스닥 상장…11일 첫 거래 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGVjJDNGZJbUE2d0l3SVNoOFJsUHRwRnpCVkJWeVZaVVNJNmYxQlZ5TmJ0ckNRb1JlbzF0eDE3d1lVX2ZvRUxqTGEwUlhLX3RxZmpmcTB6cFNLT0HSAWBBVV95cUxQaWxYUS1tVkJCM1VJXzhVY1dlc282STJ4aEFSSl9CRWhOUjhCVXhQRFZUb0RtLVlfc1Q1b0FlRmJDU2xRd2d3bWdfMDlfWWlJalVrTlJhZHE0Tm4xWTlPOV8?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "16:21"
+  },
+  {
+   "keyword": "AI",
+   "title": "[단독] AI로 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다 - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdWlOZlRac1pmdjZGUlg1VERxSVE4TUlxQ1dqempqV0Ixdkd4Q3F3MjJkSDdlNElWb2dWTld3QW12cnp0d0ZBUm8xV1JWTGFNZWRPVkN2a1hpVGxOUDRCblFPU2I?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "16:20"
+  },
+  {
+   "keyword": "조선",
+   "title": "발주량 늘고 선가도 상승…K조선, 원유운반선 호황 수혜 - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYUNKVW9UbFpVSEc0XzE2N2dielZFRG0yUGdSZGZla244c2tOUEM4Ny1lRkM0Z1Rvd1hQX3M4OHFuZ2V5TktLWG5LYzlQNmJ0T1dBTDJBUmVVaU1uNmhpZUtEdGh2ajNGWXJPcVRlSUdCS3E0bjZRb1hmSU1HY1lfWDZNNEw?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "17:00"
+  },
+  {
+   "keyword": "주식",
+   "title": "예림당 \"푸른 첨단소재 신기술투자조합 제3호株 205억에 취득\" - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NaEh4eVlUbTNiLW9XcFBndlB1MzNCeE16MjBmaDlpMlFlcUg4QlNVUGVtRFRBYVBoRmNUZnN2WURrZVVUTFpiZGpfandWYVcwNkUtUjAtYV9rN2vSAWBBVV95cUxOa3B2Zmd0SERGZS0wSmVtUE5nanFSd01abW03LVp4UTgwY01NSkpFakl1a3JrNUQwQm55TUlpZzFMYWIta1lWM1QxTTczdEgtOUY5LTVFR3A4aVdaUmpLMjY?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "16:22"
+  },
+  {
+   "keyword": "카카오",
+   "title": "\"8개월 만에 2만건 계약\"…카카오페이손보, 펫보험 보장 확대 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxcnRmZFM3ckt3WTVXU1hKVXJjSy12bENXTzJpbmJMNTFrUnNqZ0tSa0xCZ3ZiUzJFN1BpVjFNdkxnS0lVejJsYmJxanNlTklmQXdCM0JoeHR4RW1qQjIzUNIBeEFVX3lxTE5yaEVNZUZUdVZlZTA4TXB4WUYxdDMyVFp0NnFfazdadFk3YklhYmV5bVc2QWszSUtqSlVZRWQwNzBNS0NuYnBrQi1SaGtheGtQeU5pX0swZ2EyUHgxaE0xYVpEVW1fMHNGUTQzOXEtTmdUcU5BMktOZg?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "16:06"
+  },
+  {
+   "keyword": "피지컬 AI",
+   "title": "로봇이 위험지역 순찰하고 협소공간 용접…삼성전자, 피지컬AI 서비스 실증 - 동아일보",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSTFRsTk9HNzZSM1prZ1FoUFU2Tmx1MnpKMG5NOEpXd3llZlNXdGxTdlVNVEV0Z2R2b19oY3pYWVZBLVp4ZUxQV2N6OURkdjNseHB1RDQtWVhmZnpWb3paYUpnYWRHTUx5TlNDZ1JkSm9wcGlNRlHSAWZBVV95cUxOSVJvb2xOZTJZSFZlcUtJWGpFOWEzaE5TTkRnQnpnTmRWUk9rMU9lTEpmNjdBUUUycGNNTFdsM1MyVW8tRVBzUGNQNXhTSS1vMWFZdmFoNzNTMGF6UWpzdVN4bWVKVXc?oc=5",
+   "source": "동아일보</source",
+   "pub_time": "15:37"
   },
   {
    "keyword": "증권",
-   "title": "[단독] 공정위, ‘퇴직연금 수익률 담합 혐의’ 6개 증권사 현장 조사 - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZUNaYjBBTGZNMEQ2ZTJzUm5qa05vQXgtZW5LTmpzME9JUkNGOWFSUVJmNDlDel9Ec2x0ZmtFbnZjSm5YS1N5cVdxVE5Fekt4UGJFZGNjc2dBS1NVZkdFbHhmTHZOOTRNdTdEOVh3MXVpazlGQmpIQ0dYSW1EVnNHQnNOWFhpZ9IBmgFBVV95cUxPU3dYdjZfRmVCaEtRT3YtMUtZaWdXYmdUUUNDVDE2NXh5R0Npbi15SkN6Yy1WR0g1bDh2aGx2dTd5WXI1NmVtY013cWVFWDJPLUxMU2tGVEVpRTRSVDV0Y1VNb1dLYzcxR0Fkd3hXdG9RcUF4QXVaMnZsTmFyN2djeFZwdGNWSHFsUGpWRHJCYVRGa2RibHJDekdn?oc=5",
-   "source": "Chosunbiz</source",
-   "pub_time": "14:49"
+   "title": "한국투자증권, 현대차 DC형 퇴직연금 사업자로 선정 - 서울경제",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SU09VRnJtZi1kbkdBR3A0NEZ3akJLaTBja3pNM0ZTWUprSTJBSHJ6V3o4MFJNZVZzX0Z1ZXNrVVUtbklkTWJpck52UzlfMi1UOVHSAVNBVV95cUxNOW9qVzc0WGwxLThfNDB5YnhzVkdKOHZwS1c3Wko3U2ZPRnhDdmJNUDlEZmNsOUpjb3B2NXB3MWstRjBlUHlXUjJlZmZ0LXZvd2QzYw?oc=5",
+   "source": "서울경제</source",
+   "pub_time": "16:24"
   },
   {
-   "keyword": "기아차",
-   "title": "현대캐피탈, 기아 하이브리드 ‘48개월 무이자’ 할부 - 핀포인트뉴스",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vUDFLWVVTb0Ntd0hHOE93QUtiU2htLWtYTk9KYjF6eUV4THhnbEszSXpDUlZQdnRseW5DSzA1MUNlelg3ODRLUUk3Z1lkcldsMlRLWTBJWXBneXdDaVVhZ1hGbVNPcGxZamlOS0pnVUNURFXSAXdBVV95cUxNNF9YX0VQcXhza3RrWHViSHdpRkVmZ1ozRHV4ZlpmTjZmVUxvdk11ZG5YVGNPRU04ZDBOYjg2T29NWEpVYXExYmd1dnF1SDhPODFxNzVNNWp4YXJtT3RpaTd0Rzk4c0R1ZjNFNmthcTJvZWx4cGhVRQ?oc=5",
-   "source": "핀포인트뉴스</source",
-   "pub_time": "13:48"
-  },
-  {
-   "keyword": "FOMC",
-   "title": "美FOMC 0.25%p 인상 확실…내년 점도표 '1~2회 추가 인상' 주목 - 뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZZjh0akxKRTdReXZXX2Q4c3Zac0xUczJuRGxxUGx6UGJrVjRQay1qb19hUUJXYmpwcXhpZ01nbmlGT0czLTFPMkRsOHp6Y1NUQjB1U2JFSGg1TEt6T1pfeWlEMk03Sms?oc=5",
-   "source": "뉴스1</source",
-   "pub_time": "14:21"
-  },
-  {
-   "keyword": "반도체",
-   "title": "반도체 호황에 3분기 명목 GDP 29.7% 증가, 47년만에 최고 - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04NmZldU5YeXdPeFE3QkNJQXNSYlFwU0xtZmw5YklGa1hZcGExVXFNZ0FBemhEMGFJelAyNkJ5akdyUG5PZkNiSTdqUTU2aktLcGd2THpXN0t2SWM1QkhvVjFTUDhVaUphSUthY0N1Wms1MVpHc3fSAWZBVV95cUxOeHRMNXJpU29ZelVuam1rLWUyWlNhczNXdkotbVB2V29lT3MzWEloby1mV1lTTzVOb3pUcGtGQmhWUzQ4Snp4N0pSWGlobXR6OTR1cUx0NTBxTFhVUXNlMUM1cFdRWmc?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "13:44"
+   "keyword": "유가",
+   "title": "달성군 용화사, 8년째 이어온 연말 이웃사랑…쌀·김치 등 기탁 - BBS불교방송",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyQVdWR1ZFYlhwQ1pFNmJYYlRNU3VEZTF1RVFoRjFBSTY5U3k4amU2ZE1ldTBiajFYaHpfSkQ1TjRFRWQtSk5WaFVvTUpCU0FDLS0tdXYteHVreV9YR190YTJhWXR0VVY4TGln?oc=5",
+   "source": "BBS불교방송</source",
+   "pub_time": "15:48"
   },
   {
    "keyword": "비트코인",
-   "title": "쇼핑은 AI에 맡기고 적립은 비트코인으로…신세계그룹의 외연 확장 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xcU5fbnl3QzQ3bXpfYUtFSkNzRFRwVHU1R0lKQW5OYTF2WmJoTUxNY25YY1pPSUNtZWtTVFVZZXZSZTUxaVlsSm5lRHBxdzZrWF9rQVA1R1JJNWpkWXlnZtIBeEFVX3lxTE9zVjdFWUhwSjh3b0VZbldnMl9yRE1Ecnd1MjIwbGdvWm81ZXcyS2ZHNG9KdFNnZTVUaWtmeTI0VEFLVl9TNVE2U1VPeE1jOG1LTVJfdVhUUDNrV1MtVTBvUldXWUtrRmVhSmdxZ2lRNWhLMjRUeERqaA?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "14:26"
-  },
-  {
-   "keyword": "게임",
-   "title": "컴투스플랫폼, ‘하이브 액실’ HTML5 웹게임까지 지원 - 지디넷코리아",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5cy0tdG1ESW5VNW1VYnBaVHZ5cFUzbjViYXNPRjJrMnlEVVVUUWNjUUo3Skt4RDQ0dmY2dGMyaW93WnRNaWJ6dXNmcnRBTmZQZllQX2dB?oc=5",
-   "source": "지디넷코리아</source",
-   "pub_time": "14:48"
-  },
-  {
-   "keyword": "한국항공우주",
-   "title": "[K-DEX2026] KAI, 시너지IB투자와 우주항공 혁신 기업 키운다 - 주간한국",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94bDlPY3JReHVqZXc3clVOQWVHMjJKVnBTVFBGRVhuNXZnUWg3SHpNREpZOVA4TmZialQ0TExqeUJQRkdCdnZEc0pOWUlhUFk3d0tnbE5oc09fekVIUWdoOWs2eGE1RzItalByYS1lbVHSAXRBVV95cUxNWnh0Ry1ncU1vRDYyUlgyY2xDdkNOOTRjOGpFVjJDelJ1X2Z2YzhDY2RMaV9KR1dPVDNSeUwxTFhpc3Q1YXdxY2xjbjZNcjRoZWhYUFVqSEVZVHJaemRvNzZEaXpsY2NWaHluWE94RnlBTlRsaw?oc=5",
-   "source": "주간한국</source",
-   "pub_time": "14:30"
-  },
-  {
-   "keyword": "여행",
-   "title": "충남의 일상이 여행이 되다, 서부내륙권 로컬특화 관광의 새로운 도약 - 충청매일",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16SzlaQXVBcHA1TDZjSjI4RVg5SXJoVVE4enBzN2JxMUhZWFA2ckVLclpQQW9OckZ5MXhPejV4cXJ6Q2ZNRmEyb0FlV3g1ajduNE5TTE9aNkQzb2N5eVV6NjRDUVlKc3Y0VVE?oc=5",
-   "source": "충청매일</source",
-   "pub_time": "13:45"
+   "title": "[말말말] 게임스톱, 비트코인 3,858개 현금화…분기말 보유량 '0' - 코인리더스",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0tMlA5OTVCZzV0QUg5MTJpa1B6emdsSjlaWXNrTG9FRXIyd2I4cHFFT2hxTlVoYXA5OWlDY0JJaWVPeTA1eWxyWV9B?oc=5",
+   "source": "코인리더스</source",
+   "pub_time": "16:47"
   }
  ]
 }
