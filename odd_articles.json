@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-09T02:06:27.229492+00:00",
- "run": 541,
+ "saved_at": "2026-12-09T04:06:18.705314+00:00",
+ "run": 543,
  "articles": [
   {
+   "keyword": "부동산",
+   "title": "‘알박기’에 ‘기획부동산’까지…개발 지역 탈세 세무조사 - KBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ITkdsSHcxam94Y1dDWHctQ1pYTGw1RkdyYzVaaVl3eEZCLUwtYTFyTDM3MjRGUklYS3YwcTVQWmtsX3pmeHJFLVd4WlRlczZhWW5YLUNRS2F2R0hfYVNjSm5JWUZfUQ?oc=5",
+   "source": "KBS 뉴스</source",
+   "pub_time": "12:15"
+  },
+  {
+   "keyword": "전쟁",
+   "title": "[올댓차이나] 中 11월 원유 수입량 20%↑…이란전쟁 이전 수준 회복 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sbWJ6WTRuWVpoTzkzeUJKQXhnWlRBUVZVcmN2TVlHb2JUOHY2aXlhd19WTkRDNDdLQmpUdEFOWm9RcXRoMENFZjhuZEtObkNtTXZSRUxrdXdpV1ZuTTd4ONIBeEFVX3lxTFByVm9ubWhYVVN1TTk5d2tmSFloejdOX1FwSmI2T1h2NDg5b0ZjcEI4bld2ZHBFdkkyVHdkX2lWcF9BZ2tWTzMyS2JoclJHUUVaS1B4dWNudDNZamsweGM4cUdPR1VENGVwT21QSjItQlBvQU1wZ1E2UA?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "12:43"
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "동남아 막히자 유럽으로…中 엔비디아 AI칩 밀수 경로 바뀌었다 - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhTkt5Q3dBMjRNVl9Gc3NOWlZRMlF1RTdCQlIwckkyQUJYWUk0UExJVDdxMVhnSm9tdHFYMXVwVFJDUVNNc05KSUVMd2NCTlF1ZnRhQkV4SURXUQ?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "12:56"
+  },
+  {
    "keyword": "조선",
-   "title": "KOMEA, ‘한-미 조선해양 비즈니스 파트너십’ 성료 - 해양통신",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uWGpfUzRwSElQU3VMSFBjNHJDRzdNSDBQVXMzWDN6alViY3lvcVVlSFBFWFJrZjY3SkRXVGpxSEljdmt2N1hCRndjVy1ya1U0a0RsRVNZU0Z3UzlPQkFhSA?oc=5",
-   "source": "해양통신</source",
-   "pub_time": "10:14"
+   "title": "한준호, '후원가족 아들 채용' 조선일보 보도 법적대응 - 미디어스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FRWdDclpLblpYTlZEOEpjVWpld3VFSlBrS2RYbnRSTVFIN0V4QVpneHFFOGlsSDJLd1BZYTVZYkFKSEJvaGRuUzA4RkRESVRlWTBRcXVoWVZhQnN6dVNuX0JRNDV0WXpoUWZ3adIBcEFVX3lxTE1jLU5IcUpnZmZ5MzB2VUxQSS1talZoTkNrVmxiTU50eHZzSlR6eVgtX3E1LUFZR1p3RWgtQkU0ZTg5c1VkdW5WRS1uUXVpU0doR3poZm1nU2diOFg2bkFDNnZrX2NlUXJYdTNvXzM5LWI?oc=5",
+   "source": "미디어스</source",
+   "pub_time": "12:39"
   },
   {
-   "keyword": "원전",
-   "title": "현대건설, 美터너·獨호흐티프와 원전 협력…북미·유럽 공략 - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pSkNKbXUxcjNNQnN3Zi0wME1TNzlSMjZsWEUwclVUUV9WR1E2VUlaOFd4RERxZmc3RzB5SzJENmF6WkRxdk5LNHNSUFA4blpHd3Nka0JqM0FIVTBhOU03WHc3SS1LaVlJZWpKNUVfUks5YWc?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "09:50"
+   "keyword": "에너지",
+   "title": "국립공원 에너지 자립마을 37곳 조성…2030년까지 태양광 보급 확대 - 전기신문",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CekZvUkJsUUpiMWNSc1BMZmlqOVdZX1dwd0VqbXdEeXVwdFJaY0g4eTN5RmNrR0lvR1lyYlM1b1VvdEtfU3hDcjA1WU1uSXM1U00tYlZYV2tSQkRTbHJENS1GOE1kaXBKbHJKcNIBcEFVX3lxTE1HTDdSRDNIRldJTDBsUVctSXByUXRnLUU5YjQzYkl5VXhNR2ZYSV91Qkg4UUdhdkxlZ0hLSkpoTmFUaUpBNHpOZUYzT2JCNlN2ekY2SlFQNmJLMXBESmRkTkdFVzlqOXQyQm8tR2tnc0k?oc=5",
+   "source": "전기신문</source",
+   "pub_time": "12:00"
   },
   {
-   "keyword": "증권",
-   "title": "예탁결제원, 해킹에 증권대행 홈페이지 차단…일부 주주 주소 유출 정황 By 알파경제 alphabiz - Investing.com 한국어",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qNWQ2aEFZMUNtNmEyUmEzby1zRjZ4VnZKNjdXLU9lejBJdGw0eVJHZURORnlXcmtVMUdBS3BxdDcxME5XY3pvaTdSTVI2NzFDRFE0RV9aeEhFQ3RLLUVZenpJQ3ptdlh1bDNqWnhhOE8?oc=5",
-   "source": "Investing.com 한국어</source",
-   "pub_time": "10:51"
-  },
-  {
-   "keyword": "AI",
-   "title": "AI로 번역하고도…출판사 글항아리, 가상 번역가 허위 기재 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10cXI2VjRIMDFGVEhzOU56bUpYSWxrNklRZGtIUmxQbmFkalowNDF5a0JtUEFmZW04a19talZkQjY0WlFHMVZwSjZTdFc4bVY5bDVVUWNzUVNEaW_SAWBBVV95cUxPNUpzMWxqWndMY2lrcTZ6b1N6OW1Pb3dpSk5Kdk0zT1dUOWxTSFBGeW1fZE1BZFVER2Z5NXB1bkdNSlA0S3kyTnFKdldPckFpWHZjQXpxbmNtTGFkRGluVGU?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "10:06"
-  },
-  {
-   "keyword": "철강",
-   "title": "[장중수급포착] 한일철강, 외국인 7일 연속 순매수행진... 주가 +3.66% - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHbFM1dThvSGtIVGJqbkdqajBZY2ktWERKYmhKLUNDbXA2OGdwTDRFeGVYRUhTUnZzc2NnbFEtNkF6V1hhSEQ1dFNyYjdRMUlhaWloank3aHZWcFJh?oc=5",
+   "keyword": "방산",
+   "title": "교육부, 항공방산 3곳 신규 선정…로봇 특성화대학 7곳으로 확대 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhdXpnbVdwMHdoV2VkeW9mODM0MHZDcHR4dGhQTHdBMk5LMW5RLXNLTWNCamVPNms4Z25JZ21GZmFBRDJWNGFTRjItRDFIQVhRYjBZdFdBMHJmM0ND?oc=5",
    "source": "뉴스핌</source",
-   "pub_time": "10:15"
+   "pub_time": "12:00"
   },
   {
-   "keyword": "기아차",
-   "title": "현대캐피탈, 기아 하이브리드 25% 선수금으로 48개월 무이자 할부 제공 - 스페셜타임스",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jTkZZSVA2RW4xRU1kanQ3UVhpN0pVaXBMSTd3MFU1alp2WTN0RnRtRDZwSXNSZ1hfUVBGZ3JhaU5ZeVZpalFSWnlaeC1XcFlyTWNWLUJkbkp1TEFpMG5OMndoZW1TWmxnYm9hSGs1ZU9sUDQ?oc=5",
-   "source": "스페셜타임스</source",
-   "pub_time": "10:09"
+   "keyword": "피지컬 AI",
+   "title": "나이언틱 스페이셜, 피지컬 AI 파운데이션 모델 '베가' 공개 - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wOGl4bkNhZkNOZTlLLXFQNnNfWEpkVVpGUTVYRmRJMzJRSmxTSFhjNFpUT3I0MW5IZjV2WVRaay1ldVBKMHF0NGZJMkF0QQ?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "11:53"
   },
   {
-   "keyword": "토큰",
-   "title": "피터 쉬프 \"비트코인(BTC), 아무것도 아닌데 토큰화\"...저가 매수 증거 '실종' - 코인리더스",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yVzBfRkJfbHd5RkZsQkFLdzFPNDRFa1NSd2RISHBFTlc3cVNaa180eFFfQ2d6cnRfNzBvSEdyQTdmYVJfQUpTaW1n?oc=5",
-   "source": "코인리더스</source",
-   "pub_time": "10:45"
+   "keyword": "해킹",
+   "title": "[단독]해킹 홍역 치른 뒤에 이제야… 관제 인프라 ‘4중 방어막’ 구축 - 문화일보",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UQm5MMWxVUndWMENDcTNFdV9XZWgwLVBKVWxhTVpXYUJLTlBoRkl3cUMyWnZ4emQzbXVJY3hHTldmUWJaS2UwMUxvYWxXVnli?oc=5",
+   "source": "문화일보</source",
+   "pub_time": "11:54"
   },
   {
-   "keyword": "남북",
-   "title": "U-20 아시안컵 조별리그서 ’남북 대결’…8강 한일전 가능성도 - 연합뉴스TV",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxb2J5Y29wVkZfc3VGTTByMENBdVNRendINEU4WjZSOFk5VXNrQmduSkV2d0FEVU9hek5iMXU5V1FrRFpQcnNiN2xKczk3cDV2NF9rcVJrNklhb3FJNTY0YUljTGlCRWs?oc=5",
-   "source": "연합뉴스TV</source",
-   "pub_time": "10:34"
+   "keyword": "젠슨황",
+   "title": "앨리스황 中스파이 정황 뚜렷…엔비디아 끝없는 하락 - 연합뉴스 한민족센터",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11UFhzVGF3dTNyWlNQenBEM1M3cndYQ3BacWhnOVlfOTBTdk5PMVpQWFFPaERsMzBKTkxiaGRtcFlKdHJVbFZTdXcxNWkyYVVHT1lPaUtOZFBhRW9CT2RqejVMaWVzQUQxblpRcnBVTkpnRklw?oc=5",
+   "source": "연합뉴스 한민족센터</source",
+   "pub_time": "12:47"
   },
   {
-   "keyword": "외교",
-   "title": "위성락 방미…멈춰선 한미 안보협상 재가동 - 매일일보",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTYzVfbjZ3bzNSMk9wczRZSjc1WnlMMUJ4aHVienEwbXp3SWZHUTN6VVNFN0tQbWRwRWRuaVRULTgwTUM0ODVxamlFT0tVSG9QQzdVLTFQelRyNml5Vms4R19vdVg?oc=5",
-   "source": "매일일보</source",
-   "pub_time": "10:47"
-  },
-  {
-   "keyword": "자율주행",
-   "title": "오토노머스에이투지, 일본 가네마쯔 투자 유치… 현지 상용화 추진 - 오토뷰",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56QjVZelYxX2tQd1dVVUpvNmlJVXdMRkQ4TVd4TlZNNlp3QTJialJuVDRXdG9hc0I5WGs0MVpKeVFVV3ZqaE5sZFNpNFFWdjJBOWdVcmNkREhfWkFI?oc=5",
-   "source": "오토뷰</source",
-   "pub_time": "10:46"
+   "keyword": "구리",
+   "title": "구리시, 구리전통시장에서 겨울철 감염병·에이즈 예방 홍보 - 중부시사신문",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTOWNDbjlxai1GdG9FTXFyR00wVlVRS0FCaC05SXR1QTlQSWpYbjdPVEdYNUNTWVJwcHF5YkgyblAzTXo0b2w3RHVWN3JRRl81aGJhYTVPZmdvMGlhSFVNSzQ3dw?oc=5",
+   "source": "중부시사신문</source",
+   "pub_time": "12:31"
   }
  ]
 }
