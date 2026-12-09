@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-09T20:06:21.939848+00:00",
- "run": 555,
+ "saved_at": "2026-12-09T22:06:20.579520+00:00",
+ "run": 557,
  "articles": [
   {
-   "keyword": "FOMC",
-   "title": "12월 FOMC 성명, 직전 회의와 달라진 점 - KB Think",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDV0NrbGt1a3liYTU0Q3VrZGV4Q203NXc5RWxlamZ1Y0w4SGc0YTloZXZmVEUxLWVaaWRXb3lYcFBYRWV4ZEZKTzlJcGdZaTRxTDJOdXVmNWFFQVNtZ0NuNHlrRDl5M00wQXluNkg3dEZJZw?oc=5",
-   "source": "KB Think</source",
-   "pub_time": "04:16"
+   "keyword": "석유",
+   "title": "베네수엘라, 가이아나 분쟁 해역 석유 탐사 재개 움직임에 경고 - Investing.com 한국어",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02ZHlQczZTcE1MZXdEamFZektuX1p6MWlCLXgtR0JLZEIyR0taVXBSZE5ZRGhPVUlIS3RfMmNIcDRSTEhKdFB0ZldzQVJpWndORjdOMlJwaG5ZYUMyVGl5azR0MjFwMFZZV2pwek54R0s?oc=5",
+   "source": "Investing.com 한국어</source",
+   "pub_time": "06:44"
   },
   {
-   "keyword": "기아자동차",
-   "title": "'2027 전망' 현대차·기아, 마진방어 총력…부품사 원가관리 변수 - 신아일보",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhQi1CNlI1QkdsSy1mV0RKYVZNNmVxZ3o3VUd5WEZ3cWphZTZ5bGlkOHc3X0FZX3ZLZ1lDMzhWVWd5MHdNT2JQV1dBcGNqNHBJYzdJd3NRLXdxdVhvYzZWaWFTUU95MFRPbE5UenlhS1U?oc=5",
-   "source": "신아일보</source",
-   "pub_time": "05:00"
+   "keyword": "뷰티",
+   "title": "서울시, 한복·한우·K뷰티로 프리미엄 관광시장 공략 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JZzlMSi1tOXFZXzlQYjdCdjlyRVM4YnZnZHNxM2pHdDdaM3lWcElPVV9hVWQtbmh3dU9DZlgxUS1KWURRVmEyX2VCZEZGb2NPdnFPYnczRS1tNHfSAWBBVV95cUxNSm9ydHF3UTQ2emJiOE1WQkhwbUhfdS1FdERDNmhsTmhoMFMtc1VuUi1xRFYycURKV2d5VjViTTNpendwNTJnQ0ZEcXdQb0FJZXZhUnBneDBKSC1NVUQ5Vnc?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "06:00"
   },
   {
-   "keyword": "한국항공우주",
-   "title": "KAI, 미르온 대드론 임무 확대 추진 - 한국금융경제신문",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XQjh2Z0xIZ1FGVGgxeXZxNllXcEJScXdYVm5Xeko4N3VOR19sQVBjM2pURWRYNVJ6VFVPak1GbnpMMW1pSVhrQ2V6LU0zZTBFOWlTUWUweE13eTdQSEJfbVYzVzlYdmVrUUR5QtIBcEFVX3lxTE5iczZfaVViekJGT25HUDJxVEJUdWRsYTUtblBRdXRYUFFMTk1zVkR3d0Rnc3lEb1dhYkFNRzUyWWV4MFBfOTBuS0FBYmRXZUtGSmdIb1FoVXdfdG11b3E0MGg0ME9KODBjdXN6Sl9hY0o?oc=5",
-   "source": "한국금융경제신문</source",
-   "pub_time": "03:42"
-  },
-  {
-   "keyword": "AI",
-   "title": "‘법’은 AI시대에서 무엇을 할 수 있을까 [법 뒤의 질문들] - 주간조선",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PNlNETGRyajczTzJqUEhHc2t2Ni0zU2JNLS0zRF9FYlc2VGFsRmZiSU5uZHp5Yjd4eVI1dGRXcndvZ2x4b1dEUHFZZzFkdnF4WE1ERm1WZHFUdjlMMW5BRFhBR1llX2dhSlVF?oc=5",
-   "source": "주간조선</source",
-   "pub_time": "05:00"
-  },
-  {
-   "keyword": "비트코인",
-   "title": "이더리움, 내년 양자내성 계정 지원 추진…비트코인 일정은 미정 - 블루밍비트",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXenNGVE1mSFFLQU5ST3BrQmFCNU11SHdSNDZTbVI1d2xrUGVuSE9aTW43cEdDdkM1VmkybGZPVy1EazF2bzFZU1d0MnhFOXZj?oc=5",
-   "source": "블루밍비트</source",
-   "pub_time": "04:43"
-  },
-  {
-   "keyword": "에너지",
-   "title": "이란, 압박 속 에너지 절약 위해 관공서 하루 폐쇄 - VOA 한국어 홈페이지",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QUkc3eTFjWUFzNXFNWTVwZTA5M242bUswcnNocjhvRHlkTVU2WlJJWGRVMnVET2hDdXd2Y0VUeFZmaEp2WGloYm5fd253bUhXcWpSd0Vac2p0bGhFOENEcVZ1S2HSAWdBVV95cUxPOGVzdnJqQVRRREM3UFNRTTc0bHRsemFVNDJTMkRWNGJtWHp4bFFGR2t4LW93ZlZtamxwUGdTYXB2MW5hb2hxcmRvMHpXRlRzUUtQWUVsTXpTQUV2UXd6Z19meGpPX2xr?oc=5",
-   "source": "VOA 한국어 홈페이지</source",
-   "pub_time": "03:54"
-  },
-  {
-   "keyword": "항공",
-   "title": "현대로템·NC AI·HD현대중공업·대한항공, 국방 소버린 AI 개발 협력 - elec4",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55Z1ZSQ1ZoVXpDNEp2TkJqS0wwLVVKd01Fb1hLUzJOUXRKRjE1YnVNYnZ5a2c4cENmR21lOU54a3ZYc1E5cVNSRGhEb2hWOHY5amlFSnNJNlFrNDN4bVBlMjNRUU9McmxDdEVtWlhB?oc=5",
-   "source": "elec4</source",
-   "pub_time": "05:04"
-  },
-  {
-   "keyword": "트럼프 대통령",
-   "title": "“트럼프, 연준에 ‘금리 인하 압박’ 이메일…무력함의 표시” - KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CMUM1R0tGRlFXbUVwZlA4bGJ0VjE3TVhUVDg4MWZCUDF3R3hhUVVrZlA0cWdneDdacVNXV3F2amJ4NTZNTlZtYlNMcWM5MlBydUdINWZncTNaME0?oc=5",
-   "source": "KBS 뉴스</source",
-   "pub_time": "03:47"
+   "keyword": "남북",
+   "title": "“남북 출신 짝지어 수업… 음식 덕분에 벽 허물었죠” [차 한잔 나누며] - 세계일보",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UZkpXSGItdEM2SVlxUEl0eXo2ZHdtdi1yNXQ5NFFnU21QaWxuTkZuNWFScFZqNF9LRjNqMEhfNXFhd1lLYUVSMnVVemNsT21I0gFUQVVfeXFMUEg4VDIzcG8xOWNRZVluUHJ6cHBNZlViZDJEVTZWdlRfeFhJdEU4eWRaZG8tazhpc0NDWUM0dEtTNmxsaTlzcHFJREpGR1RKdVhtdnBZ?oc=5",
+   "source": "세계일보</source",
+   "pub_time": "06:00"
   },
   {
    "keyword": "부동산",
-   "title": "미국 부동산 침체 장기화 조짐…신한알파리츠·롯데리츠는 반전 기회 잡나 - 핀포인트뉴스",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WeEk3YjZTZmhvdndzMUZLdnpLbHdoc3hwRVpqZUxwVEJfZ2lDQTk5aTdGRHpnZERkVTBnUWl4WEtfNkluMFpKTFlvSy1BLU9Ga25OT2R1Yy10SmZmNXA1NWFTZ0F5cjBGUVdnM2dWRHlrejDSAXdBVV95cUxQb0xQcE9KNDBsVko4ZDAtUzRsNEhjb0g2eXFVV243S1lkT1Z0TFY1Z3BqQXFhNjF6NmNmLV9ydGJDZVBrd0t4c1h2OUI4VGhjS1dYUWZvVHlqU1lNRU01bVRUSHNGc1M1Y28wWnUzRFlwT0JtSXRWTQ?oc=5",
-   "source": "핀포인트뉴스</source",
-   "pub_time": "04:33"
+   "title": "강남 꼬마빌딩의 역설…공실에도 건물주는 왜 임대료 못 내릴까 [김용남의 부동산 자산관리] - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpM0pmQWp2a2l4RjVFZTVXenZMUlNSMTRvMDhpYXVVUkl1LWg5cU1XaERWeFZtaFM2TjF3WW5nSnNsSWlnSzlYamt5NEctY1BnaGVwZ29lTWJnZw?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "06:30"
   },
   {
-   "keyword": "인공지능",
-   "title": "‘법’은 AI시대에서 무엇을 할 수 있을까 [법 뒤의 질문들] - 주간조선",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PNlNETGRyajczTzJqUEhHc2t2Ni0zU2JNLS0zRF9FYlc2VGFsRmZiSU5uZHp5Yjd4eVI1dGRXcndvZ2x4b1dEUHFZZzFkdnF4WE1ERm1WZHFUdjlMMW5BRFhBR1llX2dhSlVF?oc=5",
-   "source": "주간조선</source",
-   "pub_time": "05:00"
+   "keyword": "토큰",
+   "title": "미 의회, 이스라엘 방위기술 협력 조항 최종안서 제외 - 토큰포스트",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRdGNmWHNkc0p6MlhKLURxNEdfdUlONnR5cDJ3TGZQeHVnWktZOTlXNGhhamFIYXJ4TUQyQ2tNZm9WTlp2dnlnNUdlbEszd1BIOTluUWdn0gFbQVVfeXFMTl9COGhNYUFpaGtNWDNzOTNLeUtKb3lRc0RVa25kS292YlJFbUh1T045V1pfQXRFQ2pKR0JNRk5qcWhEd1REV3JmTWh0dHpZNDVJQnlVNHFFZWtacw?oc=5",
+   "source": "토큰포스트</source",
+   "pub_time": "06:28"
+  },
+  {
+   "keyword": "현대차",
+   "title": "안방서 외면받자 세계로 쏟아지는 중국차…현대차·기아 '긴장' - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Wc3ViSFREeXR1d1pTLVlsMUhQRnplUkxJaEM3cGhwZHRjZHJRSHM2cjJuSlhCU0RIVDhELUR4UmRmbjl0cnF3TEJDNG5uRzFIMEpXQW5zclJreUJUeWRFYVNNdkhvemc0enBJMdIBckFVX3lxTE5WYWhlUGpvWEtjSFF6akwxWTNNRFQwNERaQlFFbWdMQnJMalNVNVBjTlN3aGJRVHVLVEtwWWFuYi1kbzdSLVE4YzBqOG9HR3hkdTdxWlVLZWRuUnYtODFndlNMenJvWTFJa1NZVTVEX1l3UQ?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "05:40"
+  },
+  {
+   "keyword": "사이버보안",
+   "title": "英, 국가 사이버보안 행동계획 발표…AI 방어·공격 역량 강화 - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9INkNySWZrQjZJeXpDVGNkaHlWb2ZkUUltUjUtT3o4MHVpY1lxend5RkNCZTVFcGhpX1dCVkl2cG1PbnFuNFl0N0xfeDdNdw?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "06:56"
+  },
+  {
+   "keyword": "전쟁",
+   "title": "젤렌스키 “미국이 전쟁 승리 원치않아”…루비오 “배은망덕” - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSUl5WDFvUWVVR1RqbXhaTndGbV9PQk1hcC1nS2JZMUNsOGFVbHo2Q2kxS0luN2wyUEhwN2NPUFVZOWtKVmFXSk1ibUZLUG9rRnBZSXBHSXNuS3pDUzAtNUdEX1hhQW5VcDJZSnQyN0E0MlltVHJIRy1RSEJxeFVwQ1dR?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "06:58"
+  },
+  {
+   "keyword": "젠슨황",
+   "title": "엔비디아, 지연된 분기보고서 마감일에 제출…젠슨 황 연봉은 '1달러'로 - 마켓인",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aR01ONUN0VTExQmJaVzVZYTVEV2ktZkl6c3ZmTFZ6ZDRtNkc2Ul9sY0t3MW4zNXV4dkx5QzVFdkFncFpyZU1RWEFocHctTFJDdVpwM3VuanJNYjBkcEIyRFRZZFNWSmVuR1M3RERGaTJJXzA?oc=5",
+   "source": "마켓인</source",
+   "pub_time": "06:47"
+  },
+  {
+   "keyword": "기아자동차",
+   "title": "안방서 외면받자 세계로 쏟아지는 중국차…현대차·기아 '긴장' - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Wc3ViSFREeXR1d1pTLVlsMUhQRnplUkxJaEM3cGhwZHRjZHJRSHM2cjJuSlhCU0RIVDhELUR4UmRmbjl0cnF3TEJDNG5uRzFIMEpXQW5zclJreUJUeWRFYVNNdkhvemc0enBJMdIBckFVX3lxTE5WYWhlUGpvWEtjSFF6akwxWTNNRFQwNERaQlFFbWdMQnJMalNVNVBjTlN3aGJRVHVLVEtwWWFuYi1kbzdSLVE4YzBqOG9HR3hkdTdxWlVLZWRuUnYtODFndlNMenJvWTFJa1NZVTVEX1l3UQ?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "05:40"
   }
  ]
 }
