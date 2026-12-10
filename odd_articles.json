@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-10T00:06:21.484466+00:00",
- "run": 559,
+ "saved_at": "2026-12-10T02:06:29.268036+00:00",
+ "run": 561,
  "articles": [
   {
-   "keyword": "증권",
-   "title": "iM증권, 레인보우로보틱스 목표가↑…\"삼성전자와 협력 공고\" - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwOEt0WXNfSkxxQmpxaGk0NUtDeFRTSDNxSkV3am1lTnp2ODBISGN1RngtcHBNOTZKOUhJbmdGYzZqanRxWXJUT0NwWW85ZVFkaGtmVXpxeXdtWDDSAWBBVV95cUxPeGg0Qlc0bjRQOHZKaW9jOXFUMEVtcE1uT0VybDFiZlpEZ1UwdzhpTmhHcWxwSF9ON0M5Y21NM3hLMVllV3RfMlFEQXdEbHZKOXMtdEFjMG12T3VRQl90M2M?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "08:40"
-  },
-  {
-   "keyword": "사이버보안",
-   "title": "\"경제 불확실성보다 무섭다\"…글로벌 CEO가 꼽은 최대 위협은 '사이버 보안' - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lVEJmM1p6UWVDczZ2a0wyUHpGeVREN2d5a2RISmpSTUg3MUhRakVqTVdxdG5yeUM1MnJfUGhtVGliZ1JZODQ0NnQ0VkVZeHZZVUhzZG1GUGtfTG90Mks5bNIBeEFVX3lxTE9QaUlRcnYtM19uVnZqcUgyNXlWOExUeWQzS0hjWTFkdjkzdThyUVVfSFhfVlIxVlN3a3VyTWwzLWh6N1lzQkZOR1JxMmZEVTlqcU43endzZ3A5X2NlYjliYnJ2VjNhMWRjRVlHbFAtZGp3YkFFd3ZEcw?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "08:40"
-  },
-  {
-   "keyword": "조선",
-   "title": "美 군함 해외 건조 '금지 장벽' 낮아졌다…한국 조선업계 수주 기회 열리나 - 해사신문",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DV3IzNS13dDIxaHZUZWp4OU9YWk4tdjZnQkQ3dzgwRTBvS211aHFvbllObmxYSU5nYkhhSFl2MTZabmNib204UEJFYlJNdjNHWWFTYWZKSnpkOTRFUGNucmg5blg0V2I2SzFZ?oc=5",
-   "source": "해사신문</source",
-   "pub_time": "08:35"
-  },
-  {
-   "keyword": "피지컬 AI",
-   "title": "[Tech Note] ‘로봇의 실시간 판단을 완성하다‘, 피지컬 AI 시대의 메모리 - SK hynix",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82aTRncFU2X0Vlam9lbjYzb1pCYmJUVWd6cTR0bGdHR3BGcUFpOTNYZ2dNX0cxVnVITHVDUHBaUUhhY3lKMU9lTHV6VGVTZEI2bTlBQkwzUG05bG04?oc=5",
-   "source": "SK hynix</source",
-   "pub_time": "09:00"
-  },
-  {
-   "keyword": "에너지",
-   "title": "경북 포항항에 제철용 LNG 터미널 신설…에너지 거점 육성 - 뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tSDloaXdiNHYxR2pxYkpEcklhNWl6WWtrSDJiSDBRV0VzcmJLeEptc2ZUVmdJZzQ0N1lyRUpIMDVnRUctX0JOMUgtSVVPeVk3bUJWOC0wTjloR0pURXhn?oc=5",
-   "source": "뉴스1</source",
-   "pub_time": "08:06"
-  },
-  {
-   "keyword": "주식",
-   "title": "\"결제액 주식으로도 보상\"…코인베이스 신용카드 '승부수' - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FZGFGZkdwZGl3U0pBRC1IUWo0ajB0N3hDR1hKOHNvUnh5VXhDVFlUaHZ0N2ZxOTFVRHVSQjQ4YzJaX1NScnBCaWotX0duZHJsQUt1V2RNT09lRnpXYUpUbUZ2N0R3TzM3NjNGRW93QjNkb3M?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "08:26"
-  },
-  {
-   "keyword": "게임",
-   "title": "게임주 줄줄이 밀리는데…석달새 나홀로 40% 뛰었다 [종목+] - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CZjA5NnQtVzAtR3N5b3I1SXJaajF5Zk5pNjJpUlVkeUxCXzlGZk00bG1DbldtZjFBc2Q1bk9DLUxMUHR0R0JtNl9NbG1VSE9MTVhTbGVObTVpQQ?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "08:54"
-  },
-  {
-   "keyword": "SK하이닉스",
-   "title": "美 반도체 보안 지침 개정…삼성·SK하이닉스 공급망 관리 '과제' - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KX3FZdHVkTG9kNnlBMHBzSjl3MnBkRVlBV09tSm1vQXEyOTNkNjF0TFRFVVNtNjgwaXliX1c4S1lFNW91TDRYXzBsQXYyaGhrTWVONGJzMEJVUQ?oc=5",
-   "source": "파이낸셜뉴스</source",
-   "pub_time": "07:36"
-  },
-  {
-   "keyword": "현대차",
-   "title": "조직문화 개선한다더니‥또 현대차 연구원 사망 - MBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HcG5wbGRRVkVTTkJadGZOeXFIY0hGdGRieEo0QVRyNWt2MzgyV2Q2X3VkYUJHc3hvT2lhbmg2amZ4Q2ZIYTdoUDhGM3VWd2tJejUtVmRiczNPY3h3bGstUU5Rc2JiVENOc0xlQUlGSndFZksxbkMwSFlB0gF6QVVfeXFMTnFBcW5hbkNYZFNtSlV2Z1VJcUdlVnNlVDBBYUp4ZGxPSnJQeHFoN0l0TmNvM1JvOWFWMWQ3dlB6V0toRk9PWlpfcS1ha0xfVWl0bEQ4Q0U3N2REX2ZFMjJtckd5QnE1TWQ4YzFvQVFGUjltS29VUkREakE?oc=5",
-   "source": "MBC 뉴스</source",
-   "pub_time": "07:44"
+   "keyword": "젠슨황",
+   "title": "펜스 前 美 부통령 “젠슨 황, 복귀하지 말았어야 했다”… 트럼프 행정부 비판 - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa0dLcU9qZnlDTkE4eXhjcEtFbmdQckNjMDY4dW5STkFRMzJSVXF0cENja0FrVTRJRDVsdVRVenYzQzl3YWF3OW9SQWp2VlJCWWstTWhTRGFhelEwXzBzQ2xMcVZHdzRmVVdHbVh5Rk10UjVRMDNYa0p4WW5tVlpKem8wUWJTNE5JV2FHaDdIcHlOYXNvenJwMS1ubk1RZ9IBsgFBVV95cUxNalF1aHJiVFBDTExpb18zN0Z5M2xBeE14dkU4OGFaeHh3cXh2NzFJZE5ORnhpYmNKeElNTFlyN3ozRXZ2RnBFaGlESzk3Z0FpbnRKZUtZRllNMEx2TUltR3l6LU5zZktDUVFPMzNkdFlIdnNCb0hzcGZyMHBnblNvX2VQQ05nQ25iRmVSbjdmOERaQjdXNVVoUnBheERPMWUwblZ1alBDaV9raGFSdTBoWDZR?oc=5",
+   "source": "Chosunbiz</source",
+   "pub_time": "10:21"
   },
   {
    "keyword": "보안",
-   "title": "美 반도체 보안 지침 개정…삼성·SK하이닉스 공급망 관리 '과제' - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KX3FZdHVkTG9kNnlBMHBzSjl3MnBkRVlBV09tSm1vQXEyOTNkNjF0TFRFVVNtNjgwaXliX1c4S1lFNW91TDRYXzBsQXYyaGhrTWVONGJzMEJVUQ?oc=5",
+   "title": "안랩블록체인컴퍼니, 가상 자산 보안 강화 ‘양자내성암호’ 특허 2건 출원 - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUkprdFRUSVBTRXlfNXVwc0xhRnhDYkJyUDRyVUFiUXhDSGZ1bjVBSzhvcGZ6aW8tY1ljWVJ4SFBiVWxVbVk0Sjk5LTVZMXZ2cEhuamdHZDdhSUR4Uk95TzVyQjJPWWt1VGthT2E0cFdQdk9zM0NndXBJNjNIekU0aNIBlAFBVV95cUxOYjc3ZTVSb0RsNDdtZzlZYXMyQ2F4MlpBTzlxcFFOM0R3eUdqS3hOMlVjTGw0VTl3WG1ZSTVqM2EzQnNsaVpxNXRhcFR4SFZhekpVdGl0d3M1dWtoc0NJS245N3lHLUoxWW5MWWFqdUhIOVFldFEwc3pLRjNwNW13bXpkcHZIclNNZjc4emZqd1lMZWdL?oc=5",
+   "source": "Chosunbiz</source",
+   "pub_time": "10:41"
+  },
+  {
+   "keyword": "피지컬 AI",
+   "title": "기업 규모별 AI 활용격차 커져…\"산단 피지컬 AI 공동학습 필요\" - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FTTl5bGJneWxpTGV5ZjFWd1pBMEhDUDZ0VlN1Q1FlMENwal8yQWFOZDA5SGdhdndtQndZZW5nbi0zUU5SMUY1Z3U0MVRWXzZaLXN4TFNhY0k4cnPSAWBBVV95cUxNRTNXeFNQVXVlX21QeDVRUVpEV2JtUHNVWlM0V3pGM1BhbnFXZVlhaGlpUFI2LVQ3Q0ZmU05LQXhhRTRGVkpnYXdoMjZpaWhYQlNsQWlyQktvZUZaS214QXA?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "10:00"
+  },
+  {
+   "keyword": "원전",
+   "title": "한-체코, 두코바니 원전 사업 정상 이행 ‘재확인’ - 에너지신문",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GS0lzZFZfOEJhaUZIX25pYVhadUs0X3hER3lrbkN5UnRYS3YyRXhxbERtSGVHMkFMbTFVS2RSRjhyampscFRfem1saTZkSHZMQmlVUzBRNnBGVURsWl9XTWJsSk1ScXU4R0VZNktVekI?oc=5",
+   "source": "에너지신문</source",
+   "pub_time": "10:31"
+  },
+  {
+   "keyword": "부동산",
+   "title": "[특징주] 美연준 금리인상에 부동산·리츠 약세…SK리츠 장중 3%↓ - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tX1NPM2Z5bHh4MXFkbjFuQ1hkYl9XelF3ZjFCdnhVcFc0UWlUNUNwU3dZS3NVMV9vMC0tRzd3Vk5zZXp6dDJjb0Y3dWhUeFVLeHRfdjk1eUZybUU?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "10:33"
+  },
+  {
+   "keyword": "의료",
+   "title": "국립박물관문화재단, 성애병원과 맞손…문화·의료 연계 사회공헌 추진 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rUlM2UUpaaEVZR0NCZ09YR3RxVVlKMWh5S3ZPdTNFRjVOQUl1NC0tSzFna3RqQ3ZNcm1mY1lFbDBmaDNZUnJEdC0wTVJfeEJGMWZISDRn?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "10:41"
+  },
+  {
+   "keyword": "화장품",
+   "title": "JW신약 \"모발케어 화장품, 글로벌학회서 선보여\" - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuV3dfTi1NNUpTbVBJb29EWnRuRXZiSkRFRE1UWGRzWUFYelRYR1NyWFd1OExrZVdlbnk1ZXRhaHFqZXBFRmZvTjdqbl81bWVLUGdLZng5bUlIV0dkNjdOMtIBeEFVX3lxTE5CejRqa2t5SV9pcThYQWJydHdNSVNYSkxUOUFMS09YMG1LcHdiZEFxQ1NGNDcyOUk4Z05xcHlNR2p3b0pRQ3BkQ1UzQy1CYkhnMVlqMzdTSnVEc3p4YmliaHZzRWlvb0VoRFhIYU56S256SW4zWnJSNw?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "09:58"
+  },
+  {
+   "keyword": "SK하이닉스",
+   "title": "코스피 1%대 올라 5300선…삼성전자·SK하이닉스 동반 상승 [fn오전시황] - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wZHdFZlhYNWxKVWdJVWVvdDBsd0lCZFZLNXBXLUQtSDhNMW1sa1c0RXRncmZ2TnhqZDk1T2NhVmU1TUpHYVdIWDhtemM2dmlsVE0tTUg0b1NVdw?oc=5",
    "source": "파이낸셜뉴스</source",
-   "pub_time": "07:36"
+   "pub_time": "10:22"
+  },
+  {
+   "keyword": "통신",
+   "title": "데이터 나르던 통신망, 로봇의 ‘두뇌’로…통신 3사, 6G 주도권 경쟁 본격화 - 에너지경제신문",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QbEdKaGtaWmI4UldUU2w1a0tTU1d5VFhfTGxKcGNyLWNsdUJiU0ViRU1Uci1qQnFVc3ZNRU9HLWJtdmRsLVlJNXY1ak5XYnZBRVFuQW00aTYwbHZtcWFiTGFXRQ?oc=5",
+   "source": "에너지경제신문</source",
+   "pub_time": "10:41"
+  },
+  {
+   "keyword": "로봇",
+   "title": "앱코, 일신바이오와 美 불스아이 수술 로봇 센서 위탁생산 MOU 체결 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tc3NiSGU4cWppZFR0cWlLVUJ6YThNN1pFQTVKcFd3N2UyNDk5VFV3ZTF1RUtyS1ExMjZFTkhlaTJMLTY2UV80cUM3dVpSdUVZcVR5T24xQ3hSRnhfdGNvS2NEMnRrUHRM0gFuQVVfeXFMUGlnNWNrSG9PVU9tMFRMSE9CRDlqSzRNUHJvRC0ySjh5MDhvQjdtV2ZXWW53amUwR1RFdkhFVEdWRkZ3a1JJdnpsRktCbVZCN1lpNEdsY0tfLXRjbjNwcDU4eXV0VjFDNmU4TXpuWFE?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "09:41"
   }
  ]
 }
