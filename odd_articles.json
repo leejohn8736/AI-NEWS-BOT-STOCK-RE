@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-10T08:06:22.641083+00:00",
- "run": 567,
+ "saved_at": "2026-12-10T10:06:25.280441+00:00",
+ "run": 569,
  "articles": [
   {
+   "keyword": "카카오",
+   "title": "전 국민 무료 AI 서비스 공개 임박…SKT·KT·카카오 14일 첫선 - 매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nU25hb05zcEVlVUQ3Qk1FTnk4cC1uRUJHaTJBV29uRDJWQzI5UUJIdmVGc2VIR2Q0S0M2RHZUUWVOV3RVT1F3eFhvRjBJT2RSZ3YzXzZVdmNGcUpjZVFvTThXbF8?oc=5",
+   "source": "매일일보</source",
+   "pub_time": "18:37"
+  },
+  {
+   "keyword": "금리",
+   "title": "外人 리시브 실종에 IRS 금리 '훌쩍'…현물 대비 상승폭 확대 - 연합인포맥스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KWmt1ZTZZVDdtbno2SjZ1TzBaejRnTm5ONS1sT2h6SG9JWXJ3dzhUclpiMDlhT205VVQ0ODFpMDBHUnBrRW1nbzRKSl9GR2RiT29ySG9xTEF6em0ydnlGZWhrQk5YSi1BMFdWYVYxSFjSAXRBVV95cUxPYXZtdkphbTJZSGloN29KOVNkb2pqbmpncTgtbmxLOVpHbGhiOHUxZXF3MENKbk53cWs3N1VkT19LbG4zc1JPMF9GNkI3cF9hMUwzNzJiX2FNd24zRDBubWRNcFg4ZzgyNklLdU5xWVhaQ1dhYw?oc=5",
+   "source": "연합인포맥스</source",
+   "pub_time": "18:58"
+  },
+  {
    "keyword": "젠슨황",
-   "title": "'시급 1억 원'으로 젠슨황 공백 메꾼 엔비디아 임원은 누구? - KBC광주방송",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95amdCeDV1Tm9GYUdYdWl4ZThJUTJjblFOX3ZGVHFteTlIUjl0WlYtYW9aU1R5dEpGZE5rMjRra1E4UG8zVnJYY2lVU1JoWkZvdkNrWEpyOURZNnB5cC1INQ?oc=5",
-   "source": "KBC광주방송</source",
-   "pub_time": "16:58"
+   "title": "엔비디아, 거액 벌금 가능성…젠슨 황 사태 ‘재무 리스크’로 번지나 - 서울경제",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kTF9mZnNUSFJIMDVUYUNQUHlmaHhlZWZtNFgzQXhnUDBoRWg3azdHcnNfb3dXQnBMcGhybnNELV9zMk9NTXJZNXlxWXpTMTAxUmfSAVNBVV95cUxQZno3OUxjaENfOUZYY2RPOTM2aGt3NjVHWmU0XzlNNUhqTVZaenZ2ZGVLOEdpX2xVR0F3TVY4UHNDUms3ZlJaQS1ONzZUYWN3R01ycw?oc=5",
+   "source": "서울경제</source",
+   "pub_time": "17:49"
   },
   {
-   "keyword": "부동산",
-   "title": "‘재정난’ 인천 서해구, 토지 등 유휴 부동산 매각 - KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zN2FjTDJHcWNQMl9zVWlMaG9GRGhkSmlQLVotYU5GSDZNQ1VxUmQtSTJ2ZGhWd1lHT2tMWkwyNG9rY2xvWDQ2anlONnVOcnpYU0ZyeG9LdW83eFE?oc=5",
-   "source": "KBS 뉴스</source",
-   "pub_time": "16:31"
+   "keyword": "화학",
+   "title": "여천NCC로 여수 석유화학 합친다…3사 공동경영 - 연합인포맥스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9USEpOZnRXemtDNlVpSGI5Y0JiUmlSZ0J0NEk0Q2x5R3FqVkxkVWRjNGlJUUdraW15Wmw3QktDNXJzU01LRDg2Rkt4M1U1ZHhJQWM4b3pBY294ODI5NVBUWTUwMlRGY3V5bHZBSW8zZnI?oc=5",
+   "source": "연합인포맥스</source",
+   "pub_time": "18:00"
   },
   {
-   "keyword": "해킹",
-   "title": "[해킹에 멈춰 선 제조강국 ②] 업무 효율만 따진 IT 인프라…해커에겐 ‘매력적인 약점’ - 에너지경제신문",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFUlgzdm1vbUk0S1Yzb2t1TF9jTjV1MUgyeTN4SDNZN2NNYXhicUtXQ2lzQU4tNXMzd0xvQ0JXR1Q2YzVhdzZFajktWkxJNDJ1WkhXTWMyTVExRFE?oc=5",
-   "source": "에너지경제신문</source",
-   "pub_time": "15:42"
+   "keyword": "FOMC",
+   "title": "슈퍼위크는 오늘밤부터…FOMC·엔비디아 분기보고서가 가를 증시 향방 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13bHJKWjV3NEhLaDBuS1EzVldfUjVOb0xTdDBFNl9GbmIwRlJlT241cXdRUDlKWjVuQWtjYkZLLXZYbm1iTEt0bVZtblBfT1A1RUhsSkpRWlJhQ2hhZmpCV3dCSDZhOUM10gFuQVVfeXFMUHVVZ0lzTVA4Qm9FZWw4Q1NoY2JxcHhLTVlTbkJmNFRZNlhUYzhZRXdIeWpvelJPWlpLZmVOVGs3bGpBR245Z1M1MXhjTDc3SE9vUzdtM0p4WEVqUnAtY2Y2N1BZb3NKM0xqQV9jNFE?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "17:48"
   },
   {
-   "keyword": "반도체",
-   "title": "\"현장체험 지원\"…고영, 청소년 반도체 진로교육 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQZkdVUmRJUEh0d1JWZUZqbVRUR0RWMzhPN2VrZGE3c1BWYjl2UXlWb1NqZE1QZWpvb3hOT3BveVhweVdIU3JLdGFUVmMzSW9yVnhUU3V2ZGx3ZU91VVZqcNIBeEFVX3lxTE9fcHhqcW8zcGttalBHb1NmVjl1ckZsVnluZDVYSDluX2plNXpnSnlZc1J5aWlGazk3dWtqZkNnLW1ickt3NE5neVhGdTM2MUo4TkdoWl9rTloyTy1ZNmdlU0cySVZOVWpOUUdVQl9qWXcxOVNGRXVxSQ?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "16:09"
+   "keyword": "배터리",
+   "title": "현대차, 전고체 배터리 핵심장비 물갈이…엠플러스가 꿰찼다 - 디일렉",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MZGZZRWZLNTcyYkk3VmRNVk9XalU3dEhKdzFLRFV3UzlmdU5jZlc4aTZWYld5Q1RUazlnYkJyYnNVeU5qRzlEZEZZMHN5RTNGNE1ScDNrMklvT0VNV19fQnFjSC1fQQ?oc=5",
+   "source": "디일렉</source",
+   "pub_time": "18:11"
   },
   {
-   "keyword": "자율주행",
-   "title": "[테크 차이나] 中 첫 '자율주행 전용 보험' 시범 도입…車업계 기술 책임도 시험대 - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FWDZwWnNHYVhUakpNQU9oMlh0NmVocnRQRHRLRFhjZERDREg0Q1NUbVdUMnM5dGhxRXVkc2duS19RS0VHTmlEcUlBTW5QZw?oc=5",
-   "source": "전자신문</source",
-   "pub_time": "15:46"
+   "keyword": "트럼프 대통령",
+   "title": "李대통령, G20정상회의서 트럼프 만난다 - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ReEZ5NVNLWU1zZW5nak5kVlJxX2JMUnZDVjRXYTZuQmgtUHQ4TllSV3dUUzJua3NJVTl5QVdCNFctOXlzSG0wLXpYaUp3bjRMYUJCVkNnSndnUQ?oc=5",
+   "source": "파이낸셜뉴스</source",
+   "pub_time": "18:21"
   },
   {
-   "keyword": "기아차",
-   "title": "기아, 직원들에 40만원 짜리 선물주려하자…현대차 노조 \"자존심 건드려\" 동일 지급 요구 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRmdWQXozRG5iM1VfVHhrOXF6YUZiOXNIVENodk9xc25QSzNaOEtRS3ZHTC1TTmlmY3pyRzRZR0V3NjR4dXdXZ3VvdEVSUnBPUWE3WENTa05RTkJaSWNnadIBeEFVX3lxTE1nMGFmYVJucmF1QVdrUHRuTjVXNE5DZHdIWC14T3JadGItbWN2RVVleGV2aFRIWkNfajVzOExDMnBPbEVhVXd0N1lwbXNzVkc5TlJ4WTNzRlhnbUV4V0lucklyYjhtZFYxaDh0cmZibTFoYloyd2NMNg?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "16:27"
+   "keyword": "원전",
+   "title": "한-체코 \"두코바니 원전 차질 없이 추진\"…파트너십 공동선언 - 정책브리핑",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3T0ZJMzdYRDV2Vy16NlZVU0hfUGtJdWJnQUZpV1RjS1N0WUg2OUVGT0pqa2NPLXFhR0xsZVVkWWhyM0pEZURZamRGVFU1R2FnTjl3UUp6Rm0wazk2Y18xNkZib0JfeDdDYmNxMQ?oc=5",
+   "source": "정책브리핑</source",
+   "pub_time": "17:37"
   },
   {
-   "keyword": "토큰",
-   "title": "인증 토큰 노출되고, 주문내역 털린 'SOOP' 사칭 피싱 주의 - 세이프타임즈",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vTllBSFFxUi1jYzlrZnVzaFFIQl9IX1Vla1NKVWN0RWswR0N3X1RLTE9heURJNDJHR05NQ3BoeEZWMzFjMS03SlB3emJ6OHFxWXBmVDhOOVhZdUF3RjgyZVAyblFpV1pEajdFSXY2ONIBc0FVX3lxTE54MHRROXhQVVpwbnhsUDdnMjBMQmtmd0xiVXMxbWVRemRhZk5tMHJlSXg3VlN5M2xJdEhOWjM5QUpST0ljOFh0ZUxFb213dDVHU19FMjI2TmVTS1Z5TWJkcUJHczVZSGctMkxtYjdqSWp4dEk?oc=5",
-   "source": "세이프타임즈</source",
-   "pub_time": "16:32"
+   "keyword": "로봇",
+   "title": "현금여력 커진 LG전자… AI냉각·로봇 신사업 투자 보폭 넓힌다 - 아시아투데이",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91VlQ2NzgtWkljMWtHRldYbkpWclBQSVlIN09iTWEzUnBPZDJjY21KNmNyYkFQMWtDS3gwNUY3S0QtVUdXMm82QVgtdnZtRk5EX3lydWp0MzJYTzRQWi03ZEc2YlNpdk16Q0psMFVR?oc=5",
+   "source": "아시아투데이</source",
+   "pub_time": "17:53"
   },
   {
-   "keyword": "AI",
-   "title": "전 국민 무료 AI 이용 '모두의 AI' 14일 첫 공개 - YTN 사이언스",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbzQwckpQS2ROcEtBLVNPRS0wOTBEVF90bHp4Tnpkd1Y1MG1sR1VpZXhzT2piNlZGNF9uNlRWUE1IUndRbG0yby1hVzFzMWhpUFBHc1NhQUZPUXF6anJid2djZG1TWWZWYUE1Z09iS0pqMFVyclFVOG04V1J6di1iazBNbXpkNEtiWHFBMg?oc=5",
-   "source": "YTN 사이언스</source",
-   "pub_time": "16:02"
-  },
-  {
-   "keyword": "현대차",
-   "title": "현대모비스 이어 현대차까지…계열사 의존도 87% 현대차증권, '안방 수성' 시험대 - 녹색경제신문",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4SHVtYUZVa05TX0Z4SHdyaEcxMlBfT1dBYlVKemcxSERtblkwWnlVbmZkd3ZUUFF0MnJnUFJ1ZkYtZHpQa3Rod0tVTUNTVFIzeVUtSnE4MVRfWDZKNUtOcFVGNU9MV1hU?oc=5",
-   "source": "녹색경제신문</source",
-   "pub_time": "15:56"
-  },
-  {
-   "keyword": "전쟁",
-   "title": "\"전쟁이 유럽에 돌아왔다\"…오스트리아, 군복무 3개월 연장 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBORHN3SllpaTJRT2s4RTl4VmJ3a1d2Skp3SlhLUUZvWFpGcGpsZlVKaTR6dWhacHQ3TVJROWYzQXQ4WmdHWmoyWUJ2QmYxMTM3WjNacWpMalVnX1HSAWBBVV95cUxNRWQ2YndXbk1hSnVZX1JDd3lLVUllSnQydDB3SWJuVkJrSGQ1czJibFdoUmtqNzFldVpmLTh4bWE5V3JNejB3alJNM1BtMmpkOUlidVhka1hnOVpfMHFmRVk?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "15:41"
+   "keyword": "엔비디아",
+   "title": "슈퍼위크는 오늘밤부터…FOMC·엔비디아 분기보고서가 가를 증시 향방 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13bHJKWjV3NEhLaDBuS1EzVldfUjVOb0xTdDBFNl9GbmIwRlJlT241cXdRUDlKWjVuQWtjYkZLLXZYbm1iTEt0bVZtblBfT1A1RUhsSkpRWlJhQ2hhZmpCV3dCSDZhOUM10gFuQVVfeXFMUHVVZ0lzTVA4Qm9FZWw4Q1NoY2JxcHhLTVlTbkJmNFRZNlhUYzhZRXdIeWpvelJPWlpLZmVOVGs3bGpBR245Z1M1MXhjTDc3SE9vUzdtM0p4WEVqUnAtY2Y2N1BZb3NKM0xqQV9jNFE?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "17:48"
   }
  ]
 }
