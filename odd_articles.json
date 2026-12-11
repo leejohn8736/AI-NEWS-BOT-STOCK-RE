@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-11T12:06:34.243996+00:00",
- "run": 591,
+ "saved_at": "2026-12-11T14:06:23.617942+00:00",
+ "run": 593,
  "articles": [
   {
+   "keyword": "SK하이닉스",
+   "title": "코스피 힘겨웠던 하루.. 삼성전자·SK하이닉스 급락에 위축 &gt; 뉴스 - 지데일리",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DT2tSWndIT0dZNndUTGY1QVEyUkNuMmZqZzhka0hlejRBVFJVcVdyNHNidnp4X0VDTV8ya29mMjVGcW9naHRjV3c1M01yclJoa0c1QzNOS0ZNYWpOT3Z5MFBBSXBaNF9vZU1QQQ?oc=5",
+   "source": "지데일리</source",
+   "pub_time": "21:58"
+  },
+  {
+   "keyword": "배터리",
+   "title": "테슬라, 적정 목표주가 345달러…로보택시부터 배터리 등 주요 사업가치 반영-웰스파고 - 마켓인",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0weFZZMVQtdFNIeGlUYnVudkp1X1VlZUt5VG1wWTBieEpHbWd6dDluWnl5MVZ0WkxtdTVWODVkb1Y1d25TQ18zcWZYOF9oWXdPWWxWdFllclVmb1Axcm5lc3l2UHFiUC1pWlc1VTBINlh2Mk0?oc=5",
+   "source": "마켓인</source",
+   "pub_time": "21:40"
+  },
+  {
+   "keyword": "항공",
+   "title": "화성특례시, 우주항공산업 클러스터 허브 조성 본격화 - 에너지경제신문",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ILUtvRzBPb0lON2xlZVlBSjNnejRqb2dteVdPX3c2Uy1sUjkzQUFqbTIySGFMc1ZJbEtnUlJJb1hUSmk5LUJoQVphTFBrbVdEVUIwMkdQQXhQckVqeHZuaXd3?oc=5",
+   "source": "에너지경제신문</source",
+   "pub_time": "22:58"
+  },
+  {
    "keyword": "생성형 AI",
-   "title": "춘천시 AI 영상 교육 수료생 106명…목표의 두 배 - 프레시안",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90TDBGNGpwVVE1RXQ5OEU5bWJrMXdmQ2RmMDZlTlB6amZBNDI4cS13NlVyazFHM0RaVHVuMElFdzRLV1lsbG5DUV9GRzVRWmFXM3ZJV213VW5JS0VfczRmQ1NBdkRfX2JSelVV?oc=5",
-   "source": "프레시안</source",
-   "pub_time": "19:57"
+   "title": "동아보건대, AI·스마트 기술 접목 미래 정원산업 인재 양성 - 호남교육신문",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mbTl1ckNWdks1TGVmVzcyN0p3UUdZbDBzeEZ5bHIxcUQyeUVLVThLSHdGMTFZTl9BVEVWSlBPVkdRMEFOXzNRVU00THEzckUtMWxCZk5DSFBKS2dSaWxoUE5OTzlXRmUzQy1ISg?oc=5",
+   "source": "호남교육신문</source",
+   "pub_time": "22:31"
+  },
+  {
+   "keyword": "보안",
+   "title": "국가AI전략위, 양자보안 전략 논의…“핵심기반시설 PQC 전환해야” - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MSGplV3hESWI0NWJSbVhRcjZDb0ZpYUE5ZjVRLXVWU3ZEWVFKYXVkYkF0NEhwYjloLUlTS2txV2JwbkQ1U2FfaDRuRW5GZw?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "22:41"
+  },
+  {
+   "keyword": "금리",
+   "title": "금리 인상에 커진 부담… 美신용평가사 “내년 만기 사모사채 올해 4배” - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMUNuaXRnWnNjYXJmMXY4VnFZLUVsUzRhZWpiS3V6Rlg1TjlvQmNuc1VUcW84M251RWVQYnMwVy1zZXZuY3BBanB4QzVvd2pYSnFNdzQzQ3ZsZFJYWFRWOUJ2Y0pjaUk5Y3QzVTVxRWFpTmNWQVVFendTcGFtcy1DaWxyUGVuNHcyQWlLNk5jQnRYQUw5RGptVFE4TkV6Z9IBsgFBVV95cUxPUmFUbVYzd2NCVm9heHY4dU1pNld3dklZVkNxT1B5eUhPcXlzNExsb1hoNW96eVpkVGtBWUdaRHR3bF94bVhDUWptVzRlM3RaZjItbDFKZmpjXzlEVHpDRjdKMC1lczBFQk1MSk0ycnlCR3Bsdmh0NldEd1VsWWhKVF9ZOVYybWdqUkdpSGxReXltSmJWMDVRSlZZTk5zSjlOMmRuRnBiaWJBcFd6Wi1DeXpB?oc=5",
+   "source": "Chosunbiz</source",
+   "pub_time": "21:47"
+  },
+  {
+   "keyword": "현대차",
+   "title": "현대차 울산4공장서 작업자 끼임 사고…의식불명 - 매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCMmZpaTlBSUhYUk03ZktoVFZPcVUxcVJtR0I5Ui1lUTJOMmRxQUxiWHdVWWxtaGprWHNGb1RSdWFVRlVSTDFvOFoyMGdYRzBCbTlZSWdHZUxPVDJuTDJWVWtRbDQ?oc=5",
+   "source": "매일일보</source",
+   "pub_time": "21:57"
   },
   {
    "keyword": "금",
-   "title": "이희원 서울시의원, ‘흑석동 한강진입 보행로’ 조성 완료… 특교금 5억원 확보 결실 - 도민연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UaEV6NllwWEI5Rk1zbVo4Umt3SFJ6Smp6eU5Idy1kVXVaSC10UEdlSjFtN2FXZElBeHRndGRiZU1xUnUxemlDcUJzeThNZXpHQTdBVlNEWV84NktmXzV4QzFBVGdsSDBmZGc?oc=5",
-   "source": "도민연합뉴스</source",
-   "pub_time": "19:56"
+   "title": "[오늘 금시세] 12월 10일 순금 1돈 얼마? - 금강일보",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vZDFjZ3Q0endZVFNBYlBJZ0syRkVVS09UWGxFMzlwZVBCQXhrM1plRFJOdTRQRHFLdHg4anFSVVAzcU12NkpyM0huVGFjVFhMeWpWOVlDRUZNekx5WXRLMVk1Tmd5WGlhVVE?oc=5",
+   "source": "금강일보</source",
+   "pub_time": "22:15"
   },
   {
-   "keyword": "2차전지",
-   "title": "전북자치도, 새만금 이차전지 특화단지 성과 공유…신규 성장동력 발굴 - 웹이코노미",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wUl9pVDZoaGlKOWVfblBwN0NLMGFpU0IwWHFXNll0UTg3bWlZOEc4UE1HcDVScFNkRWt1VnhkWC1jNzRxc2NsLXpOUHlMbXJTcTBZU0FscDlTVzc4WWJPMTZEUzZ5N1hfZUQyU1NMRXV6dw?oc=5",
-   "source": "웹이코노미</source",
-   "pub_time": "19:37"
+   "keyword": "석유",
+   "title": "석유 최고가 6개월 만에 60원 인하…휘발유 1,724원·경유 1,713원 - KBC광주방송",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94ZGJzNnpSMDllTUlhMVBqTFFqSmRmWTV6dXFQSEFEckNtLThIeXNwM2RaSkptVUhWaDlNdUJLYVRORVc2RmljUkZuSmx5U0JIY1N1Sk5DRE94UnJKektCOTlB?oc=5",
+   "source": "KBC광주방송</source",
+   "pub_time": "22:10"
   },
   {
-   "keyword": "전쟁",
-   "title": "네타냐후 퇴출되자 유가 급락‥'국제 왕따' 이스라엘, 이란 전쟁 출구 찾나 - MBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00Ym5zR0hCMy05dFExTmw3R0RKRV9wY3czVUtNSnN5dGZ1TUhKWS00aXhaY1NRZXpjM3NCSmZtejlRUEtfaUhFanZEQ0RGMzRBUFdoZjFESzNseHZ6TnV4SGRqaDZ1VTU5VkVMcjdIV3ZmblhqV3Foa9IBeEFVX3lxTFBWZXhBZDFHY2tKbjJVN19Hb0F1Qndya1FkNi0tVEozTHcxVUV1bUJMZWh1eWwxaG9BWTV1QVk5Ylh6MUNySjVGUGltMGZmb21RbWZwakdrSFFIZE1pVDNnbGRDOUhQalpXSmItOThJZnRuZTg3WUw3Xw?oc=5",
-   "source": "MBC 뉴스</source",
-   "pub_time": "20:32"
-  },
-  {
-   "keyword": "비트코인",
-   "title": "업비트·빗썸, 비트코인 새 콜드월렛으로 옮긴다 - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0X2ZHN2pTOEFVbGV4dFE1OUxnZUtUbWtHQVBGZzlDWjFCZmt3aktmdG1ScUd2bU90S0VNdHNrdVdheEhsSEJSRjh5WklGUnpBS0N5RUNYN0FJQQ?oc=5",
-   "source": "파이낸셜뉴스</source",
-   "pub_time": "19:45"
-  },
-  {
-   "keyword": "화장품",
-   "title": "“화장품 만드는 회사 맞아?”…전 직원이 AI ‘열공’ 중인 뷰티셀렉션 - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LZ0otMHltV3pXd3dHaF9hZFlFYzNxc1dWNUIyaWl2eWExOGxHQ2FvYlVaN1ZXOVB2YVpmMmphWk1nd0d1bDdrT0ZncnE0TWdJVFJZVFRR?oc=5",
-   "source": "매일경제</source",
-   "pub_time": "19:57"
-  },
-  {
-   "keyword": "삼성전자",
-   "title": "\"삼성이 선택한 이유는…\" 마케팅 전문가가 본 '갤럭시 이어폰' - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMTE1VktFNHlMekZGOFNCaDlqd0ZDeC1aXzhMYmpVWWN4b2puVjZkRmFsU3U2T1AtZXFBN211Y2Y4Um9CVm1GWlR5blNSM29SZEZDVnV6TWM5Zw?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "20:04"
-  },
-  {
-   "keyword": "방산",
-   "title": "K-DEX 2026, 글로벌 방산협력 플랫폼 도약…수출 상담 6조원 - 뉴스투데이",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jTlNDbVVnVHRQdWtZTHplN01ObGprRlktckhEbzJzMVB5ZDBXNmd4V3hDLTBlOEhuRnZqbXUyUnBxRHBqODFQQnNMN1dzLV9tckMyUVRHY2Z5clEyQlE?oc=5",
-   "source": "뉴스투데이</source",
-   "pub_time": "20:35"
-  },
-  {
-   "keyword": "한국항공우주",
-   "title": "KAI 소형민수헬기 2호기, 제주 닥터헬기 예비기로 도입 - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52dUV2cUVoTkJqeHNQNnNtQm9kME40TEFNMUlBOHlFNjNNb3N4YkFPeG9NblhSVElibDdETlhBd1Nma3dFMnBSMFlCVUpfdWFJ?oc=5",
-   "source": "매일경제 마켓</source",
-   "pub_time": "20:17"
-  },
-  {
-   "keyword": "AI",
-   "title": "'AI의 모순'이 시대정신‥올해의 인물은 '속도조절론자' - MBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01RW9zQnMxb2gwOHlHNG8yQ0pfem5WQWl2NUhCTGZNRTFvYmFNS1VUdGRBTF9FSE55WDZiSm0xQ09zQlphT0YtV0NtUUFLTkhNYzJKSzdUUW5nVUVpVXF5M0J3dnROajlnekdjOER6Y0Q1Q3RNRGdhU9IBeEFVX3lxTFBMdXhZa1Q3djFVZGFybXhCUktRSXFMZ1JJWnlyQ3ExSFE4X1ZXOElXa2NaTjFvc25LU0NvVDczRDlqVVFxZ0xrVVAxN1FUTHROOEFTVFJoYXNLcEprMkRYRmREQ25JZDhZUmFmTzFyRU9BNDFFQ0Q1cw?oc=5",
-   "source": "MBC 뉴스</source",
-   "pub_time": "20:26"
+   "keyword": "엔비디아",
+   "title": "델, 개장전 5% 하락…엔비디아 AI 인프라 통제 강화 여파 - 마켓인",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94amRJVFpUaFR1RWUxTHQwY0g5akxHc1ZTM0htZkk3NVl2MTRQSTFhaUl6dXlwdEtEMkZOTFFET2QyUkpTdEhzMjJvT3RYOERXdy10eFNXRmhWSUhad0JoUjRSWVhvNXc1R3JaR1ROVG1zWE0?oc=5",
+   "source": "마켓인</source",
+   "pub_time": "22:05"
   }
  ]
 }
