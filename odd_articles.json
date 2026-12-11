@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-11T10:06:28.360103+00:00",
- "run": 589,
+ "saved_at": "2026-12-11T12:06:34.243996+00:00",
+ "run": 591,
  "articles": [
   {
-   "keyword": "AI",
-   "title": "[특집] AI와 함께 노는 시대가 왔다! - AI 콘텐츠가 바꿔놓은 놀이 문화와 창작의 경제적·제도적 질서 - 씨네21",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KS2dZYWZXeXFLMGNMSjd3WDNyYk5Qbk9lVnpnM29XOVM5YkE5dk1lNENjOU1zMDYtcXQ3WmRra1F3cGVRV3Z0RXdLb21lbS0tdVgydVR3?oc=5",
-   "source": "씨네21</source",
-   "pub_time": "18:05"
-  },
-  {
-   "keyword": "피지컬 AI",
-   "title": "‘전국민 AI 경진대회’ 500만명 참여…내년 AI 에이전트·피지컬 AI로 확대 - 매일일보",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05R1d0WjZOX18ycHNiaXpDZ3dqWnZ6X2VtaXpoX0xROUMydXVkZzlFckxnZEVWdVdKdEJkYmY0LUk3Q1g1RkNPejE2RDN6SzFaQVo1aVVKQllUd0RiY2NNSF8yY1c?oc=5",
-   "source": "매일일보</source",
-   "pub_time": "17:58"
-  },
-  {
-   "keyword": "삼성전자",
-   "title": "“전국 1위에서 삼성인으로” 영주고 신주원, 삼성전자 최종 합격 - DWBNEWS",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wai1UMUJyX2dYOGVuY0RxcTlyaW9ESC0wS1l5dkhjWGJUUmxLTXFISVBHVFR3cFJmSTl3Q1F6dElXVGF0YzUzVG5pd01NOTFMMUhDN3NjdkplWmJoSThweEpWV0F4NmJz?oc=5",
-   "source": "DWBNEWS</source",
-   "pub_time": "18:01"
-  },
-  {
-   "keyword": "석유",
-   "title": "내일부터 석유 최고가격 인하…휘발유 1,724원 경유 1,713원 - KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IMEN0cUpBeF96aEhuUkhxeUxVMmk3VHgzSG9PUkhoTFhMdUFaSFpENmd1LVZDVWVNVVRNSm9tWFFyMW13azhCMDlWWXdtSVpSOURxX0ZkMnIwakU?oc=5",
-   "source": "KBS 뉴스</source",
-   "pub_time": "18:05"
-  },
-  {
-   "keyword": "현대차",
-   "title": "미래에셋, 현대차그룹 퇴직연금 꿰찼다…임직원 선택도 '1위' - 뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mdXNKU09CNVI3M2FITkFVSHJwN1BsVS1tWWlYMHR0Ui1nMDNoakpNaUhOWHFRV0xsdl9NRzJTd1lvdHc1WDRqNllTbmlLMS1Fc0xaQ0VSRVhySjdYLXZv?oc=5",
-   "source": "뉴스1</source",
-   "pub_time": "17:39"
+   "keyword": "생성형 AI",
+   "title": "춘천시 AI 영상 교육 수료생 106명…목표의 두 배 - 프레시안",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90TDBGNGpwVVE1RXQ5OEU5bWJrMXdmQ2RmMDZlTlB6amZBNDI4cS13NlVyazFHM0RaVHVuMElFdzRLV1lsbG5DUV9GRzVRWmFXM3ZJV213VW5JS0VfczRmQ1NBdkRfX2JSelVV?oc=5",
+   "source": "프레시안</source",
+   "pub_time": "19:57"
   },
   {
    "keyword": "금",
-   "title": "세계금협회 \"내년 금값 최대 20% 상승 가능…中 수요가 변수\" - 연합인포맥스",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FWTlyR21SQ2xNaFZlUlFoRk1oT0RMZHRscWh3a1lZN2s1NmRRNWQ3VEs0M0VscXQ4SU9QbThiVk5yVzR0RDVGbGVJQ2wzWXlJZmltcFZlYUVNV09xSV9BTkFYMFhrV0FRaFlfZjY0akM?oc=5",
-   "source": "연합인포맥스</source",
-   "pub_time": "17:35"
+   "title": "이희원 서울시의원, ‘흑석동 한강진입 보행로’ 조성 완료… 특교금 5억원 확보 결실 - 도민연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UaEV6NllwWEI5Rk1zbVo4Umt3SFJ6Smp6eU5Idy1kVXVaSC10UEdlSjFtN2FXZElBeHRndGRiZU1xUnUxemlDcUJzeThNZXpHQTdBVlNEWV84NktmXzV4QzFBVGdsSDBmZGc?oc=5",
+   "source": "도민연합뉴스</source",
+   "pub_time": "19:56"
   },
   {
-   "keyword": "트럼프 대통령",
-   "title": "[G20정상회의 D-3]시진핑, 13∼16일 방미…트럼프와 4번째 회담(종합) - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UR0FqdVZDcWpfYzY0V2JKM2RNUm5GaTJKdzBoYVpZWldKdmpIQlVRRzhmQmR5cTNZLW5JNXZ2RlZCZjl1ZGE1YUVITUZPbXY5ak0wUDBDMjRia2g5RUwwWtIBeEFVX3lxTE5VUnBDb00zOUg4bUZUN1ZOSUF6UWJ1cGJHLWZHYmNmanVvc0ZwRlRKMXZlSmI2WDlqSEliUmJkZ3p3U1lMOVpTWXZvQm13UUJyOGJURUx4cVdxWW1NeGRDVFg1aGFOaVoyQjBFRWs0SkY3ZHFPSVdTOQ?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "17:42"
+   "keyword": "2차전지",
+   "title": "전북자치도, 새만금 이차전지 특화단지 성과 공유…신규 성장동력 발굴 - 웹이코노미",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wUl9pVDZoaGlKOWVfblBwN0NLMGFpU0IwWHFXNll0UTg3bWlZOEc4UE1HcDVScFNkRWt1VnhkWC1jNzRxc2NsLXpOUHlMbXJTcTBZU0FscDlTVzc4WWJPMTZEUzZ5N1hfZUQyU1NMRXV6dw?oc=5",
+   "source": "웹이코노미</source",
+   "pub_time": "19:37"
   },
   {
-   "keyword": "SK하이닉스",
-   "title": "웨이퍼 쏟아진다…SK하이닉스, 후공정 병목 선제 차단 - 서울경제TV",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03cTdfZG5CZVpOWkE1bm05cHdQdnRZX2JRRW5XMVQtYWxiLVVXZzYwYUFHLUFWUGtlRmVTeUxyRDFBOTY0TGxkOXVJTkpwcGtzeVlkeXlJN3REU0l5R2hGQkt0TnQ?oc=5",
-   "source": "서울경제TV</source",
-   "pub_time": "18:43"
+   "keyword": "전쟁",
+   "title": "네타냐후 퇴출되자 유가 급락‥'국제 왕따' 이스라엘, 이란 전쟁 출구 찾나 - MBC 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00Ym5zR0hCMy05dFExTmw3R0RKRV9wY3czVUtNSnN5dGZ1TUhKWS00aXhaY1NRZXpjM3NCSmZtejlRUEtfaUhFanZEQ0RGMzRBUFdoZjFESzNseHZ6TnV4SGRqaDZ1VTU5VkVMcjdIV3ZmblhqV3Foa9IBeEFVX3lxTFBWZXhBZDFHY2tKbjJVN19Hb0F1Qndya1FkNi0tVEozTHcxVUV1bUJMZWh1eWwxaG9BWTV1QVk5Ylh6MUNySjVGUGltMGZmb21RbWZwakdrSFFIZE1pVDNnbGRDOUhQalpXSmItOThJZnRuZTg3WUw3Xw?oc=5",
+   "source": "MBC 뉴스</source",
+   "pub_time": "20:32"
   },
   {
-   "keyword": "화학",
-   "title": "원자력연, '핵종 이동 지화학 통합 DB' 공개…고준위 방폐물 안전성 평가 자립 마련 - 중도일보",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBUWRaS0ZqUGhqUmJvamlqNnZqbHlnQVhIVlNGclIyMnpJSWJob3JWZTZ4S1ZMUThDZi1BaW9QNXl0ck5HMHptcjc2TEd5Rmt5Y080cFZ5TWxObGhXMEROWFdCbEo?oc=5",
-   "source": "중도일보</source",
-   "pub_time": "18:23"
+   "keyword": "비트코인",
+   "title": "업비트·빗썸, 비트코인 새 콜드월렛으로 옮긴다 - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0X2ZHN2pTOEFVbGV4dFE1OUxnZUtUbWtHQVBGZzlDWjFCZmt3aktmdG1ScUd2bU90S0VNdHNrdVdheEhsSEJSRjh5WklGUnpBS0N5RUNYN0FJQQ?oc=5",
+   "source": "파이낸셜뉴스</source",
+   "pub_time": "19:45"
   },
   {
-   "keyword": "로봇",
-   "title": "엑스와이지, 세미 휴머노이드 로봇 ‘듀스’ 모듈형 설계 공개 - 물류신문",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRaFhBbmJEa21zbU5MU2x3eU9NSG1kWWh4Z2FQVEo4amlhYUZtdVpxQUk1WUFleUpJX1czWjBNZklVbEpOaHNkaTZaaWtuU3lIQWxPYkMyQmh5dTIwVHhlTldDOVc0UThZVGZv?oc=5",
-   "source": "물류신문</source",
-   "pub_time": "18:07"
+   "keyword": "화장품",
+   "title": "“화장품 만드는 회사 맞아?”…전 직원이 AI ‘열공’ 중인 뷰티셀렉션 - 매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LZ0otMHltV3pXd3dHaF9hZFlFYzNxc1dWNUIyaWl2eWExOGxHQ2FvYlVaN1ZXOVB2YVpmMmphWk1nd0d1bDdrT0ZncnE0TWdJVFJZVFRR?oc=5",
+   "source": "매일경제</source",
+   "pub_time": "19:57"
+  },
+  {
+   "keyword": "삼성전자",
+   "title": "\"삼성이 선택한 이유는…\" 마케팅 전문가가 본 '갤럭시 이어폰' - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMTE1VktFNHlMekZGOFNCaDlqd0ZDeC1aXzhMYmpVWWN4b2puVjZkRmFsU3U2T1AtZXFBN211Y2Y4Um9CVm1GWlR5blNSM29SZEZDVnV6TWM5Zw?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "20:04"
+  },
+  {
+   "keyword": "방산",
+   "title": "K-DEX 2026, 글로벌 방산협력 플랫폼 도약…수출 상담 6조원 - 뉴스투데이",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jTlNDbVVnVHRQdWtZTHplN01ObGprRlktckhEbzJzMVB5ZDBXNmd4V3hDLTBlOEhuRnZqbXUyUnBxRHBqODFQQnNMN1dzLV9tckMyUVRHY2Z5clEyQlE?oc=5",
+   "source": "뉴스투데이</source",
+   "pub_time": "20:35"
+  },
+  {
+   "keyword": "한국항공우주",
+   "title": "KAI 소형민수헬기 2호기, 제주 닥터헬기 예비기로 도입 - 매일경제 마켓",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52dUV2cUVoTkJqeHNQNnNtQm9kME40TEFNMUlBOHlFNjNNb3N4YkFPeG9NblhSVElibDdETlhBd1Nma3dFMnBSMFlCVUpfdWFJ?oc=5",
+   "source": "매일경제 마켓</source",
+   "pub_time": "20:17"
+  },
+  {
+   "keyword": "AI",
+   "title": "'AI의 모순'이 시대정신‥올해의 인물은 '속도조절론자' - MBC 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01RW9zQnMxb2gwOHlHNG8yQ0pfem5WQWl2NUhCTGZNRTFvYmFNS1VUdGRBTF9FSE55WDZiSm0xQ09zQlphT0YtV0NtUUFLTkhNYzJKSzdUUW5nVUVpVXF5M0J3dnROajlnekdjOER6Y0Q1Q3RNRGdhU9IBeEFVX3lxTFBMdXhZa1Q3djFVZGFybXhCUktRSXFMZ1JJWnlyQ3ExSFE4X1ZXOElXa2NaTjFvc25LU0NvVDczRDlqVVFxZ0xrVVAxN1FUTHROOEFTVFJoYXNLcEprMkRYRmREQ25JZDhZUmFmTzFyRU9BNDFFQ0Q1cw?oc=5",
+   "source": "MBC 뉴스</source",
+   "pub_time": "20:26"
   }
  ]
 }
