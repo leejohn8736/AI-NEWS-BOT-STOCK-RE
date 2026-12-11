@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-11T14:06:23.617942+00:00",
- "run": 593,
+ "saved_at": "2026-12-11T20:06:29.961929+00:00",
+ "run": 595,
  "articles": [
   {
-   "keyword": "SK하이닉스",
-   "title": "코스피 힘겨웠던 하루.. 삼성전자·SK하이닉스 급락에 위축 &gt; 뉴스 - 지데일리",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DT2tSWndIT0dZNndUTGY1QVEyUkNuMmZqZzhka0hlejRBVFJVcVdyNHNidnp4X0VDTV8ya29mMjVGcW9naHRjV3c1M01yclJoa0c1QzNOS0ZNYWpOT3Z5MFBBSXBaNF9vZU1QQQ?oc=5",
-   "source": "지데일리</source",
-   "pub_time": "21:58"
+   "keyword": "AI",
+   "title": "AI가 바꾸고 있는 일터… 당신의 일자리는 안녕하십니까? [더 프롬프트 플러스+] - YTN",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LcTBXbUVIQ2RGcUVUWVV6N2g1VVktLVRWUjVfODVKZ3VRQUdrRXBEUkJlUWhlSEFsZl9SZFdERjBhaGpMaFBOQmgzOUdqRlNLQTJVMzZJMEREcDlZTUh0U2lMWGpUYTctSURBQVNTaVF4U0QxN2xn?oc=5",
+   "source": "YTN</source",
+   "pub_time": "04:56"
   },
   {
-   "keyword": "배터리",
-   "title": "테슬라, 적정 목표주가 345달러…로보택시부터 배터리 등 주요 사업가치 반영-웰스파고 - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0weFZZMVQtdFNIeGlUYnVudkp1X1VlZUt5VG1wWTBieEpHbWd6dDluWnl5MVZ0WkxtdTVWODVkb1Y1d25TQ18zcWZYOF9oWXdPWWxWdFllclVmb1Axcm5lc3l2UHFiUC1pWlc1VTBINlh2Mk0?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "21:40"
-  },
-  {
-   "keyword": "항공",
-   "title": "화성특례시, 우주항공산업 클러스터 허브 조성 본격화 - 에너지경제신문",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ILUtvRzBPb0lON2xlZVlBSjNnejRqb2dteVdPX3c2Uy1sUjkzQUFqbTIySGFMc1ZJbEtnUlJJb1hUSmk5LUJoQVphTFBrbVdEVUIwMkdQQXhQckVqeHZuaXd3?oc=5",
-   "source": "에너지경제신문</source",
-   "pub_time": "22:58"
-  },
-  {
-   "keyword": "생성형 AI",
-   "title": "동아보건대, AI·스마트 기술 접목 미래 정원산업 인재 양성 - 호남교육신문",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mbTl1ckNWdks1TGVmVzcyN0p3UUdZbDBzeEZ5bHIxcUQyeUVLVThLSHdGMTFZTl9BVEVWSlBPVkdRMEFOXzNRVU00THEzckUtMWxCZk5DSFBKS2dSaWxoUE5OTzlXRmUzQy1ISg?oc=5",
-   "source": "호남교육신문</source",
-   "pub_time": "22:31"
-  },
-  {
-   "keyword": "보안",
-   "title": "국가AI전략위, 양자보안 전략 논의…“핵심기반시설 PQC 전환해야” - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MSGplV3hESWI0NWJSbVhRcjZDb0ZpYUE5ZjVRLXVWU3ZEWVFKYXVkYkF0NEhwYjloLUlTS2txV2JwbkQ1U2FfaDRuRW5GZw?oc=5",
-   "source": "전자신문</source",
-   "pub_time": "22:41"
-  },
-  {
-   "keyword": "금리",
-   "title": "금리 인상에 커진 부담… 美신용평가사 “내년 만기 사모사채 올해 4배” - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMUNuaXRnWnNjYXJmMXY4VnFZLUVsUzRhZWpiS3V6Rlg1TjlvQmNuc1VUcW84M251RWVQYnMwVy1zZXZuY3BBanB4QzVvd2pYSnFNdzQzQ3ZsZFJYWFRWOUJ2Y0pjaUk5Y3QzVTVxRWFpTmNWQVVFendTcGFtcy1DaWxyUGVuNHcyQWlLNk5jQnRYQUw5RGptVFE4TkV6Z9IBsgFBVV95cUxPUmFUbVYzd2NCVm9heHY4dU1pNld3dklZVkNxT1B5eUhPcXlzNExsb1hoNW96eVpkVGtBWUdaRHR3bF94bVhDUWptVzRlM3RaZjItbDFKZmpjXzlEVHpDRjdKMC1lczBFQk1MSk0ycnlCR3Bsdmh0NldEd1VsWWhKVF9ZOVYybWdqUkdpSGxReXltSmJWMDVRSlZZTk5zSjlOMmRuRnBiaWJBcFd6Wi1DeXpB?oc=5",
-   "source": "Chosunbiz</source",
-   "pub_time": "21:47"
+   "keyword": "유가",
+   "title": "[뉴욕 금가격] 유가 급락에 상승 후 반락…0.4%↓ - 연합인포맥스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16ZXF6RUtwYVlaOFYxbERnZ2hmVURfTVh1MHhzTkliWm9odk45LVNTd1UweE1hM25DYTk5MHNTVlc0aUZCUlV4TjA3dXoydDk5WUtOSV93OGl5dVEtenphNWEtY3NUWmtLdE9UVFN4cEs?oc=5",
+   "source": "연합인포맥스</source",
+   "pub_time": "04:52"
   },
   {
    "keyword": "현대차",
-   "title": "현대차 울산4공장서 작업자 끼임 사고…의식불명 - 매일일보",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCMmZpaTlBSUhYUk03ZktoVFZPcVUxcVJtR0I5Ui1lUTJOMmRxQUxiWHdVWWxtaGprWHNGb1RSdWFVRlVSTDFvOFoyMGdYRzBCbTlZSWdHZUxPVDJuTDJWVWtRbDQ?oc=5",
-   "source": "매일일보</source",
-   "pub_time": "21:57"
+   "title": "“부품사 AI·SDV 전환 지원”..현대차그룹, 2030년까지 8조5천억원 상생 협력 - 데일리카",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pQnN3QVgyTUpVYm9mVHozR2c2TzI5WnhhdHRYZmR4ZzlNQXVGUlUtZUlDUVV1SHVobmhmZjc0aGlwaVhPV0FBcmVRdkswS1pLX0JVdWxSUWIwRm0zcnJ0YUI0RXlFRWFCVU1ta2ljZWoyRFhhdXc?oc=5",
+   "source": "데일리카</source",
+   "pub_time": "04:34"
   },
   {
-   "keyword": "금",
-   "title": "[오늘 금시세] 12월 10일 순금 1돈 얼마? - 금강일보",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vZDFjZ3Q0endZVFNBYlBJZ0syRkVVS09UWGxFMzlwZVBCQXhrM1plRFJOdTRQRHFLdHg4anFSVVAzcU12NkpyM0huVGFjVFhMeWpWOVlDRUZNekx5WXRLMVk1Tmd5WGlhVVE?oc=5",
-   "source": "금강일보</source",
-   "pub_time": "22:15"
+   "keyword": "비트코인",
+   "title": "실시간 업데이트…금리·암호 기술 우려 커지며 비트코인 하방 압력 지속 - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzBDZTZUdXRfNTNZX3dNTFNDQWJNd1JaZEMzbEZ5U2dXNC1Ea3hNRFdDc19fM1E5M2ZENHk5SlI0WFhVSjJ5cWFmZXZ1NENMOEppYXphZ0Fzanl4eWloWDZvR2ZDTjFmbFUtRkhfeEVyUHFXVzNGbXN6dmhiaHBHOHJ4V1Bub2x4Nm5lTGZKSjYyNGdXeWZMTW1SNEphNzhWdmM3M0N1cw?oc=5",
+   "source": "CoinDesk</source",
+   "pub_time": "04:52"
   },
   {
-   "keyword": "석유",
-   "title": "석유 최고가 6개월 만에 60원 인하…휘발유 1,724원·경유 1,713원 - KBC광주방송",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94ZGJzNnpSMDllTUlhMVBqTFFqSmRmWTV6dXFQSEFEckNtLThIeXNwM2RaSkptVUhWaDlNdUJLYVRORVc2RmljUkZuSmx5U0JIY1N1Sk5DRE94UnJKektCOTlB?oc=5",
-   "source": "KBC광주방송</source",
-   "pub_time": "22:10"
+   "keyword": "반도체",
+   "title": "[美특징주]브로드컴, 월가 AI 반도체 최선호주 부각에 주가 9%↑ - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdmdNWUtkR1RIckpySmRKVjRBLVo5YVhRR2pwV3c5VG9WRGhDZHRTMnhpTW04ZzhBaXdQSWlxNDJJZEh0SlN3UFJyQmJ4cVcxWWUwemg1UURiWkZHSGVuZVNueUhZNFFNRjR0aXF0NHVndmJUYVdMeDVrWWZUV3c2Mg?oc=5",
+   "source": "이데일리</source",
+   "pub_time": "04:58"
   },
   {
-   "keyword": "엔비디아",
-   "title": "델, 개장전 5% 하락…엔비디아 AI 인프라 통제 강화 여파 - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94amRJVFpUaFR1RWUxTHQwY0g5akxHc1ZTM0htZkk3NVl2MTRQSTFhaUl6dXlwdEtEMkZOTFFET2QyUkpTdEhzMjJvT3RYOERXdy10eFNXRmhWSUhad0JoUjRSWVhvNXc1R3JaR1ROVG1zWE0?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "22:05"
+   "keyword": "카카오",
+   "title": "카카오, 스마트폰에서 글·사진·음성 등 동시에 이해하는 AI 모델 공개 - 아이뉴스24",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QcTlvNGNod29GSHphWWZ3MlhuYXd1Q0N6ZU1YaDZqZXZHSFZVQzJaVkU0QmRFVlVmYlBmXzYta0VncVNONlpOaFhiWQ?oc=5",
+   "source": "아이뉴스24</source",
+   "pub_time": "04:46"
+  },
+  {
+   "keyword": "전쟁",
+   "title": "미·이란 전쟁 위험 완화 조짐에 반도체주 반등 기대 - Investing.com 한국어",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IQmFJRDhEMlE3Q2xJZkFybmFpVUZnNFZVZHl5ZWs1QXNnM0tqOEczcERLcWk5X3JveFpFVmZFY3dGV25qZXRMQjItSXlfcGVNNWZydjR0RzVvU2RpYkdlcWVSaFBiNzRzYUdGT3lJVEo?oc=5",
+   "source": "Investing.com 한국어</source",
+   "pub_time": "04:46"
+  },
+  {
+   "keyword": "조선",
+   "title": "충주시 농산물 브랜드 ‘충주씨’, TV조선 경영대상 5년 연속 대상 - 경충일보",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52V0p4N3pNQ21zWEFtT1Y1V0RRZ1ZxWnB6SGxCYlVsdVVzbTZ3VkE2Q28wY21BSUc1VG9jUlBNSTBYeVVCMzFvOFVMVWRaSi12X21GSmFxSXo?oc=5",
+   "source": "경충일보</source",
+   "pub_time": "04:53"
+  },
+  {
+   "keyword": "안보",
+   "title": "美전문가들 \"韓·대만 안보위협은 밀접연계…韓 개입 불가피\" - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04emJqRkF1ZVFLSEFpaXByUVB4Yy03ejZaRFBFRjBoeEE5UmhRY3JqSVNpX2JrTmtPS2o0LXF6aHJsbzZsWDBFcVJmRElhQVY5VnZBbU1BVDFMVlHSAWBBVV95cUxNeTRodGc2T1NWelA0bkZEOXZpMjJ5ZGNfZGVTVGlyVDUycEZzSnFBeVJrdjVjb2hIbWdGZEY3SmlJQXllSWIwa1d5aHZYTG9VbHpacXdxLWZidE84V1ZvcjU?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "03:46"
+  },
+  {
+   "keyword": "젠슨황",
+   "title": "빌게이츠 \"기업 이사회에 '이래라저래라' 안돼\"…트럼프 비판 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByVXNtRGZIem1JazFKelBvV25jNVhwMkRzc1hVY2taZHk3VTBJZ3ZDU2JiYVgzSFA4SHBoUzdiVDk1SnBIdS13LU5feWZSdTBfYTZnTzRTMDdnT0nSAWBBVV95cUxNeDdyLUNKR3RLX29rUmJMTWk0S3FGcHF3QUo0VEdqOGljNENPOWJ4NFRkdV9PSTk2MTdHaXhQa0w1eTVfYkNzSGhhSW53ZEtNbzIzdDRFRE1VSk96ci0wdzI?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "04:50"
   }
  ]
 }
