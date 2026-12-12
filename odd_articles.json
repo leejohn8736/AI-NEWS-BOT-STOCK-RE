@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-12T02:06:25.649594+00:00",
- "run": 601,
+ "saved_at": "2026-12-12T04:06:25.578348+00:00",
+ "run": 603,
  "articles": [
   {
-   "keyword": "카카오",
-   "title": "카카오페이 임직원 산타원정대, 취약계층 아동에 따뜻한 온기 - 아주경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DSnl4WkxhWWlEVFViX0JiTnFBUVV6Y2NtQk1YLWhTajNjQ2xWRDlUQTFtWWRTa1h3Z1p5czVPd1ozQnQ1ZkRkVEpQTWhxZlJ5V2NHWnNoOTBKZ9IBWEFVX3lxTE9vSWJmeTBRb3lOWnFENWxYQk9wVDhtUXYyRFJlY2xrWTk5b2g0dkxVblFkYUlhdXBtTkxLSWFZWk9MRHNmSEtxWlZwZGFxZnBJY3ZIdkkxWG8?oc=5",
-   "source": "아주경제</source",
-   "pub_time": "10:00"
+   "keyword": "주식",
+   "title": "주식 투자 1년, 자동매수 얕보던 나였는데 - OhmyNews",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RWGE0bUhPSmVkN1dOWl9OVERORmNyN1ljQ3RwVFpxS3pkblpoRnpjbzNpNVRpa3VmRXVkQzZ6VzV3Tl9RalJ4aFFpMm93a2h6cEFiX3k3aDctWVhYZG1hcEpTemk1VzdsMnRLdTdybzBVUzVQaGpv0gF0QVVfeXFMTkdWZnJlWXhRZGIza2dtb0JSWWR5N1dTdmQwUDFfUFpNWlNVQ2Z6bU5LUkR4U0lsdFNRcC1SeVpoQm5kWjI0ZXc3elhINnJtQUpTSGFZY3lva3lUamZmN0NoeW96X28xZWxyb3NXeW9GdzM1YXU?oc=5",
+   "source": "OhmyNews</source",
+   "pub_time": "11:52"
   },
   {
-   "keyword": "삼성전자",
-   "title": "기술 추격 나서는 중국…삼성·SK, 차세대 낸드 확보 속도 - 뉴스톱",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oakJOX3F3RzFXNlQ2UkI0dm9tdjNnSVRscHlLR184LWJuMC04el9NT3F1MVFfaDk1OXNEdXRjdWVjMmRXZko3VERhOWptd2tDMkc5ZjBYdUlaLXktN1E?oc=5",
-   "source": "뉴스톱</source",
-   "pub_time": "10:00"
-  },
-  {
-   "keyword": "부동산",
-   "title": "빚에 기댄 수익률…서울 부동산, 대출 70% 끼니 연 12.2% - 한겨레",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kWlhFU2dfLWNsSHd0VW5mdTJLWW9WODdaZmxtenFaN0lwd1VJc1diWl9Tby0xNDdyVmdJUzRLcTVNdHRzTENWZjdnRXhxNFFVaURndUQyTTdzZzQ3Uk41MGFrRXphblU?oc=5",
-   "source": "한겨레</source",
-   "pub_time": "10:29"
-  },
-  {
-   "keyword": "의료",
-   "title": "강원도, 지역완결형 응급의료체계 구축에 머리 맞댔다 - 동방일보",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xZEkxYjNlOENnZHF3RVZSQzdFRkFZNmprSWJpb2VPTG1wWXFMek9vakVqdFZubmx5ZEx1eTJHdUxyRWhyQnVSQmpKNnRnaHNoY2hjX0NxNHlDbndra1dKb2h4aUFHRGZaTm1PaWI0U0pwOVk?oc=5",
-   "source": "동방일보</source",
-   "pub_time": "09:47"
-  },
-  {
-   "keyword": "사이버보안",
-   "title": "“ 10대 국가전략기술 시설 보안 강화”... 국가안보실, 민관군 사이버안보 공동대응 회의 - 보안뉴스",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56a0pGRVZVTXBqOVBFZGFkUVk4bkd3MHdWWG1famVsNkhFY3FMQjdrT204a18zMHVlT0ZLUEJsWTlITExDdmw0cWdsSi1ZT0liYm56Z2tNMW01M1lfTm4tN3kweXhWektBbTdv?oc=5",
-   "source": "보안뉴스</source",
-   "pub_time": "10:21"
-  },
-  {
-   "keyword": "해킹",
-   "title": "'AI 해킹 대재앙'이 벌어진다면? … 대비 방법은? - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUNXRDN1g5MlZSdzZvUVBRT2dfbE5jNkl1Y3ZSVFBfd3ZQTUhGYk8yQTA4ODBkbjl5bmFRVDZuWFN5T3MtUnBJajRFem1YWVU2UzdWZ095SWRtVkZDR1HSAWNBVV95cUxPUDAwRHZMbm1JeThISTJNcjY2OTcxcGxJRE1kSkFsZUtxS25fcTN6MUtOcnZpMDhBYmsxMDNOcWVId3RjMGZYbnN2Z01WN3pJT2RBM3U0d0ZYdEFnNHREU0hGLUE?oc=5",
-   "source": "BBC</source",
-   "pub_time": "09:49"
-  },
-  {
-   "keyword": "게임",
-   "title": "[게임위드인] 칩플레이션 비집고 들어오는 클라우드 게임 대세 될까 - 연합뉴스 한민족센터",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Pdm4wRTVWYTdieXNQYWRTNnhXbURUelhRQjA3dHFCNlFrbUQ2SDBqbC0tX1BkM0ZpWFlDMjl3UmJtd3d6cUY4aVlzSm9EcjI4bm5vdU5JTGdrMm1Fb0NnWTR6MUx3eGdtVXJHaktRWDZpUWRf?oc=5",
-   "source": "연합뉴스 한민족센터</source",
-   "pub_time": "11:00"
-  },
-  {
-   "keyword": "원전",
-   "title": "트럼프, 빈살만에 약속한 원전 지원 보류…“이스라엘 수교부터” - KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uOUdCU1JCR1lmSEFHd1NiR25XQTUxLWxPa2I1RTZiblNxelZKb2E5UFFydk1pbU1ZdW10RmVWVko3QklPdmNzQ3dJbWhURWE1YVY0ZHN5NGlHQm8?oc=5",
-   "source": "KBS 뉴스</source",
-   "pub_time": "10:47"
-  },
-  {
-   "keyword": "토큰",
-   "title": "Jupiter 2026 연례 보고서: 사업 다방면 개화, JUP 토큰 가치의 지지대는 어디에? - PANews",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mdDFCOHdWa1YzemZhb2VUN3ZYbUNwTWZWWFdPOGdEd2RsbFA1N0ZWWWlwdFRtekpzWFZuYjktaW82SUJ4djdvdm5XX1pZU0RJYmphZC1sNmlBWnhwN3NHb1dtZFJvc09saDVwaDZTREFOTFVFQmRmdEdld3JOaFk?oc=5",
-   "source": "PANews</source",
-   "pub_time": "10:30"
+   "keyword": "현대차",
+   "title": "현대차 아이오닉5, 배터리 결함에 외장 부품 오조립 의혹까지…품질관리 도마 - 뉴스필드",
+   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNQWFEZE5fVnZiQ2NldE9fSklWWnVnR0twZUhKNDlwT2psZjQySlBWeFREQXF0azNMYkRtWHB5NUxGSmc5UnE5eFFIRlZibDNrQmNzc0FQdm9oQXhBRlFqd2JqSGFpTlJ0R2gwd21mcmZzSERrVzNFdVBLUkQwZHdQNjc0RlI3Z0FrdzZXajFRRUFJcGhEb092YVh0VWlvc0pXQjFhVUJ1Yzc5ZHplYXk0VWZUcnN5VVhuTlRYaDdDaDhMUmkyZ0t1N3p4YnFrMlRWcFR1eGRITDNEZXBkQjFtQ2dxRE4zWnhIVFYxQUVWWC1lX3VuSFBMNnc0UEJzMUhWWm5saEc5U1pfWWVVM2NlRGdpbGdQOGotU2VaZUY0ZVVqSFNOUzRMQURUWU9lYVlMbUJaVUZIZTNBVndWWGlpZmln?oc=5",
+   "source": "뉴스필드</source",
+   "pub_time": "11:51"
   },
   {
    "keyword": "헬스케어",
-   "title": "“산타할아버지, 제 계좌도 들러주세요”…지난 연말 가장 많이 오른 업종은? - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKV3dUcF8tVUp3UDk0a2huQjlPRUE2TDJkZ19oUjBGd3ljMWV2cHpIZFJZdU5fcTR4U1BPR1NqMWZ0T29kRnNaVXdheER4ZWd6c2c?oc=5",
+   "title": "산타랠리 10년 성적표, 헬스케어·반도체 웃고 은행은 매번 하락 - 서울경제TV",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzdGxySWtMdHVRTjhYalVMeWd0TlJnZ3puSHNsVDh1c2pxeHRQSWNlMlkxbV9UTWt1S3VVVDZVOTlGaFpFeDJZS1dpaW5tUDVkX21yTUtkT3B2aXZTYi16MngzOTc?oc=5",
+   "source": "서울경제TV</source",
+   "pub_time": "11:46"
+  },
+  {
+   "keyword": "부동산",
+   "title": "2027 부동산 전망 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwa1M1MXFQT3Q3VTk4U1NHOV9lcnAxTGtVTFMtSDRmU1pSeGQ0bkdNc21pdjg3cGh2SlNOVlh1Mi1fOEVjRUxYbGtyR09EeWtDMG8yTWZYcDV6ZExSMjFZM1pBVXluOEhtTXk3aVJNaUNoQQ?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "12:52"
+  },
+  {
+   "keyword": "해킹",
+   "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증 - 매일경제 마켓",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12TWwzYnlZN3lENWJWdFZwNnhjN0s0bkVoS1R6UGwzbVpTRVk0Qkw1QUk1NGpaYlJ4SU00VVEzZldQMlMxV08tOE1pU3NJUGt0Z1E?oc=5",
    "source": "매일경제 마켓</source",
-   "pub_time": "10:04"
+   "pub_time": "12:51"
+  },
+  {
+   "keyword": "트럼프 대통령",
+   "title": "'연말 휴전 성사될까?', 우크라이나와 러시아, 트럼프 휴전안에 지지 표명 - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoY1I2S1NOT1ZlLVZuR2RHLWpqNFRFalcyNjZ2SkdpU1VLSHdYTkc2cXhoRTNvY1h1eFE5Yk9adEJmdThDbzE2eE1qUU9PT0xTTjdLbUZ4TzZaVlNIM2fSAWNBVV95cUxOQndNWkI4dVNqZ1BnU29tOUZqWFB2VzFoTzFQU1BzRG1lY2V3aDBiLTRESHRYd1hBY1pfNXVzXzhDQWRsdjdQQjRZUlZiUDROSHFDYmtLNUtpWnhSbGwzVzVwR0U?oc=5",
+   "source": "BBC</source",
+   "pub_time": "12:11"
+  },
+  {
+   "keyword": "데이터 센터",
+   "title": "머스크, 데이터센터 소음 소송에 ‘만리장성보다 높은’ 19.5ｍ 방음벽 추진 - 동아일보",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EaEFRZjIzdkNkYUV1VUx5NDZiUU1VZHYxVklLM0p2elh5UmlkMUZFMENHMTYwUWkzdndoWDZiU0dURkZPdEZMR2k4bmZjSWY2UlRrZlpnUXBGTTdKaHc3MzU4U2htVk5BdUxKeEhKcHhUWVXSAWZBVV95cUxNTjUyaG1SaW5XMHFKb0tjdEg4U3ZuTDcyZkxQcUs3OVdKamI1LWJROXNHbWZCZlBLTC1UXzJuRy1RUUJQd1FhY0dmRE53U0xYX0g5RkFkVGtxZGNZZktuSWRsQmsyV2c?oc=5",
+   "source": "동아일보</source",
+   "pub_time": "12:26"
+  },
+  {
+   "keyword": "여행",
+   "title": "부산 해운대 온천 여행, 겨울 바다를 바라보며 몸을 녹이는 클럽디 오아시스 - 여행레저신문",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5ZGl5bHo2RW04a0FGamE3bDFCeTBzODl6cUEyX1JjSDQ1RVhxRkVTaG9jLUwtcENxVno3S2FQanpQMk9xNXFFLWJqcFd4ZzNHRDBySXNicnotbGRHS2lqc1RCUWNZcXVoV1JXQUcycFJKVHk1dFYwT0l5c3hheHc?oc=5",
+   "source": "여행레저신문</source",
+   "pub_time": "12:00"
+  },
+  {
+   "keyword": "의료",
+   "title": "외국인 환자 200만 시대…K-의료관광, 진료 넘어 귀국 후 건강관리까지 - 유교신문",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lQzY0MVc2d2hlWGNVWFRmUlZ5MlVfZ21YSDBQVkc5NmZ6Uzgwck1JdU9rMlFJVi1ieHkwNVc5OEtwZy01c0ltOUZ6WHFNWnNRNzRUbC1sMnZ3MWNBdHZZMA?oc=5",
+   "source": "유교신문</source",
+   "pub_time": "11:38"
+  },
+  {
+   "keyword": "화장품",
+   "title": "“더 세밀하게, 더 전문적으로”... 화장품, 기능 경계 허문다 [최기자의 화장품 털기] - 시장경제신문",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzNkcyTXdzTl9XT0xtNzRfR3REU3hON1lFTENtTlg5VXZ3TXVveVM5MndpaFlGUHdEb0hndFJidV9KbENZZ1ZxLTZDZWZJSnZkclhvZVhzVl9kT1VmSUR6aVk3SHVxUXRucXNDSWpzcGY?oc=5",
+   "source": "시장경제신문</source",
+   "pub_time": "11:41"
   }
  ]
 }
