@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-13T06:06:22.040907+00:00",
- "run": 625,
+ "saved_at": "2026-12-13T08:06:17.231938+00:00",
+ "run": 627,
  "articles": [
   {
-   "keyword": "상장",
-   "title": "SGI서울보증, 코스피 200 입성…상장 1년9개월 만 - 아주경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tZHZfRnpNdDBmOGtTZmdqOTJBdkFvaUwwZ0VkODdPSXVHWE9ISkYwdmlGRkNyeS1NRHNWVzBmY1RhZnI4ZW1RQXZpTWJUSDdJUmFTTnRJNVZWUdIBWEFVX3lxTE8xQkpyTFpTTVh5Q3hjTTZUWTZqTGp6czVkQnUyX3Q3TnVoQ2s4b3JlenBzVG04UllWblhKbjZ0MWs2bWFwZklCV1dHTDhjTWFWZjZ5MVJBMHo?oc=5",
-   "source": "아주경제</source",
-   "pub_time": "13:43"
+   "keyword": "생성형 AI",
+   "title": "AI 쓰는 성인 70%인데… 매일 업무에 쓰는 사람은 6%뿐 - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM3J0NmxtakxJU0lGaEl5a3lCcFhSZE5aWWo3MjAwWGdfOUdkSVFuN29xUFNJZk1WOU9kSWNPaTFIZk1xTUp6STVtNWRhS2pHRjBGUm8xTC16ZzBIZ05SYzl3bndPMHFudElfTkthTVpFeFo0R0ZTTFhmd2ZjbUUyVTQtUQ?oc=5",
+   "source": "조선일보</source",
+   "pub_time": "15:43"
   },
   {
-   "keyword": "석유",
-   "title": "석유수급 위기 장기화…국가 에너지안보 대응체계 재정비 필요 - 환경포커스",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rcmNKdVJwM0RRV2tBeVh5eUN0UkF1VVJoTk5uYll2VkNWc0FGM05xV3FzZW56NDhqUzY3b3Q5ekRXMHBPMGc2ZjhzYzk2VktDMW5KMkhKUDFJSndZbVE1eEZaUQ?oc=5",
-   "source": "환경포커스</source",
-   "pub_time": "14:47"
+   "keyword": "기아자동차",
+   "title": "현대차·기아, 인도 진출 30년 만에 연간 판매 90만대 돌파 - 천지일보",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3eTE0bHpjaWVZRVF2S1ZjMmo3TVpXMFpxZUkxU3J1Q2pRUHNkUmVlVWdsbVpTNjlfdi1odnBYQm1DSlhrdUNQVVF1dmFPZWU1ZktEd1JFZ3FncFBkanQwNHcxMWJnUzhKZHc?oc=5",
+   "source": "천지일보</source",
+   "pub_time": "16:37"
   },
   {
    "keyword": "SK하이닉스",
-   "title": "3년간 SK하이닉스 입사자 36명 배출…\"폴리텍 청주캠퍼스, 반도체·AI 인재 거점으로\"[르포] - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nWGNYekRyMWs5T3ctaDdDWHRDYWVOenRob1pvUGcxZGw4cjBGM2F4YVpEQ0N0ZkJuaWpZTXY4MmxNVElOeWxaZUc2c2Ztbmw4bE50ckZSUkJ5QQ?oc=5",
-   "source": "파이낸셜뉴스</source",
-   "pub_time": "14:14"
+   "title": "SK하이닉스 2배 레버리지 ETF의 추락…1,300% 폭등 뒤 80% 넘게 붕괴 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCbDZGOXJ4Z1JsVkRRWkhPQ3NPdVBJZmt4RnZ2ZmdOUkNTS3JQSV9GWGVpYWpWZWUxV2NfQzlnRVNJWmRtdTVvclZWVjBXVEptOXJReF9sWTlUeE5YeWd6TFNnS1EtY2M?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "16:05"
   },
   {
-   "keyword": "현대차",
-   "title": "현대차·기아 '셔클', 서울 무인 자율주행택시로 영역 넓힌다 - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80QnBVYmFyRGlsMlVrU1J4NDViOGI5aW1oNDJMXzlPMzc2RW41c3d1T1JCYzBwYnl0MjR1UDhJZkJtbldCRkNFTlB2YmxnZlE5bS1OZHF0THR2dnQyZURLdTdMUmtUS3dYNW5NVNIBckFVX3lxTE1oZmZRcVBGMVQ3a2JVSlFjZExrUmVMNUYzbFlIVENZV2JIN3hSWTlMT2I1UExUQnhFd0lWbjV0X3VaMVNLOC11TE5YaldSOGFfV1ZaR1NwemJFYWR6NGRfWlJ3aFFQczg4UmluX1VNRG9XQQ?oc=5",
-   "source": "머니투데이</source",
-   "pub_time": "13:40"
+   "keyword": "엔비디아",
+   "title": "엔비디아, 주가 급락에 신규 직원 '주식 보상' 보전 - MTN 머니투데이방송",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4bkpqT2h0UTNtOXE5OVFWVy1ZMVZkbDM2V29LdlhJc3YwV1ZQa2YxdjRuRGd0NjdVLTBUbkNlZHBwdGx0aW1NN3FjT0Z3MjhkYlhrX2VXWDh2bW1Dc1Yw?oc=5",
+   "source": "MTN 머니투데이방송</source",
+   "pub_time": "16:36"
   },
   {
-   "keyword": "에너지",
-   "title": "영천시, 경북 에너지대상 공공부문 최우수상…상사업비 4000만원 확보 - 신아일보",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiMlNZWWp3cWJ6MnNkNWlqMElfRFdGLWdBaFAxYlFkRlpEZVBkUkNzcmlsSnRmRGY0cG53VkNROUhkTXZvV3prTXJvRURzZUdzbVNySjNvSFdNdkZrZzRXUmdya0JfSEtuSW1VRHdOSzE?oc=5",
-   "source": "신아일보</source",
-   "pub_time": "14:12"
-  },
-  {
-   "keyword": "사이버보안",
-   "title": "HD현대重, 美 방산 사이버보안 인증…“높은 수준의 보안 역량 갖출 것” - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42a0N1MjVLMjh1UVdoSm92cEJsanpZLWQtR0MwNTJZaUtXY3B0WTN2b2ZRdDdqanR5ODdzaVZsU1FZRzBwZWFNa2xObTZyUQ?oc=5",
-   "source": "전자신문</source",
-   "pub_time": "13:54"
-  },
-  {
-   "keyword": "토큰",
-   "title": "경북도 블록체인 기반 ‘G-토큰’ 결제 시스템 구축 - 경북매일",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MVFhpZXlPeTNLUFVpTU94VW0tdWhvU1F6dWpjZk5tckxNdElUOU80YjhKWGhXQXEzS1BWYVFTWU5HQzUzWTVBekFkRUJhY0tESkgzU3gyR25DZw?oc=5",
-   "source": "경북매일</source",
-   "pub_time": "14:39"
-  },
-  {
-   "keyword": "의료",
-   "title": "심평원, 제주특별자치도와 지역완결 필수의료 강화 협력 나서 - 브릿지경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Oa1JETnBSUFAyQVhIdDFXcWRzaEtwMFJOd1Q2OGN6UDlBX1hoNjQxUjVRM3FCOGo2cmhxenFZcEtwMm55Y2tzRVdTRkVjRS04eG9uRFNWYVh0UQ?oc=5",
-   "source": "브릿지경제</source",
-   "pub_time": "14:47"
-  },
-  {
-   "keyword": "피지컬 AI",
-   "title": "[정책탐구생활] 휴머노이드가 웨이퍼 옮긴다… 폴리텍대, 피지컬 AI 시대 연다 - 브릿지경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4weEVXUXA5X3VhS3BjZjAxemRzdnNfUVZ6c3pDRVRQQ1RFdE1FYTlrUTA2czBhb0szNnRLcW9kSDNxSU5uRFMxbVdhdWtiZTNNczA5YzQzMU5UUQ?oc=5",
-   "source": "브릿지경제</source",
-   "pub_time": "14:57"
+   "keyword": "화학",
+   "title": "자동차 만드는 회사도 아닌데…LG화학은 왜 전기차를 뜯었나 - 녹색경제신문",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wNE1hdW9MOTR6dzNfZy02dGdpcmZTVWZkV0FsSm0xWk9kcGo0Q1U2dm52UWdOMXI5SEYxWGhQb21MVmpWT21uVXNmc1pkOVhKaWdneHZJaElkRFZPV2Q4REFPNU5UNFdr?oc=5",
+   "source": "녹색경제신문</source",
+   "pub_time": "16:41"
   },
   {
    "keyword": "주식",
-   "title": "선진시장 수준의 주식투자 환경 조성 추진 - 제4차 글로벌 핵심 투자자 협의체 개최 - - 서울Pn",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9paExjR1BQaTZ0RVN6SnJNb2VLVF9MUUFEWWxWN0VjV2VNUXdsaXM4Z1RqbllRSWlyNEthdGl6QzVXaUw0UExpdkZsVVlPbUVLSVRzSTZHZzBRQjFMSDV5OFpR?oc=5",
-   "source": "서울Pn</source",
-   "pub_time": "14:04"
+   "title": "국제유가 4개월 만에 최저…주식시장 반전 트리거 될까 - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tWlNhc3lqWkZpN2lBcUZCTTJRS01QODVjTHZjZGdReHIwcERYejJXVzNQbENOWE9PZGVTOXBpa1dfVjhHdUxfM2g5cWdVNXNVdURfeEktb1pjckczYXVKY1NXbVhNX2M?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "16:17"
+  },
+  {
+   "keyword": "반도체",
+   "title": "삼성전자·SK하이닉스 시총 비중 44.6%… 7개월 만에 최저 - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1B2UnJOWk5tYjRldDBlNVlCaUdQNFBlbVpYdU1IdFVVSGhoU2V0LXVWYVM2VjA0VXVPVFhwR3NpUTRiVkd3RTFTR1ZjNmpFRVFMdTU3T3JJeTYzcHZUU0hGRUNucHhvVkpvQk41dmExdlJDbUlmLVNweUJYZkFiS1FWaFJNTXc20gGcAUFVX3lxTE5vUUxxd3RDN3Z4NlR0blJCcG1QTHNzTE5vOTZRcjVlcHY2eW5YV3V0S2tDZjZJSTN2RERRMFF0dVRmMFJnclBBcHNhTHFXeVBOdWFESHUxOU5uWVRGSWVPR1AxNnYzV0E0Tkt4dmk3VU8zY3Q1ZUNqM3JKNWFZZHduSnF4NnBrdHU5RGRxYVBXRXZaWXFOaS1KcVdrbg?oc=5",
+   "source": "Chosunbiz</source",
+   "pub_time": "16:45"
+  },
+  {
+   "keyword": "원전",
+   "title": "“원전 역량 갖춘 韓, 핵융합 상용화도 유리” - 서울경제",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JOWRuZDJQUllOYVgzUW5FbE5mRWVNdHVYWXBVRHNsdGhVYnBBVG5DaVhJbkdsSEM4MjJqbXZVQ2d3Q3ROVUxPNldQQ0U4RWRwU2fSAVNBVV95cUxNSzk3VGhqcHFqbVRWU1E5aURfNXhTUGdUSERLLTFPZzRGYWxyTFhBQVhuSDlqdjFFNG9UbmRsWGNuMjdQTHJ0ZG4zVFVfN1kxNmp2MA?oc=5",
+   "source": "서울경제</source",
+   "pub_time": "16:08"
+  },
+  {
+   "keyword": "금리",
+   "title": "금리 오르는데 은행주 20% 추락…“경기 침체·증시 하락 경고등” - 미주중앙일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWdlIyU0VUNDFUSlFyLUhUM2xJaVR1SUZ1WmZfNHUxVTRKWkJBRl9seVA5YkZDZDh4V1E1Z0dxTndPVkpUNkRTUTk4Y1A0Q2FRMmFxSzJpNl9lM3NTaDJ2YU53?oc=5",
+   "source": "미주중앙일보</source",
+   "pub_time": "15:56"
+  },
+  {
+   "keyword": "에너지",
+   "title": "새만금산단 재생에너지 직접공급 우선협상자에 '동서발전' 선정 - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1RmlxYUNYMmR4aFlsQmFCMFN3c05Pc1ZQaUJjSTdEaDh6TnJ0eTBRZ053UTg5U1NCSG1OTFNOeXFGdmk1QXhMWGFYSENEUVhPS0gzXw?oc=5",
+   "source": "뉴스1</source",
+   "pub_time": "15:37"
   }
  ]
 }
