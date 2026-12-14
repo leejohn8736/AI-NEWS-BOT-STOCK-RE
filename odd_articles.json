@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-14T12:06:31.599617+00:00",
- "run": 651,
+ "saved_at": "2026-12-14T14:06:30.441478+00:00",
+ "run": 653,
  "articles": [
   {
-   "keyword": "금리",
-   "title": "전쟁·금리·AI까지…올해 혼돈의 미 증시 맞힌 월가 전략가들｜Global Money Club - 중앙일보",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQZHdDa2VBX2hQb2ZXR19FY1JHcDAxX21mQ3UybjBRTlpGMUJjRG8waUtwSjE4bHVoQVlHb19wb0hkdng2M3BxeTJTYktkTTRjbEFIcjN1V09BSTg?oc=5",
-   "source": "중앙일보</source",
-   "pub_time": "19:47"
+   "keyword": "헬스케어",
+   "title": "한국머크 헬스케어, 8년 연속 ‘지역사회공헌 인정기업’ 선정 - 메드월드뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44Q0RPWHVNNWZFSHA4WjVRclVNazlzTVlXejM2dWdSRmxLMVhNV2ctR3NYbjAzaWdBYXhMM3NBZnNoN2xIZmJZZTE4YUV6amhLMnctdXdQUFJMMkNxUFQ4MUFyc3h5LXQ3ZV8tTQ?oc=5",
+   "source": "메드월드뉴스</source",
+   "pub_time": "22:40"
   },
   {
-   "keyword": "비트코인",
-   "title": "'작년말부터 폭락 경고했던' 분석가 \"비트코인 대규모 매도 끝났다\" - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JR1lXRnVMNUVocFlkMkZTTThZVU9wM041ODh3RkNidDFVUU9YakV4N1piUWhhRENpdTQxYjZYN1EzUHJZa2kzWmRXRjQ5SzF5T1A2VU43THkxbDVTNGUyLTBLdVRMb09vY0F3MzFvNG15VnM?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "20:00"
-  },
-  {
-   "keyword": "해킹",
-   "title": "NASA·에너지부까지 뚫렸다…MS 취약점 노린 'AI 해킹' 확산 - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xcC1CdTJqMTZzTmJ5aFRjeUpTa2pXWS05d0VvdVJwVjhxZlM2OThDczNYS3d4d3VkT0ZEM2lhd0M5MFRNM3R5OWV1Y2wzN1hxb0c5ZV9qNHJKdm9ERUFCUWk1VnhpZ3NKdkFnSFd1aG04aHc?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "20:54"
-  },
-  {
-   "keyword": "남북",
-   "title": "[이슈진단] 의령 첫 고속도로 개통…남북6축 연장 관건 - 경남일보",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5N2V5NlpsVDVRVGUxWGl1Q0w0RjNNLXhWMHdiUkxSQm9oVDF2UnJoSnQycUhuMkQzNFhhWnB1amNlSlppYmwybWNxcWJ6R2JHblQ3UU5xaHdfekNmUWFES24zd0p6T0NaUjc0?oc=5",
-   "source": "경남일보</source",
-   "pub_time": "20:03"
+   "keyword": "에너지",
+   "title": "에너지경제연구원, 22일 '2026 에너지안보 전략 포럼' 개최 - 기후에너지경제",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UYms5eENib0xHNzU5YW1UWHJRZ2ZqS2VoZXJaUERQNkd3NHo5RlRGaGItd2dzTjRkNGFoN3ZkV3N6aDBOckhZOU1zQ0FfVEVuMVFXTFJvMEpDcWdINTJtNkVIOWw?oc=5",
+   "source": "기후에너지경제</source",
+   "pub_time": "21:47"
   },
   {
    "keyword": "금",
-   "title": "한은, 13년 만에 실물 금 매입…국내 생산 금 350㎏ 확보 - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DSW1qbm43YVFTMHFwQ1VRZHVFRkpYZ0hwVnU1MFBrTVBqN1E3eXZNeFZZQVY5NjJQUDFlUDhVd3BNVlVWYUlkNUJqVmhuUQ?oc=5",
-   "source": "전자신문</source",
-   "pub_time": "20:56"
+   "title": "한국은행, 13년 만에 금 매입 재개… 국내 수출 예정 물량 350㎏ 매수 - 서울뉴스통신",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zNHp1V01ld25nV2xjeXRJbTRDM1RjWEdnaC1qUXdXUVM2YlNlSnR1eG4tS0pTQXNHWUhzbmF2UnFOTEthVGhnSjZETFRKeXJKWjJVcFZNQ1g4ZDVlOWxWTzdfTHZuZTBXY0RV?oc=5",
+   "source": "서울뉴스통신</source",
+   "pub_time": "22:26"
   },
   {
-   "keyword": "주식",
-   "title": "'주식 괜히 팔았나'…개미들 귀 번쩍 뜨일 '파격 전망' 떴다 - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90M2JTSHYxa0R1UjBTN3k5bGRNWldUNEFLM2xpRmhoenBLSlFUVEpCa0h3TXk1V2x3M0huZzNuUmp6WU10cHpOUVN0czJpV1RXbWEzUkZPZ1AxUQ?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "19:44"
+   "keyword": "토큰",
+   "title": "OpenRouter 연간 보고서: 에이전트가 토큰 79%를 차지하고, 수익은 모두 클로즈드 소스 모델이 벌어들였다 - 深潮TechFlow",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbXQzbkZYdHZJMEtZOUdrdGtqX2ZnZnMtaEZEUGNzZ0tMZ1VEamVqNS1mOE8tMVhkRUFFbXNqemdkc2RDMmlRV0k1dmg4NUw5bktLRWdoeFd4QlBQRE9RWTlxVUlHT2pEV3pzVUF6VWJ0c241dWU4SGtDYU5vb2RqZ1Q5d0Zha1VqY2VRSnFLbFhFZDkxZzJZYUhocmJEQkNnZ1lTTTlTaVJUYW5wc1E?oc=5",
+   "source": "深潮TechFlow</source",
+   "pub_time": "22:03"
+  },
+  {
+   "keyword": "비트코인",
+   "title": "[실시간] 미 달러 강세 지속…BTC, 다시 4만7000달러 아래로 하락 - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWtWSUpZQnBXTlRLbGZzRlo5eG5rZ1psZG5pMTg1SXdxNXEySHpxWElMN3c2dTZlbzhLdUJrRHhtSzNGcmZocm56ZUM1TTB3RERxYXBJbmNZSUxhcTZmdDhGVEdJRG1PTS1wVVNSOEYtS3hPdmZjZDJ0VVZ6S3RWcWk3c0VyWWhrSkFCbDJVYWR0RkNGVU9qZy1CWDQyNEx6dXd5T0hRMXNCNEpja2lhbjFWZ3M?oc=5",
+   "source": "CoinDesk</source",
+   "pub_time": "22:54"
+  },
+  {
+   "keyword": "부동산",
+   "title": "신영부동산신탁, 책준사업장 준공에도 1500억 묶여 '발동동' : 네이버 블로그 - Naver Blog",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX1VLUmFqcFRYTzVDaHMzQU9xUnBHSmlTRXpEUEEwY1JVWGttTFlLcDlmdGRjY2VMMWRCU2xnR1ZrWUpPUTJOOXN1NEYxSGdTMVd5UTdSWjhkZ0JTRzgwZ1dwcmp3dGRJc1FybWFUYTJMOGkxS3J0bVRsOTM0eV81emtkdE5TcjIzejkyeGRJQQ?oc=5",
+   "source": "Naver Blog</source",
+   "pub_time": "22:42"
+  },
+  {
+   "keyword": "증권",
+   "title": "‘함께 달리고 나누고 키웠다’…키움증권, 사회 약자 비춘 상생 발자취 - 한양경제",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ySnBtUGhHZ29venNYNTdDNGg2SzQ4RzVSdmhaSXg2ZXJYRjFJVW5qM0lkUS1ZYnVNTmRwX1NRcmhXWVlhVWFiRWhTeU5vSFhyaGo1VHo1R004VjZDRGxITGlOV1hnLWx0X0dFZUMwcURoQQ?oc=5",
+   "source": "한양경제</source",
+   "pub_time": "22:35"
+  },
+  {
+   "keyword": "바이오",
+   "title": "서천군 바이오특화 지식산업센터 문 열어 - 충청뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42Tm5vOTBzRXJ6anVrY3FCZkxJSVpXaEZGLWR1d1RaRHNOTE54eE1xUF9fS2ZUMU5HRnBQS0RWVHZFNVVBODZZMmRDQnlmS29LRWNXM0JlczQ0Vm5FTGVXUDFpNXRDbFlVYUxFWg?oc=5",
+   "source": "충청뉴스</source",
+   "pub_time": "22:20"
+  },
+  {
+   "keyword": "데이터 센터",
+   "title": "미국 데이터센터 403곳, 연간 탄소배출 2,570만t 추정 - 기후에너지경제",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yZjJOT3FuN043YkJmcEYxWWxrcW5Bc2FRZE9DOUNPcGEyQXFkSTJyU3dMcDRIYUxGUU9UaVRhbDktdXV2UnFLdFBSazZBSUdRcHUyV0JiS0FPNGw1RU8wOHUtYlg?oc=5",
+   "source": "기후에너지경제</source",
+   "pub_time": "21:53"
   },
   {
    "keyword": "구리",
-   "title": "Wells Fargo, 구리 공급 증가 전망에 Freeport-McMoRan 투자의견 하향 - Investing.com 한국어",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YQS1VYlVPNnpzeDJjeHpCTzVna2Nfb3A5SUl0M3BPeVlCOWM2TkhwUW5iMWpid3Q0SFFJeTRBV2NQTldYTjhUb0VZdUMtZzktRDV2UW1mdVNmdGVEaEg1X0RfOXV3allTa0FpenZaYTFsbjc5?oc=5",
-   "source": "Investing.com 한국어</source",
-   "pub_time": "20:21"
-  },
-  {
-   "keyword": "카카오",
-   "title": "SKT·KT·카카오, ‘모두의 AI’ 첫선…15일 정식 출시 - 서울경제TV",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92a0taaFktSF9hcnZTQVFOd2dTYW9FdHMtUU53XzIwNE52LTkyR3NfdzlyZWlubl9LZDVmUTFfX1hHRi1tSXBURFRudGppMmpMbTJnMmZyendaRTRiOG81aTNFQWI?oc=5",
-   "source": "서울경제TV</source",
-   "pub_time": "19:45"
-  },
-  {
-   "keyword": "안보",
-   "title": "[인포뉴스] 석유ㆍ가스에서 전력ㆍ핵심광물까지, 국가 에너지안보 ‘새 판’ 짠다 - 산업인뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14LVp6NmJsS0hTa3lKLUtYXzdJb2JQTHZCbnNpQTY4Y3E2OFhXd2ZVVktEak9wellRUllQQlZPRDItMFN6RVd2UHZqUFl1RWFFeGJzUXhyWjJjbVQ3RnU3VE1TWTNiMEQ0cU9adDdR?oc=5",
-   "source": "산업인뉴스</source",
-   "pub_time": "19:43"
-  },
-  {
-   "keyword": "뷰티",
-   "title": "[포토뉴스]무신사 뷰티, 연말 결산행사…올리브영 겨냥 ‘환승’ 마케팅도 - 경향신문",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14c2pXZy1sSXlLZlF2cnY0UENTbWNISG1zT2luOUlsUFA5MXBNSmhMM1piMGFuQVlQNVFPY0xERnZfUDV6akNUa1Q3MHEwUy1VQ0F3WUhPajVMX1UxMDlF?oc=5",
-   "source": "경향신문</source",
-   "pub_time": "20:35"
+   "title": "구리시민장학회, 대학 장학생 10명에게 장학 증서 수여 - 전국시민의소리",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iR2s1dE5JMHNmWWFDYzBlYXFZQXlYN05yU3A1aFE2ZmFveUJxaWY0UExWZHpIeVJ3S2IwVkRNeHRjOW5fZ3d5YkN0OHNSdVRHOWhPbmZld3RVclRuc0htejUyMUVoeFl1Zm50Sw?oc=5",
+   "source": "전국시민의소리</source",
+   "pub_time": "21:58"
   }
  ]
 }
