@@ -63,11 +63,37 @@ ODD_SEND_LIMIT = 10                       # 홀수 회차에 보내는 기사 �
 MAX_ODD_AGE_SECONDS = 3 * 3600            # 홀수 기사가 3시간보다 오래되면 짝수는 새로 수집
 SPLIT_MARK = "===SPLIT==="
 
+# 텔레그램 한 메시지 한도는 4096자(태그와 링크 주소는 세지 않음). 여유를 둔 값
+TELEGRAM_VISIBLE_LIMIT = 3900
+
 # 수혜주 소제목 아이콘 (바꾸고 싶으면 여기만 고치세요)
 ICON_KOSPI = "🔷"
 ICON_KOSDAQ = "🔶"
 ICON_LEADER = "🏆"    # 주도주 / 1등주
 ICON_CHASER = "🚀"    # 추격주 / 파생주
+
+# 테마·섹터 제목 아이콘 (위에서부터 먼저 맞는 것을 사용, 바꾸고 싶으면 여기만 고치세요)
+DEFAULT_THEME_ICON = "🔹"
+THEME_ICON_RULES = [
+    (("상장", "IPO"), "🆕"),
+    (("비트코인", "가상자산", "코인", "토큰"), "🪙"),
+    (("사이버", "보안", "해킹"), "🔐"),
+    (("방산", "국방", "한국항공우주", "안보", "전쟁", "남북", "무기"), "🛡️"),
+    (("반도체", "HBM", "하이닉스", "삼성전자", "엔비디아"), "💾"),
+    (("AI", "인공지능", "생성형", "로봇", "데이터 센터", "데이터센터", "클라우드"), "🤖"),
+    (("바이오", "제약", "헬스케어", "의료", "신약"), "🧬"),
+    (("배터리", "2차전지", "이차전지"), "🔋"),
+    (("자동차", "현대차", "기아", "자율주행", "전기차"), "🚗"),
+    (("철강", "조선", "화학", "구리", "소재", "금속"), "🏭"),
+    (("에너지", "유가", "석유", "원전", "전력", "가스"), "⚡"),
+    (("부동산", "건설", "리츠"), "🏢"),
+    (("금리", "FOMC", "연준", "환율", "금융", "증권", "주식", "은행", "금값"), "📊"),
+    (("게임", "엔터", "콘텐츠", "미디어"), "🎮"),
+    (("뷰티", "화장품", "화장", "패션"), "💄"),
+    (("여행", "항공", "호텔", "관광"), "✈️"),
+    (("통신", "네이버", "카카오", "플랫폼", "인터넷"), "📡"),
+    (("외교", "정상회담", "무역", "관세", "트럼프"), "🌐"),
+]
 
 
 def mask_sensitive_info(text):
@@ -158,32 +184,66 @@ def load_odd_articles():
         return None, None
 
 
-def send_telegram_msg(text):
-    if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
-        return False
+def visible_len(text):
+    """텔레그램이 세는 글자 수 (태그와 링크 주소는 빼고 계산)"""
+    return len(html.unescape(re.sub(r"<[^>]+>", "", text)))
 
+
+def html_to_plain(text):
+    """HTML 메시지를 일반 텍스트로 바꿈 (링크는 '제목 주소' 형태로 남김)"""
+    text = re.sub(r"<a href='([^']*)'>(.*?)</a>", r"\2 \1", text)
+    text = re.sub(r"<[^>]+>", "", text)
+    return html.unescape(text)
+
+
+def _telegram_post(text, use_html):
     url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
-
-    # 안전장치: 각 메시지는 미리 길이를 맞추므로 보통 여기서 잘리지 않음
-    if len(text) > 4000:
-        text = text[:4000]
-
     payload = {
         "chat_id": TELEGRAM_CHAT_ID,
         "text": text,
-        "parse_mode": "HTML",
         "disable_web_page_preview": True
     }
+    if use_html:
+        payload["parse_mode"] = "HTML"
 
     data = json.dumps(payload).encode('utf-8')
     req = urllib.request.Request(url, data=data, headers={'Content-Type': 'application/json'})
 
     try:
         with urllib.request.urlopen(req, timeout=10) as response:
-            return True
+            return True, ""
+    except urllib.error.HTTPError as e:
+        try:
+            detail = e.read().decode('utf-8', errors='ignore')[:300]
+        except Exception:
+            detail = ""
+        return False, f"HTTP {e.code} {detail}"
     except Exception as e:
-        print(f"❌ 텔레그램 발송 오류: {mask_sensitive_info(str(e))}")
+        return False, str(e)
+
+
+def send_telegram_msg(text):
+    """HTML로 먼저 보내고, 실패하면 이유를 로그에 남긴 뒤 일반 텍스트로 다시 보냄"""
+    if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
         return False
+
+    if visible_len(text) <= 4096:
+        ok, err = _telegram_post(text, True)
+        if ok:
+            return True
+        print(f"❌ 텔레그램 HTML 발송 오류: {mask_sensitive_info(err)}")
+        print("↩️ 일반 텍스트로 다시 보냅니다.")
+    else:
+        print("⚠️ 메시지가 4096자를 넘어 일반 텍스트(줄임)로 보냅니다.")
+
+    plain = html_to_plain(text)
+    if len(plain) > 4000:
+        plain = plain[:4000].rstrip() + "\n...(길어서 생략)"
+    ok, err = _telegram_post(plain, False)
+    if ok:
+        return True
+    print(f"❌ 텔레그램 일반 텍스트 발송 오류: {mask_sensitive_info(err)}")
+    return False
 
 
 def fetch_rss_news(keyword):
@@ -290,7 +350,7 @@ def build_prompt(articles_list):
 {news_text_block}
 
 [작성 조건]
-1. 먼저 "테마 및 섹터별 주요 동향"을 작성할 것. 위 뉴스에서 읽히는 테마/섹터별로 핵심 동향과 투자 포인트를 짧게 요약하고, 뉴스에 없는 내용은 지어내지 말 것.
+1. 먼저 "테마 및 섹터별 주요 동향"을 작성할 것. 위 뉴스에서 읽히는 테마/섹터별로 핵심 동향과 투자 포인트를 짧게 요약하고, 뉴스에 없는 내용은 지어내지 말 것. 각 테마/섹터 제목은 한 줄에 "■ 테마명" 형식(예: ■ 반도체)으로 쓰고(제목 앞에 이모지는 붙이지 말 것), 그 아래 줄에 "- "로 시작하는 핵심 동향과 투자 포인트를 1~2줄로 적을 것.
 2. 동향 요약이 끝나면 한 줄에 {SPLIT_MARK} 만 단독으로 적고, 그 아래에 "시장 수혜주 추천 및 상세"를 작성할 것.
 3. 시장 수혜주는 반드시 아래 4개 항목을 모두 포함하고, 각 항목마다 정확히 5종목씩 총 20종목을 적을 것:
    [코스피 수혜주]
@@ -461,40 +521,131 @@ def generate_ai_integrated_report(articles_list):
     return None
 
 
+def pick_theme_icon(title):
+    """테마/섹터 이름에 맞는 아이콘을 고름 (맞는 것이 없으면 기본 아이콘)"""
+    upper = title.upper()
+    for words, icon in THEME_ICON_RULES:
+        if any(w.upper() in upper for w in words):
+            return icon
+    return DEFAULT_THEME_ICON
+
+
+def _guess_theme_title(raw, lines, idx):
+    """'■' 표시가 없을 때만 쓰는 예비 방식: 짧고 문장이 아닌 줄을 제목으로 추정"""
+    if not raw or raw.startswith(("-", "•", "·", "▪", "▫", "※", "* ")):
+        return None
+    plain = raw.replace("**", "").strip()
+    plain = re.sub(r"^#+\s*", "", plain)
+    plain = re.sub(r"^\d+[.)]\s*", "", plain)
+    if not plain or len(plain) > 25:
+        return None
+    if "주요 동향" in plain or "수혜주" in plain or " - " in plain:
+        return None
+    if re.search(r"(?:[.!?。]|다|요|음)$", plain):
+        return None
+    nxt = next((l.strip() for l in lines[idx + 1:] if l.strip()), "")
+    if not nxt:
+        return None
+    return plain
+
+
+def decorate_theme_sections(text):
+    """'테마 및 섹터별 주요 동향'의 테마 제목 앞에 아이콘을 붙이고 굵게 표시.
+    AI가 '■ 테마명' 형식으로 쓰면 그 줄을, 아니면 짧은 제목 줄을 추정해서 처리 (본문 줄은 건드리지 않음)"""
+    lines = text.split("\n")
+    has_marker = any(l.strip().startswith("■") for l in lines)
+    out = []
+    for idx, line in enumerate(lines):
+        raw = line.strip()
+        title = None
+        if raw.startswith("■"):
+            title = raw.lstrip("■").strip()
+        elif not has_marker:
+            title = _guess_theme_title(raw, lines, idx)
+
+        if title is not None:
+            clean = title.replace("**", "").replace("[", "").replace("]", "").strip()
+            clean = re.sub(r"^[^\w]+", "", clean)      # AI가 붙인 이모지/기호 제거
+            clean = clean.rstrip(":：").strip()
+            if clean:
+                out.append(f"**{pick_theme_icon(clean)} {clean}**")
+                continue
+        out.append(line)
+    return "\n".join(out)
+
+
+def _heading_core(line):
+    """소제목 판별용: 앞쪽 기호·이모지·번호·별표를 걷어낸 글자"""
+    s = line.replace("**", "").strip()
+    s = re.sub(r"^[^\w]+", "", s)
+    s = re.sub(r"^\d+[.)]\s*", "", s)
+    return s
+
+
 def decorate_stock_sections(text):
     """수혜주 글의 소제목(코스피/코스닥 수혜주, 주도주, 추격주/파생주) 앞에 아이콘을 붙이고 굵게 표시.
     AI가 소제목을 조금 다르게 써도 같은 모양으로 맞춤 (종목 줄은 건드리지 않음)"""
     out = []
     for line in text.split("\n"):
-        # 앞쪽 마크다운 기호/목록 기호/별표 제거한 비교용 문자열
-        s = re.sub(r"^[\s\-\*•·▪️▫️#>]+", "", line).strip()
-        s = s.replace("**", "").strip()
+        core = _heading_core(line)
+        short = 0 < len(core) <= 40
 
-        # 소제목은 짧고, 종목 줄("종목명 - 이유")이 아니어야 함
-        is_heading = (0 < len(s) <= 40) and (" - " not in s)
-
-        if is_heading and "코스피" in s and "수혜주" in s:
+        if short and core.startswith("코스피") and "수혜주" in core:
             out.append(f"**{ICON_KOSPI} [코스피 수혜주]**")
-        elif is_heading and "코스닥" in s and "수혜주" in s:
+        elif short and core.startswith("코스닥") and "수혜주" in core:
             out.append(f"**{ICON_KOSDAQ} [코스닥 수혜주]**")
-        elif is_heading and "주도주" in s:
+        elif short and core.startswith("주도주"):
             out.append(f"**{ICON_LEADER} 주도주 / 1등주 (5개)**")
-        elif is_heading and ("추격주" in s or "파생주" in s):
+        elif short and (core.startswith("추격주") or core.startswith("파생주")):
             out.append(f"**{ICON_CHASER} 추격주 / 파생주 (5개)**")
         else:
             out.append(line)
     return "\n".join(out)
 
 
-def to_telegram_html(text, max_len=3000):
-    """AI 결과를 텔레그램 HTML에 안전하게 변환 (길이 제한 → 이스케이프 → **굵게** 처리)"""
-    text = text.strip()
-    if len(text) > max_len:
-        text = text[:max_len].rstrip() + "\n...(길어서 생략)"
-    text = html.escape(text)
+def compact_stock_lines(text, max_line=45):
+    """너무 긴 종목 줄('종목명 - 이유')만 줄여서 20개 종목이 모두 들어가게 함 (소제목은 그대로)"""
+    out = []
+    for line in text.split("\n"):
+        stripped = line.strip()
+        if " - " in stripped and not stripped.startswith("**") and len(stripped) > max_line:
+            line = stripped[:max_line - 1].rstrip() + "…"
+        out.append(line)
+    return "\n".join(out)
+
+
+def to_telegram_html(text):
+    """AI 결과를 텔레그램 HTML에 안전하게 변환 (이스케이프 → **굵게** 처리)"""
+    text = html.escape(text.strip())
     text = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", text)
     text = re.sub(r"^#+\s*", "", text, flags=re.MULTILINE)
     return text
+
+
+def fit_to_telegram_html(text, max_len):
+    """변환 후 글자 수가 max_len 이하가 되도록 뒤쪽 줄부터 줄임 (태그가 중간에 잘리지 않음)"""
+    text = text.strip()
+    cut = False
+    while True:
+        body = text + ("\n...(길어서 생략)" if cut else "")
+        converted = to_telegram_html(body)
+        if visible_len(converted) <= max_len or not text:
+            return converted
+        idx = text.rfind("\n")
+        text = text[:idx].rstrip() if idx > 0 else text[:int(len(text) * 0.8)]
+        cut = True
+
+
+def fit_stock_text(text, max_len):
+    """수혜주 글 맞추기: 그대로 → 종목 줄 줄이기 → (그래도 길면) 뒤쪽 줄 생략 순서"""
+    converted = to_telegram_html(text)
+    if visible_len(converted) <= max_len:
+        return converted
+    compact = compact_stock_lines(text)
+    converted = to_telegram_html(compact)
+    if visible_len(converted) <= max_len:
+        return converted
+    return fit_to_telegram_html(compact, max_len)
 
 
 def split_ai_report(ai_content):
@@ -630,28 +781,43 @@ def main():
         return
 
     raw1, raw2 = split_ai_report(ai_content)
+    raw1 = decorate_theme_sections(raw1)   # 테마/섹터 제목에 아이콘 붙이기
     raw2 = decorate_stock_sections(raw2)   # 수혜주 소제목에 아이콘 붙이기
-    part1_text = (
+
+    # 점검용 로그 (왜 빠졌는지 바로 확인할 수 있게)
+    theme_count = sum(1 for l in raw1.split("\n") if l.startswith("**") and l.endswith("**"))
+    stock_heads = sum(1 for l in raw2.split("\n") if l.startswith("**") and l.endswith("**"))
+    stock_lines = sum(1 for l in raw2.split("\n") if " - " in l and not l.startswith("**"))
+    print(f"🧾 AI 결과 {len(ai_content)}자 | 분리표시 {'있음' if SPLIT_MARK in ai_content else '없음(대체 분리)'} "
+          f"| 테마 제목 {theme_count}개 | 수혜주 소제목 {stock_heads}/6개 | 종목 줄 {stock_lines}/20개")
+    if stock_lines < 20:
+        print("⚠️ 종목 줄이 20개보다 적습니다. AI 응답이 짧게 끝났거나 형식이 달랐을 수 있습니다.")
+
+    # 1부: 테마 및 섹터별 주요 동향
+    header1 = (
         f"🤖 <b>[테마 및 섹터별 주요 동향 ({run_label} - 1/2부)]</b>\n"
         f"{html.escape(basis_note)}\n\n"
-        f"{to_telegram_html(raw1, 3300)}"
     )
-    # 2부는 뒤에 기사 링크가 붙으므로 AI 글을 먼저 줄여서 총 길이를 맞춤
-    part2_text = (
-        f"📈 <b>[시장 수혜주 추천 및 상세 ({run_label} - 2/2부)]</b>\n\n"
-        f"{to_telegram_html(raw2, 2500)}"
-    )
-    part2_text += build_link_footer(articles)
+    budget1 = max(500, TELEGRAM_VISIBLE_LIMIT - visible_len(header1))
+    part1_text = header1 + fit_to_telegram_html(raw1, budget1)
+
+    # 2부: 시장 수혜주 (뒤에 붙는 기사 링크 길이를 먼저 빼고 AI 글에 남은 자리를 줌)
+    header2 = f"📈 <b>[시장 수혜주 추천 및 상세 ({run_label} - 2/2부)]</b>\n\n"
+    footer2 = build_link_footer(articles)
+    budget2 = max(800, TELEGRAM_VISIBLE_LIMIT - visible_len(header2) - visible_len(footer2))
+    part2_text = header2 + fit_stock_text(raw2, budget2) + footer2
+    print(f"📏 1부 {visible_len(part1_text)}자 / 2부 {visible_len(part2_text)}자 (한도 4096자)")
 
     print("📤 짝수 1부(테마/섹터 동향) 전송 중...")
-    if send_telegram_msg(part1_text):
-        time.sleep(1)
-        print("📤 짝수 2부(수혜주) 전송 중...")
-        if send_telegram_msg(part2_text):
-            print(f"🎉 {run_label}(짝수) 발송 완료했습니다.")
-            return
+    ok1 = send_telegram_msg(part1_text)
+    time.sleep(1)
+    print("📤 짝수 2부(수혜주) 전송 중...")
+    ok2 = send_telegram_msg(part2_text)
 
-    print("⚠️ 텔레그램 전송 중 오류가 발생했습니다.")
+    if ok1 and ok2:
+        print(f"🎉 {run_label}(짝수) 발송 완료했습니다.")
+    else:
+        print(f"⚠️ 텔레그램 전송 중 오류가 발생했습니다. (1부 {'성공' if ok1 else '실패'}, 2부 {'성공' if ok2 else '실패'})")
 
 
 if __name__ == '__main__':
