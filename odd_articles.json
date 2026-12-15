@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-15T06:30:48.598520+00:00",
+ "saved_at": "2026-12-15T06:53:16.018753+00:00",
  "run": 665,
  "articles": [
   {
-   "keyword": "화학",
-   "title": "AZ, 리듬파마 인수 초읽기…LG화학 희귀비만약 품나 - 데일리팜",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4ZjlkaXFNQm5SeW9BdGtwZTg0LWtKaWdPaTZHOFdFTWdEYjZFNUY0MFdlU1pGQmpCVklaak5yRmRFcGgxYmFGSkE2X0RjLWpwR0c5ZHFB?oc=5",
-   "source": "데일리팜</source",
-   "pub_time": "14:11"
+   "keyword": "젠슨황",
+   "title": "젠슨 황, 트럼프 G20 만찬 초청에 불참…“업무에 집중” - 채널A",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fdFlxY3RNOXprYWRvbENkM3ZuLVROMVJORlQtZERSZXI2OHBDMnhTYm9ZcTJPaFNDRTJORVZiaWRNTUI4UEptZWM3ZkdKRXZhVEl6SXZGUDlNUU5hZ2fSAWNBVV95cUxQY1V3Uy10TVlINWUyTnpuSHpwOW1ZR0lldXlCcTN5cThyRzNTeS1TYXJGWVY4cnU5X1oxVk90TURsN2JqcXRCc2R2WXEwQkpBdjRUa19pbWRRb3htME8xTlJLeWM?oc=5",
+   "source": "채널A</source",
+   "pub_time": "14:29"
+  },
+  {
+   "keyword": "보안",
+   "title": "시민 정보 지키는 안양시…사이버보안 대응력 대외 인정 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wVlZZXzN2TWRiTnVFYzVOQmNCSEZiZFRicmFDeHZmdkMtRzhxYkliYnZZMkpRNWxYdERwNTVENlpLc0RpUzVYbTFXMVFpYU9ndHhndEdXemZ6bWZTdlI2RVhlUHZhRDctWkHSAW9BVV95cUxQT0xGYnNHVjgzMmJCZkRNY1Z3TVFKTG5lSWpiNDZEaEs2SXVwYWpTWmdWNndSYkZBSUttQWFrZVpqVXh4cHBNeXM3dkY4Szc3a3pVQXhTRUhaaUt3d0Rab3l3WnVESXNXY3M1MkVINEU?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "15:22"
+  },
+  {
+   "keyword": "AI",
+   "title": "\"AI 붐에 자산가치 급증, 서브프라임 때와 판박이\" - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMSjNOLTk2bDZkdjRLY3pXOUQ5Q05pOFlnaXpKdEljQWtTdXdxZFhCTkp2R1o1MG1RN2hoQU9fSmFaQlJOc3lwY2J3MDYzTlFUTzlxRlMtS283V2_SAWBBVV95cUxNRUlsTUVsY2tWQkJCbE1hZzNGUWNkY29qY1huZDloMm5qdVdpdzhQY2FkanZfYW9VNm5icHMtN3hsekFud2x0c3FwaW11LTNPZFMtbnBPSHBpZUE1NGdzdmE?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "15:18"
+  },
+  {
+   "keyword": "생성형 AI",
+   "title": "\"AI 확산 이후 부산 청년 고용 부진…고노출 산업서 두드러져\" - 매일경제 마켓",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GdC1ZUkRmeVJqVUQ4X2F3dmZMdHkwWC03WEgzR0hxSDBzcGxROWRyN0NyXy1ON2xHNGZucS1hTFpHWENaTEZQS1VNS0J6d3VpZ1E?oc=5",
+   "source": "매일경제 마켓</source",
+   "pub_time": "15:00"
   },
   {
    "keyword": "인공지능",
-   "title": "AI 비서도 '부익부 빈익빈'…시험대 오른 AI 대중화 - 지디넷코리아",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zcnN4c2lhWWtsR05OMWZhOE5Nbi1CZzROUUllcy1WWVB2UGdpdjUzTm1zQWVuUDVjRS1CZ1IwcldENDk2SlhpU25lWmZKY19YRzRjeEVn?oc=5",
-   "source": "지디넷코리아</source",
-   "pub_time": "14:54"
-  },
-  {
-   "keyword": "바이오",
-   "title": "AI·공급망 재편·빅파마 혁신 경쟁…K바이오, JP모건서 기회 노린다 - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tOHMtTVdZWjVMTnB6Z1VWTFUtRGVBX2dXUGhRTFJjWW9YRzMtU2hiVDk1S3V1MDVwV25LMUVuenF6YllQVU1qNnU4cW1XWnlYaEJEOEM3WGxieTJhX2gzakFOMVRRVkttZnfSAW9BVV95cUxNYXNuaC1ocURIRUZ3N3NIa2hqaUx5SjRPbWpvbVJyZExiSldLTy0xbzMwX2FzWXBrUE9MVEdQS1FBc3psMk9tNDNzUkRoWXZreXdyUUNGOGZuTGlfZ0d3Z2YzVnhFQ29MZE9PNFlHeWs?oc=5",
-   "source": "머니투데이</source",
-   "pub_time": "15:12"
-  },
-  {
-   "keyword": "게임",
-   "title": "[게임업계 소식] 컴투스, 신작 ‘도원암귀 크림슨 인페르노’ 일본 출시 外 - 브릿지경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HemhSczRmdkFDb3loZ0RLc3pSNlNDalJDcUlnei1fNHZhVGpmRkFsWDVhV3FRRlVURjZaSk5iVEF4XzdzazlYWEZIZENtWFZaU1dCZUkyV1hDQQ?oc=5",
-   "source": "브릿지경제</source",
-   "pub_time": "14:37"
-  },
-  {
-   "keyword": "피지컬 AI",
-   "title": "원주시, 건보공단·심평원과 의료 피지컬AI 산업화 본격 추진 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oVHVaSEtYTkR6NFlHTEg4YTRHSnliclVOUnRDM0UyMnJvdGtaQ2cwTEx4OXlPNERFejB4QWdKRjdTSy1LOS1jSzZmck01UGFUcmN3VU5RbjFqdDDSAWBBVV95cUxNZEY5MkZvRUJxb2VLc3lSR3R1eWg5OENscUZhUnVuNWxsMi1nV3ltQ0QxVkUxRW1CVHlXbEdvNHlqOW9hTXVmcm5iS3JrZ3UwblpNY0lNeXpSWlJYdk9HTXc?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "14:04"
-  },
-  {
-   "keyword": "로봇",
-   "title": "하이브리드로 벌어 로봇에 투자…무뇨스 \"본업 탄탄해야 미래 있다\" - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uQ1poT3JKVTdqdjc2Vkk3YmY0SXJweU5vc0JRZHctRDdUNFAxOEF4MFQ2NDlhRW1qSksxSndscUhwajFZS285cDNoVzB4Mlg1WGJVejhLUDVqZ1FSZVdpWjY2TzAyUDVwSktxWdIBckFVX3lxTE5jdUpycmJVb2JodnJUeF9LWmdCZ3hUeHpiRVRlMUttUVlITXhlSzctY0V2T2tQcGJrcThyMVc1SXVZendMN2xTenRIRllMLXkyOGJQeHJ4eWxyQVpRaUhadUNsOXZadWpWanZ1dTNzWWhsQQ?oc=5",
-   "source": "머니투데이</source",
-   "pub_time": "14:11"
-  },
-  {
-   "keyword": "삼성전자",
-   "title": "삼성전자, 내년 첫 슬라이더블폰 '갤럭시Z플렉스' 출격 - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGVTBkNTNrN2dlMk54RFRzeXYwNF94emJKV1V5RDd1OUJsbWJNVVF2cGZlSUEwdVJIMUx2UE5INjB1RldlV01NR1h6WGNLZw?oc=5",
+   "title": "이티에듀가 멘토링한 서울인공지능고 '말랑'팀, 2026 디지털새싹 문제해결 경진대회 결선 '금상' 수상…학교 적용 AI서비스로 발전시켜 - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xRTlGc0pPTzhCN3F5RGVwdnNoQzI1TTVsRVl1OFRSWWViODJEMlAtRUh1Q0lHWkljUFltYnluWlZUcWhXeUliV0lXalgzUQ?oc=5",
    "source": "전자신문</source",
-   "pub_time": "14:33"
+   "pub_time": "15:08"
   },
   {
-   "keyword": "자율주행",
-   "title": "EU, 테슬라 자율주행 전역 허용여부 오늘 표결 추진 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GaXkwTW81WXJSWGl2eDU3Q1hUZlVjTWJUOG56QzJTTUt1WmY0cnZySnB4WDB0ZkYyTVhvT0JaTVhFZTkzMmVRWTlRX2VHcHJpS1RKLW5NV25GZlnSAWBBVV95cUxOZ0Q5SllEYUNpQ0U0Qjd5YVcwWkRfeFdwcUp5TVlVZUMwQ3NVNk9FWDBxVkNiQjZlOTZtU1ZOX3NVNm5ocmIwdnRRdnYwQy1EZzAzY0QwcS1hUTZHY2RSRkU?oc=5",
+   "keyword": "항공",
+   "title": "신라대 항공서비스학과, 트리니티항공 객실승무원 직무체험 프로그램 성료 - 국제신문",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTUluak1HaUpBUzU0dmVsSndmWGtkS2poYjhkanhXcGV6dzFxN19PUGFrNXRtTWgwblBoYWhEaUY4bFBRMmZ2QXlKMGx1SndYOG1xVG4ycWs1cmFCOFlScVNjd1ozeWxKZHMyUmc3b2t6RFZ2QXRrdEpnWFpQTlAtLWRudHJjVHZRbTlDTFNsNldtVVZw?oc=5",
+   "source": "국제신문</source",
+   "pub_time": "15:16"
+  },
+  {
+   "keyword": "석유",
+   "title": "한은 총재 \"석유 최고가격제 점진적 제거…물가 영향 크지 않아\" - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jQ2pBNU9QMWx5b2QzMWl2WTdwRGFyUUlBWGxwYVdZU2J6OFJTUk9xNS13cHh3Ti13ajM5V0tBNVhvSXZiTEFCaWExNHEzV21LWHpWaFdQQnUxSjDSAWBBVV95cUxQSVlHQWRJTEIwaE9MSzBYRWlrZHIwYXRWdGVhRFlOaV9sRFF3TkZJdWxYSUxNNzF2ZVJodl90My1Yc1dWN1d6WmtxVE9mS0hrM3FRRjlaMDRocGNIYnJuU2U?oc=5",
    "source": "연합뉴스</source",
-   "pub_time": "14:30"
+   "pub_time": "14:42"
   },
   {
-   "keyword": "토큰",
-   "title": "'주식 토큰화' 2년 새 320배 급증…“껍데기만 주식 조심” 경고음도 - 한국금융신문",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZbXFGdjFjVFdXSDVkWG1VazlPRS0tMWtPaHJyRWsybXVjS3BValBzQXpVQWFkNXNIUW5HaXZHWW5meUtGYk5MTk1jdVpVZ0pDeXVreElhYnhEWkNIdGdKVUZYTTRzb3F1aThTY2ltM0hyeFB2Q1RpUlYzRQ?oc=5",
-   "source": "한국금융신문</source",
-   "pub_time": "14:23"
+   "keyword": "카카오",
+   "title": "“내 보험 어디가 부족할까”…카카오페이손보, 건강보험 가입자 178% 늘었다 - 매일경제 마켓",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aakpoR1N6SGhjZU83NEFCS3hITVhtdjRHNlNfTTB1cDZsc2ZsS1o4c2ZXR05QWFJtUzVFOUlqT1B3ZXFZRjBOaFVoZUNsWk1SUXc?oc=5",
+   "source": "매일경제 마켓</source",
+   "pub_time": "15:01"
   },
   {
-   "keyword": "통신",
-   "title": "문경시, 문경새재도립공원 방문객 통신 편의 높인다! - 데일리대구경북뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YNVdha3hjdDk0akR0VTZkUU5XcHdjTnJiSHA4YUpLaUFZYnl3ZlJOdnBqWmhmdWJLcTZhTVhvMVNXZGVHSElYZGN1YjZzZF9qUVpWZ1V5TUpPeFE2QnVBMXdBY0xiUQ?oc=5",
-   "source": "데일리대구경북뉴스</source",
-   "pub_time": "14:35"
+   "keyword": "FOMC",
+   "title": "신현송, FOMC 후 환율 안정에 한은 '호미질' 효과 묻자 \"어느 정도 작용\" - KB Think",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55LTgxb3ZSRzV3VWVkUGpPUmlmbXF0U2hTdFR4UHExemRGS0EtbHM1eGxPMkpQd1p5bFhYT1RlaFAwTDlOdExfMkdlZFdUNDhhVmFWbHJCR1FKNFNRYjBacWJyVDE0UnVjWGl3MTZfWndCZw?oc=5",
+   "source": "KB Think</source",
+   "pub_time": "15:37"
+  },
+  {
+   "keyword": "화장품",
+   "title": "색조 화장품 강자 ‘롬앤’, 국무총리상 받은 이유는 - 매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaOGZNbzZER2xOUUNVWk1NSDFvaU5sYjZYZWlTZTcwNWZZak5tZTNZUmIweURVYVlzSUJKX3V4cXdDUWhFZV9sZW16VmtIVy1nUmpDLU1R?oc=5",
+   "source": "매일경제</source",
+   "pub_time": "15:27"
   }
  ]
 }
