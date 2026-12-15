@@ -72,6 +72,11 @@ ICON_KOSDAQ = "🔶"
 ICON_LEADER = "🏆"    # 주도주 / 1등주
 ICON_CHASER = "🚀"    # 추격주 / 파생주
 
+# 각 종목명 앞에 붙는 작은 아이콘 (바꾸고 싶으면 여기만 고치세요. 예: "⭐", "▪️", "🔸", "•")
+ICON_STOCK = "▪️"
+# 종목 줄 하나의 최대 길이 (아이콘 포함). 길면 뒤를 '…'로 줄임
+STOCK_LINE_MAX = 48
+
 # 테마·섹터 제목 아이콘 (위에서부터 먼저 맞는 것을 사용, 바꾸고 싶으면 여기만 고치세요)
 DEFAULT_THEME_ICON = "🔹"
 THEME_ICON_RULES = [
@@ -359,7 +364,7 @@ def build_prompt(articles_list):
    [코스닥 수혜주]
    - 주도주 / 1등주 (5개)
    - 추격주 / 파생주 (5개)
-4. 각 종목은 한 줄로 "종목명 - 수혜 이유(위 뉴스와 연결, 25자 내외)" 형식으로 쓸 것. 종목코드는 정확하지 않을 수 있으니 쓰지 말 것.
+4. 각 종목은 한 줄로 "종목명 - 수혜 이유(위 뉴스와 연결, 25자 내외)" 형식으로 쓸 것. 줄 맨 앞에 번호, 별표, 불릿(-, •) 같은 기호는 붙이지 말고 종목명부터 바로 시작할 것. 종목코드는 정확하지 않을 수 있으니 쓰지 말 것.
 5. 시가총액 상위 대형주는 제외하고, 성장성 있는 일반 중소형주 위주로 선정할 것.
 6. 텔레그램 전송용이므로 분량이 너무 길어지지 않게 핵심만 압축해서 작성할 것.
 7. 마크다운 기호(**, #, ```)와 HTML 태그는 쓰지 말고 일반 텍스트와 이모지, 줄바꿈만 사용할 것.
@@ -582,9 +587,23 @@ def _heading_core(line):
     return s
 
 
+def _stock_line_with_icon(line):
+    """종목 줄('종목명 - 이유') 맨 앞의 번호/불릿을 걷어내고 작은 아이콘을 붙임.
+    종목 줄이 아니면 None"""
+    stripped = line.strip()
+    if " - " not in stripped or stripped.startswith("**"):
+        return None
+    # AI가 붙인 불릿(-, *, •, ·, ▪, ▫)이나 '1.' 같은 번호 제거
+    body = re.sub(r"^(?:[-*•·▪▫]+\s*|\d+[.)]\s+)", "", stripped)
+    body = body.replace("**", "").strip()
+    if not body or " - " not in body:
+        return None
+    return f"{ICON_STOCK} {body}"
+
+
 def decorate_stock_sections(text):
     """수혜주 글의 소제목(코스피/코스닥 수혜주, 주도주, 추격주/파생주) 앞에 아이콘을 붙이고 굵게 표시.
-    AI가 소제목을 조금 다르게 써도 같은 모양으로 맞춤 (종목 줄은 건드리지 않음)"""
+    AI가 소제목을 조금 다르게 써도 같은 모양으로 맞추고, 각 종목 줄 앞에는 작은 아이콘을 붙임"""
     out = []
     for line in text.split("\n"):
         core = _heading_core(line)
@@ -599,11 +618,27 @@ def decorate_stock_sections(text):
         elif short and (core.startswith("추격주") or core.startswith("파생주")):
             out.append(f"**{ICON_CHASER} 추격주 / 파생주 (5개)**")
         else:
-            out.append(line)
+            stock = _stock_line_with_icon(line)
+            out.append(stock if stock is not None else line)
     return "\n".join(out)
 
 
-def compact_stock_lines(text, max_line=45):
+def widen_paragraph_spacing(text):
+    """굵은 소제목 줄 앞에 빈 줄을 하나 넣어 문단 간격을 넓힘 (연속된 빈 줄은 하나로 정리)"""
+    out = []
+    for line in text.strip().split("\n"):
+        is_heading = line.startswith("**") and line.endswith("**") and len(line) > 4
+        if not line.strip():
+            if out and out[-1] != "":
+                out.append("")
+            continue
+        if is_heading and out and out[-1] != "":
+            out.append("")
+        out.append(line)
+    return "\n".join(out)
+
+
+def compact_stock_lines(text, max_line=STOCK_LINE_MAX):
     """너무 긴 종목 줄('종목명 - 이유')만 줄여서 20개 종목이 모두 들어가게 함 (소제목은 그대로)"""
     out = []
     for line in text.split("\n"):
@@ -782,7 +817,9 @@ def main():
 
     raw1, raw2 = split_ai_report(ai_content)
     raw1 = decorate_theme_sections(raw1)   # 테마/섹터 제목에 아이콘 붙이기
-    raw2 = decorate_stock_sections(raw2)   # 수혜주 소제목에 아이콘 붙이기
+    raw2 = decorate_stock_sections(raw2)   # 수혜주 소제목 + 종목 줄 앞에 아이콘 붙이기
+    raw1 = widen_paragraph_spacing(raw1)   # 테마 문단 사이 간격 넓히기
+    raw2 = widen_paragraph_spacing(raw2)   # 수혜주 문단 사이 간격 넓히기
 
     # 점검용 로그 (왜 빠졌는지 바로 확인할 수 있게)
     theme_count = sum(1 for l in raw1.split("\n") if l.startswith("**") and l.endswith("**"))
