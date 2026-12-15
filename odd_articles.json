@@ -1,62 +1,34 @@
 {
- "saved_at": "2026-12-15T06:06:25.459226+00:00",
+ "saved_at": "2026-12-15T06:30:48.598520+00:00",
  "run": 665,
  "articles": [
-  {
-   "keyword": "의료",
-   "title": "원주시, 건보공단·심평원과 의료 피지컬AI 산업화 본격 추진 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oVHVaSEtYTkR6NFlHTEg4YTRHSnliclVOUnRDM0UyMnJvdGtaQ2cwTEx4OXlPNERFejB4QWdKRjdTSy1LOS1jSzZmck01UGFUcmN3VU5RbjFqdDDSAWBBVV95cUxNZEY5MkZvRUJxb2VLc3lSR3R1eWg5OENscUZhUnVuNWxsMi1nV3ltQ0QxVkUxRW1CVHlXbEdvNHlqOW9hTXVmcm5iS3JrZ3UwblpNY0lNeXpSWlJYdk9HTXc?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "14:04"
-  },
-  {
-   "keyword": "방산",
-   "title": "미국 옆에 이란, 일본 부스엔 북한…베트남 방산전시회서 벌어진 진풍경 - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mQnNGbGgyUnp5VXROYkFYN0JTZFVLU2RYZGhSTlE2QUMtTEo5VTRCTjE1cUhwRVJ5YzJpQmFXS1Y5TEVmMnlLNnJUZ3FmZ29JSlluVTFwSlJKS1FlRHE5aTFPa3IybDdDX0l0Mmk0Z1JsRW8?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "14:13"
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "빌 애크먼 \"엔비디아, 투자 기준 안 맞아…低PER은 경고 신호\" - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyaTBCaTh6b3FKem1rWEJ6UFlWbmpFcFV4TGpvcHhiZk1mb05sYklKWWVsMV8xRUI5amZFM3BjcFFNRzV1QjUtNzliQmdGcF84Qzg1bldPbDhVRGZ1RWJpZNIBeEFVX3lxTE85R1FwS3VNRUxfWF83Y1F4ZkJ2TTVoZ2RYdVVXRUhRMk1xQU93VHBCVWRDbkQ0ckhqRU9HbUdDaHRjTmhyY2VKSUhaamE0c0hhOWVOSFhKVFpsNDZWVTJ6ZktkRjZ0Y18xYXBoSFQwN01fWkIxamVRdw?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "14:18"
-  },
-  {
-   "keyword": "철강",
-   "title": "해외 온실가스 감축사업 행정간소화…저탄소철강 공공조달 추진 - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WMUFfVDZ2TFpmcTRyS25iRmItd2NieURwU2pkNUZiVkRHb3JBV05UZVBVOEpHQ09NUllfZXdfakxiY1M3dUkyZ0l6QjN0cXNsQ0E?oc=5",
-   "source": "매일경제 마켓</source",
-   "pub_time": "14:00"
-  },
-  {
-   "keyword": "카카오",
-   "title": "카카오, 학계 후원 확대… 재무·미디어·AI 분야 신진 학자 성장 지원 - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNDJKVDZHUXY1Q2NSOFJoNkpJd2Q4OG1PSWFWamh4bnFLUHdmNldwRWRjbVpJUDNRVjFBWU1aeGk2Z3VkdHctRmJrejJ1WmdFV3RhY3o4cXBlVXY4d2NXWW9nUnZhWUFEamhPeWdXV2xHRmY3dHRjbVcxaTVtSWZYdEV30gGWAUFVX3lxTE5udlVHU01FTU81YTYtVEMxWXh0eUEyWkh5cHdTUG4xZk1xOEJrZVlVUGExcGJ2MklWai1EemJwaFZEem94TWsyZFJYcDNhQUwxTlpuQ0M0WktoaUVQWjM3STBqRHNwZXF2R3NTbGJxdy1PZS01WjNTY3l5b0k1T0dYUHg3OW90aDRkYmtPT1d5LVBIVGlGUQ?oc=5",
-   "source": "Chosunbiz</source",
-   "pub_time": "14:15"
-  },
-  {
-   "keyword": "주식",
-   "title": "李대통령 \"韓주식 너무 저평가, 얼마나 오를지 여러분 상상에 맡기겠다\" - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GZkRLUkx0eEdwYXk5dHN6ZmhtV05lSnJlMnQ5RWZIcVljdDlWWUZhYnI1ampSbUdhZzY4eG9OdWRvR1A3OXhBQm5tS3RMemFYLUxjSWJ0QzBXc3BTR2s2X0xuM1hzOHM0NXd3R9IBckFVX3lxTE93bjFkX3RING83b2RwcWYxR3lWS2thVURXTkhheFVWWHhlRVd6aVVWZU5yaTNmQzNaSzlBU25UdmczQVBuREV5SksyNXNfN2lHa1BpOU8wTFpLZjNUWEFjUVZ6Q2dBQ1FjemtpRlpfWUVOUQ?oc=5",
-   "source": "머니투데이</source",
-   "pub_time": "14:00"
-  },
-  {
-   "keyword": "반도체",
-   "title": "최태원의 승부수…SK하이닉스, 日 반도체 후공정 공장 신설 추진 - 매일일보",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44bDZVWThPY2VJR1BNOFV4OERsWVZYU20zN1FULU1RTFZSRXhaRVREajVnNkQtM0YzNE5kTnotc1ZZaWJPUERlZEdoTTcxUFRqUzQ5dVg3ODRfTGFjRUdRWHdTWk4?oc=5",
-   "source": "매일일보</source",
-   "pub_time": "14:34"
-  },
   {
    "keyword": "화학",
    "title": "AZ, 리듬파마 인수 초읽기…LG화학 희귀비만약 품나 - 데일리팜",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4ZjlkaXFNQm5SeW9BdGtwZTg0LWtKaWdPaTZHOFdFTWdEYjZFNUY0MFdlU1pGQmpCVklaak5yRmRFcGgxYmFGSkE2X0RjLWpwR0c5ZHFB?oc=5",
    "source": "데일리팜</source",
    "pub_time": "14:11"
+  },
+  {
+   "keyword": "인공지능",
+   "title": "AI 비서도 '부익부 빈익빈'…시험대 오른 AI 대중화 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zcnN4c2lhWWtsR05OMWZhOE5Nbi1CZzROUUllcy1WWVB2UGdpdjUzTm1zQWVuUDVjRS1CZ1IwcldENDk2SlhpU25lWmZKY19YRzRjeEVn?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "14:54"
+  },
+  {
+   "keyword": "바이오",
+   "title": "AI·공급망 재편·빅파마 혁신 경쟁…K바이오, JP모건서 기회 노린다 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tOHMtTVdZWjVMTnB6Z1VWTFUtRGVBX2dXUGhRTFJjWW9YRzMtU2hiVDk1S3V1MDVwV25LMUVuenF6YllQVU1qNnU4cW1XWnlYaEJEOEM3WGxieTJhX2gzakFOMVRRVkttZnfSAW9BVV95cUxNYXNuaC1ocURIRUZ3N3NIa2hqaUx5SjRPbWpvbVJyZExiSldLTy0xbzMwX2FzWXBrUE9MVEdQS1FBc3psMk9tNDNzUkRoWXZreXdyUUNGOGZuTGlfZ0d3Z2YzVnhFQ29MZE9PNFlHeWs?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "15:12"
+  },
+  {
+   "keyword": "게임",
+   "title": "[게임업계 소식] 컴투스, 신작 ‘도원암귀 크림슨 인페르노’ 일본 출시 外 - 브릿지경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HemhSczRmdkFDb3loZ0RLc3pSNlNDalJDcUlnei1fNHZhVGpmRkFsWDVhV3FRRlVURjZaSk5iVEF4XzdzazlYWEZIZENtWFZaU1dCZUkyV1hDQQ?oc=5",
+   "source": "브릿지경제</source",
+   "pub_time": "14:37"
   },
   {
    "keyword": "피지컬 AI",
@@ -66,11 +38,39 @@
    "pub_time": "14:04"
   },
   {
-   "keyword": "데이터 센터",
-   "title": "화력발전에 데이터센터까지…\"동해는 왜 늘 위험한 산업의 식민지인가\" - 프레시안",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82WjFyUW9XSEhhRG9qWVdFOVJnVDRrZlZ0RGJVRGFseVZMU2xEZ3FHakxWZ0lkUEpmV2Q3ZXViZ0JvMnBsZ0JLcklfbWNxWEFUd2NUNTFJVUlQc25uZGdleU9CY3ZzMlpldHFOR0tkOF8xSWI4dElkdGpJQkIzMWc?oc=5",
-   "source": "프레시안</source",
-   "pub_time": "14:59"
+   "keyword": "로봇",
+   "title": "하이브리드로 벌어 로봇에 투자…무뇨스 \"본업 탄탄해야 미래 있다\" - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uQ1poT3JKVTdqdjc2Vkk3YmY0SXJweU5vc0JRZHctRDdUNFAxOEF4MFQ2NDlhRW1qSksxSndscUhwajFZS285cDNoVzB4Mlg1WGJVejhLUDVqZ1FSZVdpWjY2TzAyUDVwSktxWdIBckFVX3lxTE5jdUpycmJVb2JodnJUeF9LWmdCZ3hUeHpiRVRlMUttUVlITXhlSzctY0V2T2tQcGJrcThyMVc1SXVZendMN2xTenRIRllMLXkyOGJQeHJ4eWxyQVpRaUhadUNsOXZadWpWanZ1dTNzWWhsQQ?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "14:11"
+  },
+  {
+   "keyword": "삼성전자",
+   "title": "삼성전자, 내년 첫 슬라이더블폰 '갤럭시Z플렉스' 출격 - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGVTBkNTNrN2dlMk54RFRzeXYwNF94emJKV1V5RDd1OUJsbWJNVVF2cGZlSUEwdVJIMUx2UE5INjB1RldlV01NR1h6WGNLZw?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "14:33"
+  },
+  {
+   "keyword": "자율주행",
+   "title": "EU, 테슬라 자율주행 전역 허용여부 오늘 표결 추진 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GaXkwTW81WXJSWGl2eDU3Q1hUZlVjTWJUOG56QzJTTUt1WmY0cnZySnB4WDB0ZkYyTVhvT0JaTVhFZTkzMmVRWTlRX2VHcHJpS1RKLW5NV25GZlnSAWBBVV95cUxOZ0Q5SllEYUNpQ0U0Qjd5YVcwWkRfeFdwcUp5TVlVZUMwQ3NVNk9FWDBxVkNiQjZlOTZtU1ZOX3NVNm5ocmIwdnRRdnYwQy1EZzAzY0QwcS1hUTZHY2RSRkU?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "14:30"
+  },
+  {
+   "keyword": "토큰",
+   "title": "'주식 토큰화' 2년 새 320배 급증…“껍데기만 주식 조심” 경고음도 - 한국금융신문",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZbXFGdjFjVFdXSDVkWG1VazlPRS0tMWtPaHJyRWsybXVjS3BValBzQXpVQWFkNXNIUW5HaXZHWW5meUtGYk5MTk1jdVpVZ0pDeXVreElhYnhEWkNIdGdKVUZYTTRzb3F1aThTY2ltM0hyeFB2Q1RpUlYzRQ?oc=5",
+   "source": "한국금융신문</source",
+   "pub_time": "14:23"
+  },
+  {
+   "keyword": "통신",
+   "title": "문경시, 문경새재도립공원 방문객 통신 편의 높인다! - 데일리대구경북뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YNVdha3hjdDk0akR0VTZkUU5XcHdjTnJiSHA4YUpLaUFZYnl3ZlJOdnBqWmhmdWJLcTZhTVhvMVNXZGVHSElYZGN1YjZzZF9qUVpWZ1V5TUpPeFE2QnVBMXdBY0xiUQ?oc=5",
+   "source": "데일리대구경북뉴스</source",
+   "pub_time": "14:35"
   }
  ]
 }
