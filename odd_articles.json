@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-15T10:06:29.144306+00:00",
- "run": 669,
+ "saved_at": "2026-12-15T12:06:27.618331+00:00",
+ "run": 671,
  "articles": [
   {
-   "keyword": "철강",
-   "title": "철강 유통업 “AI 전환 기술 절실” - 부산일보",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yN1Zta3dWNzBKV2s3RnZTNDgxVENpempVUG9ORjJuSU0zSHB6OFo1OWNudHliRURsWlB5cjFRTGJfT0piNzh1NTJEaWtVQTBOZ0s0dm1sN1BYTnhOdEpzX1htWGFTM2toWHhKMHdFbFNJZUNy?oc=5",
-   "source": "부산일보</source",
-   "pub_time": "18:10"
-  },
-  {
-   "keyword": "화장품",
-   "title": "화장품 용기 기업 창신, '뷰트랙'으로 사명 변경… K뷰티 성장 지원 - 스페셜타임스",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZR0hUQkFRcUJmd3hFRWVsa25CdVltVURzbGV2aDM4ZjdYMkk5T05qdUdndG1lVDB4Wm1lRE5KT2RjSzlySFBDcjhLTi1XUnRNT0tXRHZDcFdzdWdDcjFGVHlUUlR4QWdicG9TTW1tclRPaTg?oc=5",
-   "source": "스페셜타임스</source",
-   "pub_time": "18:07"
-  },
-  {
-   "keyword": "생성형 AI",
-   "title": "대전시 생성형 AI 활용 새 통계 서비스 제공 - 대전시티저널",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oenZINEh4c0g1R3JycGNEcGhiMlp4d1lkY1JGX1R1XzVlVXIwZEtBeDMyVHIxbGZKZ2RtYzhQci1YTEhMbU5JeDhWZURNRVBKX2x5Q3VVSGxPcElfRTVVVmdoOHRzdw?oc=5",
-   "source": "대전시티저널</source",
-   "pub_time": "17:58"
-  },
-  {
-   "keyword": "보안",
-   "title": "네이버(NAVER)·네이버페이, 티오리와 AI 보안 동맹…해킹 위협 선제 차단 나선다. - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UWVhYY211eUJoRFYtUUoxcXZSV1dsRTByWG41d2sxQXNveXRiY2ZreUFTMVcxUnhWVDZvMmNBY3lSdmh4YjFnYlNWYjRYRXJIZW41VE1ScHUtc09zNFFrcUJiOEFRUGs?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "17:51"
-  },
-  {
-   "keyword": "안보",
-   "title": "미래물류기술포럼, AI·자원·안보까지 ‘물류의 지도’ 다시 그리다 - 물류신문",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yUFNNVUxTcDhFTDFyRm5FUkE3Z3dqSjBFQTZHNW03X204YUdfOC1ZWnhVSWtfenVHbGY2aUw5ZkxUYUh0dldkUnJNdUdycEY5SFRlWXcyLVJWQzdWQ0lJcGs0YkM2Vy1wWnJZ?oc=5",
-   "source": "물류신문</source",
-   "pub_time": "17:56"
-  },
-  {
-   "keyword": "금",
-   "title": "한은, 13년 10개월 만에 실물 금 매입…국내산 350㎏ - 인더스트리뉴스",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TaXptWWxaMGoyaWF5UGEyaWszM3pyS2xNbFBncmd4UHFrblhxRlpKcUxfX3FrU0hkSHpUN3hBc3hqcHJUUTVzcDVaT3V4U2MwVzdXZDlrRmJRQnNGY25WdnMzUjQwSHRvaHNYYUg0aDBWQQ?oc=5",
-   "source": "인더스트리뉴스</source",
-   "pub_time": "17:50"
-  },
-  {
    "keyword": "증권",
-   "title": "‘발행어음 3조’로 키움증권 두 번째 성장판… IB 영토 넓힌다 - 아시아투데이",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vRWxfbWdqb2xzelhnMnBHM0stMFhNRl81ZF90X2h1MEJFVURkT2lzVy0xSE5TSDRPdVBRUmg2YTc3Mk1PeExRbV9CMlZNM2JBRXZKY1pYVWZYbnBxQ3NsektRdG5ncDBJb21jWGZB?oc=5",
-   "source": "아시아투데이</source",
-   "pub_time": "17:51"
+   "title": "카카오페이증권·토스증권·NH저축은행 금융소비자보호 '미흡' - 코리아리포트",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MMWVFSldmaVJVUXJ0S3VMWW4wR19BRWRjY0Q0U0pJVHRRVW5vcFIyY1JKWXFka3lCZFQtTTFqcDlPZWo5MkdmVVZUVVRzSjdmblJUM3ZpUFI2bE9Cal92azBodFlwZ2UtcG91bVB6d2Y?oc=5",
+   "source": "코리아리포트</source",
+   "pub_time": "19:59"
   },
   {
-   "keyword": "통신",
-   "title": "LG전자, 美 T모바일과 차세대 차량용 무선통신 실주행 세계 최초 성공…데이터 전송 속도 20% 향상 - 인공지능신문",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82TDhzV2tnaVBTbVlIS3FHZkM4VjQzNXdES01vVDJKekl1dHRQSmRaRm5DcnlsN2NjV0lPallaZDdVU3BmdzA1cjY4T2tzQTNDdXZJaVRfVFowWlotdUVueC1BMTJVYU0?oc=5",
-   "source": "인공지능신문</source",
-   "pub_time": "18:10"
+   "keyword": "엔비디아",
+   "title": "AMD, TSMC 생산능력 확보에 촉각…엔비디아와 AI 반도체 공급망 경쟁 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BcXpkdzhlQ1AyOXhpMDVhamNNSFBUUXRDMkdlZjJUZkJlZ0tNWTA4RzlWUXFfUkNDekdRSWRIQ2FlcFZJNUM5Tzd4LXh1a0dMOUpDa09yNllhelpmYWdYMXVBUnk5eDQ?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "19:44"
   },
   {
-   "keyword": "AI 반도체",
-   "title": "AI 반도체 기판 시장 정조준…LG이노텍, 국내·베트남에 3조원 투자 - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GSTZxT2gyLWVzazl0eDRnTHJxTHpZVDlHZXZlWnBEQnZ0ODgxRUN2eFFIMUpzdklSTTh4NU95V0I2QmFOQWhIS3gyZHRUbVNFOE8yamkzOFM5ai1ReVNZOFFPZmpzRWpoODRIN19kWS1CSnpyYkHSAWZBVV95cUxOZ3ZFaXFWeEFCMzRMVXlMcnBTSEFKVmVJaVlFYnQ2Mm43cTlROEpfajM0eVJjc0RaeExhUGJtY291Tm9wbVQ2elNnR3NNWjM5dkZ0VnlQWmlDdWpIeGNONkxhYzEwbHc?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "18:21"
+   "keyword": "에너지",
+   "title": "한국지역난방공사, 미래 에너지 산업 이끌 청년창업 육성 앞장 - 천지일보",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nYnoyRmpqaXFzb0FfODhweVUxME5GenBFT0NfYTdsdTctb3NKbm4wS3VJZjZpZ053QXRvSnY4ZzhjRjJpaF95VkRqS2xRcXFaeW8ycDl2aE1uYUlKcE9HUUl3YWozWG04aXc?oc=5",
+   "source": "천지일보</source",
+   "pub_time": "20:31"
   },
   {
-   "keyword": "남북",
-   "title": "기후위기 속 한반도 식량안보, 남북 농업협력에서 해법 찾는다 - 한국영농신문",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RaFdkLTROR3k1MlY3Q0diUzZJUW45eG9WLUhVYy1HUDRMaFE0TkVYOVVOVm9UdE15S3h1VHZpRVdGVmtFaXhSbkJBRlJoMnoxSG9sMEI4M2s0V3lZSnY3WDhQM1E5WjFXcVREclNB?oc=5",
-   "source": "한국영농신문</source",
-   "pub_time": "18:17"
+   "keyword": "뷰티",
+   "title": "[뷰티 트렌드] 에이블씨엔씨 미샤, ‘글로우 하이드로 그립 프라이머’ 출시 外 - 베이비뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nYkJYQzNUMzlMQlo4TFpvc0hjX25TRGk3MG1ZWWpoRlVQLVFtQUF2MDZUU3hCNjFzcXYtRnZramNNYlBjTGRRYnF4Y25JTXRIWUpyUmp3dDdPVzd1OVdVMFcwc01oV1ZBdzYteA?oc=5",
+   "source": "베이비뉴스</source",
+   "pub_time": "20:04"
+  },
+  {
+   "keyword": "제약주",
+   "title": "코스피 빠질 때 10% 올랐다…ProPicks AI ’한국 제약주’ 전략, 12월 글로벌 2위 - Investing.com 한국어",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51N2JCMHhaYllnRW5rWnNRcmFwVFlDWF9wUXFsaF91VGNaOU9ESUxsZGNtTTdwMkJfYy1DNGw4YTdvNk5EVW8xLWxyYWJVTlE0b0xsRmp3QTA4WjFJYi1vVTVINnFIWVpJeXM4bGR5TUg?oc=5",
+   "source": "Investing.com 한국어</source",
+   "pub_time": "19:45"
+  },
+  {
+   "keyword": "게임",
+   "title": "넷마블문화재단, 남양주에 41번째 게임문화체험관 개관 - 파이낸셜포스트",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4WkYyUDZFWkJ2eVZOeUk0WnVVUVFtVC05bTA3WTVtN2ctZVM4ajhRTTI2RTFUczNNWGdRbGhBem5ac1JWNTNKN1pGQ0JQakNnN0Q5cmtIRGpSZEE2NlhxMDRRWGo3bk1JdC05MFdKVmdVWF9L?oc=5",
+   "source": "파이낸셜포스트</source",
+   "pub_time": "19:48"
+  },
+  {
+   "keyword": "SK하이닉스",
+   "title": "SK하이닉스 용인 반도체 건설현장 전력 사고…승강기 고립 근로자 8명 구조 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSZHp6VlRIVnk3elVxT0h1c0NscVUzV20ycnhjNjNwSlE0STBQTXZTMlg0QmZseDV0dEJEMWc1N25lYzhaNExaN2puUUtaWWVkNl9GQkdYZ2pzNTFGTXdQTFljbjFlcDg?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "20:25"
+  },
+  {
+   "keyword": "로봇",
+   "title": "볼보자동차, 휴머노이드 로봇 전격 투입 - EV라운지",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2aXpmbU5CNU1fb1R1SGl1dUM5bVZ5TDZLTVlINzZUZmNhUWtTWEx5M3lNZ0RxbzZEM2JCbGZJc2pTQ25GVUlLbTdaU3dfN3hFMzNDbHp2UExYVTZUOUVkZlB3TGwxN1pnblA3c2h4NWpMa0U?oc=5",
+   "source": "EV라운지</source",
+   "pub_time": "20:00"
+  },
+  {
+   "keyword": "항공",
+   "title": "[현장] 소문자 로고에 푸른 오각별…이스타항공, 새 리버리 항공기 공개 - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYi1LcUdQS1FxM0JlZVFDQXZkNVAycTVHTXJQWEVHX3FvVUxQSFVHSmZ2SGRWVjdNaE9xWEdUTWhrRkJ6U3c0NW5tajZtcEJtUjBzS0wzQjl5MnF3VzVqYnNLSnNCMFFjS2pVeGt5djNFb29lNk9EWGRFVXp5Zzd6aHdyQTU?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "19:37"
+  },
+  {
+   "keyword": "삼성전자",
+   "title": "서울시립대·삼성전자, 낸드 전하 저장 원리 규명 - 서울동북신문",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBndE1pVUhsUXk1Sjdxa2VxbjZfanZDNmdnaGZUM1FQUjVNcHVUWGpzMDlRRGp6N1hyVXZUSlpOS05rZmg5eHRwVTZ3ZWNaWHhnRm5NQmdUc3dnZmF1ZFhHMDdzRy1HekxvcXBJdQ?oc=5",
+   "source": "서울동북신문</source",
+   "pub_time": "20:41"
   }
  ]
 }
