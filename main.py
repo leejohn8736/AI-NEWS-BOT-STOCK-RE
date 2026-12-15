@@ -72,8 +72,8 @@ ICON_KOSDAQ = "🔶"
 ICON_LEADER = "🏆"    # 주도주 / 1등주
 ICON_CHASER = "🚀"    # 추격주 / 파생주
 
-# 각 종목명 앞에 붙는 작은 아이콘 (바꾸고 싶으면 여기만 고치세요. 예: "⭐", "▪️", "🔸", "•")
-ICON_STOCK = "▪️"
+# 각 종목명 앞에 붙는 작은 밝은색 아이콘 (바꾸고 싶으면 여기만 고치세요. 예: "⭐", "🔸", "🔹", "🟡", "🟢")
+ICON_STOCK = "🔸"
 # 종목 줄 하나의 최대 길이 (아이콘 포함). 길면 뒤를 '…'로 줄임
 STOCK_LINE_MAX = 48
 
@@ -624,15 +624,19 @@ def decorate_stock_sections(text):
 
 
 def widen_paragraph_spacing(text):
-    """굵은 소제목 줄 앞에 빈 줄을 하나 넣어 문단 간격을 넓힘 (연속된 빈 줄은 하나로 정리)"""
+    """굵은 소제목 줄 앞과 종목 줄 사이에 빈 줄을 하나씩 넣어 간격을 넓힘 (연속된 빈 줄은 하나로 정리)"""
     out = []
     for line in text.strip().split("\n"):
         is_heading = line.startswith("**") and line.endswith("**") and len(line) > 4
+        is_stock = line.startswith(ICON_STOCK)
         if not line.strip():
             if out and out[-1] != "":
                 out.append("")
             continue
         if is_heading and out and out[-1] != "":
+            out.append("")
+        # 종목 줄이 바로 앞 종목 줄과 붙어 있으면 사이에 빈 줄 추가
+        if is_stock and out and out[-1].startswith(ICON_STOCK):
             out.append("")
         out.append(line)
     return "\n".join(out)
