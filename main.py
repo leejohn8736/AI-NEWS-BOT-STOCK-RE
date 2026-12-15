@@ -63,6 +63,12 @@ ODD_SEND_LIMIT = 10                       # 홀수 회차에 보내는 기사 �
 MAX_ODD_AGE_SECONDS = 3 * 3600            # 홀수 기사가 3시간보다 오래되면 짝수는 새로 수집
 SPLIT_MARK = "===SPLIT==="
 
+# 수혜주 소제목 아이콘 (바꾸고 싶으면 여기만 고치세요)
+ICON_KOSPI = "🔷"
+ICON_KOSDAQ = "🔶"
+ICON_LEADER = "🏆"    # 주도주 / 1등주
+ICON_CHASER = "🚀"    # 추격주 / 파생주
+
 
 def mask_sensitive_info(text):
     if not text:
@@ -455,6 +461,31 @@ def generate_ai_integrated_report(articles_list):
     return None
 
 
+def decorate_stock_sections(text):
+    """수혜주 글의 소제목(코스피/코스닥 수혜주, 주도주, 추격주/파생주) 앞에 아이콘을 붙이고 굵게 표시.
+    AI가 소제목을 조금 다르게 써도 같은 모양으로 맞춤 (종목 줄은 건드리지 않음)"""
+    out = []
+    for line in text.split("\n"):
+        # 앞쪽 마크다운 기호/목록 기호/별표 제거한 비교용 문자열
+        s = re.sub(r"^[\s\-\*•·▪️▫️#>]+", "", line).strip()
+        s = s.replace("**", "").strip()
+
+        # 소제목은 짧고, 종목 줄("종목명 - 이유")이 아니어야 함
+        is_heading = (0 < len(s) <= 40) and (" - " not in s)
+
+        if is_heading and "코스피" in s and "수혜주" in s:
+            out.append(f"**{ICON_KOSPI} [코스피 수혜주]**")
+        elif is_heading and "코스닥" in s and "수혜주" in s:
+            out.append(f"**{ICON_KOSDAQ} [코스닥 수혜주]**")
+        elif is_heading and "주도주" in s:
+            out.append(f"**{ICON_LEADER} 주도주 / 1등주 (5개)**")
+        elif is_heading and ("추격주" in s or "파생주" in s):
+            out.append(f"**{ICON_CHASER} 추격주 / 파생주 (5개)**")
+        else:
+            out.append(line)
+    return "\n".join(out)
+
+
 def to_telegram_html(text, max_len=3000):
     """AI 결과를 텔레그램 HTML에 안전하게 변환 (길이 제한 → 이스케이프 → **굵게** 처리)"""
     text = text.strip()
@@ -599,6 +630,7 @@ def main():
         return
 
     raw1, raw2 = split_ai_report(ai_content)
+    raw2 = decorate_stock_sections(raw2)   # 수혜주 소제목에 아이콘 붙이기
     part1_text = (
         f"🤖 <b>[테마 및 섹터별 주요 동향 ({run_label} - 1/2부)]</b>\n"
         f"{html.escape(basis_note)}\n\n"
