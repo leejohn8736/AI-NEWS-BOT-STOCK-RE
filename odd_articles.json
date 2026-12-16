@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-16T10:06:24.074308+00:00",
- "run": 689,
+ "saved_at": "2026-12-16T12:06:33.367579+00:00",
+ "run": 691,
  "articles": [
   {
-   "keyword": "네이버",
-   "title": "네이버, 12조 AI 인프라 사업 첫발…GPU 공급 본계약 체결 - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5waXUzLUFWOEM5LUpqcHlwOHpyTEtCUTF6TkhrazFtMmI1V1pYQ3ZUam85VmVKWmpRRlVtbE1nZjgxdHpIN1NuYVBqelN2V3hJOFhYcGNSX3dnV3Rt?oc=5",
-   "source": "뉴스핌</source",
-   "pub_time": "17:59"
+   "keyword": "반도체",
+   "title": "시진핑에 올인한 트럼프‥4번째 회담 후 中, \"반도체 더 판다고 해\" - MBC 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0VEdaMnNzSktia2loNWpOTkhGTnBQZDJVZnFMMmdMN0lhY2tNcVJWZjBfYkxDWVhwNDhjU0lUaVBFWEZFcGF3NldKcUIxUHY5QzJ3ek5pbHpuVDMyU05DWU4xZWZpMkpKME9QMTMxWXNfSTFLeTNkVGpR?oc=5",
+   "source": "MBC 뉴스</source",
+   "pub_time": "20:04"
   },
   {
-   "keyword": "게임",
-   "title": "시프트업, ‘승리의 여신 니케’ 국내 서브컬처 게임 최초 누적 매출 2조 원 돌파 - 녹색경제신문",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Kc0xCSlVFa2ZjeFlXd1padFZDVXZJMno2SEFxSVhycmFHNmNiVmo4dHJ4Z0FhS3AxbGt5Y0trakl4ZXRoUWlMUFNhV21OQzRjcU9kMnNjamtJZUc0RUd0aHFNYXM3UzZR?oc=5",
-   "source": "녹색경제신문</source",
-   "pub_time": "17:42"
+   "keyword": "보안",
+   "title": "보안용 파쇄기도 무용지물…AI, 문서 4장 20분 만에 원본 복원 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jdVZRSllHZlY2ZDdJcFNzSzNEc3FBaG1ReDhKbFZUc2hFME1Oc2ZsMWtGY1luWHFVZEpjOWhDMER2b3VHaEZVM2dSdmpOdHVnU2paNHZTdVQ2c0wyWXZ5StIBeEFVX3lxTFBZMjFRUWlPbDJuN3piWmpoRUs3VUlCOFBWdUZCVUtYaUU2UUVYaUxRcVpJX3lXVmIxelVHTUh1U1FpMnkwZ1Z6MEd1cV9qZkVqYzRYSlR3cDAxbUkwbHNScEs5RU0zeDdZS0tZcWN0X1F2dFVlbVpQWQ?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "19:37"
   },
   {
-   "keyword": "트럼프 대통령",
-   "title": "트럼프, G20 폐막 연설서 '푸틴은 합의를 원하지만, 젤렌스키는 원하지 않아' - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBka211NEpoYXE4NW1DcDg1Q0ZiVnVkMmJ5MVE3dmllSUs4OWlNUGNwcTRuenU4eWNMZENwUUJCTnl3VWJleS05Z001VlgzLWtuWE4zcGdSMFA1TmFOR1HSAWNBVV95cUxNRVd1a2V0YU9YckFvYUxKMG4xWjNIZXFlOFhoa3BNek1qS21XQTZBbHpPeXRMeThKZFFSem9YamFtbFdjVGRMdVF4cUM5TVM1UHlxdFF3RXgxck0wblNrZUltUFU?oc=5",
-   "source": "BBC</source",
-   "pub_time": "18:00"
+   "keyword": "조선",
+   "title": "그랜드 조선 부산, 라부르켓 협업 ‘윈터 리추얼’ 패키지 - 글로벌뉴스통신GNA",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94cDBHWnFxdXkzRENlRHNpOUgwdXlKcEpfc01jQV9GcjJSdXZkWnJGdkYxRFpUMDl0NHljNEo5U0JMdVBRbGlJZkRJbmVZZVNWV3lTSW5xay1UTmV3WXdRM3RtMFRKWU9LcjZ2aGpJUUozRGZv?oc=5",
+   "source": "글로벌뉴스통신GNA</source",
+   "pub_time": "19:48"
   },
   {
-   "keyword": "로봇",
-   "title": "수술실 밖에서 만나는 수술로봇…인튜이티브, 과학교육 기회 넓힌다 - 헬스경향",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RYUlEZGZ4b2xlZC1mLXhkNEZoMGs1aTJqMWdfWjRYdGxIclgxZElMbUFWRWN6bEFRVG5iR1hBeWl5YlZjYzBtYWtrTG5wYWRYUlJjOFhWZDJaOUxYWW5fRi1VZkdSWjVmdFNJ?oc=5",
-   "source": "헬스경향</source",
-   "pub_time": "18:43"
+   "keyword": "카카오",
+   "title": "아임웹·카카오 제휴…카카오톡 채팅방에서 상품 추천부터 결제까지 - 뉴스탭",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OMG1tc2puLWpja21ERVVWTW53NlBsRW1yNzZLLTFBZ3NqNHJkdkVpcE5DaG1ITnAxaGZyMVpqOUdiVVUwMzA3UzltZGdGWHJKb0NwSE9lekRodGJQWktTeFprZHNmdzlzbWlsYQ?oc=5",
+   "source": "뉴스탭</source",
+   "pub_time": "20:19"
   },
   {
-   "keyword": "여행",
-   "title": "엔저에 소도시 여행까지…日 찾은 한국인 첫 1000만명 돌파 - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMMVB5MzJ0SDUwQVlGdDhhaWtxczRqUzRGX3B5Ym9rTk1Hb24yRzlPRk9hY19CUFhoX291VmthdzRxSUttX0k1WXpZdE1lV2U0WkE1YU9ZRk9kbXJiWHpMcGFiQksyUGQyaU9qY19CemVkVVk?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "18:59"
+   "keyword": "AI",
+   "title": "[썰물밀물] AI 위험성 경고 나선 앤트로픽 CEO 아모데이 - 인천일보",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ERlAxREozdmt2eVV4SUhIOFVEbEJ2THZyMzRzeWdOSDdKdFl6OGoyTVdjWnJHazkwazU0X0JPUFpkQ3U0alZobng2Q0t1N0c3ZHdHbzZOQTJ4SWx2VDdjaGhlbTQybGZGWkRHLTBUSmI?oc=5",
+   "source": "인천일보</source",
+   "pub_time": "19:56"
   },
   {
-   "keyword": "주식",
-   "title": "잠들지 않는 美 주식시장…한국은 프리마켓도 난항 [거래시간 전쟁 ②] - MTN 머니투데이방송",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZR29ua0VUZWxSdnFMVGgyMUJrNW9lRGxvY1Z1bFBWOEhIM21zV0g3UnZpRU15blVPZWdHVjdPMXZZODMwbWI2VDRNR3V5WUdlSXR6a1dfX1FCdy11QVhv?oc=5",
-   "source": "MTN 머니투데이방송</source",
-   "pub_time": "17:38"
+   "keyword": "인공지능",
+   "title": "AI로 쓴 과제는 활용 범위 명시… 부정행위 최종 판단은 사람이 - 한국일보",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lcExqbDE2OHlKbm1MYTlMTjJJaTVUamhvdDktak9RVHJkdWVzakZhcU42UjBZcEgwWU40QlRnRGpMSTJKYlZ4MWV3MDBKVkJrWmJNcC10T1NDUlVGbjdNR1dnc1ZwMThoLWdsRGRn0gFzQVVfeXFMTXJjMmdsZXIyRldxNzJ1NlZyZjlOMno0UG5VRUNtbUgtOG1LWUM3RkdGME02YkNhQ21ZWTBFNkt5VnJwSlJPa2lHX2VNczVpelpaNVl2eUdGYTZ6bEJRNTB4c1kyaU9GcVh5dENoMHJkdjhFMA?oc=5",
+   "source": "한국일보</source",
+   "pub_time": "19:44"
   },
   {
-   "keyword": "원전",
-   "title": "한전KPS, 루마니아 이어 체코 진출…유럽 원전 정비시장 장악 - MTN 머니투데이방송",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ucXg4ZURMQUlHMVpnOFRnemVfbEoxWGg3dllQWG1yS2cydHNLd3hCUnMxaDduZXlKSU12T1BmQlNXODdtS1lMZkU4NXBSVXFqQk1qNTBYTG16Rkd5Q1Iw?oc=5",
-   "source": "MTN 머니투데이방송</source",
-   "pub_time": "17:43"
+   "keyword": "해킹",
+   "title": "영국 총리 \"AI 해킹에 은행 인출 막힐 수도\" - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMODVhUzMyS2tVdXRPeW9MQks2cGloU0E5bFRtcHhUYzhwOWhpZWJZMmRVOXlBenlvQ2VidnhTMU96azRBbTU3OGlDUDdRc0ZMbV81UEJB?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "20:45"
+  },
+  {
+   "keyword": "화학",
+   "title": "포스코 장인화 회장 연임 도전…회추위원장엔 유진녕 전 LG화학 사장 - 동아일보",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42NHBaQkhpMnRxM2VqLWlqUGhFNmFVbHRlX2ZTU1VDbkxwOTJCLXMwMW5McExsUXd0dHcwSHhINTMyRzdjcTdIYTZpRW9LX09EQ19wTHF2bzg0VTlMaDlCNUdQOExCTkh3Y19OU2tySXdxdEVncnfSAWZBVV95cUxNUk5Ua1ZJNTREUjdvR01CMVZrSEszMEFfbkpPUno1cW1Ka0VYWVlhU1hjUzBCNnVmWS1maWRVcnFPOU9uMEtYYzFXOU12VFdCTTZhbWtoaXhGYng0MF9tTWY4U2dVcXc?oc=5",
+   "source": "동아일보</source",
+   "pub_time": "20:20"
+  },
+  {
+   "keyword": "항공",
+   "title": "‘아시아나 아디오스’…통합 대한항공 탄생 단 하루 앞으로 - 이코노미톡뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mNVpDUjE1d0xhZ3phZ2JmbFhWNnVtUDRwbnBtRXJXMTROTFBOYkZzM3lZeVJLZjlTOHVTQkpjZGdYY3RENWJaeDdLS2xHUFBUQVIyMDNXM0Ryc2tISi1VRTdQWmxaMlBiR3pqTXBn?oc=5",
+   "source": "이코노미톡뉴스</source",
+   "pub_time": "20:47"
   },
   {
    "keyword": "방산",
-   "title": "이 대통령 \"한·페루 방산협력 진전 노력…잠수함 공동개발 협력\" - SBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFeW9rTXJtbUpwamRzV1JUb09WTEhrVkNEZ2hsZFdpOEU0WV9hQWtva2o3dUoxblRYOEpnTUhMU0RrbXVVWkhsbHN2RDl5ZlpKTUtfUE9QTVFoRElEc1hKWERRT0IyZlgwcXc?oc=5",
-   "source": "SBS 뉴스</source",
-   "pub_time": "17:37"
-  },
-  {
-   "keyword": "AI 반도체",
-   "title": "LG이노텍, AI 반도체 기판 키운다···국내·베트남에 3조원 투자 - 폴리뉴스 Polinews",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yZUpqNVpDdEgxeUl6UVlBVmRUa2hNUHZKWThrT2lzRW5LVHZNaU1sc0FOam5FdlZDcHJyNDctSG1NRkhmcXRJd1RLd1VhckZGSkFMWFh4MWJqamo5LWlsVFVMTVE2cTJ6OVV5WFpB?oc=5",
-   "source": "폴리뉴스 Polinews</source",
-   "pub_time": "18:14"
-  },
-  {
-   "keyword": "화장품",
-   "title": "이 대통령 \"멕시코, 한국 화장품 무관세 요청 수용\" - 연합뉴스TV",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iQTVHSENQWUNxVjNMVW5sTmNhYjJ3R2ZIYm5nS3d4YkFWZ0l1dW9yNmpCd2xHX2FwNW5DOHFxZFhiLUtHVFBuQ3FWRXZqbHdWenJYOTN0MHZJSTd0eDAzeTdFS1pneEU?oc=5",
-   "source": "연합뉴스TV</source",
-   "pub_time": "18:16"
+   "title": "방사청, AI 확산에 대응할 내년 방산기술 보호정책 공개 - 불탑뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mSjg0eER2Skl2NGpmd3AwUWN3ckhxWkU2cWhNOVFGUWxWNVViMXY4Zkp0Z3Zrc3Exd0tWU3p4Z0hYa25lejRPdktHZ0g5eHpPSTRfcTJSYW9MaERuTlE?oc=5",
+   "source": "불탑뉴스</source",
+   "pub_time": "19:45"
   }
  ]
 }
