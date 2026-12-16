@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-16T04:06:31.906203+00:00",
- "run": 683,
+ "saved_at": "2026-12-16T06:06:23.915456+00:00",
+ "run": 685,
  "articles": [
   {
-   "keyword": "방산",
-   "title": "인천 방산기업 ‘날개’…인천TP 187억 사업 수주 - 서울경제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JM2RSTTZzcnZwTTJncU8xMDhSdUR3T3VBMFg2WXBmR1BZbWRkUkJPNkc1UjI4Smw2WTl6UXQ4ZWdxTnpUd3ZTTmJPdk4xd3hteVHSAVNBVV95cUxOMTZKRC1jOTd4YU1CUUtpZlhuOHRBREJmMFk2SVVtQm0tRUszbmVvbWVGVFZEX1N5NTlURkR5X3BqU0wzazNBQmI0cDVGYWJBZ0dHdw?oc=5",
-   "source": "서울경제</source",
-   "pub_time": "12:40"
+   "keyword": "사이버보안",
+   "title": "티오리 \"패치 공개 7일 전부터 공격 시작\"…AI 해킹 대비책 제안 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lSXpfLXBOMXlsNDdhLUVFV3AzdmVVU2dwLWRtRWtVM196OEtjV3B1YzA5X2gzYWhOc3EtcUZNU21RVS05cWdVSHlBdVhZcEkwa2xCUHRn?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "14:10"
   },
   {
-   "keyword": "항공",
-   "title": "[ET특징주] 항공유 가격 하락세에…제주항공, 주가 8% 상승 - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zVlEzVUxMNUk0VFNZdlhRaTc2a0ZjRE8xelRIS3Z6ZEFPMnBUaWFzcTFsY0t1TlRtVkRxVU9aRUlrZEZSSnh6eG54ZDFQZw?oc=5",
-   "source": "전자신문</source",
-   "pub_time": "12:04"
+   "keyword": "부동산",
+   "title": "‘전원주택 1번지’ 양평도 부동산 한파…주택·토지거래 동반 위축 - 경인일보",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55dmU4dGU1WUxudF9DMmR4cjhqcUJ3eTFpb3RpUUkyNl9sMVdsRWJMTUtRLTdHNWJSUThOdnZLOHBQcUN2MDVmOE5JMGY4aDV4cnc?oc=5",
+   "source": "경인일보</source",
+   "pub_time": "14:11"
   },
   {
-   "keyword": "자율주행",
-   "title": "[테마시황] 오전장 특징 테마 '상승' 강관·자율주행 vs '하락' 정유·LPG·건설 - 인포스탁데일리",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42QlRWNjd4amRITjNIYkZsYmhFUW9ENWcwV1Qwa2RhTjZISVBkcG55TmgzWUNKMTFMUDFON2dhWTktYnBhTlM3b3hBeDZxZVozODNUWDhRQmdHUkdORUQzYWJHTlZDZzNtcE9HZFdYLTc0REVQRXc?oc=5",
-   "source": "인포스탁데일리</source",
-   "pub_time": "11:50"
+   "keyword": "수혜",
+   "title": "반도체 벨트·호남권 도로망 확충…배후 주거지 수혜 기대 [국가도로망 건설계획] - 이투데이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtTW9tM0g2VFVkZ1Azc3JvelZpME1uZjNtSkFFa0ltbV9YNmdtZXdvQ3FibnBBVEw3Q0h0Ui13bWttSXJLM0ZVYmk3SUJna2hpUG1wMg?oc=5",
+   "source": "이투데이</source",
+   "pub_time": "14:38"
   },
   {
-   "keyword": "화장품",
-   "title": "신생브랜드가 대기업 눌렀다..K뷰티 성공의 비밀은? - 네이버페이 머니스토리",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HYkJiYnFqUS1OcXFVd21XSU5qN2p5dDFUR1VFNW1Fd3AzWlNEZkdVcnNlS3Z5aTJDS2NOclZIQmJ1b3h4MUxpLWZiOWNSTDVtOEZaaUlxeUk?oc=5",
-   "source": "네이버페이 머니스토리</source",
-   "pub_time": "11:40"
-  },
-  {
-   "keyword": "AI",
-   "title": "“AI로 수사해도 최종 판단은 사람이”…경찰청 AI 윤리준칙 제정 - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ROU5uZ08wXzZOOVFER1pURmswVEpCcTNzTFlmMk94blI2UC1kV2ctWW43SmU0ZlhlX3Jmb25sU1NRSDk4Z3VPTmdHSG5mZVdDOFFiLUpSRWcyRVNNZkpSdklubFRURlJaaHYwanZxeUZtTzVNLXfSAWZBVV95cUxNU0Y3VUR2U1g4RjQ2aG1OLWxEeDBONmJVOElOdkxzcGJGb29vb2J6X2VrdFZYVThnaWZfYzdTTXJPOWRQNHM1MVEtTzlud2RZYUhEdmpyRjdpXzgyei10cGFNWW9yMGc?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "12:00"
-  },
-  {
-   "keyword": "IPO",
-   "title": "자회사 상장 원칙금지…투자금 회수 위한 IPO 확보하려면 - 중기이코노미",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jT3p1WUhTRUZOOHl2LVJIYXItWnhYTkFBei1fMDRsN3k3ZzNRN2dPSUQ3WU5FcjRLcWhDTTNjSkx2aThTQ2trRGtjNE1fNXBhZHdwVUFlVUs0NDJqTmphdmdjUHlGa2lJbXc?oc=5",
-   "source": "중기이코노미</source",
-   "pub_time": "12:00"
+   "keyword": "철강",
+   "title": "EU·영국, 철강 관세 완화 합의 임박…전기차 관세도 피할 듯 - 보도 - Investing.com 한국어",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94bUsxaWRLSHdEWkVSV0s1RnJkNENrTXdGMFZYLU94c1I1V05lWXZ0ZHVkX3NWTEEyRkNoUThpQ2xBTFZOZkdHQVhfVGNtWktIckxtaHNBUS1YVlEyMTlOTmpnODkwZHJPYWtFRFlR?oc=5",
+   "source": "Investing.com 한국어</source",
+   "pub_time": "14:58"
   },
   {
    "keyword": "화학",
-   "title": "JW홀딩스, 화학·신소재 중심 ‘피지컬 AI’ 사업 착수 - 의학신문",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tUzctNmxveFZfREF4TmZybHBPZUNWZ3hPRHNZTkQ0SzFXS2JpWDhvVWdscU5NejRXYkhLRUtqLVQySmFQdmZiVEF1aExheXRyS1VsZ3A2N3E0XzdReWtsWWMwSjNCNVJRZVE?oc=5",
-   "source": "의학신문</source",
-   "pub_time": "11:43"
+   "title": "中, 전기차 키우자 화학 직격탄…시노펙, 몸집 줄이기 돌입 - www.ebn.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5neUJQTzFXWnFfWVhKb3A1VUVTWU5HZWhiOE9oRU4tQl9OSjB5Tmh2R0VTb0dYNEF1dk5oRlFqRXY3ZHNwMWtfblBtUGU4cTdyX3VGOF9NUVZlVGMyZk9tN1R3ZmZGNi1N?oc=5",
+   "source": "www.ebn.co.kr</source",
+   "pub_time": "14:15"
   },
   {
-   "keyword": "남북",
-   "title": "울진~영덕 구간(남북10축), '제3차 고속도로 건설계획' 반영 - 울진투데이",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QLXdXNkVDOFFySVgyVmxKbnFobGxzdUhGYkJGT0UyM2tHMUltbVNWamNUX1hDNU9kbjJkejQ5U3JLaFlzNEtqUmZ1cnNBekxsNGJFMDNIV190dG9ReElKa2ZDNFlDSUxYd2lR?oc=5",
-   "source": "울진투데이</source",
-   "pub_time": "11:55"
+   "keyword": "비트코인",
+   "title": "스트래티지, '비트코인 하한선' 36% 낮춰…우선주 재매입 효과 - 연합인포맥스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oMW5CaDUyTW9OTkprdG05bTJpMkFESmJrWVZ3cTR0VFdLMXpNNUx3emtDb09iVENsVFBXWEhjWkVoY0M4ZW9pYnNIczBIbUpOMW04bFVSRlBOS3RvMWduc0pXaHZRdUYtYnRxTzRqcUXSAXRBVV95cUxOQnU0dl9RNXdwUTNENGY5dDdEN2g4OTJVRHlkNU1obDJBT1FGeWYwU2E3VEN4dDBJclMyb2Q4RFVldVd4NW5sdlp3UjRoMlkzbDNWS2dHWG5sUlNpYTJMbUl2X0xXR3BRTmxmNW9raklJQ01SQg?oc=5",
+   "source": "연합인포맥스</source",
+   "pub_time": "13:51"
   },
   {
-   "keyword": "전쟁",
-   "title": "이란, ‘최악’겨울철 가스난… 미국 “자국민과 전쟁중” 조롱 - 문화일보",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tcmx4U093aTRYT2Y1UnprMlRMV0RqSm16OGloc2o0ajEtVEstbEVHUEprUHFiTEpRbGo1M2lONDhQZlpfSzYwS01VRTJRSVhn?oc=5",
-   "source": "문화일보</source",
-   "pub_time": "11:39"
+   "keyword": "엔비디아",
+   "title": "뉴욕주 법무부도 엔비디아 수사…황 CEO 불륜·메가스피드 정조준 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kYVdKYVc1a3ZvYUdibnZVWmJYR19ybmdvNE9GMUF3MlJjVDF2YXVBTlhual9XWEJlN0swVUdlV3ZKdFlLSmRMYldFcnZWNUtWd2VhZlZsejZHcnN3?oc=5",
+   "source": "뉴스핌</source",
+   "pub_time": "14:49"
+  },
+  {
+   "keyword": "SK하이닉스",
+   "title": "올해 자사주 매입 100조 돌파했지만…삼전닉스 빼면 13조 불과 - 매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXVlFkbm1DUkRWM2tBWUJDa3FWYm9vTlRJU2s0MkRkVWFZNDRCWGpFM1BubkZWakpjdUR3WjBKWXd6X3p0di1Dcm1BSkUwVnBZQVE?oc=5",
+   "source": "매일경제</source",
+   "pub_time": "14:58"
   },
   {
    "keyword": "뷰티",
-   "title": "신라면세점, 유망 K뷰티 브랜드 발굴 심혈 - ER 이코노믹리뷰",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EYWswa0dZTldobWtKWThkSF8xaWcxVzdMLS1LWjNLWHJqbkN0ODVEUW9zVGJPUW8xeHdFOTYyeE11REpyZk1xT1Nma2VIcWZ0b1RzX2xfamVObHNnVlYzREUycjh4V1JmaHFPbQ?oc=5",
-   "source": "ER 이코노믹리뷰</source",
-   "pub_time": "11:49"
+   "title": "올리브영 유통망에 정책금융 더한다…수출입은행, K-뷰티 지원 - 에너지경제신문",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mNldBWW56T3pKeHUxMm9xWEVZYW42akFiSkVJb0t3ZlA3S2dBSkIwWkZxX0hCdzhpNnkyOXdIVWJCdEVobS1oeWc2azNiMDVYTXFiNC1KYlpRVE0?oc=5",
+   "source": "에너지경제신문</source",
+   "pub_time": "14:47"
+  },
+  {
+   "keyword": "원전",
+   "title": "\"오락가락 원전 정책\"…12차 전기본 수립 지연에 野 세미나서 '쓴소리' - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwbXVOZWVCU1RsSC1OSllFUTl2MlM1OS1kLVZUdk53LVpaanhYcWZfM25ZSEdTaDRaOS1lcnlvZFJKMjYzTkhxMTFMWXBfNmlZcmMtZUU2MGlaZWpCVlRDd3B2MTRUbzA0enpLYdIBckFVX3lxTE5qOWU5amp6eFdEVXBVVjhpSGZuTTlvY1oydzQ5RldvWmhyNWVYcVBtUmhsZURXa3pjNFlIVnJQNC03OWFwaXNmVFlYR0ZBdXlUbWtCcU9MWWplOGtLMlhoTkFEWmRiWHAwLUFwRTN0a1JlZw?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "14:32"
   }
  ]
 }
