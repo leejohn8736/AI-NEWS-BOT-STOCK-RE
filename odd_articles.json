@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-15T22:06:27.290627+00:00",
- "run": 677,
+ "saved_at": "2026-12-16T00:06:34.866262+00:00",
+ "run": 679,
  "articles": [
   {
-   "keyword": "항공",
-   "title": "트리니티항공, 지역 공항 출발 항공권 최대 2만원 할인 - 뉴스투데이",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BanFINnZBRURwOWFIOTVrcnBudklhaWpjWjkzN1dET2EzM1JKMDBzQlhZV2JNRVg2UGhfUFloY2JNbHhOc29WUXJySEQ5eWkyUHRHSU4xR1pxeVNPbHc?oc=5",
-   "source": "뉴스투데이</source",
-   "pub_time": "06:52"
+   "keyword": "원전",
+   "title": "한전KPS, 글로벌 원전정비 시장 강자 자리매김 한다 - 에너지데일리",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXcjlJUU9WNzQ3OXRJR2ptcFBhRkVNV2lCV2hZbHAxS2YwdEh2MWtiT0JoRTV2cXBmaVZiOXhJU0FwdG12WndnLWwxMmdrdUQwaVM0Nk1WV01sODg0aVozaFlNRTJkYUVoQXZ5V2IybUdZdw?oc=5",
+   "source": "에너지데일리</source",
+   "pub_time": "08:50"
   },
   {
-   "keyword": "통신",
-   "title": "NBA 뉴욕 우승 주역 브런슨, AP통신 선정 올해의 남자선수 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95ZlprUktMT2hEQlFtaUZLMG15clNiVmFsa1hsOWdDeldHQ1ZCVk9yZFctWWhvaDRNYXFEenR4R3FLNmZIY1Zqc2UxWS0tYXVPaGRkYmlGaW56LUXSAWBBVV95cUxPUEtaWkxDRTlpbHU0NWNvenk4NnE1eVhUc0lmaVNaY2dzZUY2NXhHa2NLaXBHZFZqOVFLamRaTC1PU2x1ZEtveXJPUmpFVW5EUHZiX0pvRmFXVXc0Yk5WVzM?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "06:41"
-  },
-  {
-   "keyword": "삼성전자",
-   "title": "\"교통비·식비·병원비까지 0원\"…삼성전자 20대 직원 하루 지출액은? - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfaUVUMzBDWDJCQjVfQlE2SkU4WGkyR2tIWnJnWW5GdngtTE9QTTZ3UTRwNmhseHlXUTJMeWVJcVlwSWRWS3ZCUHd0bTBrS3Y2V0dwM0FjMElOUjBNMjhfdWg1dkNDOTRzUlgw0gFwQVVfeXFMUDdXTjQxaHFVQkFkTVVGUVc0R0liSU9XTEhvQUhXN1NhbGFEc1l5YkxGdHZKTUpMcWwtQ3dtMHZ4M3BUV19JYUl5THJBc0t0YjF5OXRnYTJSWTBvR0lZWXRWMnB1UDJJbjNFZUNOUGVfTQ?oc=5",
-   "source": "머니투데이</source",
-   "pub_time": "06:42"
-  },
-  {
-   "keyword": "한국항공우주",
-   "title": "[K-방산 대전환, 글로벌 4강으로] ③ 6세대 전투기 경쟁 본격화…K-항공방산, 몸집 키워야 - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zNVNEakVDel8yX29MUDFFYkk5eEZicFVfSXZ5ZmlSaGtZMndLRlc3bUN1NnNnNnp4SmNaOHpnREpKSHlGWjJFSEtWUXpkR1ZPemF1YnM0OWRWSGgw?oc=5",
-   "source": "뉴스핌</source",
-   "pub_time": "06:00"
-  },
-  {
-   "keyword": "금리",
-   "title": "“금리 내릴 줄 알았습니다”…변동금리의 배신, 주담대 이자 어느새 6.6% - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pTVhvdDV3d0hrMkI4ZFQ0QUpaWkZ2dl9QMWg5N2d1TlExN1J1MVdnemJUTnhEU1lucEZ6QzZSZEVoLUZjeEZ4VEd3ekVvS2l6bVp3TA?oc=5",
-   "source": "매일경제</source",
-   "pub_time": "06:28"
-  },
-  {
-   "keyword": "주식",
-   "title": "대형 저축은행 주식 보유한도 2배로 … 소상공인 부실 기준도 완화 - 뉴데일리 경제",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPSDdaMTRISHBxUkVDbDNLTTBRZ2xBTTZOdFJCX0wzYy05dk1aNGlqUHVhU3ZrOUx0eC1HclREWkw2RXpubDNvOW4wa0cyWVRrTktGT1lmeS1vbUVKVzNOblZBdDYxSXN1aXluTnE2RFRWM1JTSTQ4N185a9IBgAFBVV95cUxOLWZtRkJrUGtuZXg5YlIwdGFkSERDTmVrR3J2NnN0X0daRTNzWWZja1Y5aTJvMU9qdUp6b2ladWk2cXBPX210cTV0QVRyWWxNb01FelV0MnFKYW8wN3JUdGN0dGpGYVI1WEh4NVFKMlJvTzg0d2tYa2hxMkhVSExlaA?oc=5",
-   "source": "뉴데일리 경제</source",
-   "pub_time": "06:02"
-  },
-  {
-   "keyword": "에너지",
-   "title": "G20 정상들, '도럴 선언' 채택…규제 완화·에너지 안보·혁신 강조 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ITWtfYXIxU05xRXB0Y0tVaVpweGxuLVY2WnZmVTE0R3owVTdQMzJuY1llQXV4ZHpVTGc2elhkUk1OWmVaNGxWZ3RtQWJUS2xYTEgwSDlEZFNOaUxIQzZOVdIBeEFVX3lxTE9qbFNUVFFjRlNydUlRdkctSGlLZ0hNcXVfX0xQdDItNlA2aFpNT0R5ZEZERHVvcER4eWtKbkZFNnlGZE83U1RZNHFBNTJENVhhQkZaQ1lpRjhRdk5BblVvYjRoUjdLczM5NUZCZl9lUlg0RkdjTjZTSA?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "06:11"
-  },
-  {
-   "keyword": "배터리",
-   "title": "NXP-창안자동차, 양산차에 HW·SW 분리형 배터리 팩 아키텍처 적용 - https://www.autoelectronics.co.kr/",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lSVl6R2xtSmkwZDA1Zkp4NWhkS3ZPenB6MEthYWM0V3JOMHdtVWl2OVJsX1Z4ekVOVmJ5RU80TEJBTzJ3LUtCNFRVOGVxR0VOZ1Z1T2JYMk5Md1pxWlM4VWN2WTh5d3RFWlpQWlQwUm9qQmJm?oc=5",
-   "source": "https://www.autoelectronics.co.kr/</source",
-   "pub_time": "06:26"
+   "keyword": "비트코인",
+   "title": "비트코인 급락은 위험자산 전반 추가 하락 예고하는 '탄광 속 카나리아' - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1BJTjhLR3o2RjNfU1BOTUVkVnRvWW1LWU4yVDNJdlp1T002TnJvTDMwUnk0Wi1TdTNxOGVVVWl6UzMtenVOOF81R1NNTmY2TXlqbmxSRWRrVHF5ZE50RlVxQ1pteklUNGFBV2J2eWszcEJ2X1RBVm54bjhqbHVmR0lNcWY?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "07:55"
   },
   {
    "keyword": "방산",
-   "title": "방사청, K-방산 활성화 위한 '디지털 트윈' 제도화 착수 - 뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92c1RxdjRrZXZZQ3RGcGdKWVJIX2dCNGJEVGNpdXBWelRmUWtPbzM5aUpabThZc1ZjSGZTcWdOTG9zdXBlZUFXT0FMTVp3SVoyTm9iR01NMjA3Vmp3dC1zSVNPT0NuaTg?oc=5",
-   "source": "뉴스1</source",
-   "pub_time": "06:00"
+   "title": "경상북도, 경북.구미 방산혁신클러스터 성과 바탕으로 기업지원 강화 - CBN뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zVkZWS0dEYUx0MkFYakdGQzJFU2czaEJwQ1l1Y0dZTkpiWDZfVVBXdGdydmtRQWFSMFZmWDB5d28yWDJoLTNaMkNfc01IekRieDFZ?oc=5",
+   "source": "CBN뉴스</source",
+   "pub_time": "08:28"
   },
   {
-   "keyword": "AI 반도체",
-   "title": "브로드컴, 주가 상승…AI 반도체 매출 245% 폭증, 엔비디아 독주 흔든다 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14am1hdFlXSXk0aGx3MWhTZm93QVVuVTBkdk5BRUZMeHVTVEY1TDdSRTNPUVdicEpsaTUzTHp2c0RLazlLNFhBZWREZEpfSVVIX0VWZm1taU9kdlBkT0FwWElRdUNhdDQ?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "06:39"
+   "keyword": "FOMC",
+   "title": "[월가 vs 예측시장] ‘내년 인하 없다’ 62%…연준 인상 예고에 6%p 뛰었다 - 코인리더스",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1scHcwYVhmT3M3RFFfSkI0VW1mYU9FU043R2lxZWswbjdDb3VzdDhiUnFvRlY5N0IwVUZjVjY4UWR0SDR1ZmlXUXdB?oc=5",
+   "source": "코인리더스</source",
+   "pub_time": "08:05"
+  },
+  {
+   "keyword": "외교",
+   "title": "쿠바, 콜롬비아의 일방적 외교관계 단절 비난..\"미국에 굴종\" - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBTndEekhFZl9pVEJKVFpMc0VOdlVOLVJwdVRVemM4MnNVZUxxT1QyLXNIZkVBT25JdUFjYm5Bc3JpMnR6Z3lvaF9BdGRqVjU3bk5nR0JBTGRWNnAtNm40eNIBeEFVX3lxTE5VZjgwTmVnRFhQZGZnUWN2RC1MX3NiOHJUNHkxTm9lN1JXTzlVUGtoOU94cHBHN0N4RHFHRTBYN0tvMm1rdk1qcGg2Q0NSbENFNWxERXk0YU92UUFxZmF6M2dYb3pVZHhYZFRFS1liRllrQlBIRC1ZLQ?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "08:46"
+  },
+  {
+   "keyword": "구리",
+   "title": "최현호 구리소방서장, 구리농수산물도매시장 겨울철 화재 예방 지도 - 매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwZUctUWdtbnp3aFp1QmEyOFl2M004WEg1WHlPdWw5SWE2a2VMWm9jWXgyQUFRU0tmWDlkVU5JV1hRUm5OaEMyWnoyWnlWR3JTM0pFRmRLN0JucUlWNlBrekduUVk?oc=5",
+   "source": "매일일보</source",
+   "pub_time": "07:37"
+  },
+  {
+   "keyword": "SK하이닉스",
+   "title": "BNK證 “SK스퀘어, SK하이닉스 배당 확대 수혜…내년 주주환원 대폭 늘 것” - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUDFZQ3F2ZUpwVXgtMy1Nb2hvNTNaem1hLTFMV3lzNE5wNXE1M201V2dTU3FsWkpDUlI2amotaHQ0QUxMWVVIc3RYWG0ycjBWTHN0S3JTckQ3d2ZMb3Z3Sld2RV9Hb0hHWUN4YU53NFJmbmRiYXp4c2U3ME4tSXQxUFZJMV9pcFcy0gGcAUFVX3lxTFBRX29PLV9OX3R5N3dYQmNFWTNaU3Z3NXBHN0RYUVRKTEV2Wm51U2ZheTB1ZEdvZXZxZm1TS1NZckZrOGNvNjZTdEtZd3MybkZXcXFjR2xlU1BCcDZ4MWU5eHhqUjk1SUlaVFQ4Yks0ZmpFQnFUUlNKTlhqbWRkV0xVT3E2S3lheWliTEIxRzdXb2FCdkpwR3JiMnZ0Uw?oc=5",
+   "source": "Chosunbiz</source",
+   "pub_time": "08:49"
+  },
+  {
+   "keyword": "게임",
+   "title": "성남 판교 게임·콘텐츠 특구, 국무총리상 수상 - 일간투데이",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRZEFzWm5LZmotc1kzeDJEVEVydWRuSHd6QTFhNEZnZG52eEpON2lsOUl6V1lPN1oxSU5feE1LeGFscnR6TERyWjRtbDdsT3Q0dnphNWJiWWxKSE0yWEJNRFF6M21QMTRXdUZZ?oc=5",
+   "source": "일간투데이</source",
+   "pub_time": "08:21"
+  },
+  {
+   "keyword": "기아자동차",
+   "title": "기아에 밀린 현대차 SUV···반격의 열쇠 쥔 ‘싼타페’ - 시사저널e",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHN3B0QVZ0NURmMG53VWhnWmRsUDBEeWpQcEJxeXNuZ3ZzTkRmVzhzd1BBYjRBUDBDeFFuSGJiSFR6ejVhRWdQcDBQc3VNUXN4OWU4alQ1SEk0VjhKbTAtRlpkZTYzRXBRVUx6cG9iTzA4UdIBdkFVX3lxTE1LVl8zNkQ0bkgtcS13RzFLcVd3Mm13MUZnOUtCNHJtV3NLSnVVbjRNSkNiUF9PN1pwQjdzVWV5emZQX0FSdXppX1dzUnFFZ19oQ3lsYm5KV1ZvNExtWFBMT0lGaGFLLUFNRm4xSHk3S0xMV0Y2bmc?oc=5",
+   "source": "시사저널e</source",
+   "pub_time": "08:30"
+  },
+  {
+   "keyword": "자율주행",
+   "title": "[단독] 현대차, 자율주행차량 주행평가 재도전에선 성공…적합 판정 받아 - KBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzcF9PamFGSElJTVg5ckhpZG1EQXlGdU5pZVNXaEMyVTAwQ2tVT1pSNExvQnZzclppT3BLOUUtOUtKdkZ6dnRiS2VIR3BlZGdfbkVJX3ZPZ01Mbkk?oc=5",
+   "source": "KBS 뉴스</source",
+   "pub_time": "08:37"
   }
  ]
 }
