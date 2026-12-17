@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-17T02:06:26.844700+00:00",
- "run": 701,
+ "saved_at": "2026-12-17T04:06:21.910910+00:00",
+ "run": 703,
  "articles": [
   {
-   "keyword": "보안",
-   "title": "15분 만에 허점 뚫고 클라우드 접근... 구글, 방어용 AI ‘티타늄’ 제한적 공개 - 보안뉴스",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WUFVYRUxPQmpGcmZhYlhsQXUyWHdBaTNXeGRSVnRTM1RHbXhURjlFWFZNb3k5QjhWdHJraEwyQ1ROdVBQUExqbWZ1R2NDdS1wemxab21NWlBUSzZHLXJMZ0dOZXVTeHJPQ1pB?oc=5",
-   "source": "보안뉴스</source",
-   "pub_time": "09:36"
+   "keyword": "한국항공우주",
+   "title": "한국 우주전략, 기술 확보 넘어 국가 경쟁력 강화로 … 민관·국제협력 재편 시급 - 워크투데이",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyQl9rLXR1TnA0UTF4TnRwemNELU1qTVBRbTVLY21OaUFBdXk5UDRZakh2UExxZUNXTGpQWlFURnZaM2VUX28zWWZmVkVRQWFrWi1JLU9paFRuY2tZOHpXVzFLUEdXZ3NodFpSUw?oc=5",
+   "source": "워크투데이</source",
+   "pub_time": "11:59"
   },
   {
-   "keyword": "에너지",
-   "title": "경북도, 원전 유치·풍력·태양광 확대…청정에너지 육성 속도 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkQmYzdlRaVl8yUDZJMGxPY1pIbHlvcHNFdGRRS2Izd3ZTY0VNWkdMTXZ6aWRnN19ieE9Fbkk5VW5scWxfaWlMQmF3eGhPMWw1VXdwQzRCYXFGTkXSAWBBVV95cUxNOURKYnFuSDV0V3pmcmdPSVBiR09KdFlGSkZYeno3aWJjV2syMVZ1WHNhNHI2S2NGTzJuU2ZLMDlyOGNuTkxTZDJsZ3NBaXdZZkxXNEF5ekpFVTd6ZFRKdlg?oc=5",
+   "keyword": "뷰티",
+   "title": "약국 K-뷰티, 학회 이어 약사회로…전담 위원회도 추진 - 데일리팜",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mZkNrV0RCbVdHaWljLW1UdFJpS1lSMVVjVlRsVnRFMER5aHF0Tmp6OWFsS2JCczBRMklKa1lEVXZ0TXExVWF2QVJuOG9Dc3BjNUpqbjN3?oc=5",
+   "source": "데일리팜</source",
+   "pub_time": "11:40"
+  },
+  {
+   "keyword": "데이터 센터",
+   "title": "오텍캐리어, 올해 국내 데이터센터 냉각설비 264MW 수주 - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT3Bmdy1mUi14d19TeVhFY0h1SEtBQjFMZHdoNjZ5aW03UE9VbUk5QWtIaXFvWG9UWHdPcGNhemdKMl9HeGNURnpFNlBoRjRSWU9VWkxaQ0thX29zVTQ1R3J4UndtZGkxaGVqNWI4N2hVRXdhbFYwbUUtYVBzS0FMZHVIRQ?oc=5",
+   "source": "조선일보</source",
+   "pub_time": "12:33"
+  },
+  {
+   "keyword": "주식",
+   "title": "\"영국계 행동주의 펀드, 신세계 주식 매입해 주주환원 등 요구\" - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDSzc4Tk1lMkNsdktCN09rVFRFZnQwckVCSkdyUU8tdEJfTjQ0WFFYRUpxV0hEUzc1bEpEUGJ6M1o5SkNheWhzOG56RXVGUVI2c0FwakQ4XzBOS0nSAWBBVV95cUxNeUdDNTFWZGdlU3QxWmVtVG9hdjdienhPZGs4NnlBQ2FOOEdSOURJckg2dlR0Z2FqYUFEWlRXc3QtRXRTYllHSGlXWmxqeWFCT2doY2Z2S2dHRmJtZ18tUnM?oc=5",
    "source": "연합뉴스</source",
-   "pub_time": "10:29"
+   "pub_time": "12:01"
   },
   {
-   "keyword": "부동산",
-   "title": "토큰증권 ‘반쪽 시행’ 위기…부동산·저작권 활용 길 막히나 - 지디넷코리아",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SR2d2NHdCRVNmbUtpX3RYelVKUjBqTmFnTEs3ODh6emgwaV9ZUmwwRDk3THFObnpqcU1qblpIWGJ5U24tMkVHbWpfMkU1dm5ZSmltM1VR?oc=5",
-   "source": "지디넷코리아</source",
-   "pub_time": "10:54"
+   "keyword": "증권",
+   "title": "시행 눈앞인데 자금조달 막힌 토큰증권…금융위 \"자본시장법 개정 급선무\" - 마켓인",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xbi1qLWI4aWZUaXVIWFJNZHp2RXNDUDItdEZJTmZvb09nSld5ZHNydTVOQmhIcEJSLV9IOElnWVppMVJKYW51d0RNQVdBd1lCZkxXakQ4SzFoald3VUZYNXluNU1tdFlCU2V2UldqWDBWUWc?oc=5",
+   "source": "마켓인</source",
+   "pub_time": "12:19"
   },
   {
-   "keyword": "의료",
-   "title": "포천병원·차의과학대 맞손…지역의료 책임질 인재 함께 키운다 - 경기일보",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LVU9DT1Jtc2lpUTVPSW1jVW9ISkVMbldUVHg3YzE5WHNDMURhbE9xX3BuWE0xVmFvSkJQSVYtMXZYQ3lSQ2xmd25JY0U1MGVvN2hKLVJjdjVGdUE?oc=5",
-   "source": "경기일보</source",
-   "pub_time": "10:45"
+   "keyword": "화장품",
+   "title": "‘저속노화도 가성비’ NMN 화장품 5천 원 시대 - 코스모닝",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03c3dZckhZcEVXMzZPTVg3Q1RjTlhaR3NnM3F0bjYtOHd5a0VlaHdrLXVOU1ItSkFCNTE0WE85TDRIQlFUbWoydWN3M0ZWTW0zVk9xZXRYTUpWb0Vxdll2OG9CRQ?oc=5",
+   "source": "코스모닝</source",
+   "pub_time": "12:07"
   },
   {
-   "keyword": "로봇",
-   "title": "로봇이 라켓 든다…창립 100주년 국제탁구연맹의 '파격 실험' - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WeUhZQXp6SGRJSVRZYTJEYTJIN3ZEOVFkd0hUOWdUZ2l2a0hWQlpKbnNXdjc4ZV9pSnJzZjZQZktoTS1DR3BGTWV6Q2NVMXRnSGRMSkhzZnB1NEXSAWBBVV95cUxQODZDOWhUOW1qdzU0eERPcTRzeFJEWkI3b25nUlE2RXA2Vlpub1NfN2FZYTFRa01PWDAtM3dKcWRPVGU1SUhZTVZ0SWg3RUVMM0xlOXJUaTFqdldKN3ZaY1Q?oc=5",
+   "keyword": "인공지능",
+   "title": "\"AI가 대신 풀수없는 시험 고민해달라\"…정부토론 나선 고3 학생 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzU2VieGlSNml2NmxrYjgtNjFLT0dtZGc4eWZWN2ZsbmxjNTRneU9PbTlrbUpkVHZKdEpxaVllUHkwdFNVNUc5QlRIMS12dFNvejcxc2tXT0JDdDjSAWBBVV95cUxQcHRza29XOVVGSF9jSWMyS09yTEZ2c2VfWkZhWXBNejZobjJVdkp5RFBhb0FqQlZQOFJDUmdhVGd6VnF1NjVMbGw3XzRkNVRzWWtnMFo2YVl3VGw5UFZVajc?oc=5",
    "source": "연합뉴스</source",
-   "pub_time": "10:29"
+   "pub_time": "12:26"
   },
   {
    "keyword": "트럼프 대통령",
-   "title": "‘트럼프가 해고 압박’ 키멀, ABC와 계약 연장…2028년까지 토크쇼 - KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YQ252T1NmY3dRckdnaDdGOVJQN1UxU2JvTGN2UF9Ra3ZCQ0NRWEktUnNvOXVkQXZub1drZlRHc1VGWEtybFFPbzhhc2gzaVlIZ19COFR0c3dvQ0E?oc=5",
-   "source": "KBS 뉴스</source",
-   "pub_time": "10:16"
+   "title": "트럼프 \"시진핑과 北 짧게 논의‥반도체 협력 모색\" - MBC 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0cWY0RmI4VktkbmNlVTJhR2Izck4xMkE4S3NVSk5QNzFrcmxrdF9MY2l3WHRXODNLSDhndGdtSlV5cnZsX25OeHk5RjItdFU1SmFub20wNDd6VDZsWWxNX0QxdTNMR3dyOFB3VmxjbllpZ3A3dE1weXBB0gF6QVVfeXFMTzFHUHBfMVdNVFZhWmNON2ZucHVfSDJFZExYZENCeFRXZ2FWdTZkVzVlenBtZkFJelRwZ0tnTmx4a1VOQUJ2VU5wOGloMGloZmt2RHZfTWpNUTI2YTJMWWpSZjFWT3FZOUl1c2pCQnVLRWRCNUtGcmxWTVE?oc=5",
+   "source": "MBC 뉴스</source",
+   "pub_time": "12:14"
   },
   {
-   "keyword": "방산",
-   "title": "[K-방산 대전환, 글로벌 4강으로] ④ KAI 성장…미래사업엔 막대한 자본, 경영엔 정치 변수 - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPY3FvRWdiUVVKTk1yVjhDdElnbklUNHNiSlpPaUFiY0sxT3JLczBGczlveW5GVjVnYjBMZGRVNHZ1ZmZPRjVxMGkzaUZzcFk3eUtPd01zSmFDUkw0?oc=5",
-   "source": "뉴스핌</source",
-   "pub_time": "10:10"
+   "keyword": "구리",
+   "title": "구리 원룸텔서 이불에 불 지른 50대 긴급체포 - 경기일보",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04dmlCdkJZQkpObmt6WERPSGdQNzFaVlN2RzJINmxqZ09OTnotUDIwRS1oWjJJelV0MENfbWdaUjJxYnF2bzQ2X3VBUC1mNlo1UkZxMVZNRnM2Tlk?oc=5",
+   "source": "경기일보</source",
+   "pub_time": "11:43"
   },
   {
-   "keyword": "비트코인",
-   "title": "‘디지털 금’ 흔들리자 ‘진짜 금’ 재조명 - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONjNRNURtYjJVejdhSjRCWnlXMjZmc0lmVjMwcXp6a1BfNDVJRmpLY1Q5eHdsSmJoQUNSSzdmNGlxYzRtMmZmN3diZ1lyajBRLVp6dHYzVE9iNm42c1JFSUs4NFJCOGNuOHpVUUUzSktZZW9CMVZjWmNFYmJ1cWtoNnZsRnZCSHJKZTF3?oc=5",
-   "source": "조선일보</source",
-   "pub_time": "09:38"
-  },
-  {
-   "keyword": "AI 반도체",
-   "title": "스페이스X, 브로드컴과 자체 AI칩 개발…엔비디아 의존도 낮추나 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KNGlTVU1hcURIMGQ5TG5hOC1sWC1MTkFCNE5fLXVsNm1lTWR6VkI5Q09IMHd1SU92V1hVWm5kRTBCOW04cGVacTRUXzdmbVVBS283VlpRS2ZnY0NGaVNPMtIBeEFVX3lxTE9PRzQxTENDeTlVbUhTV3cwaVZ5NUUtdzNpTFhpcm1fWVBVNzZucW9zYnoyVHVPdk1XSWlubWYyTkRjenNSUjMxcHNyZ2x3WHk4VzEzeGtWM1JQdVR2LUJDTkZqd0lFZnpUbXpyWHU1U1IxN0R5MzhTRw?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "09:38"
-  },
-  {
-   "keyword": "해킹",
-   "title": "올해 주요 해킹사건 유형 1위는 '공급망 침해' - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10N1BGMW5kRFk0WGtGZnROWVNtWTZXWmwza3VJdW9GUjdtRFpYQW9scjA4QXhuSTRiaVpJanR0MXpDTWRtclIwZEYxSGEzdkE5Z2VOZTREX2VoMHM?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "09:39"
+   "keyword": "보안",
+   "title": "부산항만공사, 영도 크루즈터미널 보안검색시설 모듈러 공법 신축 - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FNHBtbGFWMkp5bmF2VDZqeGVuWHBWNWo3OFR0TkZiSldEOG5zeTk1N0V1bnh3WjdKdUpRS0JqSmNJQXVlcWRPcE1xQ1M0ZjVkQmpCVHVCclR4N2tYMlRBWA?oc=5",
+   "source": "아시아경제</source",
+   "pub_time": "12:23"
   }
  ]
 }
