@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-18T12:06:35.319426+00:00",
- "run": 731,
+ "saved_at": "2026-12-18T20:06:31.633589+00:00",
+ "run": 735,
  "articles": [
   {
-   "keyword": "화학",
-   "title": "[이슈&amp;논란] \"'개인용 아니다'던 LG화학, 美 법원서 또 막혔다\" 전자담배 배터리 폭발 소송 재심리도 '기각'…삼성SDI 피한 소송, LG화학은 왜? - 뉴스스페이스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HUnNHWjlRQVVLNjlKNjNoQk54LXdDcmRPOVFUQ0xnQ01tRDQ5ZTdmRkZfV3RZNEUtaF8xd0hUZTZsaVlCczJxMXM1S2xVTnFQSDZ3OUx3anpBNUJXZnlQSg?oc=5",
-   "source": "뉴스스페이스</source",
-   "pub_time": "20:13"
-  },
-  {
-   "keyword": "여행",
-   "title": "빠니보틀·곽튜브까지 내세웠는데…1년 새 '대역전' [손안의 패권전쟁⑤] - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrMnhDQVZZN2MyQXNHNkJaZHVPdzFXY2pGQld5WDVFc21BOFhzbkptUV9MSDVSTHBvTENQR0VXLTI2cldJcGpXREpjTGphbG9WTERFUUF4SDY5QQ?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "21:00"
-  },
-  {
-   "keyword": "AI 반도체",
-   "title": "코스닥150 커버드콜·AI 반도체 등 ETF 8종목 22일 상장 - 코리아리포트",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rQjUtZktmbENpdTB6Nm1xVTJiXzVPbFM4aUZBNVcyUnRmVDhMcGN3S0hQbmMzTDgxcHBuV1RnUVJDYjk5Zk9CbE8yUktiZmIxLTBwUm02SE82X2FJZDItTHdsUWppUXF6ekxlNTlsWnM?oc=5",
-   "source": "코리아리포트</source",
-   "pub_time": "20:41"
-  },
-  {
-   "keyword": "SK하이닉스",
-   "title": "中 대만 침공에 TSMC 멈추면…삼성·SK하이닉스도 웃을 수 없다 - OBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRMGVqU1hPVzBkV19FU3FlVHV0Sk1jandfZjk5QzFaWElxaWRKZ1VOOUVkeHhVYjdvRkJmV3VNcDRFd3VmQ3NoQUo4cUJNQ3JGekhTd0wzeDNUNDd2NXR6Y18zOHprSkg1SXc?oc=5",
-   "source": "OBC 뉴스</source",
-   "pub_time": "20:04"
-  },
-  {
-   "keyword": "로봇",
-   "title": "새만금 AI 데이터센터 내년 3월 착공…자율주행·로봇 기술 거점으로 육성 - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xYm5ZMlN4VDN5c2ViemFLOFRzWk91a0dkVjdRSFpoaGkxN3RPellrTTMyY0ZjOHpYZDBxQXE0T0FSUWE4SGdSOFpISkJTaE9YaGd5MjZjRXI3MmY3LURtYVpBOUZxb2xQNzJaT1RMSmZEVE0wbFHSAWZBVV95cUxPTkdBVGd4VHpvakhKdlk2UHVDdDEzejhlX1VZMExqam9nbmVMaTBUR01sM1ctODMzakVZc19NSGJ6cVVNMjZ2MG9wOHRhblQ3QWExaVBDay1TOEVjQXNJT0RXTXRjbmc?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "20:14"
-  },
-  {
-   "keyword": "젠슨황",
-   "title": "젠슨 황 기소 안 돼…수출 확대? 주가 급등 - OBS경인TV",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EcjVCOThOZjRrc2lHU3RNTUppM1NWQmk5ZC0wT0JEZEFmNkUyTFUycS04UGVFVUV2aHhENjVxMHRoMC1NX3EtdEY5WWlzbGtDdFJ6dXZscVBfS0dMb09fR0I4amFkekVOT1hOTExn?oc=5",
-   "source": "OBS경인TV</source",
-   "pub_time": "20:48"
-  },
-  {
    "keyword": "배터리",
-   "title": "포스코퓨처엠, 글로벌 배터리사에 4209억원 음극재 공급 - 디일렉",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1Tzh2ajBmT2tyQ2p6TzJJQmFoajRMeEdVdHpkLWpQbENYV2Z6Wi13RVZ5WTIzRFZaUFhGejJhQXBQUlhPd0NjZi04eEkxbDU4aXhkYU53Y0p5bDRoUTNHWVZxandOdw?oc=5",
-   "source": "디일렉</source",
-   "pub_time": "20:45"
+   "title": "“배터리사에 4200억 음극재 공급 계약”..포스코퓨처엠, 고객 다변화·시장 경쟁력 ‘업’ - 데일리카",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iQWY1YTd1c3pOWC14OWdTLUFGbXg0TThwSDNjUzlZY2NfeWNGcm9ZOFV3WmtaRU8yekhoeUxidnRGWXBva04tcWxCZ3JlWVl1YnJQQW9rZGFJQW1oSWdsTTIwLUdsYnl6ckJLYUFrVGkycjYzSVE?oc=5",
+   "source": "데일리카</source",
+   "pub_time": "04:26"
+  },
+  {
+   "keyword": "반도체",
+   "title": "바이낸스, 은·금·반도체 무기한선물 21일 5분 간격 개장…USDC 공통 결제 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10WkM0OGhmM1RjbXJhOVhncDIxckRsWTZWLTJ3T0tISVhPeFljVHJBTkxEam9KblJId004NGJGa0hfYzZDLVZ1M0xXRy1kWVczcldEMFlLcWItWUNpX1lPTXY4WTZ0UQ?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "04:16"
   },
   {
    "keyword": "비트코인",
-   "title": "[코인 시황] 日 금리 31년래 최고…글로벌 긴축에 비트코인 반등 제한 - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16bFRlNS1DbU9fUHJ0d0hCMHdWcUVxbG1uX1g0RTk3NmtRQkpVaFZ4SXhZOUdnQjVxS2FHMTdEckJLTGRUQm1iOXQ2S2tEUDl5MTU4WllIX0pfNFpl?oc=5",
-   "source": "뉴스핌</source",
-   "pub_time": "19:49"
+   "title": "비트코인(BTC) 2026년 46% 하락…월가 \"2027년도 쉽지 않다\" - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPM1daN3pJVVlzNWluMENFaXNiakZzUXhmeGtwdFg1azFfQmpDaXRTdzhSQ29hMGhEVE5BWFRvSUd4YXRaTVQ0R1IyMGZqaTJnR0c4NjZmYUg1M3FvRTFxUmptNGMwbEE?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "04:15"
   },
   {
-   "keyword": "전쟁",
-   "title": "전쟁 장기화 이란 경제 10.8% 역성장…에너지난도 심화 - KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yMXQ2TEVYVy1NazBaVUtSMFpqMmFpeU5Bbl9pX2RoZUM2MlRoaUNPZnRYNW02UjVoWGRfbjRDc2hiQlkwcUpLeWxXREZ0NDFGRVdkMFFjS0NyNms?oc=5",
-   "source": "KBS 뉴스</source",
-   "pub_time": "20:02"
+   "keyword": "해킹",
+   "title": "해킹 공포 올라탄 엔키화이트햇…“단기 급등 과도, 실적 달성이 관건” - 에너지경제신문",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwaG8ySkRYbFlVeWlTbXlTSWFkdWJTZHRJQUxwYkl6N3dwUUw1aU1rWjNhY0xuSXZMWlQ2ZzVObEtHbEIycVU1STd2SXVMQzBnZ3ItRE5HbVZQbWFZQnNtTGFB?oc=5",
+   "source": "에너지경제신문</source",
+   "pub_time": "05:01"
   },
   {
-   "keyword": "IPO",
-   "title": "GROWTH VERSE, 도쿄 IPO로 추정 순수익 9억 6,250만 엔 조달 - Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmxYcE5yaUQzQnMzQXVXUVJubkMxX1lyUXIwTjFsN1M2TE5qbVozbmF0aWswWUZKR09zNHVqeVpIUVNNTFFhOHczR3dvRldYQW51XzgwNk8wb3p0dlFrUnhlQy1DcllrMlEtQWJvTXFkR2JFeHpvTGF1Q3pkRFMzTFFkeVB3NVVxZS01ekpjOGlWQlByd3c4?oc=5",
-   "source": "Unite.AI</source",
-   "pub_time": "19:57"
+   "keyword": "부동산",
+   "title": "하남, 부동산 규제 내년 6월까지 2라운드 - 하남일보",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzVnVLSW41dW1VQTZUektsWkVXYmVSQWtacEN4TUlDS2hSTk9FYjM5S1ZiaFR4NzlfVmk2MXRHYjM1ODA0NWR0em5KR01xbEJTVFJmY09yUlgxNE01bG9ndy1UenJ5My1EN2c?oc=5",
+   "source": "하남일보</source",
+   "pub_time": "03:56"
+  },
+  {
+   "keyword": "금",
+   "title": "바이낸스, 은·금·반도체 무기한선물 21일 5분 간격 개장…USDC 공통 결제 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10WkM0OGhmM1RjbXJhOVhncDIxckRsWTZWLTJ3T0tISVhPeFljVHJBTkxEam9KblJId004NGJGa0hfYzZDLVZ1M0xXRy1kWVczcldEMFlLcWItWUNpX1lPTXY4WTZ0UQ?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "04:16"
+  },
+  {
+   "keyword": "게임",
+   "title": "'짝퉁' 온상 된 로블록스… AI 도구 확산에 '사후 신고' 한계 - IT조선",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83NlF2Y1NzeGt4ZGR4RVdyb2FyVWNoSk52N2t1ckxpNjJYTTl2dDBjRmJyeE1pQVBnOVBULURwSXJmcU52eWh3WjZWcFRmNWttbFN1QVRZSWlobmZtTl80SWtnRnlMb0RJOEVWUzEtSUrSAXRBVV95cUxPSHFmSlpPZWhHYTNzcVRpTm9fdllyQWpjUHY4RmU1X3NhRnFKcXJQUzJwTTB0WGFQVUlIUmlGWWxPODN6TF9hUjhHU29jOTFKYWdIZW5MM1l2RTVpTHVJVjhKbTNmN1o0THpveVdNRmxQbFlhbA?oc=5",
+   "source": "IT조선</source",
+   "pub_time": "05:00"
+  },
+  {
+   "keyword": "조선",
+   "title": "유재석이 ‘몸살 기운’ 느껴질 때 먹는 음식… 뭐지? - 헬스조선",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yS284MTRxNGNETGRTaVoxckV1VUc0d2pnMVdFVml5OEVoOVBTb0taaF9CemdqZWFmaEtnNy1PZGtJc21SUnJ5ODkwWWZHS2JsZ2dsODVHcmNBbjBHSEg3bU5fNTBlbWVHeS1FVGJvd3RPQnBkRk42R25qSDhoVTA?oc=5",
+   "source": "헬스조선</source",
+   "pub_time": "04:00"
+  },
+  {
+   "keyword": "여행",
+   "title": "트래블카드, 해외여행 넘어 생활비 결제시장 확장…카드사 ‘일상 속 지갑’ 경쟁 - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXdyN1NrWHdWNkMxeEVLSEhIYjdya056M19UdDJpVGp3Tmc1TjFFSWI1cTduNm1jckVvSkhic0JlbV9pbjlLZDlqb244Q1ZGYmdIekx6eW9QeThsUWNfZlBqYk1EUGpnOTcycW9nLUx2T1J4cEUzRThXR3JMbUFQSUZXNzU?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "05:00"
+  },
+  {
+   "keyword": "인공지능",
+   "title": "AI로 번역·글 쓰고도 '쉬쉬'...무너진 '출판 윤리' - YTN",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tT0NZd1NpTUZvVy00Ynd2Z3FFSUpFV2I5cFpGSXAyRkxWbjhvdkRqTTVocG85RmZJTjg2MWJ3eVZ0SjRKXzRGNE5Fb3praklLVlEzS21FNXJBOGc0Tnc?oc=5",
+   "source": "YTN</source",
+   "pub_time": "04:53"
   }
  ]
 }
