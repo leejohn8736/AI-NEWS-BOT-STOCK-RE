@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-18T00:06:30.382322+00:00",
- "run": 719,
+ "saved_at": "2026-12-18T02:06:44.594298+00:00",
+ "run": 721,
  "articles": [
   {
-   "keyword": "게임",
-   "title": "삼성전자, 엔비디아 게임 '지포스 나우'에 HDR10+ 기술 적용 - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12ZWRaM3dnak1kSDBvRGtBQnN5ck1KS2Z4VTMya194em5na2U1bjJyOXIta0g5VW1JT3pYWl9GX3RPWk1KaGdIeFJUXzA1YnpPYUE?oc=5",
-   "source": "매일경제 마켓</source",
-   "pub_time": "08:35"
+   "keyword": "피지컬 AI",
+   "title": "LG전자, 서울대와 피지컬AI 공동연구센터 설립 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92X040MFZFaWI1MWxQemJfZUkxQl9HY3pRQUF5cWlOVDhBdFJFaTNsUTduZC1KaWhZTFZDcVhPVzVtLU9DTnFGTTV6TWFJMjB4cmstbHpoNkVwVHfSAWBBVV95cUxQcFJZSDQ0UzEtM0wwOFF3U3A3amJQRk00MWljeXRTdUhWZzk2N3BaOXZOR2RSWl9hUWpNTUxaYVNySGxMX3RPM1VOcWtHcURCTzAwdFpsMjdnX3lSMXpnRnM?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "10:00"
   },
   {
-   "keyword": "수혜",
-   "title": "NH증권 \"엔알비, 모듈러 공공주택 발주 본격화로 수혜 기대\" - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqVmlOYnZLWURrRDB5bzQ4ajhnQkFpcEZNbmFIWk5nZ0xjNkUzdzU0YTZZQkxvZml3V0RhVzJ2X3oxOWxKNXNYdkE1Nkg1SFZsSUE?oc=5",
-   "source": "매일경제 마켓</source",
-   "pub_time": "08:17"
+   "keyword": "안보",
+   "title": "젤렌스키, 이스라엘 신임 총리와 첫 통화…\"안보 분야 협력해야\" - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCeW5pNXhVWExrYUtobGJiR1I5VlhRZDNJUzZac3dNSXRaWVV6NmZZbnIzYnFxVXc0UUdLcjE1aG1scWlWZEhfMFpXNDhCUGVZcjJrd2VBeDM5WFE3?oc=5",
+   "source": "뉴스핌</source",
+   "pub_time": "09:55"
   },
   {
-   "keyword": "카카오",
-   "title": "“선물은 넓어지고, 취향은 깊어지다” 카카오톡 선물하기, 2026년 선물 트렌드 공개 - 카카오",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aOHBTalZPQXlySkNUbzQxUWJsVFg5d0ZUMUFKYm1kSVNiemJ5TlNCelJfc2V4MTg4dThfdlljemdIa29WYUxRT24yYS1FSEFJMVVoLWx3?oc=5",
-   "source": "카카오</source",
-   "pub_time": "08:56"
+   "keyword": "헬스케어",
+   "title": "KB국민은행, 시니어 대상 헬스케어 서비스 출시 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kR3dLY2stTE9VVGVBQUMzMXpaelRkdEp1eDQtVDZxT2pCYVdXQktacVNvVjNtTVhPSm4zQ0dBT0xDX1Rnd05remw0Q1VtbTBERXZDZGRVMVpjd1g1?oc=5",
+   "source": "뉴스핌</source",
+   "pub_time": "10:26"
   },
   {
-   "keyword": "생성형 AI",
-   "title": "경기도, AI·디지털 교육 16만명 수혜…생성형 AI 활용 역량 강화 - www.nsenior.co.kr",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MR21NQ1FNUGp4RFZmaExVd2p6YWQxZ0Y3YUx5YXE4VVlzTTR0ZnltMEZRdDJkNHZpazc0YWQ2Vms2QVBCdmRzWFhKZzBSOHM4WGVzNFF3UXZyVEo1V0dZVnpQYw?oc=5",
-   "source": "www.nsenior.co.kr</source",
-   "pub_time": "08:07"
+   "keyword": "화학",
+   "title": "한국환경보전원, ‘화학물질 안전관리 특성화대학원’ 5년 성과 담은 백서 발간 - 천지일보",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mc2N4aUVfZkh3QlU4VFJzZGxTYzF1UUhKMlIyeDVjZ3haaW54X0RYMDlSQktJbWY3NjROZ0pselFibmIydl9aV3plT0JkWFpyQWhZREhqR3NucXBPRkxCbTNpVVotcjZ3dXc?oc=5",
+   "source": "천지일보</source",
+   "pub_time": "10:02"
   },
   {
-   "keyword": "바이오",
-   "title": "바이오 기술이전 가르는 한 끗…김필호 변리사 “‘청구범위 1항’부터 봐야” - 팜이데일리",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50VkpsdmxmaV9pS0MtSzRDdlJjR25BQW4zNndoU0tmNG5rTW95eXlyVkdsQktnVXhoSFFBQmh5aWc5T1FfaW9DNENtUHk4RllRVGE3SjNnek9YbHctRnBXNGFES2RtZnlRV1VwdnVn?oc=5",
-   "source": "팜이데일리</source",
-   "pub_time": "08:20"
+   "keyword": "한국항공우주",
+   "title": "KF-21 개발비 정산 10년 6개월 만에 마무리…방산원가 제도 개선 과제 부상 - 뉴스투데이",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yN0RVU2N1YnZiOXlNMHJRem5KZEUwb1ppb3BxeVZwaVJ5TzdnMG9BZVEtUGpYSTd5MFA4ZUVyUldiZjUzX1dHdVFJWmRYTlJpeUhZYTZxdkowaEpoZnc?oc=5",
+   "source": "뉴스투데이</source",
+   "pub_time": "10:13"
+  },
+  {
+   "keyword": "에너지",
+   "title": "현대건설, 30년 경력 박인주 상무 안전 수장 발탁… 에너지 사업 조직 확대 - 동아일보",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yb05qWC1teURUNnNuWXAzX19ZRzhsTV9EUFBnZ25FSnFNanBTdXF5ZXp6MXVSUEVLVmNHeDlxdGFpZGJjTWYzQTdiaW9iOXRjc3Fjdm9kZHlSbDkxeGh6WS1NQ3FGNE52REd1NnRKbE4wQlN2TmfSAWZBVV95cUxOUGFUdUdiakRjQ3JkQlpmd1ZzU01TQU9xVzRjYzVpMFlRSU5MZDF6LXdYTTVfNWxBak0taGhjRVQ1cmxLRFY0NzdFUTFUbmdFTFFlSTlJNk8yRVJ1NERDX2pKZW5pS1E?oc=5",
+   "source": "동아일보</source",
+   "pub_time": "10:30"
+  },
+  {
+   "keyword": "방산",
+   "title": "'방산 상생수준평가' 해보니…최우수 한화시스템 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ONGtxTThSTlZXa1h3YWJWTm85VS1qa1JFLWlpNElCYzJTUEZvYXdJcU9zYWY0X2xTaGhYeVJ3UVZlSDlKVG5IR0U2Skd2MGhXeWI4TnNQc05MVHE5V3JUStIBeEFVX3lxTE5XYVo5bVNtTDdBMWFPQ3NBenh2bmJfWkN3cmtSQk5mOHQ3VHhWbm1reW9FZkRQR0F2djV0WlRNaTFPNXNTX0Nnbm8wbWxMRFFpS3RzNHBuZmZjREdiVFRQR2R3dEpNRXlnTEJPMVZqNUR1dldjak13Xw?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "10:40"
+  },
+  {
+   "keyword": "원전",
+   "title": "원안위, 원자력 수출통제 논의…해외 규제기관 협력 강화 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wV0pDcmNYNmNjcmNFT2d5azYxalNYenlhUE5PdkFwRl9VZmFfSHlfRGdFbXpRRkp3STZZQnNuak94RHdENFQ0VEtxNkMweVJFd2VxMGZSd1ZjaXM3YlFLVtIBeEFVX3lxTE5VaEl1Y0NYNUt5LVNxTjQxZzV1YW5DMEs1SFJkc0tLR3VsUkZXTnhyc0VIU1l4dTI3UDd5OGdkelpRVWZYVldIUTA1VnEzZkcwcE10YnFVVElOeDY4dHlxaFFmRXk2bkpFRWtaYVNMWVFPYVBCYmgzdw?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "10:00"
   },
   {
    "keyword": "AI",
-   "title": "모건스탠리 \"AI 관련 채권 발행 2027년 정점\" - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGVTdEV3JmRXNOaFpEd3hqemtFUXpUcVZsc2djSHdhVEwxT2lXTHkyeEV0b2RnY3lLdnFGbG12akwwdFRJQnNuZk56RVJaZUpaTzBETk96WkN5YUXSAWBBVV95cUxQM3oyZVJFZkxBclRORlNRQUlONkU2dVZUd2d1cW1laGdSa3ZGVDJUNERiQm95Uk8zQjBOZzdUTy10M2JVakVsODVlV0VqZlhUQXkzdWZ0X1doUlZKUU1mQWU?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "08:32"
+   "title": "AI 해킹은 AI로 막는다…해킹 처벌 두 배로, 보안 투자 기업엔 과징금 감면 - 경향신문",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TNkhxUEwtX05QeHRkdGY2YXpIeC1fNW5PYVd1cVZDSzBBSnFYN2s1UE15bzcxekt3NzZqQ0lSaGF5LUd2dTNQMU9XREtpdG9EeFpLc0s4NXQ0Z9IBX0FVX3lxTE1odDVnalNoV1RfU3NGeHdzb0VBdGNuYlhjQ3hVWk9Lck9rUHVpTHRYSHlSeHNWZFhWME1tUEhsbk96M3pxdHJXaG53MnBXRFd5VXhVdUpTdTRaMF9CMTNR?oc=5",
+   "source": "경향신문</source",
+   "pub_time": "09:49"
   },
   {
-   "keyword": "토큰",
-   "title": "래블업, AI 토큰 자체 생산 '토큰 팩토리' 출시…원가 절감 겨냥 - 동행일보",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JSldYQmhVX01FbERiaHA3OWJ3NzVNMXVtNzdXaXN3cmxJa3g2SHdxUVpxcWU5QXAzY21GWjhnTFJtMkxMdU9VM2c3cV9WdWZINy1JY3V4aW9ROE5DbEVRVmF4RGt5cTZn?oc=5",
-   "source": "동행일보</source",
-   "pub_time": "08:37"
-  },
-  {
-   "keyword": "항공",
-   "title": "찐댄’과 ‘망시’로 갈린 대한항공, 통합 첫날부터 “같이 일하기 역겹다” - 주간조선",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ieF9FdDhjam55bVJ4R0k2UDJHV2o1Q1JKbWpRZTc0UkhMYzRNOEd1QjNHN0R1OGptVnUyQzlfY2dhRW9zNGVBdmtxZFFfN2tzRVJObUcxcFNtTy1iSVI1VGdwcnVVS0dqbnNn?oc=5",
-   "source": "주간조선</source",
-   "pub_time": "08:15"
-  },
-  {
-   "keyword": "현대차",
-   "title": "현대차, 커스터머 GT 레이싱 진출 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWs4X0hGRXJ3NmhNazg4VlRsbTZrdXg0NHR5UElJSlE5QzB2NVRSNFZUY2FUZHViTWhQRTVXNVFfNXZfNWFEZWU3a3BHRV8wTEFGYkFMTEx0bWZmVVlmcGp6NWMxS3hrNkxVQXJFNFlEUEJkRjFCTm55MUphRWZRdVNVS0tzUkZVdXF2RWszNlJ3UQ?oc=5",
-   "source": "Hyundai Motor Group</source",
-   "pub_time": "08:30"
-  },
-  {
-   "keyword": "화장품",
-   "title": "[모닝 리포트] \"바이오비쥬, 美 화장품 매출 급성장…ECM 스킨부스터 신성장동력\" - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CVW5MakE3dmZhcHR0YzZlQ0FVSlVFZ0s1Nk16MnpnNXB0b2RCb0NQTG1KOVBqY2toNWxWY2VzSldValczN2JfVHRIa1FDTHcwdk1oekg3dDNDUkRG?oc=5",
-   "source": "뉴스핌</source",
-   "pub_time": "08:15"
+   "keyword": "네이버",
+   "title": "네이버 D2SF, 신발 제조 AI 기업에 추가 투자 - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGY3RYRUo3SEgzWm9vMnRzOEROQ05hdDdxVWdDOVlhMjNDWEwtQ0dmR1hSeHI0WV9XRy1VWG5kWjdrV2s0TVZMT1ZnVmoxZkZFd1JDUFE2Q3hSdw?oc=5",
+   "source": "파이낸셜뉴스</source",
+   "pub_time": "10:41"
   }
  ]
 }
