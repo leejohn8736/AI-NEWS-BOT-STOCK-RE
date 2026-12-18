@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-18T02:06:44.594298+00:00",
- "run": 721,
+ "saved_at": "2026-12-18T04:06:30.730468+00:00",
+ "run": 723,
  "articles": [
   {
-   "keyword": "피지컬 AI",
-   "title": "LG전자, 서울대와 피지컬AI 공동연구센터 설립 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92X040MFZFaWI1MWxQemJfZUkxQl9HY3pRQUF5cWlOVDhBdFJFaTNsUTduZC1KaWhZTFZDcVhPVzVtLU9DTnFGTTV6TWFJMjB4cmstbHpoNkVwVHfSAWBBVV95cUxQcFJZSDQ0UzEtM0wwOFF3U3A3amJQRk00MWljeXRTdUhWZzk2N3BaOXZOR2RSWl9hUWpNTUxaYVNySGxMX3RPM1VOcWtHcURCTzAwdFpsMjdnX3lSMXpnRnM?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "10:00"
+   "keyword": "젠슨황",
+   "title": "젠슨황 조사 나선 美의원들, 엔비디아 주식 대거 보유…최대 830억 규모 - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vakpYRGtGZjdiWi1pc2d2SE5ObXFyS1RyMEpqOFpEMEtKWU42U24zMVVDV1Zma3dvRjdiUFU4UG8teU1LV3FJTVVwTDloWDM4TXlacEJuQUN6Zw?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "12:16"
   },
   {
-   "keyword": "안보",
-   "title": "젤렌스키, 이스라엘 신임 총리와 첫 통화…\"안보 분야 협력해야\" - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCeW5pNXhVWExrYUtobGJiR1I5VlhRZDNJUzZac3dNSXRaWVV6NmZZbnIzYnFxVXc0UUdLcjE1aG1scWlWZEhfMFpXNDhCUGVZcjJrd2VBeDM5WFE3?oc=5",
-   "source": "뉴스핌</source",
-   "pub_time": "09:55"
+   "keyword": "게임",
+   "title": "[게임업계 소식] 엔씨, 김택진 단독대표제로 전환 外 - 브릿지경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PYzdFa0EydV9ybjlfdms2ZzYtbFVvME94SjlCdWRQZEhLR2NsMVkxX3dlS1VqYUlTeDVoZ3lBamZGVktSRHVPZ2RzSGVPd0FuR0dTQUxJNVdFZw?oc=5",
+   "source": "브릿지경제</source",
+   "pub_time": "12:30"
   },
   {
-   "keyword": "헬스케어",
-   "title": "KB국민은행, 시니어 대상 헬스케어 서비스 출시 - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kR3dLY2stTE9VVGVBQUMzMXpaelRkdEp1eDQtVDZxT2pCYVdXQktacVNvVjNtTVhPSm4zQ0dBT0xDX1Rnd05remw0Q1VtbTBERXZDZGRVMVpjd1g1?oc=5",
-   "source": "뉴스핌</source",
-   "pub_time": "10:26"
+   "keyword": "수혜",
+   "title": "미국 바이오시밀러 허가 문턱 낮춘다…국내사 수혜 기대 - 메디칼타임즈",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qWXJtMHZrVWJOMXY5eDJaWkMtRmcyUTVxRUp4YlRrVU45MDk5NUxadTJSa0Vhem9JeDNwNkRQeXh4OUFmZFA5ZG1uOUZSRFdsZGtoc0FRME9OZTA4OW84UHJhOWRpMUs1OExTRzcxTWdvUUk?oc=5",
+   "source": "메디칼타임즈</source",
+   "pub_time": "11:53"
+  },
+  {
+   "keyword": "반도체",
+   "title": "타임X AI, 반도체 장비 리퍼비시 사업 첫 납품 완료 - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83RGg1QnpyZjVNUXM2TnRtZkUzYmMyV2x0ekZDUk8wU3ZUYWNLNWo2akZSZEJCUVF3RzF0eE5PdW1kRS1qNDd3NGxZSEE5QQ?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "12:06"
+  },
+  {
+   "keyword": "유가",
+   "title": "유가 따라 할인·챗GPT 구독료 혜택…올해 주목받은 카드 10종 - 신아일보",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iY3N2SEpBOGJRdlpoZUVzN2J0R2g2Z3RoOWlQOWczcXRRZWNaTHlkaXZXZ1pCTWtLdVV4UDNjaURXZGNkckF1dTFUQ2hEUl8xOGxzci0yOFljSjcybmZKaWd1YUlsZkwzSWhzQXhHTlQ?oc=5",
+   "source": "신아일보</source",
+   "pub_time": "11:49"
+  },
+  {
+   "keyword": "여행",
+   "title": "숲길 걷고 산촌에서 하룻밤…'이웃산촌여행 10선' 발간 - 매일경제 마켓",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zQjZWMUhFSC14VWU3WjhncnlPTjVuc2drUWRhNXVfbDNzUjNqazlFaEVnMEQxQ2FhbzZoTXRyZldUSkRGS0tlUXBudThUMGRCYUE?oc=5",
+   "source": "매일경제 마켓</source",
+   "pub_time": "11:37"
+  },
+  {
+   "keyword": "바이오",
+   "title": "압타바이오, 신장 신약 美서 2041년까지 특허 보호…기술수출 협상 탄력 - 팜이데일리",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta3ZUMi1ERW9NQ1RCa2lkeEw4Wm1UZ2Z4REp5WGdJWndvN3VjOFFZcF9aMm5RbnhjQzlEbXlZMzVzelI1YVduZzZaNTRweEMxaDdCNGZNdzczZk5KdzUtRWJ1RGlYZHZkMVhPS05n?oc=5",
+   "source": "팜이데일리</source",
+   "pub_time": "11:51"
+  },
+  {
+   "keyword": "데이터 센터",
+   "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대 - 디일렉",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00dkFXVWswRUVRanFBRTBVeDFmR2dKOUVfTjZMX0lDUWIzaVBoaXJYVnRVMXVldzd2NV9iRjEydWtwdW5ndERtS2RlZXVLWm1tSEhVX3NXZU9XOUN6ak5rN09ITncwUQ?oc=5",
+   "source": "디일렉</source",
+   "pub_time": "12:56"
   },
   {
    "keyword": "화학",
-   "title": "한국환경보전원, ‘화학물질 안전관리 특성화대학원’ 5년 성과 담은 백서 발간 - 천지일보",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mc2N4aUVfZkh3QlU4VFJzZGxTYzF1UUhKMlIyeDVjZ3haaW54X0RYMDlSQktJbWY3NjROZ0pselFibmIydl9aV3plT0JkWFpyQWhZREhqR3NucXBPRkxCbTNpVVotcjZ3dXc?oc=5",
-   "source": "천지일보</source",
-   "pub_time": "10:02"
-  },
-  {
-   "keyword": "한국항공우주",
-   "title": "KF-21 개발비 정산 10년 6개월 만에 마무리…방산원가 제도 개선 과제 부상 - 뉴스투데이",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yN0RVU2N1YnZiOXlNMHJRem5KZEUwb1ppb3BxeVZwaVJ5TzdnMG9BZVEtUGpYSTd5MFA4ZUVyUldiZjUzX1dHdVFJWmRYTlJpeUhZYTZxdkowaEpoZnc?oc=5",
-   "source": "뉴스투데이</source",
-   "pub_time": "10:13"
-  },
-  {
-   "keyword": "에너지",
-   "title": "현대건설, 30년 경력 박인주 상무 안전 수장 발탁… 에너지 사업 조직 확대 - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yb05qWC1teURUNnNuWXAzX19ZRzhsTV9EUFBnZ25FSnFNanBTdXF5ZXp6MXVSUEVLVmNHeDlxdGFpZGJjTWYzQTdiaW9iOXRjc3Fjdm9kZHlSbDkxeGh6WS1NQ3FGNE52REd1NnRKbE4wQlN2TmfSAWZBVV95cUxOUGFUdUdiakRjQ3JkQlpmd1ZzU01TQU9xVzRjYzVpMFlRSU5MZDF6LXdYTTVfNWxBak0taGhjRVQ1cmxLRFY0NzdFUTFUbmdFTFFlSTlJNk8yRVJ1NERDX2pKZW5pS1E?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "10:30"
-  },
-  {
-   "keyword": "방산",
-   "title": "'방산 상생수준평가' 해보니…최우수 한화시스템 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ONGtxTThSTlZXa1h3YWJWTm85VS1qa1JFLWlpNElCYzJTUEZvYXdJcU9zYWY0X2xTaGhYeVJ3UVZlSDlKVG5IR0U2Skd2MGhXeWI4TnNQc05MVHE5V3JUStIBeEFVX3lxTE5XYVo5bVNtTDdBMWFPQ3NBenh2bmJfWkN3cmtSQk5mOHQ3VHhWbm1reW9FZkRQR0F2djV0WlRNaTFPNXNTX0Nnbm8wbWxMRFFpS3RzNHBuZmZjREdiVFRQR2R3dEpNRXlnTEJPMVZqNUR1dldjak13Xw?oc=5",
+   "title": "LG화학 여수공장, 저소득 아동·청소년에 5000만원 지원 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NX3RUYV8ySTIzZjBjdmhadUFjeWhWaWxic2pPQkU3akszbFVoZ2RjT0F0TTAybmF0SjAwaTB6VzFtU09ZQ2RCRmRCTUQ1Sm5YYkhudXQySGQyX0RCM2syY9IBeEFVX3lxTE1kX2tJXzkwejRha05DWDZyVmFITEdSbm5iZW1CWS1aZWtGSFE0YjJLZmxxckVxSHIzWVh2U2RHYWNUYTB4elo1YTlxMlVpTnN2bVZRMXhLRGhZUnBQcmRFUlFKTHQ0ODFEOVhmWllpZ0VZUnpIU1lLMg?oc=5",
    "source": "뉴시스</source",
-   "pub_time": "10:40"
+   "pub_time": "12:09"
   },
   {
-   "keyword": "원전",
-   "title": "원안위, 원자력 수출통제 논의…해외 규제기관 협력 강화 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wV0pDcmNYNmNjcmNFT2d5azYxalNYenlhUE5PdkFwRl9VZmFfSHlfRGdFbXpRRkp3STZZQnNuak94RHdENFQ0VEtxNkMweVJFd2VxMGZSd1ZjaXM3YlFLVtIBeEFVX3lxTE5VaEl1Y0NYNUt5LVNxTjQxZzV1YW5DMEs1SFJkc0tLR3VsUkZXTnhyc0VIU1l4dTI3UDd5OGdkelpRVWZYVldIUTA1VnEzZkcwcE10YnFVVElOeDY4dHlxaFFmRXk2bkpFRWtaYVNMWVFPYVBCYmgzdw?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "10:00"
-  },
-  {
-   "keyword": "AI",
-   "title": "AI 해킹은 AI로 막는다…해킹 처벌 두 배로, 보안 투자 기업엔 과징금 감면 - 경향신문",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TNkhxUEwtX05QeHRkdGY2YXpIeC1fNW5PYVd1cVZDSzBBSnFYN2s1UE15bzcxekt3NzZqQ0lSaGF5LUd2dTNQMU9XREtpdG9EeFpLc0s4NXQ0Z9IBX0FVX3lxTE1odDVnalNoV1RfU3NGeHdzb0VBdGNuYlhjQ3hVWk9Lck9rUHVpTHRYSHlSeHNWZFhWME1tUEhsbk96M3pxdHJXaG53MnBXRFd5VXhVdUpTdTRaMF9CMTNR?oc=5",
-   "source": "경향신문</source",
-   "pub_time": "09:49"
-  },
-  {
-   "keyword": "네이버",
-   "title": "네이버 D2SF, 신발 제조 AI 기업에 추가 투자 - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGY3RYRUo3SEgzWm9vMnRzOEROQ05hdDdxVWdDOVlhMjNDWEwtQ0dmR1hSeHI0WV9XRy1VWG5kWjdrV2s0TVZMT1ZnVmoxZkZFd1JDUFE2Q3hSdw?oc=5",
-   "source": "파이낸셜뉴스</source",
-   "pub_time": "10:41"
+   "keyword": "철강",
+   "title": "[데이터 뉴스룸] 금속철강 업체 50곳 올해 영업益 18% 넘게 껑충…고려아연 7000억 넘게 이익 증가할 때 포스코 영업이익 성적은? - 녹색경제신문",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUUnphY0gtVk1ZVHZFNGpLdGpueWdhcjN5c1cycnl5VHBhckZ4NEN3ckE1NjFDTWFWYzU3WXFkc290UXhreDdfa1lFa2hBbjBtektqNmMyZWpRUVY4enZ1MUNfNlNDejhi?oc=5",
+   "source": "녹색경제신문</source",
+   "pub_time": "11:46"
   }
  ]
 }
