@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-19T02:06:32.392196+00:00",
- "run": 741,
+ "saved_at": "2026-12-19T04:06:26.796512+00:00",
+ "run": 743,
  "articles": [
   {
-   "keyword": "비트코인",
-   "title": "비트코인도 반토막 났는데…‘하이퍼리퀴드·지캐시’ 약진 [도예리의 디지털자산 노트] - 서울경제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56RU9kemp3QTkyeGxseWVKRG1FYTJuazU2ZTdvLUJ0by14aHNTTDRReVVYQ2VTMmZBR2E0OVRHWGh5eU9OQjEwYWY1REpXNUkyX1HSAVNBVV95cUxQWHJZUlBobjJFZzRFeFN4SDVCRDlBSnlGNFFRMGRPUFU2TnVTTWNLY19lam5Td2xvSnlmaVJJdk9nVjdpUU1qQVFLWWtRa054ODJpdw?oc=5",
-   "source": "서울경제</source",
-   "pub_time": "10:00"
-  },
-  {
-   "keyword": "삼성전자",
-   "title": "나스닥 일주일 새 5.5% 급등했는데…삼성전자·SK하이닉스 3.4조원 팔아치운 외국인 - 녹색경제신문",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XZGd3ODNJVUY3NWY1NXhaNlhfYi1qZzVTT2lGSWZUclFJTlI2VTlaSElnLWc5cWduLVNtOElORDFyVFBQRTh5bG9TV3NKbkMyTjdWYXQxbTcxMmlKX25LT3prZ3pleE9M?oc=5",
-   "source": "녹색경제신문</source",
-   "pub_time": "10:46"
-  },
-  {
-   "keyword": "AI",
-   "title": "'모두의 AI' 사흘 만에 하루 이용자 200만...내년 1700억 차등 지원 - AI타임스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93NExDUzBodlJTYlRqY1doVHZJVF9zZVNqWXM4VXJLRDl2R0tFYnVKTGswTzZQR2ZJc0J0WEkwWHNySGpqclp1clNQVlNncDktbjJfQmd2ampQaFNhWW1fT0pLZmhQU1BzOEE?oc=5",
-   "source": "AI타임스</source",
-   "pub_time": "10:28"
-  },
-  {
-   "keyword": "원전",
-   "title": "원전 활용 확대에 무게···국내 원전업계 수혜 이어질까 - 시사저널e",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hQ3RTU0c1RGR4cFRpRUoyY3p4R1d0LVRyb2NSa0NwOGpJdGMwV0NaUUt3cmhsM0hiVGxFdV90S3BoUHAyT0dHRVlwMlBDZHRzVGpfdmtESU9Nc0RVY1RMcEo4OFluUTlJNzgyS1lYa2Nad9IBdkFVX3lxTE5UbjJKN1d5N18yazRaVUo5QjItcVJpaTJ0bmotc3pWbW45YVY3Nlk0b051ZGRmNEhublVvQWpTWmFybDl0cUtNSWdtTnhWX3J2emtONS0yQUdteUpNd2RBRTZFRmxlckMyOHdjV2ZLRk0zb0lqQkE?oc=5",
-   "source": "시사저널e</source",
-   "pub_time": "10:40"
-  },
-  {
-   "keyword": "로봇",
-   "title": "현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇·자율주행 속도 - 서울경제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lYnZtWHpEWnEzcW54d3lVNUNlWFFrdHYySktGcFM2dDlianF5OVUwTXVEOWJwLVVBX2g3U1ZhN2RZMnJJSHJYYTdnenpDRXgyN1HSAVNBVV95cUxPU3lWOUtOdWI0RG1aYktpaUNQRGxlM3RBazRhOXZmT2JBcFNhTndmOWRMTk0tT2tHeFBGdFdSY2E3UXNLR0tVRGRTellEZDg3MktlRQ?oc=5",
-   "source": "서울경제</source",
-   "pub_time": "10:14"
-  },
-  {
    "keyword": "의료",
-   "title": "의료기기 특허 출원 48.5% 늘어···의료 정보기기 증가 두드러져 - 대구MBC",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Ic29ULVJRV3JzNXFxZGpHQWNGVjVRTzlqZEViM0xxNVhHM2JrYUxxQ01ZbmlIeVBtaW1BRTdpajhpYlVDN2RJOUQ5Rmk?oc=5",
-   "source": "대구MBC</source",
-   "pub_time": "10:00"
-  },
-  {
-   "keyword": "수혜",
-   "title": "원전 활용 확대에 무게···국내 원전업계 수혜 이어질까 - 시사저널e",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hQ3RTU0c1RGR4cFRpRUoyY3p4R1d0LVRyb2NSa0NwOGpJdGMwV0NaUUt3cmhsM0hiVGxFdV90S3BoUHAyT0dHRVlwMlBDZHRzVGpfdmtESU9Nc0RVY1RMcEo4OFluUTlJNzgyS1lYa2Nad9IBdkFVX3lxTE5UbjJKN1d5N18yazRaVUo5QjItcVJpaTJ0bmotc3pWbW45YVY3Nlk0b051ZGRmNEhublVvQWpTWmFybDl0cUtNSWdtTnhWX3J2emtONS0yQUdteUpNd2RBRTZFRmxlckMyOHdjV2ZLRk0zb0lqQkE?oc=5",
-   "source": "시사저널e</source",
-   "pub_time": "10:40"
-  },
-  {
-   "keyword": "구리",
-   "title": "신도시와 서울 도심 잇는 '동북권'…주거지도 재편 속도 - www.ebn.co.kr",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaendpUXNmRDlNOXFla05DN3huakVZUE1zaHFab1hDaUxmbFFyOU96dEp0dm9FWVg5MkI5NWRjU2JtX0JCZ3JJam9aVUZFanMtQkRrNjRrZU9Kc1p2cUVqMURUQndkcHY5?oc=5",
-   "source": "www.ebn.co.kr</source",
-   "pub_time": "10:00"
+   "title": "서영석 의원, 의료기기 변경허가 네거티브제 도입 법안 발의 - MEDI:GATE NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iTjQwVUpSNThQM0JMbXJ6Rk16eHJIMEZ4bkRHeG02dW5mRkR3NEE4bmdnZkxkcDF5c1NuNXE0dldCSlNCYXhoODdzSUxySEhoeDhJMWQwUQ?oc=5",
+   "source": "MEDI:GATE NEWS</source",
+   "pub_time": "12:30"
   },
   {
    "keyword": "조선",
-   "title": "살 빼고 싶으면, ‘바람 맞으며’ 뛰어라… 에너지 소비 30% 증가 - 헬스조선",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3NFZxS0xYRG4zWUZHbDduM3RzOXZrM05QU2JtZmsta0VaWC1weHZWenp5WUdiTFZCdk54ZjVWU3pVa2dBR0dpZVFkUzhBSk45ZnA2dkV2d0laWHBZVUNDR191a0dSbUM2a2VhdkZ3TzNGSFlUSlNJUHdkZ25TU1k?oc=5",
-   "source": "헬스조선</source",
-   "pub_time": "10:00"
+   "title": "韓美정상, 조선협력 공감대…李대통령 핵잠·원자력 논의가속 당부 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nR21oTWxiYlVLSzdEeEF5d09SM01VbHFoampCbFNzU1JwcFJBYkpuSDJ2SFVTb2JpQjEzelNMUDhSUnNQOE13LUNXV0hBSXlJNnowNlJjNEtvYlXSAWBBVV95cUxOdHFjbUlxUmZzN1BkX1VtNUwtdk5vWGVQZnBjRUtzelFaVDJCN2RJUWJDWHYwZnFlWEJQTWF1bWh0U3AyU0l1OFdicHJyNXlJUmx3aGZjV2ROTXNtbUhkOEI?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "12:46"
   },
   {
-   "keyword": "통신",
-   "title": "[사진] 관광 성수기 맞은 '중국 설향', 관광객으로 북적 - 서울뉴스통신",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xdEJsLUM1bU05b01UQU1RN0RaTnBNSDNjb2Jtc0JDR2FnR0ljVllRdlJieGYwM1hVdUNSWDEtTmV2VTBVVmNMcUx0a0RaZkJzX1RiWlUtSnNmdG1JTXlTT21TVzlXYXFmSGdB?oc=5",
-   "source": "서울뉴스통신</source",
-   "pub_time": "10:14"
+   "keyword": "배터리",
+   "title": "알루코·포스코퓨처엠 계약액 1.7조 감소…K배터리 장기 수주 리스크 - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2lrWDhyblhXWUhKN212SEdQZWljWXNSVjJPbTF4U2szQkRDSS02N1pQN1RGNlV2dEVUenB5dUVhZDdjQWhTdFpYZ3NOb1o3TjZiVm5YT2pKby1yZGgwdENtNTh2WTNWaHY0VVJVUGpNSEpvelV1TFN2aHFnRjVkc2RB?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "12:32"
+  },
+  {
+   "keyword": "젠슨황",
+   "title": "'불륜 파문' 젠슨 황과 대조적…저커버그, 42세에 네 아이 아빠 됐다 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvNDI1OTd3Um9fSzBhRFI0aDRfWXZnNVVwdzluSHEzV3Q5Q1I2bWltVHJZMTVPT2JkY2RXQ3pZYndwWVhKN2VYVUwwYUFBM0U5a0pXRmp3UGI0LTlmNnhhUThqbXQ3aGpk0gFuQVVfeXFMTkdDYmNZMUpneDEybVZBVnlkWFpJV0VIRnhrOWlCSU5iQXZzbklwWjVacVVQUE1URUtGMlpyTjBKUVdPalk3aVp2UmVDOUxMRE5BMWxqcTM2NTNVRnlUTW9MYTFhcVpRMlNBOTJCTnc?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "12:38"
+  },
+  {
+   "keyword": "화장품",
+   "title": "[K-뷰티 3대 수출 시장 분석① 미국] 대미 수출 97% 급증...수출 물량·단가 동반 상승 - 뷰티경제",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03WGVSUUVlZUVRVEl3MFVHYzM3YUdJUWlvbTNObTlvV1NsaEVjNkhja29OY0xleHBUaHg2cjFvUzF1WmF3SWNwcmkyYndiUWNCTU9wQ2lCQlk1LXhsRkxiSjNxUDBxT0ljNUE?oc=5",
+   "source": "뷰티경제</source",
+   "pub_time": "13:00"
+  },
+  {
+   "keyword": "주식",
+   "title": "美 SEC, 21년 '주문 보호 규칙' 폐지…토큰화 주식·디파이 빗장 풀린다 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QRkwxQkhMZDZpdzNjYllYaXZWb3dJUGFsbmhZa1gwdEJBY1pSd0JQQXRSQXRsU1hvUkREY3NmUVdockZmWWJOTXNHMVpzVW5QQVFNX205NmRnb2FtTGQySDUyMW9OVG8?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "11:44"
+  },
+  {
+   "keyword": "뷰티",
+   "title": "[11월 티몰 뷰티 트렌드 리포트 종합] 중국 뷰티 소비 공식 변화…'피부 리페어·안티에이징' 부상 - 뷰티경제",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LLU9QUXdPTEQ0SkhzeExUM3A2RWJBTnNzdGQxbUFwakdvQVR3NzNfUUlyN1p3TzM5TnRpbEgweExqZ2x0REtjTTAyaFIyS0VmNy0wc3dRbmRuODA1QTNEOWdIYWZ4S0tRenc?oc=5",
+   "source": "뷰티경제</source",
+   "pub_time": "12:05"
+  },
+  {
+   "keyword": "헬스케어",
+   "title": "고령층 노리는 겨울 한랭질환, 해법은 '스마트 온열' - 매경헬스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDYWFiUEM2Y3ViUE1veTNIWUJ2YnJOUV84ak1fZ08zdURReGpjRTkwR00zbHl3clNyMzE3SlM4b3ZWcHBuSUIyd1JSSXpqc19YNUNiOWtjd0lyamItcTBUdjF2a2daNnYtM29OdA?oc=5",
+   "source": "매경헬스</source",
+   "pub_time": "12:46"
+  },
+  {
+   "keyword": "토큰",
+   "title": "美 SEC, 21년 '주문 보호 규칙' 폐지…토큰화 주식·디파이 빗장 풀린다 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QRkwxQkhMZDZpdzNjYllYaXZWb3dJUGFsbmhZa1gwdEJBY1pSd0JQQXRSQXRsU1hvUkREY3NmUVdockZmWWJOTXNHMVpzVW5QQVFNX205NmRnb2FtTGQySDUyMW9OVG8?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "11:44"
+  },
+  {
+   "keyword": "바이오",
+   "title": "바이오사이토젠, 한국 자회사 바이오사이토젠 코리아 설립 - MEDI:GATE NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NSUNEeEhMeHJTeUhGcnRHTkVCTzdKVXlWZDlKU3psblQ4Tnh5VWxwTk1EeW9SZENkSVYtZGdWLVU0THBwZ1R4c3hFMGxPUXpOLThjR05iMA?oc=5",
+   "source": "MEDI:GATE NEWS</source",
+   "pub_time": "12:25"
   }
  ]
 }
