@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-19T06:06:43.889343+00:00",
- "run": 745,
+ "saved_at": "2026-12-19T10:06:19.610049+00:00",
+ "run": 749,
  "articles": [
   {
-   "keyword": "엔비디아",
-   "title": "삼성전기, 엔비디아 초청해 루빈 GPU용 FC-BGA 샘플 투입식 개최 - 디일렉",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QY1VmeVVTUTY0SVJKeTBuekVPV29FbFZWMldHbFNNN2IzWE0tVkd5LWpiRzdrbFJqa0xnWlRPV1A0bFp0MEEyTkctRkFZaFpXbmM1N0Y1czRsOXJQbmp1SlkwYnIyQQ?oc=5",
-   "source": "디일렉</source",
-   "pub_time": "14:52"
-  },
-  {
-   "keyword": "해킹",
-   "title": "서울대 텝스(TEPS) 홈페이지 해킹... 개인정보 유출, 사이트 폐쇄 - 보안뉴스",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yU0J5b2dfYm12cjZTbm5hUFllT1dPd1Y0RW9hb3dBdWJtZVdNNE1QVW9kSDRxeU5UNzFiTkdReWhCV09VelJwZzF1dEFJLXNGTWJxalJtRTRyTklTN2VUYVFUZ1c3Q2pCNEtV?oc=5",
-   "source": "보안뉴스</source",
-   "pub_time": "14:45"
-  },
-  {
-   "keyword": "에너지",
-   "title": "트럼프, 한-미 정상회담서 무역적자 제기에… 에너지 구매 확대·반도체 투자 제시 - 한겨레",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xcFFNaVlSZW9SNEhXZGJIT2F4Z3Z4cEM2ZG90c2JUcHZtTWwtQ1lkN0VOWEN4OTRENFlrcXRmTy1NU1VkWWJTdzNqWW9FVExmT0VpVkJrXy1Zd000bTRIcHZKRm5tMWN4c0Z3?oc=5",
-   "source": "한겨레</source",
-   "pub_time": "14:46"
-  },
-  {
-   "keyword": "삼성전자",
-   "title": "삼성전자, 1년 만에 연간 D램 매출 1위 탈환 - 디일렉",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GaTVqQ3RLLW45akdzcktYT1YwMFFNOTdDVlpxLWxsNjA0aF91enE3dWJlNjJ1UENEcEF0NUd0RTRvLWRqdy01RVg1a1lheFotWDloblhyTWVhS3BqS2JxMjFFQXJJZw?oc=5",
-   "source": "디일렉</source",
-   "pub_time": "14:56"
-  },
-  {
-   "keyword": "AI 반도체",
-   "title": "美, 엔비디아 AI 반도체 중국 우회 유출 차단…해외 기업·기관 47곳 블랙리스트에 추가 - 프리진경제",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBickpQX1FtQk00RjlMLWJURFNUYkJRbTUtcmoyRFllZ3M1cUJnczVqblNOS3dvWXZrZURFN1cwUlc5WkZLbmJzSEhNOF9IUmZVUFFVOGZWZ2RGVmk1VWxjSVdpTTdUamhVNUUzVw?oc=5",
-   "source": "프리진경제</source",
-   "pub_time": "14:42"
-  },
-  {
-   "keyword": "토큰",
-   "title": "토큰 전환, 주주 권리 그대로일 때만…SEC ‘불집행’ - 코인리더스",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xWm54Q0VsdjI4bkx4YVJmY2ZHUDVzMkxBRW5DbXFGNGZ6eXUzQW5YeTJIcTBaM3RiU0VqZmR1YmhmOWwzT1dLQ29R?oc=5",
-   "source": "코인리더스</source",
-   "pub_time": "13:46"
-  },
-  {
-   "keyword": "SK하이닉스",
-   "title": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌인] - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tWlNqcTlPN2N4YWR0N0ExaVNQNm9hSzdUT09fVkh5a3NTYnpJWVItbjM1MFFiYUxzTi1aTWdzMzJVMkRtOE81dWFmOVplX1JON0dQRDM4WDBndw?oc=5",
+   "keyword": "화장품",
+   "title": "퉁퉁 붓고 붉어진 얼굴 공개…이정재, 화장품 사업 뛰어든 이유 - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xNzRWb0YyLXE2NHA1UF9SQi1tdV84bDRmanpGLXdXc2p4NU5xWTFEYlhzOW5lWE53SGJWWjhxNFowcGdTVmFuUURmSFNsTHF0d3RyRXQwR2xHUQ?oc=5",
    "source": "한국경제</source",
-   "pub_time": "15:00"
+   "pub_time": "18:13"
   },
   {
-   "keyword": "증권",
-   "title": "[2026결산/증권] 1만피 꿈에서 증안펀드까지…증권업계, 새 수익 공식 찾는다 - 디지털데일리",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QN3p6eWlSOEJPM1Y1REZhZGhOT3ROMDRVLW1WM3JKTkgtSjRaQmtDUmxWUGJUckdLc0dIcXRscVNZWGJQY2NLWFFDMmZpdHZIVThIcXR5S1B2Y2pBczJMeFdHdUg?oc=5",
-   "source": "디지털데일리</source",
-   "pub_time": "14:00"
+   "keyword": "배터리",
+   "title": "HONOR X9e Pro: 11,000mAh 배터리, 8.08mm의 슬림한 디자인, IP69K 방수/방진 등급, 10,000니트 디스플레이, 가격은 1,649만 VND부터. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRk9TQkxwdHR2YVJDYkFSZElXeTlUaGxoTWUxam9tNTJIeDhKb09jY0xRYkI3QTk1WF9Ub0t0VEJHakRkU05CazNjeTlaUWc0WVZyTFVqMmFEZnpnSWpaeGRicWtFeWlHS21Jc1YyUExwTDhNRk5kaElnQ1lwaWh0aGRLTmY4WlJOWEZpWWV3QjFCTUdNQzg2QXZsNFlLOGZ1aTZVRzBFSWpIU1ZpdWNEbm9QQXNmdmRTWnc?oc=5",
+   "source": "Vietnam.vn</source",
+   "pub_time": "18:04"
   },
   {
-   "keyword": "남북",
-   "title": "홍익표 통일 \"남북관계 어느 때보다 어려워…한걸음씩 나아갈것\" - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKdmFoN2NQeEhwZmNoajloc3VObG15S0hDSzRpVTRucEN4WjByZnl2N21fQ0dnNjJFMFdueEdNNjViaWs4RjhlVjV2WE5LQ0x4NWVSenJSNFp0Uk0?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "14:35"
+   "keyword": "AI",
+   "title": "현대차, 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습 - 매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnbWl3QWh2LUNlWVZpMnNoeWZuYUZhRktwZUJTVmxQdjNMZ1hhMU1fckZFZXNqMS1PMDBmMlFTLTRaZElFdXBCcExkVlN6em5FTmhEWUp3?oc=5",
+   "source": "매일경제</source",
+   "pub_time": "17:55"
   },
   {
-   "keyword": "의료",
-   "title": "NH농협김해시지부-NH도농상생운동본부, 희망이음 의료지원금 전달 - 경남도민일보",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16U2Q4eXFGNEdlY0kzcGp3aENrOWRCbDJhNEJ6WVNnU1djWEVyNUtDS0RZa0VXQUJyQXBVSi1GTThqekltVXl0S0dnMGlPbnBUNUdVLWRwamo2V0Mtc2hiZ25RZ2NOVkVqcFE?oc=5",
-   "source": "경남도민일보</source",
-   "pub_time": "14:31"
+   "keyword": "금",
+   "title": "[오늘 금시세] 12월 18일 순금 1돈 얼마? - 금강일보",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGaEpFS3dJNlJjMHY0TDZXcjVJX3NuU3Rzak81V0h3OEZlbGJRUzNXNFdleFppYXh6cXUzaTBQdXc4R3JCc2prTVpvbEY5NjBSMVNMVWFiVTdpVTRpSWJrYTJTbWQ2SExUdFE?oc=5",
+   "source": "금강일보</source",
+   "pub_time": "17:59"
+  },
+  {
+   "keyword": "게임",
+   "title": "[도깨비의세계] ‘일상초월’ 대규모 업데이트 24일 공개한다 - 게임톡",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DTzQ3YnZqc2FHU2x2Sm5qREY3R3FCZ0YwUWhUS3pBOGNVTnRGUTZfeWk1NloyT244NExieTN6SWxHZG9oQWlLb2VMMVVKbzh0enNNc1MzVmFTcnpveFhJTWpmVGN2TkFFaU1mUg?oc=5",
+   "source": "게임톡</source",
+   "pub_time": "18:57"
+  },
+  {
+   "keyword": "안보",
+   "title": "\"동맹 현안 정면으로 다뤄\" vs \"돈 퍼주고 안보 털려\" - YTN",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NVTIwTTJveWJRVEhzVUQ1Z3VXSUxrMGNPSUo1MDVjMVgyaVZHcHZCSmRsMmhPWHBVTlQxMlpYaGhBRGg0bnJteDRyMEw0YzVMUG5kbk9YeEFSeDNhNnc?oc=5",
+   "source": "YTN</source",
+   "pub_time": "18:53"
+  },
+  {
+   "keyword": "반도체",
+   "title": "靑 “韓 반도체 기업의 미국 투자는 경영상 판단…강제 아니다” - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hV0RXYkFmWEhxMFZlVWphQWU2MnZwUU5yZDhLMXFGb3lUa1hLY1l1b2ktdW42WVFrTVktSnB6bDZzNmppR3RlU2ZKZDhwZw?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "17:40"
+  },
+  {
+   "keyword": "트럼프 대통령",
+   "title": "미 언론 \"트럼프, 노골적 압박\"…대북 협상력 약화에도 주목 - 연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02dXMyRnRpMEZ1YmVaX2ZyWFNkZFk5VW1INzdfYlJmajU2VFF4aGNPc2lZSnZ4Z0FJTWh6ckhldktDeTdpUHRDTXJQalZPeVU3THZTalJHVlJ2NjdSXzktUElQTUxmaHM?oc=5",
+   "source": "연합뉴스TV</source",
+   "pub_time": "18:13"
+  },
+  {
+   "keyword": "현대차",
+   "title": "현대차그룹 새만금 AI 데이터센터 내년 3월 착공 - 국토교통신문",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQMWxqWnNQaUdzRVFhcnZneGcteHQtaDNRRThTdkRXdUM2OEJPOFN6Xy1yNzJvSUl2cmpUOWZwZjFCZTVyc0NfcHBNZ203REwzNmVGVnBDdnQ2MUFUS1g4X18xaXM0WjA?oc=5",
+   "source": "국토교통신문</source",
+   "pub_time": "18:17"
+  },
+  {
+   "keyword": "보안",
+   "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출 - 보안뉴스",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QYV9sanZTdDBxTUx1M2xWak80QjJCcWVKMGF6NjYzSHY0MGlhVFp6Qmp2Q3lNTVNzSWotT0hfTXJGQWdWVy1kTWZSTnFRUENscG9jT3FnUmpNVmlMQkdBR2hnRUZwczU5NEJJ?oc=5",
+   "source": "보안뉴스</source",
+   "pub_time": "17:39"
   }
  ]
 }
