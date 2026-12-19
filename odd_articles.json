@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-18T22:06:25.704299+00:00",
- "run": 737,
+ "saved_at": "2026-12-19T00:06:34.063318+00:00",
+ "run": 739,
  "articles": [
   {
-   "keyword": "금리",
-   "title": "상호금융 예금 ‘절세 막차’… 내년엔 은행보다 이자 적을 수도 - IT조선",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EVEVQeE16RVc2SnVGM2pRS0JTRUl6cmpEeFBodVA3eHBIX2luMEVESDFEU1JjU1g3cGxlY0lLSy1uQTU4MFJmcmtjbWRvc0g2LVJVMlJNRmJpaTdza1RRamJPQ1JoMHVHM2VCZk5oaG_SAXRBVV95cUxQbXFUY29hZUcyS09RY0NkUHdVZmZmT081alpibVVKY0wwcURocElWbE5KbC1qbUtOSW1qNkpaYkMxU25Fd00wWUJqR005dHJ0aTVnS0ZidWFzcC1tNTIxeFkxVFI0U09iY3pHOVRXX25EY3ZqeQ?oc=5",
-   "source": "IT조선</source",
-   "pub_time": "06:30"
+   "keyword": "게임",
+   "title": "[게임리뷰] 카카오게임즈 '도깨비의세계', 업데이트 쇼케이스 '도깨비전' 티저 영상 공개(12월3주차) - 더구루",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwZXBocDUwZlRXbzEtRDN0RFlqWU1td3VkNFEzOUZtQ0g4RG5oM0hwSnRRbXpOR3MyOURZX3ZnRjR4MFRGQUpGelRkSXZPN0t6czV1M1FKTGFBak9zX2NHcVVzZw?oc=5",
+   "source": "더구루</source",
+   "pub_time": "08:25"
   },
   {
-   "keyword": "보안",
-   "title": "잇단 은행권 해킹에 들썩이는 보안株…다우데이타 상한가[코주부] - 서울경제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oc0o3aEoxQ09pREFUazFpUzhyOExEYzNNc2pQWGJoU2lfbTJ2Ul9rYzhGM3ZFeVdEX0dfa2tJZmZMc1AwRlYtcFJSOExoSVNGRUHSAVNBVV95cUxNV2ZJakpTNl9nRTNpX1MzaVlsRzBoRlhhektsYTRYTVFPWFZfdDZMa296M0FNcWY3ZzUzUXI0YlZzN1BwcTA5UVNpb1dJdUc2cXdXSQ?oc=5",
-   "source": "서울경제</source",
-   "pub_time": "07:00"
+   "keyword": "SK하이닉스",
+   "title": "[곽노정號 시험대 ③] 시장 변화 대응할 인재 필요···'포스트 곽노정'은 누구? - 서울파이낸스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42bVUzeXNnSzlJc0ZHTHh5MGEzX1BBaUhPR2dUZG1qZTRfRjJxUF80N01Gb2JsNUpfNVNZQ2tKVEk1MWRjYjFuanZTcklOYjNtclB2cFJsRlRfOERJN05pUXNNc3piLTdtSmc?oc=5",
+   "source": "서울파이낸스</source",
+   "pub_time": "09:00"
+  },
+  {
+   "keyword": "석유",
+   "title": "석유화학 구조조정 본격화…롯데·한화, 감산 이후 생존전략 갈려 - PRESS9",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCdGlDaHd1WG5zX3hSZkpxbHk5am82OUhyOGNzVmp6SV9QdDhNZHlhTU16WTBkTDJ4R2w2clB5NHdOQWJoX0VqUXVHUDV0VHdFV0tidS1SQlpRUkNGb0x3MVVWLU8wdw?oc=5",
+   "source": "PRESS9</source",
+   "pub_time": "09:00"
+  },
+  {
+   "keyword": "트럼프 대통령",
+   "title": "트럼프 “주한미군 철수할 수도”…李대통령 “우리 스스로 방어” - 주간조선",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpZi1LY0Y1ODE1cldLRFVfbXBLRjNyVXpVSGNaZGpIYkZvQ2ZqNEV1Ui02d0hrS2J4RXljbUlFek0wUlhEdWhuN1lwTHZyVWQ3c2RVMGMxbVFHUXR3akQzWEJQR1pOTnJQbjRr?oc=5",
+   "source": "주간조선</source",
+   "pub_time": "09:01"
+  },
+  {
+   "keyword": "증권",
+   "title": "NH투자증권에 힘 싣는 농협금융…IMA·기업금융 경쟁력 강화 - PRESS9",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3bVFCOGVzV0NpX1RTdEFlWnREUlZDVmJvYjdkZ1FoUHAzdFVOMjdtRk5NTEd1RVdIdW10bU1OdEJUZ1RmUWdvcTBCLV9KaUJULXdnZG9EUFhvTzhySWd2MlFGeE04dw?oc=5",
+   "source": "PRESS9</source",
+   "pub_time": "09:00"
+  },
+  {
+   "keyword": "인공지능",
+   "title": "G20도 ’AI 재앙’ 경고…거품 터지면 韓 최대 타격? - 연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JXy1PNTBHUFNlTVZFY1dlUWdlYk5lWHZWZk5EeDN3STJPVnhRSW9QTm95alNoQ0dUeExmaGZFNHNJcDZfRTNSUTBmQVZuSjRIZi1WQ1Q2MUxRN0FTWVAyMVlHNFFRQ0k?oc=5",
+   "source": "연합뉴스TV</source",
+   "pub_time": "08:36"
   },
   {
    "keyword": "바이오",
-   "title": "바이오시밀러 문턱 낮추고 中 견제⋯K바이오, 미국서 기회 넓어지나 - 아이뉴스24",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10ODZtV2xmUmhpUXFHbnNwZC1DMlZfY25yNkR5X0I2TEM3TU5QZEJIcGRHSmxDR0d4VVVrY3lKczN1cXNyaVk4MWgxYw?oc=5",
-   "source": "아이뉴스24</source",
-   "pub_time": "06:00"
+   "title": "\"요새 누가 바이오에 투자해요?\"…IPO도 막혔다, 이러다 다 죽을 판 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MMmllYnJESXN3REYwRVVBNG9IN0hoZXBPYklQT2pUS3k1V2p3ZzMyTE5SZHc0WW1la2d2ZmxiMDhXbmJxQlJWZlpmbnlvdF9acTJ5eTN2SEZmejY2T012QUd4LTFVMWlIZWfSAW9BVV95cUxQSi1UREdnaGx2VkI0SkRmZnZBWWk4bGpqMzNKZnVlcWl5SHEtN3pDNWg3YWl4OXNsd3BXMGtjRENGUmFvczdwYW4xdE1LeE80OXhObTlHYzEzbF9CTUhUbk1lSWloaUtQNVFJVjN0Sk0?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "08:20"
   },
   {
-   "keyword": "토큰",
-   "title": "[토큰명언] \"나쁜 습관은 복리로 불어나고, 좋은 습관도 복리로 불어난다\" ㅡ Day 214 - 토큰포스트",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ba3FLd19hSExpVENlWHdGTktRaHRWdHNuLXVqOUZPQVo1ZHhIUzJGYTR2Mkt1b29MTU5lOFdJNGhNZkZGa1dSZXdOekI4OTFSUE9jWVgxT2PSAV5BVV95cUxNb1JyaUdoU3J0M0ladUs1cHhtcDZuZDdqVFdtc3Q0QWhZU0lGblcySVphVm9JNGpjdW1VY0FEY0c5SWQ2ZWE4QXc3aVNReVZxRzB6ZGFYZGlKZWpVQVpn?oc=5",
-   "source": "토큰포스트</source",
-   "pub_time": "06:00"
+   "keyword": "화장품",
+   "title": "큐띠, 맞춤형 화장품 제조 나선다... OEM·ODM·자체 브랜드 동시 강화 - 투어코리아",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByX3FuWm5JTDJGeFJNcl9UaEl4Q3FzMFdwLVhnaWRIMFEyUE5pZUthZFRIaTBrU1JMN1pkN3UzMDZHRE10aWpwWFNJMFJIZ3h5dWhMN0VYdjBTSXZ6YllCSWlDUWotZFRXdHVxb3hR?oc=5",
+   "source": "투어코리아</source",
+   "pub_time": "07:48"
   },
   {
-   "keyword": "여행",
-   "title": "같은 귀국편인데 보험금은 제각각⋯해외여행보험 가입 전 확인할 것은? - 이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CajRLc3hoYTZDdG5RTVctbzhWczNxMnI4YWNnT2FBT04wendUUmtYbTFvaWg3U3pBTkJscFlZZDBjbDY3U2hyLVVOd0ZRdjZDQjl2Yg?oc=5",
-   "source": "이투데이</source",
-   "pub_time": "06:00"
+   "keyword": "금리",
+   "title": "트럼프, 쿡 연준 이사 해임 사유 묻자 \"무능해…금리 내려야\" - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PMGMwZHhrQVZ5ZUtZeWVZaWc1NDVMUDhGM1RJMGcxRWsxM2h5VXZ4U1BOekQ1SzVIMFpSdzRGRHV2TG9kbnRpRUxfUmh6S2ZaRmswalZpaEQ?oc=5",
+   "source": "뉴스1</source",
+   "pub_time": "08:04"
   },
   {
-   "keyword": "현대차",
-   "title": "양자회담 앞두고 삼성·한화·현대차 투자 강조한 백악관 [이상은의 워싱턴나우] - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGU1lUUm5nSks5MWllajU5T1pnbmtqcTVVV3AzdzNjR094ZUJ6VFppSW96TkV3Qm1UTzlyNmdja3F1N21FZ3ZualJFZUFmdF9QandyTHZTYmhPZw?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "06:24"
-  },
-  {
-   "keyword": "금",
-   "title": "잠자던 돌반지로 ’금테크’…골드바도 진화 - 연합뉴스TV",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Pb2FoX0ZDZEZsVWpJXzNkalZlS0JKXzQwR1Nhc2gxMUhTTDBDWnltczk1VjJGWGNDeUszWXpKcVBGLVp3OUw5X0V6YVplR3BaYkVTS1dVWnFLbGxEQnFCUWxjWVAtZmM?oc=5",
-   "source": "연합뉴스TV</source",
-   "pub_time": "05:37"
-  },
-  {
-   "keyword": "의료",
-   "title": "시엠레아프 보건청장 \"자금만큼 절실한 건 의료기술·인력\" - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xSG9RYmpyMEp6TmhGcXYzR1hzTmVGN1h2QjgzS2VOUjdRT1YtNnVXckdBYWowUHltczBYTzRGbzU2UEl4aU9CeHVaZ2t5eHdENzg0dkdyME1NSXfSAWBBVV95cUxNS0ZUV1NMazIyYzZYWUN5Z2w2VHlRX3NZa3RIWFNMbS1qM09FdFA0OVU0ZEs2cjZGTUFhY2QtY3cyNmY0Ullpb1d3aF9SRHNITXBWZ2xCQndDNUdhdVc0X24?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "06:00"
-  },
-  {
-   "keyword": "네이버",
-   "title": "네프콘 종목 성과 : 2026년 12월 3주차 - 네이버 프리미엄콘텐츠",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ1YyTEEyWVFLLXJqMUptVEM3TUZXNVJ0VXdqby1wSi1YNVpoWi1yUjdwLTIzenRCaHBUem1vUnZfMC15MHF1aFpkellUQnNsOHJ0aGVtSXNQWWVjcHVENjRBWDBKRHNwNVU4UWhYNHlXN20zWVRvMHdYeW5qMzU3Yk1lTGZDLTZjcmc?oc=5",
-   "source": "네이버 프리미엄콘텐츠</source",
-   "pub_time": "07:00"
-  },
-  {
-   "keyword": "유가",
-   "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SS1RHMWgxd0dKdVpQMkdkRWFMU09vcjBBQzZhMFEtdllPMUdabEl5V1pjSGljNzBxUWVkRWE1MmZJTFYwZUU5cjhhTkd1SkRpdml2bVFaLThzX1XSAWBBVV95cUxQcE9rbVNzaGthaHk2dFJxNDZ3OWxWSHFhV2VsZS1Hc1owcER1dmFYZFdScFV5dzlybTdUZk4tdnF4X3BGb1NrV1BHS255b3N0RDVJem41TlJ6d1NJU1RUQ2g?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "06:00"
+   "keyword": "상장",
+   "title": "\"요새 누가 바이오에 투자해요?\"…IPO도 막혔다, 이러다 다 죽을 판 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MMmllYnJESXN3REYwRVVBNG9IN0hoZXBPYklQT2pUS3k1V2p3ZzMyTE5SZHc0WW1la2d2ZmxiMDhXbmJxQlJWZlpmbnlvdF9acTJ5eTN2SEZmejY2T012QUd4LTFVMWlIZWfSAW9BVV95cUxQSi1UREdnaGx2VkI0SkRmZnZBWWk4bGpqMzNKZnVlcWl5SHEtN3pDNWg3YWl4OXNsd3BXMGtjRENGUmFvczdwYW4xdE1LeE80OXhObTlHYzEzbF9CTUhUbk1lSWloaUtQNVFJVjN0Sk0?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "08:20"
   }
  ]
 }
