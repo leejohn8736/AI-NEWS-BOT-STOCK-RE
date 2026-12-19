@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-19T14:06:28.433859+00:00",
- "run": 753,
+ "saved_at": "2026-12-19T20:06:32.608612+00:00",
+ "run": 755,
  "articles": [
   {
-   "keyword": "전쟁",
-   "title": "특집｜EU, 전쟁과 평화의 경계…푸틴, 나토를 시험하다 - OBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yaVVRRFBtT25kalJYczJJS0tiUmJNaE11dy12WWwzYkZESjNwWkVyNzFBMHBDancxeDZ6T3BwQUVzdWJzQXFaNGI3ekc2ajdFME0zb09PTFFUVExVdWpyM3pWV3E3OVRteFE?oc=5",
-   "source": "OBC 뉴스</source",
-   "pub_time": "21:44"
+   "keyword": "인공지능",
+   "title": "\"미국항공청, 일부 항공관제 AI로 대체 추진…관제사 비상시 개입\" - SBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QcndXSlJmcFVyVjd6dlFjcllab1FMQUlEcTlhNWxJZnBXbzhlV0tIeGpWTkFpN1dEZ09iNENkRlY1elZVc0lUb3F1YVpqRzdnSFl0MXZmWnU2bXFUaHNjcGQ1X3h5OFJOMUE?oc=5",
+   "source": "SBS 뉴스</source",
+   "pub_time": "04:07"
   },
   {
-   "keyword": "토큰",
-   "title": "토큰화 머니마켓펀드, 11월 30억달러(약 4조원) 돌파 - 토큰포스트",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xWWlJRXA5a1cxemNsaDB5R3R3M3pvend2WDVqdkVRNGtQTmJ1clpWX1R1OEEyUzNTeWNvUi1UVFBvbERHZXc3TmFkQVViSS1ndTBTUllaSWttOFRWejZjNdIBZkFVX3lxTE9RVG9PVUpCb1c2RUViWUNndzFXbHdXRWhEdzk1T0Izc3lTVHR1SV84NzJoUnhqWFB4VzdpUWI5el9GNEVIbUpwRWtQazZKOTZqLUU2dnluMDU1UWpWbzNoVmZNLUJ6UQ?oc=5",
-   "source": "토큰포스트</source",
-   "pub_time": "22:04"
-  },
-  {
-   "keyword": "비트코인",
-   "title": "비트코인 '4만7128달러' +5.97%…이더리움 +8.61%·솔라나 +9.03% 동반 상승 - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iXzFUaEVSM2tHMjVHd1dERXhtMVpONEJNbVpHYlZwZ0g4WGp5dHFGU0RKOHFGMVFkRTZibXFtbC1QWHJHa1VqanVfNXY5anpJU3ViYUpiaHowWGpqVGp1Wmx6WXVaMHFBb0NyczhjbGlQUzQ?oc=5",
-   "source": "디지털투데이</source",
-   "pub_time": "21:44"
-  },
-  {
-   "keyword": "해킹",
-   "title": "웹젠 ‘뮤 모나크’ 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성 - 데일리시큐",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQWmN0MEYzNXFjMG9QU0VtbnpHNVhsT190X3Vyb2o4RFNKa3E3WnNHb3FpWHJWUkk1eHVaZF9zMnRxT1RWanBFZVd3N1AzUXhENG5lR3F0TlpsMDY2NjA1eWctcDRTakF2VThXOA?oc=5",
-   "source": "데일리시큐</source",
-   "pub_time": "21:55"
+   "keyword": "보안",
+   "title": "AI 해킹, 은행 내부 연결 통로까지 노렸다…보안 점검 확대 필요 - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGxvNjhBbUdGd3BUZjY2OEk2TmNxM3N6aG9oQmZUNS0tRi1ZVE5hdkJrdkZqOTdGemVaWFVGSVBQOHVKS0VjWTR6UUVMU0NDWk1HTHRWTkg2aU5uQldNUlpJSC1uNHEyOENRSmFSa3hfdHdSX3hZWkJ2U0R5WjQtd09uOHo?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "05:00"
   },
   {
    "keyword": "반도체",
-   "title": "해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해” 53만원 전망 보니 - 서울경제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CWV9paFVpVHFKaXBSemREemtkdHN1RkNMWE1FQ1FwT0F1M3BlMWRjbjAxRjJHUWdrQktyOVZQYXpmcU9nVnllREpLMktsSFV6RlHSAVNBVV95cUxNdlRoUE9LSXh5QWJETjhnRmFqNXdqdnNVbGlsUlJtYjFlbkdEZ3plQnJuTGozbkVfTHl6WXpjbW5melNQdXhWcUNRZTE0MDVwMi1hZw?oc=5",
-   "source": "서울경제</source",
-   "pub_time": "22:43"
-  },
-  {
-   "keyword": "IPO",
-   "title": "[IPO파워] 마이다스아이티, 실적과 경쟁력 다음 과제는? - 프리스탁뉴스",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41RlI0VTl2V1VmemZiaDA4UExQbmQ0bGwtYzVGZXh1Y2xQZkhVWDBkbWdaSHBTVXFzQ3JOeUI2WW1zeUxZNFhZWXpSa01aOUZvVmxvbEE4b0xoLWpFekJuYWRoYW5UUG91MWtWWFFKNA?oc=5",
-   "source": "프리스탁뉴스</source",
-   "pub_time": "21:50"
-  },
-  {
-   "keyword": "안보",
-   "title": "민주, 강금실·홍익표 임명에 \"외교·안보 진용 갖춰\" - YTN",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fOFc1cDhtVm5IZkx4dlkyZWJUdGpma2FMWWMxS0JhNHY3a1Y3LWZRZDhST0IxckdubUhWeGdad1AyRDljNEkwejhnQnNRRE5kN2cyaUNuanBkMjFhY1E?oc=5",
-   "source": "YTN</source",
-   "pub_time": "22:31"
-  },
-  {
-   "keyword": "금",
-   "title": "김포시의회 박세진 의원, 김포FC 횡령금 추징보전·관리 책임 규명 촉구…인건비 비중 72.5% 점검 - 자치의정브리핑",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rWlRWX0lONFVpaG9DS2QwbkZkQnRja0daWVBnR194VFIyZFZ5eTVBT0Z1Tlc2VUlLVVpQR2lsU2lLV1lkMG92X1NLZ2xMUGdhbF90aUdTaS10TThCWlh3?oc=5",
-   "source": "자치의정브리핑</source",
-   "pub_time": "22:14"
-  },
-  {
-   "keyword": "삼성전자",
-   "title": "해킹 뚫릴수록 삼전은 “오히려 땡큐?”…증권가 “반도체 더 필요해” 53만원 전망 보니 - 서울경제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CWV9paFVpVHFKaXBSemREemtkdHN1RkNMWE1FQ1FwT0F1M3BlMWRjbjAxRjJHUWdrQktyOVZQYXpmcU9nVnllREpLMktsSFV6RlHSAVNBVV95cUxNdlRoUE9LSXh5QWJETjhnRmFqNXdqdnNVbGlsUlJtYjFlbkdEZ3plQnJuTGozbkVfTHl6WXpjbW5melNQdXhWcUNRZTE0MDVwMi1hZw?oc=5",
-   "source": "서울경제</source",
-   "pub_time": "22:43"
+   "title": "[주간 투자동향] 반도체·전력설비에 3조원대 투자 - 데이터포커스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pWG9fWTg2ZTBGZGVzZWdzRzU0aFE5UFg5NzgzaGRRZDFqN3pDcENyUjFRazVZSlI4YlQwT3BEZmdWRGkycGFVb1Y1dEpnSi11Wktqak9Jd09kckxCbnQzQy16amo5SXFvbksxUA?oc=5",
+   "source": "데이터포커스</source",
+   "pub_time": "04:49"
   },
   {
    "keyword": "네이버",
-   "title": "中 출하 멈춘 엔비디아, 주가는 12% 급등…왜 : 네이버 블로그 - Naver Blog",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdVM4b1N0Qk54eklIOUZvSnhORGJfTlZ1bXNBcThTSUFIN0hrZjNselpZbFZibTRkMEVXTkFjYkVYWl9HZEZ4UnJNRGc5Vy1UenNUUDVHNDJtWnZhT3o3SG9IbkcxNGVRTDJpWkRXcTV0NFA2Y3k1eUU3a0VkNWNtaEVnT3QtenlrUDMyS1RCMA?oc=5",
-   "source": "Naver Blog</source",
-   "pub_time": "22:20"
+   "title": "[증시 UP&amp;DOWN] 코스피 5200선 안착 시도…삼성물산·네이버 등 주목 - 포인트데일리",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YMHJ5Z2ZGZGZTeV8wRUI0R2pDNHAwMi01aW4wbFg4SU9oNXl1a2ZDQUg2WEJjeFRzVUVjSWhzejNNNWxnUUFlSWFIZ3VMNmpYekhvNmlDZW00SmxVT051eV9vU2pJR3ZvU2pxOWwyaUPSAXRBVV95cUxOczhZTmZvSURCY1BVcU9OYmJXSlVPdWdTaUtVN2pMaVU4OVc5SW80dEo0Tl9Nd0RveEFQVEZzTFRCQW9LbGtjaDFxR1ZCMnJnNmFWYVZqUUtzUlJ0aDJNX0JySUpaU1A1WWZQZW13bmpvRDVSRA?oc=5",
+   "source": "포인트데일리</source",
+   "pub_time": "04:00"
+  },
+  {
+   "keyword": "AI",
+   "title": "\"미국항공청, 일부 항공관제 AI로 대체 추진…관제사 비상시 개입\" - SBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QcndXSlJmcFVyVjd6dlFjcllab1FMQUlEcTlhNWxJZnBXbzhlV0tIeGpWTkFpN1dEZ09iNENkRlY1elZVc0lUb3F1YVpqRzdnSFl0MXZmWnU2bXFUaHNjcGQ1X3h5OFJOMUE?oc=5",
+   "source": "SBS 뉴스</source",
+   "pub_time": "04:07"
+  },
+  {
+   "keyword": "항공",
+   "title": "\"미국항공청, 일부 항공관제 AI로 대체 추진…관제사 비상시 개입\" - SBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QcndXSlJmcFVyVjd6dlFjcllab1FMQUlEcTlhNWxJZnBXbzhlV0tIeGpWTkFpN1dEZ09iNENkRlY1elZVc0lUb3F1YVpqRzdnSFl0MXZmWnU2bXFUaHNjcGQ1X3h5OFJOMUE?oc=5",
+   "source": "SBS 뉴스</source",
+   "pub_time": "04:07"
+  },
+  {
+   "keyword": "트럼프 대통령",
+   "title": "‘이재명 명예훼손’ 출국정지 모스 탄 질문에…트럼프 “무슨 말?” - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzRVlrR2FlX3VoYU02VXV4enRwMUVaNEUtNzJHZmV4Q1k5OU1hNmhyS0JUTXlYc3hTX29FTmUxZzZWOTFLUE15MzJpaksxM2NBYXhURGFsYzl1ZFdnZlpOVzJWZVRONm1NM05WbmlqZw?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "04:20"
+  },
+  {
+   "keyword": "의료",
+   "title": "간암·만성콩팥병 첨단재생의료 임상연구 2건 적합 - 메디포뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TQnU4VjNBQks5Slhnd3lrT2tiX3dUSk90cW1ubGtiTVhkYkkzcUloQTJSQ0k0ZER6T3VFa1pNU3ZLVWFOVG5qV3JSNXE0RHdRVVlxaGVxREg3UmxKUDZycGFOWDY?oc=5",
+   "source": "메디포뉴스</source",
+   "pub_time": "04:05"
+  },
+  {
+   "keyword": "사이버보안",
+   "title": "사이버보안 기관, 부재중 전화 주의: 인공지능 기반 사기 수법의 사전 조사 단계일 수 있다고 경고. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSmRXczJLN0czM1c0bTkwRFRuN2hoS2g5Um81OHFuRERnM3JTNWtSUVR3VnFxUFlTRUxpWXNUZVlRS0xTQnRGZ28weUhFenBvRFJnUm1qY3plN2tVdmpmdnFCandlcThuRUl1VEFwV19pXzFBY0FYRVJlR0RheHBhSkV1ZVZ0TEpLZG5lT05JN295T0t4ck9Nbmc3N0szWDRRRUdsdVZuV2Y2UVAyV2lqZQ?oc=5",
+   "source": "Vietnam.vn</source",
+   "pub_time": "03:49"
+  },
+  {
+   "keyword": "배터리",
+   "title": "전기차 사용후 배터리, 농가·가정 에너지 저장고로 - YTN",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WS2JMNTZ1aUxDRUJkWlZmM3UxdG13Vml0UkVXc2s4bTlkeVF2SThBNjVwM2NNVTJtaThhR3gtTWdhRjZ6WUxIQzg0bWFKNU1iNVhGMXY1SDlrUE5EU2c?oc=5",
+   "source": "YTN</source",
+   "pub_time": "04:53"
   }
  ]
 }
