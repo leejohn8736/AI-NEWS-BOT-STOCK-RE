@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-20T08:06:27.850702+00:00",
- "run": 767,
+ "saved_at": "2026-12-20T10:06:28.369979+00:00",
+ "run": 769,
  "articles": [
   {
-   "keyword": "반도체",
-   "title": "연금개미도 공격모드…채권서 반도체로 - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IeE1EbkhUdEFfRWFYZHgyNEowOVd4TkJxckhvZV9kYWk3U3ZYTl90NXhZRFZXTU9JaW1QY21jRUJERWpMa0pCRGNXRklGVEY2U2c?oc=5",
-   "source": "매일경제 마켓</source",
-   "pub_time": "16:54"
+   "keyword": "화학",
+   "title": "케이조선, 5만 톤급 석유화학제품운반선 4척 수주 - 경남일보",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5X3R2VFRJa2dBS0NWaktLSkRRdGp1Z1R2UE0taGtYQ2U3aWotMGdLcDB2ZnpYQjNSMHp2VTVQaGZWaXN3ZVFaQkVmQTlISkRyYkxtSDFNNjFERGxkcWJlTUk4Q1B4Yk5USm4w?oc=5",
+   "source": "경남일보</source",
+   "pub_time": "18:01"
   },
   {
-   "keyword": "수혜",
-   "title": "[특징주] 비나텍(126340), AI 전력 수요 훈풍…공급망 재편 수혜 기대 - 인천일보",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95ZlhDMnNMUDNIRmowN2JCNklOa2V0SVNINTg0QV9NWUlkWS1pa0ZIeTQ2NzBwM3JVQmtMRDNFY2VtTmdNd3pLRnJqYXRSV3hMbDMtd2t4RnpMWTlDTElvUk5DRXZJU2hYRGhiS3cwdjA?oc=5",
+   "keyword": "증권",
+   "title": "지원금·수수료 혜택 풍성…증권사, 연말 투심잡기 총력 - 서울경제",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzU3p5MFhmTnE0NVFyMkNKbmJsYWVaNmU4R21Zd1hmVk5mOFY4YWJ2NWt6OU9pdlRVRUpOcmo2eGN6NHBpcEtRQkNoSzhMRkVLZkE?oc=5",
+   "source": "서울경제</source",
+   "pub_time": "18:17"
+  },
+  {
+   "keyword": "피지컬 AI",
+   "title": "화승, 기장에 피지컬 AI·로보틱스 거점 첫삽 - 국제신문",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdTFreWpYZ1psRExTRlp3d001bzdWQXE4ZDYtenpHdnEtRFY4bVNJUVYyZlpSNFNQZEotLWVabVN6OWJldzQtWkwxWjlhZHhsV0hsMk10Y3oxQkhPc3FNaVNmYms1cGNYZjZPTkxPeEhRRUM2U25QQlhCcTZkNUVvSW45Vl9HMWpKR3JHam1oU2ZQTHJMQW5QaQ?oc=5",
+   "source": "국제신문</source",
+   "pub_time": "18:56"
+  },
+  {
+   "keyword": "AI",
+   "title": "[비전 동서남북] AI에 무너진 공정, 정보보안 융합 방어망이 대안 - 인천일보",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRazkyLXE3VWxVSEhyaE1BSDllWWhXcVdWN2JUbzd3QjFTZGtvNGhIcmIwTmlxM1dVUXI1YTd3MWpVVEloRV9HV0tZbW1Cb2h6bkI1MFNNY0Q4WkkzRndIUWU1TUJjenU1dzc5dlExRUY?oc=5",
    "source": "인천일보</source",
-   "pub_time": "16:08"
+   "pub_time": "17:52"
   },
   {
-   "keyword": "주식",
-   "title": "10만원인 주식, 권리는 고작 40원? … ELW, 주가 올라도 돈 잃는 이유 - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tb3dXS19OSGJMY2RRVHVkTXBTY1VCQlpLZFFZekpyU0hLN3BrYS1JZzY5aUNiZGlqWHRrX01LVDAzWVFjamQwOW5XYUxka3JIaV90Ug?oc=5",
-   "source": "매일경제</source",
-   "pub_time": "16:05"
+   "keyword": "토큰",
+   "title": "한콘진, 게임 제작 AI 토큰비 300만 원 지원 - 게임와이",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xMnNxcWRHUlNQNVBKLTY0S2pGX1BSOHlsVFAwZUc2dkUwZ0lBVVFyOHVUaHFZZldfZ1l6dWllZlg1OHkzM0lNWExYdDIyaGV5Z0lkTU5sM25CVktYNk1kVlZieGZycjjSAWtBVV95cUxOcFVlZTF4Q0lhdWFiT1NWcTJQRkVzMElBLVduSWZ2VldhREQzTFZzelVRdUI3VTkwMHZ2bGkwOEhROVhldVNDOUtwSFVrTjhqU2FabTBjWTVjV1FMcGVMVjNpYXl4emRTYmZ1RQ?oc=5",
+   "source": "게임와이</source",
+   "pub_time": "17:53"
   },
   {
-   "keyword": "인공지능",
-   "title": "“중국 막아야” 앤트로픽, 클로드 활용한 AI 연구 차단…“권위주의적 통제” 비판도 - 경향신문",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WVmR5aUZaSFZQcVNWdWQ3Y0lKTzRZUFlUVjhsY2h0emJONE9tWkZ1TTFmWjMwTWlESU1SYWR3bmtDdlZqekliNGwtOUNnWHNabTYwQlMzdERxQdIBX0FVX3lxTFBicVpqRWQzb1ZLc2xCaGpTQ3NzQXhHVkRWcDVhNDF0enpkQUhhamtFSUZ3S3lIZk9UeXZEQkdSVmhxb1BkX0N3al9KNXdpUE5acHExWGdQTDZ3bWtUQ0Vj?oc=5",
-   "source": "경향신문</source",
-   "pub_time": "16:29"
-  },
-  {
-   "keyword": "젠슨황",
-   "title": "엔비디아 이사회, 젠슨 황 복직 '후임 없고 회사 미래 걱정되서' - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zZnVZbHlJUm42R1lrTUltbFFBdVN6UjhrbHo0X3Q5cEtFWlRZS0wtYmVGY1ZxeFRUVjZBOUQ3dmtWQ013dHJJSDZWVzZldG11TGhBYWFGX051UQ?oc=5",
-   "source": "파이낸셜뉴스</source",
-   "pub_time": "15:47"
-  },
-  {
-   "keyword": "기아차",
-   "title": "기아 스포티지, 미국시장서 올해 20만대 판매 목전 - EV라운지",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RWnk4S2pmaTBUQ01feG9QRFdPcmY4UXdSeVh2QTYtZl81dlJxRDlhN1QzeU5vTm9OUXZ5WUZOSEJ4TV83VV8xcmNtNzJLZ2pfZjlVTEVRN2xsenFtZnRraGF4YktnYzFDR2dnQ1ZPV2JwN0E?oc=5",
-   "source": "EV라운지</source",
-   "pub_time": "16:54"
-  },
-  {
-   "keyword": "네이버",
-   "title": "네이버, 풍력발전 지분 전량 담보로…데이터센터 전력 확보 속도전 - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jSTlPNjBaQllxQkh6NGJHcHRCem4yVFFHOHFNbkt5Tnk1eXdPY3Q3U2N1eGh0WUlUc2s2ZWdVZzNSYkVYVGtqR1d2UVV2RmJ3eFhrZlVVYVZGZw?oc=5",
-   "source": "파이낸셜뉴스</source",
-   "pub_time": "15:42"
-  },
-  {
-   "keyword": "유가",
-   "title": "내년 주가 원화·유가에 달렸다 … 코스피 반등場 이끌 4인방 주목 - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BVFA2c2x1c29NVGtmYzZuV0NnSEZYazROeGx5M3JwODNxa21nUlptRGJtbmlYaktqVUNVTEtRTklzTHJnWnM3UU9Da2l2UQ?oc=5",
-   "source": "매일경제</source",
-   "pub_time": "16:08"
-  },
-  {
-   "keyword": "한국항공우주",
-   "title": "전투기 개발은 20년, 사장 임기는 3년…장기 전략 가로막는 지배구조 [K항공우주, 미래 전장을 열다③] - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwb2pQSnRZRWxCY3B1MW92dmNyTVRzbXdZT0U3WnhjbHRvNUE5c01sd092YnFDbDB4YkZhNWtLeG5KamluMnozaGhTZko0SzkzSnVidHYxQnc2MUZLSld0c9IBeEFVX3lxTFBNS2g0N2x3TUw5QmxPV1FfVXBJSTdPSThZVC1Rd3pnUlpyRDBiTUlfUEluYWJwOU1ZTnUtelpqZXdrVF8wbE1veEZXQ0tpZUNYLVVFcXd1M09DVnBuZWxHNDhZVnE4LTNQLUN6dVFLM2VDM0xZWS1kLQ?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "16:00"
+   "keyword": "SK하이닉스",
+   "title": "SK하이닉스, 기후테크 기업 성장 돕는다 - 충청매일",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QeEZWaVhjbG9kT1JDT2ZXWjRnWmZuN3JDb2dpNmZqa3BQWERvQnkyODNfa19mUWpBRmdSOXFDdzFhR25GMmVGN0ZRV2dMYzVfQkZxcGpCeGxJc2pRaWI4VWUxdnV2MGRHNFE?oc=5",
+   "source": "충청매일</source",
+   "pub_time": "17:50"
   },
   {
    "keyword": "여행",
-   "title": "영양 자작나무숲과 별빛 여행, 산림청 ‘이웃산촌여행 10선’에 - www.kyongbuk.co.kr",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxU0R1cEZUSlZrdGRqQ0pjaXdHZkJJLVlkU2k5M3Zwa0dVdExsRktFY2JiNEYzcnFLVEU1V2wzbjVhcm1ScDdQcHJ4MnJSNV8yM09WZm9PVE9rbmhUUnBSb1lvWF85MTJuRUZqSHZkVQ?oc=5",
-   "source": "www.kyongbuk.co.kr</source",
-   "pub_time": "16:18"
+   "title": "전남광주 광양시 파노라마 워크, 여행 전문지 새해 첫 표지 장식 - 이로운넷",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WQlEtVktrNXE1ZFVCZTJwZWhkLWhuMFBfUF9yalluS1lhOGVhUzJ4ejBfS1RWVjh5NmswbDFIeGp3UGxxNURZaEVlRDVjX2thbERPR3lDVDFGQXNUaEgxUHFGLWsyZw?oc=5",
+   "source": "이로운넷</source",
+   "pub_time": "18:26"
+  },
+  {
+   "keyword": "로봇",
+   "title": "D램값, 장기계약·HBM·로봇 타고 ‘고공행진’ - 서울경제",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTWFJHdWJLYXcyRHJnMS14TTkzallRaVJJN0NCSHl4NXpuMVVtUW5MSWk4R0dhY0wxVzlDUXhyNC1Pc2hBS2tVeFBDbml3R25CSGfSAVNBVV95cUxPM04wbzZxYUFjUlZjY25zTDVXS2pwOWRycXl2Smw1aGVZdUg2dXRjakdMd3N3dHk3eG5fbTZIb2ZEQlJ5SS1EV25uU3lBRktKNC1NNA?oc=5",
+   "source": "서울경제</source",
+   "pub_time": "17:52"
+  },
+  {
+   "keyword": "화장품",
+   "title": "갯벌에서 화장품으로, 이제는 예술로…‘보령머드의 변신’ - 공뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nVlBSNmFZSFdocFphLVpqMDR3WG0waEZVTFdwLXN2dUZoUjRnRGs0R0R4ZDA5TVJMcVUxS2wtdngtenhCc2I5VnBvYjVFNFBXOF85STdxaWwwdV84WXM0MGxoLUhOVkE0QmhSbA?oc=5",
+   "source": "공뉴스</source",
+   "pub_time": "18:01"
+  },
+  {
+   "keyword": "삼성전자",
+   "title": "“내년 D램값 41% 오른다…글로벌 매출 1조弗 돌파” - 서울경제",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGOEVWa1R5MGxKZmM5UFhaZzREV3dpU1JxSmh2d0piMkluUWp0TWhlUm5sVzJJVHNYZ0hObWstaEFjTWZBMTh6Rl9sMzFtakgwNFHSAVNBVV95cUxORm92U054c3FUMlJfX0NJdUM0d0RfZFFYVEpXMGdRSmNMUDJZU1RZeDJQZnlWNEs0TGhBekM0akhVT0hyS1FsSnBhUG1VOXdwT19kbw?oc=5",
+   "source": "서울경제</source",
+   "pub_time": "17:45"
   }
  ]
 }
