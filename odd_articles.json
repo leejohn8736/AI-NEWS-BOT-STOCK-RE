@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-21T06:06:37.717144+00:00",
- "run": 785,
+ "saved_at": "2026-12-21T08:06:29.369909+00:00",
+ "run": 787,
  "articles": [
   {
+   "keyword": "항공",
+   "title": "신형 여객기 못 받는 항공사들…‘노후기 수명 연장’ 안간힘 - 동아일보",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SREJlRHAxMWdqaWF6M2MtUkE3UDZVSkljdkxjbGV0VEQ3MTRZLXFkbWU5bk1kb3FGUjZFckIzc2hab2JVX2U0eWpKRXVhQ1dIQWtOakxHenlHd0R1cEYtcHBXbWxoTzd2T0VFUk5LMFdPVmRySVHSAWZBVV95cUxOdC0yRjhkV0xka0o4MXp6OU8wMFBNMTM3bzJIc0pNNU51NEN0eUlvYkpnNlNyd3pvc3l5Y1NQaHZVdGZjaEpDUUpPNVlYVG52Vl92WGs2SFoxMmE0YVVNaC1sZlZzOUE?oc=5",
+   "source": "동아일보</source",
+   "pub_time": "16:45"
+  },
+  {
+   "keyword": "헬스케어",
+   "title": "셀바스헬스케어, 다주파수 체성분 분석기 신제품 2종 출시 - 의학신문",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2aXd2UFdiZTRHQ1R6TkpyMHlMczF4MWVpc0kzdmlqZEFQSGxqNENDak5QVF9fZk5QT3ZDSGZNWEVMd0xjYUN5ZFhlWDlJY2ZwZVIwRmJFT0pMQV81RHlRM2l1a2JubmtTX1E?oc=5",
+   "source": "의학신문</source",
+   "pub_time": "15:55"
+  },
+  {
+   "keyword": "외교",
+   "title": "임웅순 \"자강·동맹·연대에 외교 역량 총결집\" - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUnNJMzVTenRpaktaNjF2dGpNTmt6WEstWGJUQXB5bF82Z2kxeXBmaGhMMVJQSUs0ZkdWZmJiSHlfVUM1dTM0Z0lLYWI3NURzbVhTT2gwb2VTUnkxSWRHR18tTnBtSHl6U29KTzUyVTcwSUE1NVFxeVYtTHVDYXFnSA?oc=5",
+   "source": "이데일리</source",
+   "pub_time": "16:08"
+  },
+  {
+   "keyword": "전쟁",
+   "title": "\"2027년 우크라 전쟁 장기화·이란 확전·AI 사이버공격 경계해야\" - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wdmtoOUYtc001aVV0RGljaFpaN0xKdEo1ZWg5NnNnU3Z2S1Y3WUhoNmxtZnlIVTNlSkRVVUtLbjM4bzFkYWxvT2U3MUY0QkljdFJB?oc=5",
+   "source": "뉴스1</source",
+   "pub_time": "15:46"
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "싱가포르, ‘엔비디아 칩 中 우회공급’ 메가스피드 재조사 - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa1NxOUptZ29RdTJKMTIxYjFPeVBFaFF5ZkNzUHBQOVRuYjZsYXFMNW9FZWxJc2NrSlhFWmZrWXlJTXdxZVBxZ2dmNGtUcENOXzI0WEtjaDBQYWo3cHY3S0RhcjZ3Zk5PcXo1Qkw1SDdHelZwZkhMRkZkZUNmQ0xNY1gzSGkwNjFVTnAxNUxSeWVzai1PQlpxZWV4T1oxZw?oc=5",
+   "source": "Chosunbiz</source",
+   "pub_time": "16:02"
+  },
+  {
    "keyword": "트럼프 대통령",
-   "title": "트럼프, 중간 선거 ’조작’ 주장…“우편 투표 통제불능“ - 연합뉴스TV",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14dHc1QUg3MEQwQXpHazE0Q3JYZ3pOUGdxZzNIZXpCNTFKU1VhOGpTUnBnZnRRRVM0NkFWN0NlV2pBVGhjQUZBTzBjU1ZTZXU3cFYwanc3QW91UHRHZmItbnd1ZnpHQzQ?oc=5",
-   "source": "연합뉴스TV</source",
-   "pub_time": "14:11"
+   "title": "트럼프 \"중간선거 조작됐다\" 주장‥정보당국 보고서 거론 - MBC 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zR2lqTXBUVVUwakRIbkhfMXF2WDl1RVZsS2lYbksyTU80bk4xRXQ5VkdnZ2xhRVdQYTBjazRUZEVfb1NETmRzTUJ4OWJ6MjM5cUd0Wks3Y1g5c2Z3M3VqSW1ha01ieXEydEF1VEdDS3MtZVJBVGfSAXZBVV95cUxPTUI4UXBEb2ZSMV9Fb2UwZTZQc0picGlqb2JDcEdIWDVJZGJiMEZ1RFlXVllJdW9ueWM3Q1RlT25PbDFtSDJSLXRTLUM2cTNyTVozZ3RWUVRXWUtLREZzeElPdjM5ZHBZdElHN3RsVTBYSElVb3Vn?oc=5",
+   "source": "MBC 뉴스</source",
+   "pub_time": "15:50"
   },
   {
-   "keyword": "로봇",
-   "title": "대전TP 국방·로봇·첨단제조센터, '2026년 우수 연구기반 센터' 선정 - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hOWI4a1FTSGg0Q182RG1sTkl0cVRZcEFFMWIyUmFoX1doQnVSMDZTSjlvbkgwMFRiZjdqMEZhb2dYSXBuQkpHd3BWWXBiXzFhSWFvM0V0cmFCYXpZQ3h5b3pLdXlyeWpqc0HSAW9BVV95cUxPekpnUjVTMXRMYmNTaTl4WjNfM21VeTIxalpRdGoxVXl5YjRDSm9ITi1FNHVFWTVUd2ZhTzQ3SG13bFZNNlJTNWJpSk1obWtoUzdmay15cjVmLUNqZ3ZCYmw5N1pZaDB4b1l1Q0lCU28?oc=5",
-   "source": "머니투데이</source",
-   "pub_time": "14:51"
-  },
-  {
-   "keyword": "보안",
-   "title": "AI가 뚫는 금융 보안…홍콩 은행들 IT 예산 10% 쏟는다 - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HMDE2elBJbk5kdFQ5RXNfWEY2ODlsRGJDRk82Vm5ScWprWDdCMnZPQlVOckdraHBnQUtia29PTy02b2xQS01qZ1pTYzZfRjdHRzNLX0NhRVFmcUJIU0t5QXFDTGV3X1czZjZwWV9VZDlMc1U?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "14:47"
-  },
-  {
-   "keyword": "삼성전자",
-   "title": "삼성물산 | 하이테크 수주 역대 최대 전망, 삼성전자 배당 확대가 더하는 성장 동력 - 네이버 프리미엄콘텐츠",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWk5maHRxa1pfZFVxYnppQkMyblVsY1IyTVZNWk9mbTIyRlhPbTQ5MG5iQjlXOVhDOElFdVZpelJsSlVFSk5FRXZBUHdRb1RUcUczZ2dhNEpVZWpsQzBZdV9mYjNpcFlUby1ocnJZc1EyRXVGb2xpRGExb25uMmZJZ0Nab0tXYUtm?oc=5",
-   "source": "네이버 프리미엄콘텐츠</source",
-   "pub_time": "14:55"
-  },
-  {
-   "keyword": "생성형 AI",
-   "title": "용인특례시의회 의원연구단체 ‘용인특례시 지방의회 AI 연구모임’ 생성형 AI 활용 의정 홍보 역량 강화 - 비전21뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xSFVnMVU4bHgzdnRCdHRwV1pRZE5mUUpjLXdJa1RtRFhrOUtleTJKV2s0UkdyLXFHQ3laQkc0bEtSY2hCWUdzdldSSUsxZ2QtUTVGRlI0YjVoSzhzS3NiNA?oc=5",
-   "source": "비전21뉴스</source",
-   "pub_time": "14:10"
-  },
-  {
-   "keyword": "안보",
-   "title": "싱가포르 \"美반도체 안보 이해\"…메가스피드 재조사 착수 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qZ2FGbGdHcFhJQmVsckNxV3dyMGliY0VBdjZuN2JmTTg3Z0lvVU5BbjZETUFtVVVsVHBvUExnTEE2emlpeDI0WmIxZ3RRdmJ6M2dyRzlmZ2lVZGPSAWBBVV95cUxOZDNOOVJkLTVWZDkzODB4NUlkZlRNaEdJeVVRTmJ4MV8wUVpLNHhhTkl4WE42ZTludDVFTzZlaTdkeW9jRDFRT1A3X2xieE8zMjI4S3JHN3dKQ3FfQ2cwd3Q?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "14:35"
-  },
-  {
-   "keyword": "현대차",
-   "title": "현대차증권도 해킹 피해⋯고객 1만9000명 개인정보 유출 - 이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CbFNJM19jWi1uR2ZhNFJ5QlBWSlBCLURMM3V4aEVNcUFDWjlHQmp6OEZhZ3BHVV9IZ2dIQUxkcmhsUEx2X2xFdGp0UEZIQm1WdWdfVw?oc=5",
-   "source": "이투데이</source",
-   "pub_time": "14:21"
-  },
-  {
-   "keyword": "SK하이닉스",
-   "title": "“보안 때문인데…” ‘호텔 면접’ 화제 된 SK하이닉스, 연말까지 대규모 면접 - 대한경제",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4ZzRROHRMWVI3ZlpvUlFXeGMzc2RMYVNGMFl4ZU1zeEwyQXJGY21qcXYzUWZpYmgyWGswLXJUeXEyNnc4SnA5YTN6dzd2WlNyTFYzNWwwYThJQmcwVmlKRW9EcnJHNS1jbXJXMndHR1Uwc2ht?oc=5",
-   "source": "대한경제</source",
-   "pub_time": "14:00"
-  },
-  {
-   "keyword": "구리",
-   "title": "구리농수산물공사, 구리소방서와 손잡고 겨울철 화재예방 나서 - 한국농촌경제신문",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TRW1jMGZfZW4xREVVV0FWRktzWGR6RFRDWjFIYXVzSTNub2tRSUwtY0draEsySHhFd2dQMkIybVJOazlWMC1jMUp4SElDR2ZMd1hsX0VwZ2pVMkdFajhkYUtnaw?oc=5",
-   "source": "한국농촌경제신문</source",
-   "pub_time": "14:24"
+   "keyword": "비트코인",
+   "title": "골드만삭스, 블랙록 비트코인 ETF 연계 상품 출시…연 최대 23% 이자 - 블루밍비트",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yal9LbFpvb3FFYTN0dHUzTTU0LVRCTS1nZTdqTGNCZ1FlMWtPOUFWNHJCWWN4UVUxR25yQ3RFQW1DMDNpS1ByejFPek5CM0p5?oc=5",
+   "source": "블루밍비트</source",
+   "pub_time": "15:40"
   },
   {
    "keyword": "AI",
-   "title": "대출기간 5년서 3년으로…금융사, 오픈AI에 깐깐한 조건 제시 - 서울경제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvY256TzZIbWQwYjJHVmtvT3hxa3FCYllTV1QyQnNmNVo5YlZKSS1IU3pvbDJubVc0WTZJN1RvNmkyVF9oX3dUblhVQlRsTnRjWVHSAVNBVV95cUxOWElDMFAxdXNJbVprODhGV1NSTjJPSFREWnJjNEhqZWFQdHBFUlBDblhwMDRpMGhpRUJnZWR2WUpUX1NNbkx0ak9pTDA3THQ3VFZ5aw?oc=5",
-   "source": "서울경제</source",
-   "pub_time": "14:51"
+   "title": "서울대생 둘이서 AI로 일냈다…상금 9000만원 '잭팟' - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00cHF0Uk9IcHgxRFdBdkhIYTk0cFBINDkyUnFacVE3TjVYcFlOYnd4NXN5VDBLSUVldWdDVzE3S1JwQVRTbklabUt5VEZNOW5scXh0dFdPYVZwQQ?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "16:09"
+  },
+  {
+   "keyword": "석유",
+   "title": "여수 11월 수출 33억달러…석유제품 82.6% 증가 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oeGhNQnFwQnhEZVZKMGliemk5cUN4Y2ZKQWdFQ0RsdWJQdzVuRmJNTnhwWFVfQVB6T0VWOUR1T0pIb01QdWJNUjJ6ZkNnS0xVbHhPb1RLWm5Sb0wxejl3cNIBeEFVX3lxTE9kMkVSejFzM25ycW9ENWFXQ0M5cHBvRXl0VlcxUnA0dVVZYS1VUi1QTU5XMXJLUmF5b05vZkdRZUpoUm9uXzlaQzBHUnh1OEF5d1VBa2JsYkVERGMwT1lTRjRWcGdsendzNFgyOXRncDU5YktUQXdKbw?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "16:26"
+  },
+  {
+   "keyword": "자율주행",
+   "title": "자율주행 판도 바꾸는 AI…현대차, 독자 기술로 승부수 - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeFNSalpkV1FZaUx1UnJyREtzQTlaSUhRWEV2MlVZMjd6aU5JbkhvcThHUUhydnQtNmFlV0FhMjZoMjRQVDZFWVRaLVBlaTZ6VGdlODZ4anBITERMTU12cmJ1U2puVmhfMDFxNDJ6T0Zza2FSUTcxSTA0Rko1ajJCZm5TLUk?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "17:00"
   }
  ]
 }
