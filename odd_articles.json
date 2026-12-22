@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-22T04:06:49.415736+00:00",
- "run": 803,
+ "saved_at": "2026-12-22T06:06:34.606950+00:00",
+ "run": 805,
  "articles": [
   {
-   "keyword": "자율주행",
-   "title": "부천시, 자율주행 기본계획 점검…2027년 최종안 확정 - 매일일보",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MQTg0RnNISTFGcWJxNzRZQ2pPVXFqS1F5SENleWJBMXRCb1JBNWR3RDJiVlV6U0ZESkhjZldDd2JwbEtRbEdTRU90NFVGaHZkemJLVHFFZk44aWljaW05MEJJNDM?oc=5",
-   "source": "매일일보</source",
-   "pub_time": "11:41"
+   "keyword": "원전",
+   "title": "[ESG특집] 아마존의 960MW 원전 구상…한국 기업이 따져야 할 전력계약과 탄소공시 - 데일리연합",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pSjl4UkwtY1k1TmVwTVN3Ym5QbXRBTmgycTdXUWdFMFhQU2JOZnF0UU9hY3pXX0lCb1ZOZnUxN0U3WXdSemlzZmZxLXdiNDFqTWkxYkhoTkhPUUk?oc=5",
+   "source": "데일리연합</source",
+   "pub_time": "14:20"
   },
   {
-   "keyword": "엔비디아",
-   "title": "엔비디아 AI 서버 한 컨테이너에 MLCC 400만개..반도체 부품도 품귀 - 데일리카",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xWEdOa3JBb3JlaGU5bXpBamhzZUNJMzZGcTBzN3RkZWtUak5IVUczYjFTdmJCWmpGd0NEMmhZbVZyTDZrWmVIcHM0NFc1X1ZfZ0xyb1k2NXRFU3gzdG9hYmFBVmNqMGh6cWxpZndVUmNPOTBoV3c?oc=5",
-   "source": "데일리카</source",
-   "pub_time": "12:24"
+   "keyword": "자율주행",
+   "title": "[자율주행차] 테슬라 FSD 이어 獨 메르세데스・BMW 2027년 상반기부터 자율주행 출시 본격화 - 녹색경제신문",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zRHJoYWZZaDBrT05fMF9RY0hNVDRYNWR5YjE0N2dBQzJNTjdQaG1XelF5a1g5RDd2bDc5Zk5wU3BJNm44NXQtTFhTQTNQUGtFUWlqdnF1U285X3p2dDJlS2RsMHhGVTNw?oc=5",
+   "source": "녹색경제신문</source",
+   "pub_time": "13:45"
   },
   {
    "keyword": "에너지",
-   "title": "기후에너지환경부, 산업용 지역요금제 브리핑 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HZG93NVhOaFl6cmhPZW5UY0tUX2s0V2k3WEpLSU5UWk9Kams1c2ROeHF4ZW82ZFJsQ0RiWXNsMDBDSjRfOVV0dWlFTTR1RUdIUTZLcTZxbWtCQXVTWEczNA?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "12:15"
-  },
-  {
-   "keyword": "비트코인",
-   "title": "하락장에 비트코인 '줍줍'…스트래티지, 매입량 3배 늘려 85만 개 확보 - 뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mcWpNM2dfREgzUVlKdGhDUnhEdGs2ck5Lcm9KeURZV1Fpd1A0TXRMaVJMV3BUQzh1VzV4Tm5HUXVSQXdKT2ZLbzQ4bFdXYmNITENUYnVIdVF3cHhjME5Rb1NyZ0gxZw?oc=5",
-   "source": "뉴스1</source",
-   "pub_time": "12:20"
-  },
-  {
-   "keyword": "한국항공우주",
-   "title": "KAI, 美 보잉에 B787 엔진 장착 구조물 공급… 2339억 규모 - 이투데이",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRVGdWaWU4YjRCT2hjSGoyQlRHRmtnb3pGbXVKVVlSVVBOaUd1U0dleTNSMngxYWFYSHhHcXVOWElsX25yWFVWV2xpWm1jLW0tdXVnSnNKeGNBLXlkdmZJT01SYVpodGNQUVpEU1FFLUlLR25i?oc=5",
-   "source": "이투데이</source",
-   "pub_time": "13:03"
-  },
-  {
-   "keyword": "방산",
-   "title": "[뉴스분석] HD현대중공업 \"2035년 방산 매출 10조\"… 이지스함 인도한 날 50년 청사진 - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82UWhFTDZmZFdVOGZOdWZPcEZDNS1lYS1XRFVwdXRvZE5tVk5rR3RzamZ5WEw1RVdTVDBOcERXQi00SXZMM0taUDJHa1pRS1VwbU1tck54LXRyaXJm?oc=5",
-   "source": "뉴스핌</source",
-   "pub_time": "11:39"
-  },
-  {
-   "keyword": "제약주",
-   "title": "코스닥 상승에도 제약주 약세…담보비율 하락에 상환 부담까지 - 아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14VTBEYXpQNXBVankyNFl3bTlFUnR4UzFiNW1kdVhmZzItREh4WWhVc1J5YkFoQm1JZG5nSG9TVV9hcWRtT0RHdEZ1R1Z6XzZPV3FXa051d3VmSW5EZWZLZg?oc=5",
-   "source": "아시아경제</source",
-   "pub_time": "12:34"
-  },
-  {
-   "keyword": "생성형 AI",
-   "title": "생성형 AI 검색 시대, ‘GEO 최적화’ 주목…기업 홍보 전략 변화 - www.gukjenews.com",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkc2RpTkxITXRab1dScUZ5SVp2U25tUHFaNHNHVUM0bjZTRlF0T2N4clF3SmQ0TmdzcUY3eXgxWEwycTBpWURPUUZEUi1fcUhOdmNQa08yMlNrYlM0cjhFa3NTQVh5YXlrdjYzQnR3?oc=5",
-   "source": "www.gukjenews.com</source",
-   "pub_time": "11:51"
-  },
-  {
-   "keyword": "AI 반도체",
-   "title": "엔비디아 AI 서버 한 컨테이너에 MLCC 400만개..반도체 부품도 품귀 - 데일리카",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xWEdOa3JBb3JlaGU5bXpBamhzZUNJMzZGcTBzN3RkZWtUak5IVUczYjFTdmJCWmpGd0NEMmhZbVZyTDZrWmVIcHM0NFc1X1ZfZ0xyb1k2NXRFU3gzdG9hYmFBVmNqMGh6cWxpZndVUmNPOTBoV3c?oc=5",
-   "source": "데일리카</source",
-   "pub_time": "12:24"
+   "title": "'실패 경험' 학습한 AI, 복잡한 에너지·화학 공정 최적화 척척 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QZzNQem5aMW5JelRGdTZhR1FaTDBtMEhBazUwQ2FHdVBLRjRSbF9FM2xJYTB5TnVSa0Z3RldyLXUta3F2X19zWWprODRuOV9QWTV0cnZJdzM4SVHSAWBBVV95cUxPT045Q3pCVjd3aEYzY3FKRUdlUnpUb2V5bHhzZDA0UXhIVkczcWltZm9zNDdYak85Y0ZZS3pKWHE2U2JmcTRGc2ZtTlZfRmZHTWJjSXRDaWF5aEJoWmp4UzQ?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "13:51"
   },
   {
    "keyword": "통신",
-   "title": "美, 사우디에 미사일경보·위성통신 체계 판매 승인…후티 대응 지원 - 뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5obGZ0Z0JjbHNna3hpUUpIdzJxdGpmNS1lanY2T0praVlwbkFJWmYtU2hIMHFudWRVdmFXNTF6YWFPMlV0cHFYVUxNcEVoSXZweTF5aVo4dG0?oc=5",
-   "source": "뉴스1</source",
-   "pub_time": "12:31"
+   "title": "KT·LGU+, 피클과 나란히 맞손…인프라·통신 협력(종합) - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CcmtGOG1TVXVpMHZ3UXBESzhHYUpTclQ3NENLZTdUeU1wNml5WkpIODRCLUFocjVEM3hzT3pNYXgxbHJUbXBPal9wWUZGRjJubXRya01iUXBDbGvSAWBBVV95cUxNVDhmWVBIcDhQRExKdDJTZnoyN3lKZFpBR3Z5ZS00cXA5bzl3ZDYwWm44ZjNVeFN5Um1vTElSa1NpU3JWMVhaamhFMnZmNVFuZHFDeEpCRGt5WldrSDFhSF8?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "14:13"
+  },
+  {
+   "keyword": "사이버보안",
+   "title": "시큐아이, ‘2027년 보안 트렌드 전망 리포트’ 발간... 4대 핵심 키워드 제시 - 보안뉴스",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lbzY1YnVfOEloX3FrVGdTOFhsNEl0TWV5YWxfa0FmYjdhZnVSVk1temUtZ04tMC1MUFVnbDhVd0dNS1BfMjFDb0RCU05jVEs4bnJ4MGl3STdtclJTN0xpdXhBQ2p1N1VfeURJ?oc=5",
+   "source": "보안뉴스</source",
+   "pub_time": "13:45"
+  },
+  {
+   "keyword": "배터리",
+   "title": "인터지스, 청주에 400억원 물류거점…반도체·배터리 수요 잡는다 - 이투데이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5Vk5CNzV3Y2JMWkgzSmFXYWJ5ZDMxZDNPQTlzN2ZWUTJyNl94NXBUOU04NFV4R3EzbTY5LTIxR1FyZzAwcTVsd2hkR2dpNjBpZmZSSA?oc=5",
+   "source": "이투데이</source",
+   "pub_time": "14:54"
+  },
+  {
+   "keyword": "SK하이닉스",
+   "title": "SK하닉, 실리콘밸리에 AI 테스트베드 구축 - 마켓인",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Pemx5YmFpMjFsLXN2c0ljVkgwRlo0MEROUGhKN2otN1gxTVI3SE45VWZpblZ6WkFBT2JTelNuS0hFeGwxd2NtV2Fwd0tHRThMa0JmUVhBU3MxamRjanhQUmVUNGtXSjdjX2FFSTRXUXpWWlU?oc=5",
+   "source": "마켓인</source",
+   "pub_time": "14:37"
+  },
+  {
+   "keyword": "IPO",
+   "title": "IPO 한파 뚫었다…SV인베, '엔키화이트햇' 투자로 20배 엑시트 예고 - 연합인포맥스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SN1Z4WkpYLVVyejI3a0d5MWlWMTZSSjZyeGhYSnM2WWVfeDdZM09hQUtneVRIUk1rYmctdjJyNnphQklPRHNlZHFUYm5FMUdyN2tyTXNfYjlwZGN4TWIzNl92TFpILU45UFB5WXBXZEc?oc=5",
+   "source": "연합인포맥스</source",
+   "pub_time": "13:41"
+  },
+  {
+   "keyword": "반도체",
+   "title": "반도체·방산·원전 코스닥 상장 지원…맞춤형 심사 도입 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CeUFMb0o1cUpEWTl0ZGY3VGdDeFFaTmpscGl2cElrSmRtVEgyZm8zMG4xODJqdWN1WWlNeDBkeGJubTVNN19ERzM0RVBYM1FmSUFmWURHVDFLWlHSAWBBVV95cUxQMTNHNVNYUFNIT2dOM3pBTmFfOUF2ejFaaDF0ZnktcmhtdXhPZjRQX2xNUHhveHdHbl9GUFhocUNLNDJONGVwNXFBZVRILUxxM1hEaURmREU0dGtDbVRJM1g?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "14:42"
+  },
+  {
+   "keyword": "주식",
+   "title": "“시각장애인도 손쉽게 주식 거래”…토스증권, AI 개발 가이드 무료 공개 - 매일경제 마켓",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nbEFuZjZScmtGY0IwWVJzRzR1UU81eGtRQmdDMWdTY2RPR0t1dVhWck9tTmRYN2hhUHJaNjFlb2FmM1llRjhIWkUyRmM1MW8wWkE?oc=5",
+   "source": "매일경제 마켓</source",
+   "pub_time": "14:25"
   }
  ]
 }
