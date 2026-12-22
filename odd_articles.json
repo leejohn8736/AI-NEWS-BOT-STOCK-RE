@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-22T00:06:35.993950+00:00",
- "run": 799,
+ "saved_at": "2026-12-22T02:06:28.737373+00:00",
+ "run": 801,
  "articles": [
   {
-   "keyword": "반도체",
-   "title": "美상원 이어 하원도, 대중 AI 반도체 수출통제 강화…트럼프 서명만 남아 - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhY1RRMWhfTGc5b1hnaFhkY2laXzVYZElndkcwel9rM3FxU0RNVEVLRFJabllrc1FRWlF2eG9NOGpYNVNYTVZwSTRNazlDb05ndXllWlFsblhMWkVDSURGbVRsUDZ4QU1OYndwZzZWTENyUWM?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "07:41"
+   "keyword": "게임",
+   "title": "넷마블, 새해 신작 13종 이상 출격…'PC·콘솔·장르 다변화'로 반등 시동 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yS3F4ZUpEQkV1Q2JVZThCeGJfVjJoaC1Kc1Y4TUpsenRLekhnSGIwbmlWU2JOb3JqOFphVlpOSUZ3WHg3bG91Uk03a21jLXdoY29DYVJn?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "11:04"
   },
   {
-   "keyword": "현대차",
-   "title": "DB證 “현대차 15% 급등에도 아직 매수 구간…로봇 수혜는 부품주가 더 크다” - 이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56cDJ5WXk4RlVwemNFaWo1aDQ2Z2FFcXVYWVAtSTBvY0t4QlpPcXpiVS11VUdYQkxKZTJqcFNlc25wYUc3c3EyOTV6eDc0eV9hM3BRdw?oc=5",
-   "source": "이투데이</source",
-   "pub_time": "08:41"
-  },
-  {
-   "keyword": "카카오",
-   "title": "카카오 AI 비서 '하츠' 사전 신청 접수…29일 시범 서비스 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9odWNhMmZCSi1qd09lOGctNmc3UnFkVnVuVG1pc1YtVzhZeTd0dDhHQ3lRVTRuWGdkTDNXcExJVjNLenVtY2Vwb0lzcjNhd1c5bWJ4LXhTdy1iOFRGX1BDNA?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "08:47"
-  },
-  {
-   "keyword": "외교",
-   "title": "용인특례시, '2026 지방외교 우수사례 공모전'에서 우수상 - 매일일보",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yLTZFczJRZG93ajkyWi1NbjJFRVA4TDlwaFZ6WWRJYzZIT2Rqb0hveWt6am0zQW9SM2FpR2tZV1JyQ2MwYWZRZGFnbEFseGlWZ09NcGo1eVM2bzc0NUZONW0wN3Q?oc=5",
-   "source": "매일일보</source",
-   "pub_time": "08:41"
-  },
-  {
-   "keyword": "화학",
-   "title": "[오늘의 증권가 콜] 석유화학·방산 ‘맑음’, 디스플레이·게임 ‘흐림’…롯데케미칼↑, NC↓ - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLclJPejh1WWVSQ0lvNFdsNFZYSTdHT3A5V011Ym51emYxVnoySXNpMWhGb1JGUjlmb0RuT1Y1R2tKR1llaDBmaVJWWGhoRE4tUDZNaUR6MDZOUQ?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "08:28"
-  },
-  {
-   "keyword": "비트코인",
-   "title": "비트코인, 내년 완만한 회복 전망…AI·양자 보안 위협은 변수 - 연합인포맥스",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Iak5YMUs3eDNmUzFzMjV4cnFZdnlvTkNfbVdQOW9PRlZtUjFaZE5YUzRUejJhU3doRGxWNzZaZDNpUC1CUG5pZ0hoallncUdvRzBMYTVYNU1oYkNMZ19pb2tITGNWM0pGTlgweldBNXk?oc=5",
-   "source": "연합인포맥스</source",
-   "pub_time": "07:46"
-  },
-  {
-   "keyword": "피지컬 AI",
-   "title": "CES 2027 임박…피지컬AI 관전포인트는 '두뇌·손·관제탑' - 연합인포맥스",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14QjY0cFhXVkYxczh0VTF1WFVsOFZyQzAyWHhsOURJNlkxTGJvT3ZZTlhEUE1adXpqN3l2clE1d2ZFdUdvTUFyNHo2UzZEbF83Qk1Sb0RvczRHUjdKMUdZamVXLVFLUkk2UUpMTkxoRGY?oc=5",
-   "source": "연합인포맥스</source",
-   "pub_time": "08:23"
-  },
-  {
-   "keyword": "유가",
-   "title": "[국제유가] 공급 과잉 우려에도 중동 긴장…혼조세 - 신아일보",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XcVBRZXc3aWJNOGMwNWJKY2x4Y3AxeEtxQ2xzU2lOWnAzZS1CZzVNdEh5Q2NTYmkwdmNXdnZadUZSbDFFd2JXOGVqdnI4dzNYSnduaGh1Ui1hLTY0aXg2cE9PU25jVmZibllydGc5eTA?oc=5",
-   "source": "신아일보</source",
-   "pub_time": "08:13"
-  },
-  {
-   "keyword": "금리",
-   "title": "[뉴욕채권] 증시 강세 속 베어 플랫…10년물 금리 5% 다시 상회 - 연합인포맥스",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mTklmR1g0cXJKSENZYnpZaEZwSG5abkFzVEtKb0ZyVVFGRXFRbTlhbzNzZ2hoZXVlZmxwLVVRQlFtTWluaEZfTm83RXUwcTZkTjRWYTBEdVd3TURkSkV5MXNDRTU2dkxtRHZFLWxjdV8?oc=5",
-   "source": "연합인포맥스</source",
-   "pub_time": "08:03"
+   "keyword": "생성형 AI",
+   "title": "딥노이드, 생성형 AI 의료기기 사업 저변 확대…‘M4CXR’ 클라우드 방식 추가 - 메디컬투데이",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3allYLTU2R3hMODJQTjNZU1dGQ2NZQmNfZV8tR0dxRExTeTZzeVZUYVlTWjA2UExCdnZVSEhFSkZIb1d2NGFqYnhGVFBNcWdvMWlOcC16c0xJeENaLU51WEtpNlVyaS1xbzVnbA?oc=5",
+   "source": "메디컬투데이</source",
+   "pub_time": "09:39"
   },
   {
    "keyword": "헬스케어",
-   "title": "[모닝 리포트] \"제이피아이헬스케어, 고수익 카본 그리드 공급 확대\" - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WTlJqdlBGX0ttTDNfU1AzV0FoYldSejBLR3JjR0hRM3hKQ3M1SmE0VjFaTW9GVHVNSmFMcEJtMk5BWXIzQ1hFQ3JJZ2ZHTE1yWmtHUTcwYWtNVmY3?oc=5",
-   "source": "뉴스핌</source",
-   "pub_time": "08:18"
+   "title": "제품 넘어 '공간 구독'으로…세라젬, CES 2027서 미래 헬스케어 제시 - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NVko1d1R0Wi1faHhBcGZTcEdXSllNcE03aE1mWnRwdW9kcVdQOVRCNkJBNFNBTHI3TDlYTlJ6amNhTXVVOVZ1RUFuWk0xUkhRMU1jdWRkR2I5TjRIX0hMdFowbm0?oc=5",
+   "source": "뉴스1</source",
+   "pub_time": "09:48"
+  },
+  {
+   "keyword": "외교",
+   "title": "임응순·홍익표 국무회의 첫 참석 …“외교 성과·남북 신뢰 회복” - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb00wbjFKWG10OXFtVkRzbVlIS3BONjMwYXlxRkFlcURTcDktVmh2TU9La0cwZEhEOGplUTFFN1k2QXd6Xzg2emRycnptbkpwbEVUTjJiUFYwVlhzTmd4S1REX2IyTGtVSk5wcnJpMTNoZkxBZ2VZLUdrQ2ozNDN2bA?oc=5",
+   "source": "이데일리</source",
+   "pub_time": "10:47"
+  },
+  {
+   "keyword": "보안",
+   "title": "BofA, AI 해킹 막는 AI보안관제센터 시장 1천110억 달러 - 연합인포맥스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T2oyVllPaFYwaEM1LW9MNUVQUUl2NnpJX1l2Q0NOZEZtZkZCeDFOQnpCeFNZT2YzNVNmSTRCejVfejdBa2R1bDBiMHBMN3Z2ellaaElwMUc3RkszRVhDRTA2UFdoUVN6czh2d2cwaVI?oc=5",
+   "source": "연합인포맥스</source",
+   "pub_time": "10:33"
+  },
+  {
+   "keyword": "금리",
+   "title": "올해 5% 훌쩍 넘긴 은행 가계대출 금리…새해 6%대 오르나 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wTlFCWlZqZlliNHVRWWgyaFpsdnozdkhnWUJDQVI3ajd5R3NCR0pLZ1V3WUZLbEFMODZpT1owVWpkWVY1bk9uRy1PbmtnWEZIOERfUExXNjN0Nk1XUUdha9IBeEFVX3lxTE5Rb1hLWXpCeWNiUEZZYWowN0k3SjBhR0hVeElTR1JuRTlZRFZ1NFlzRy1oN1R6VHREV214SnROT3ZsR1dQSFlLRlIzWTBfOFh2OEpsRFpsYXN5eF82SjRMZXBteWtydDE2aGtjNXdxa0VEN1dOd0I1aA?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "10:22"
+  },
+  {
+   "keyword": "통신",
+   "title": "스테이지파이브·솔라나 재단 맞손…\"통신으로 웹3 문턱 낮춘다\" - 디지털데일리",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2NHdaeUZLa2hyYnFRdFFMUWUtMExXSnd3SWwxUDE4c29lU2t1dTFOanNSOS1td1I5UmUteTdveHlRWW96N09uSGlwSzZoN1M2MEVoQS0zQ0ZGalFNWmtsZkhsaWs?oc=5",
+   "source": "디지털데일리</source",
+   "pub_time": "10:28"
+  },
+  {
+   "keyword": "유가",
+   "title": "유가 상승에 인플레이션 우려 커져…금값 하락세 지속 - Investing.com 한국어",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITV9BbV9mQ2dGMkNSLUh0TGFONkdYc1dwcExRdEg0ck13bUlXSS1WaHhFN2xpV1NWLU5ycHpaLTdWNVc1dEttN3BPaC02Sm5NaGpaR0RUWk56cHJsbHo5OThZS2JmaGdfSUJqZGhzNA?oc=5",
+   "source": "Investing.com 한국어</source",
+   "pub_time": "10:01"
+  },
+  {
+   "keyword": "카카오",
+   "title": "‘캐피탈 품고 족쇄 풀고’…카카오뱅크, 비은행 영토 그린다 - 에너지경제신문",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DNnJVSUZUMzdkQXl1ZkpoSENkLVdIMXRzZThkMkppQWFhMm14WGNCejdBR3FQRkRmeDZORFYwZGdGMjhGTVpSVkxYaXVjU1NjbV9pTDJ5QjZuY2dhc25qZlJwUQ?oc=5",
+   "source": "에너지경제신문</source",
+   "pub_time": "10:45"
+  },
+  {
+   "keyword": "IPO",
+   "title": "인포시즈, IPO 준비 착수… 상장 주관사로 미래에셋증권 선정 - 인더스트리뉴스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iamF1RlcwS05zNFo3QXAtWHNpcnE0NldSUjE0eTg1WGg1dTRFNUQxNkdTMHVsTkpVWndRYUFYV05naFp3OFhhbHZNT2FTcENoLW1XbDA4NllsNk4yZ3B4ckpaZlBSNk1NdlJ1QXNETGx2QQ?oc=5",
+   "source": "인더스트리뉴스</source",
+   "pub_time": "10:55"
   }
  ]
 }
