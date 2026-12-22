@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-22T06:06:34.606950+00:00",
- "run": 805,
+ "saved_at": "2026-12-22T08:06:25.095020+00:00",
+ "run": 807,
  "articles": [
   {
-   "keyword": "원전",
-   "title": "[ESG특집] 아마존의 960MW 원전 구상…한국 기업이 따져야 할 전력계약과 탄소공시 - 데일리연합",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pSjl4UkwtY1k1TmVwTVN3Ym5QbXRBTmgycTdXUWdFMFhQU2JOZnF0UU9hY3pXX0lCb1ZOZnUxN0U3WXdSemlzZmZxLXdiNDFqTWkxYkhoTkhPUUk?oc=5",
-   "source": "데일리연합</source",
-   "pub_time": "14:20"
+   "keyword": "삼성전자",
+   "title": "삼성전자, 하반기 성과급 메모리 100%…스마트폰·가전은 반토막 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51SnZoVW0tODFKdmtkMGZ2bGdVZXRMVVpmOVFBZ0lEVFN1VXJEQjFWOXc4bG96UnZFTHRLNFF6cEpJcnVuRnV0ZFZfNndYV1p5dWZhbWxlRkl6Y3pLNndOYktHS2REQnBucEF4WNIBckFVX3lxTE5WRzlGZVgwa0Y2bzdXdlBPeHo1NWxIU3Rmb08wUjlYZnVwQUg3aEtfYjROXzJyYkw4WUpKcnp4TTRNVEo1TUVReWFKUWtrVkdpRDRIMkFXRGduWHlRaFlpMFlkbTRYRjR3RGJLQ1ZxVFNQQQ?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "15:48"
   },
   {
-   "keyword": "자율주행",
-   "title": "[자율주행차] 테슬라 FSD 이어 獨 메르세데스・BMW 2027년 상반기부터 자율주행 출시 본격화 - 녹색경제신문",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zRHJoYWZZaDBrT05fMF9RY0hNVDRYNWR5YjE0N2dBQzJNTjdQaG1XelF5a1g5RDd2bDc5Zk5wU3BJNm44NXQtTFhTQTNQUGtFUWlqdnF1U285X3p2dDJlS2RsMHhGVTNw?oc=5",
-   "source": "녹색경제신문</source",
-   "pub_time": "13:45"
+   "keyword": "해킹",
+   "title": "블록체인 게임도 해킹…피해 복구 한계 우려 - 뉴스토마토",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkTDJ4NkQ2bVJHSjYyY3AtLXNPR1BzWnpRenBXbC02SHNmNk9MQTQ3RC1jZ2o1Sm4tbzh6SXE4cVRjWFZQZ0Y3aTQ2Z0V5OGMwLVFPejRzS1U2LTZhaS05MQ?oc=5",
+   "source": "뉴스토마토</source",
+   "pub_time": "15:59"
   },
   {
-   "keyword": "에너지",
-   "title": "'실패 경험' 학습한 AI, 복잡한 에너지·화학 공정 최적화 척척 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QZzNQem5aMW5JelRGdTZhR1FaTDBtMEhBazUwQ2FHdVBLRjRSbF9FM2xJYTB5TnVSa0Z3RldyLXUta3F2X19zWWprODRuOV9QWTV0cnZJdzM4SVHSAWBBVV95cUxPT045Q3pCVjd3aEYzY3FKRUdlUnpUb2V5bHhzZDA0UXhIVkczcWltZm9zNDdYak85Y0ZZS3pKWHE2U2JmcTRGc2ZtTlZfRmZHTWJjSXRDaWF5aEJoWmp4UzQ?oc=5",
+   "keyword": "게임",
+   "title": "한국IT직업전문학교, 게임학과 2027학년도 신입생 모집…프로젝트 중심 교육 운영 - 에너지경제신문",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96cGpaUHp4eGxzbGhmcERvaTBwTmVHSzNxcWM0d28ydTVrelMxWXpVNUtjeEt2UDdmV2tqNlRobURZekt2LWtTR3V0RE02WkljeHF4dGl1REFXWG8?oc=5",
+   "source": "에너지경제신문</source",
+   "pub_time": "16:17"
+  },
+  {
+   "keyword": "외교",
+   "title": "왕이, 임웅순 외교장관에 취임 축전…中 \"한중 정상 합의 이행\" - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZVThoeUp3VTJ6TGhCQW5fUU9Ldmg2dzRYMTNpNjNZUnVvZFlIdEpqUEMwSHozR1Z3Y2RKY29hZjlCWHdENDRKMXdLWGtPWW96RThYMXgxbFpuM0JaSzB5V0Y2VktxdFVf0gFuQVVfeXFMTVRKc1BERzlWWDFGTzh1SnR0TmROMm5ISTA1ekFMVjM3VUR5UXdGblpDNVNEcVh5VTdNQVp5d1F3dmtwQUgzSHFIaWIyVTRhdGJob0FIVzVSTjVxMlVTR3I0aDBzVVk5WFJES1ozUHc?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "16:55"
+  },
+  {
+   "keyword": "금",
+   "title": "광주 다이빙팀, 홍콩오픈서 금 1·은 2·동 2개 획득 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGlCdndkZ2pxRVpyd3lXVFFPSWZqQzFVeGhKVWN4SzktY2pTOUJSODR1SFBlSDJRR0hJd1N6NFQ2NmV0T0x4QkVtaE9QcmJHeW5lN3I3TlE0RTR0bHM0UFptTE42cGpzUUh1R2xGck9aTUFKXzhfME12anNzeUNPRVBzWFBzUkg4WkJv?oc=5",
    "source": "연합뉴스</source",
-   "pub_time": "13:51"
+   "pub_time": "15:42"
   },
   {
-   "keyword": "통신",
-   "title": "KT·LGU+, 피클과 나란히 맞손…인프라·통신 협력(종합) - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CcmtGOG1TVXVpMHZ3UXBESzhHYUpTclQ3NENLZTdUeU1wNml5WkpIODRCLUFocjVEM3hzT3pNYXgxbHJUbXBPal9wWUZGRjJubXRya01iUXBDbGvSAWBBVV95cUxNVDhmWVBIcDhQRExKdDJTZnoyN3lKZFpBR3Z5ZS00cXA5bzl3ZDYwWm44ZjNVeFN5Um1vTElSa1NpU3JWMVhaamhFMnZmNVFuZHFDeEpCRGt5WldrSDFhSF8?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "14:13"
+   "keyword": "조선",
+   "title": "부산 동일조선, 경남도 299톤급 신형 병원선 건조 완료 - 해사신문",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KYV9ZVlBZZlRURzFrVklPQUV6UmFjWU1TRGNHd2tvZlRYZUM0RjktY2V3V1ktSEVmdjEycWs3LVdGVHVlVWY2SDAzLURFeTYybnFtOVVGWk9TUlVXNzlvQ3A1LVlfOXBXNmdJ?oc=5",
+   "source": "해사신문</source",
+   "pub_time": "16:17"
   },
   {
-   "keyword": "사이버보안",
-   "title": "시큐아이, ‘2027년 보안 트렌드 전망 리포트’ 발간... 4대 핵심 키워드 제시 - 보안뉴스",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lbzY1YnVfOEloX3FrVGdTOFhsNEl0TWV5YWxfa0FmYjdhZnVSVk1temUtZ04tMC1MUFVnbDhVd0dNS1BfMjFDb0RCU05jVEs4bnJ4MGl3STdtclJTN0xpdXhBQ2p1N1VfeURJ?oc=5",
-   "source": "보안뉴스</source",
-   "pub_time": "13:45"
+   "keyword": "AI",
+   "title": "오픈AI, 일부 고객에 미공개 최첨단 AI 모델 유료 제공 - YTN 사이언스",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMVBnMWhuNS1mU3NSZExBY1A4QkNybHdkNkQwejBQMVNmM3dheFRWUnJrZVZPOEF0cURkTVJiOXhKVUVFeUZLOXN5RTlfc25lTTQtUEN5RjRDei1rNlAyb3prUmtJaXp4SDhVUWJna3FudkRXTWRWUW1tS3dCR0tUQ2FmbkV6THZMU2Z2TA?oc=5",
+   "source": "YTN 사이언스</source",
+   "pub_time": "16:03"
   },
   {
-   "keyword": "배터리",
-   "title": "인터지스, 청주에 400억원 물류거점…반도체·배터리 수요 잡는다 - 이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5Vk5CNzV3Y2JMWkgzSmFXYWJ5ZDMxZDNPQTlzN2ZWUTJyNl94NXBUOU04NFV4R3EzbTY5LTIxR1FyZzAwcTVsd2hkR2dpNjBpZmZSSA?oc=5",
-   "source": "이투데이</source",
-   "pub_time": "14:54"
+   "keyword": "철강",
+   "title": "[2026 조선·철강 10대 뉴스] MASGA로 외연 넓힌 조선…통상장벽에 맞선 철강 - 뉴스투데이",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YVnpvZEtfOERkNGxRaHU3UXl1SVlkMjQ3aVZUeWxKcXljOEw1dVpvOXVMajRRNVQ5MEp0TDA2SHF6UnljWFhTNHBnTFY0cVRLREE0Wk9GSnVxT3RveGc?oc=5",
+   "source": "뉴스투데이</source",
+   "pub_time": "16:37"
   },
   {
-   "keyword": "SK하이닉스",
-   "title": "SK하닉, 실리콘밸리에 AI 테스트베드 구축 - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Pemx5YmFpMjFsLXN2c0ljVkgwRlo0MEROUGhKN2otN1gxTVI3SE45VWZpblZ6WkFBT2JTelNuS0hFeGwxd2NtV2Fwd0tHRThMa0JmUVhBU3MxamRjanhQUmVUNGtXSjdjX2FFSTRXUXpWWlU?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "14:37"
+   "keyword": "트럼프 대통령",
+   "title": "[이슈플러스]트럼프 대통령 서명 분수령…韓 정부 대응 시급 - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HT0loSEVZRmE1Ym04dzU0Vi1NaDBrbnVYNEktMTlYV0Rqb3ExdGRySmN0emQtdzFyWEhmTlFCbXJoWlhWTHV5RHpjT2k?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "17:00"
   },
   {
    "keyword": "IPO",
-   "title": "IPO 한파 뚫었다…SV인베, '엔키화이트햇' 투자로 20배 엑시트 예고 - 연합인포맥스",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SN1Z4WkpYLVVyejI3a0d5MWlWMTZSSjZyeGhYSnM2WWVfeDdZM09hQUtneVRIUk1rYmctdjJyNnphQklPRHNlZHFUYm5FMUdyN2tyTXNfYjlwZGN4TWIzNl92TFpILU45UFB5WXBXZEc?oc=5",
-   "source": "연합인포맥스</source",
-   "pub_time": "13:41"
-  },
-  {
-   "keyword": "반도체",
-   "title": "반도체·방산·원전 코스닥 상장 지원…맞춤형 심사 도입 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CeUFMb0o1cUpEWTl0ZGY3VGdDeFFaTmpscGl2cElrSmRtVEgyZm8zMG4xODJqdWN1WWlNeDBkeGJubTVNN19ERzM0RVBYM1FmSUFmWURHVDFLWlHSAWBBVV95cUxQMTNHNVNYUFNIT2dOM3pBTmFfOUF2ejFaaDF0ZnktcmhtdXhPZjRQX2xNUHhveHdHbl9GUFhocUNLNDJONGVwNXFBZVRILUxxM1hEaURmREU0dGtDbVRJM1g?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "14:42"
-  },
-  {
-   "keyword": "주식",
-   "title": "“시각장애인도 손쉽게 주식 거래”…토스증권, AI 개발 가이드 무료 공개 - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nbEFuZjZScmtGY0IwWVJzRzR1UU81eGtRQmdDMWdTY2RPR0t1dVhWck9tTmRYN2hhUHJaNjFlb2FmM1llRjhIWkUyRmM1MW8wWkE?oc=5",
-   "source": "매일경제 마켓</source",
-   "pub_time": "14:25"
+   "title": "인포시즈, IPO 준비 착수…2028년 상장 목표 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MVlV4blJDOU5SUFNBYVpQTmlENk9XS1dDWTJ2b2dfQS1kRXFkWDF0QUluOGdzdzB3RUQwSWlOMndZbzIySlZqMHBCOER1MjIxYmRtZ2tB?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "15:48"
   }
  ]
 }
