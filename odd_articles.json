@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-23T14:06:37.825379+00:00",
- "run": 833,
+ "saved_at": "2026-12-23T20:06:36.290702+00:00",
+ "run": 835,
  "articles": [
   {
-   "keyword": "유가",
-   "title": "월가 \"내년 유가 약세 전망\"…중동 긴장 완화 시 공급 재개 기대 - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtTXJnNDFyRVVkRG5wODNOUTFpSks2ZWNsX2RBNEgxRVJnLWFidWpvMnozWmFzYzQxVkVqamJ1RkVIM1BoYnl4c0xfdTFtcjlQcnNWaUpGSnVfN1FvN3dWT0R3azNKanlo0gFuQVVfeXFMTjFMRnpLR292Y0RkX0d6SnVFYjFUX1Q4RXhxTlZGaWotNHdjMTczZFRMU3B1NTYwUHVSYVNJSG5BbGNXSHN2WkgxZ2k5ZWUwa1lXTjVRdUZVSzVncVYzcG56ME1MUnBiRnJQM1V6YkE?oc=5",
-   "source": "머니투데이</source",
-   "pub_time": "22:16"
+   "keyword": "철강",
+   "title": "[단독] 포스코, 최고급 방향성 전기강판 'HGO' 양산 개발 완료…변압기 '슈퍼사이클' 올라탄다 - 철강금속신문",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81TlhjRWpMOC13a0QxZUNwZ2NvdkdpYlVVSmVDYWpqRm55ZG8ycFV1R2kxdEJnRDhmZWtBTGNpME5DeFlOMkpVdE13OVJrQ3V5VUg5YWdXOGlNUS03WXVfU0FNbTRwVWpMaGc?oc=5",
+   "source": "철강금속신문</source",
+   "pub_time": "05:00"
   },
   {
-   "keyword": "생성형 AI",
-   "title": "경기도의회, 생성형 AI 의정업무 활용… 지방의회법 대응 과제 마련 - 천지일보",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KaEJabWd0eU1Hc3k0clZmdklobkxDLS1INGlSSENkUEs5Sk9fcWtZekxabGhSS3JPaTVUS3l5MjF1WWFHOGRoN0RvNWlDekNxcUNsLU5qcDhIb0VlTlR1cURBOFpldXRtSFE?oc=5",
-   "source": "천지일보</source",
-   "pub_time": "22:32"
+   "keyword": "통신",
+   "title": "스페이스X, 스타링크 군사적 오용 논란…우크라이나 위성통신 관리 강화 주목 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nTUtSc2JtUVdZaFI1QVpXcXllaTRGOUI2WXRQenlLeDBiRTBOQ3RWYkxhbU5ZdlljRElTVGhwOEd4cWtPWXVWVWFTOUEzYWhRQ1dCeDNMLVNZMlZqa2dfWkd6SGMwaE0?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "04:00"
   },
   {
-   "keyword": "보안",
-   "title": "제논, 데이터 연결·서비스 개발·보안 아우르는 기업 AX 전략 공개 - 뉴스탭",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLOEpqdDI5eUZiZlBpOVJmM2RwVWEwUU9RMkw4aVVYcEltZ1JmU1BRQWxuTFJCb1U0bWFlTlJnems3Q3Q4MFc3Z0dfMDFuY1RlbTFXcGNGbl84TDQ1ZEJ3SWxxYk15RWFFb1FYVg?oc=5",
-   "source": "뉴스탭</source",
-   "pub_time": "21:53"
+   "keyword": "현대차",
+   "title": "현대차, ‘민주당 인맥’ 로비스트 고용… 새판 짜기 분주한 한국 기업들 - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSWZTNExYSWJRcTNSQU1GVGVNY3FHSWFtTlpGY3pUV2VBYWpzdm56cnJodjlPNV9GSzNTaW1zYXNYY0FfVXR3dHNqa2Y4RENUVHRzRWU1WThZYXYyNW1HV0F2YkowMTZ1ZkQ0YW1xQms5bjQzV0c1VFJLcHJzc0c2Rld6R1U?oc=5",
+   "source": "조선일보</source",
+   "pub_time": "04:00"
   },
   {
-   "keyword": "안보",
-   "title": "[2026 연말기획] 2. 북러 군사협력과 북중 밀착…한반도 안보 환경 변화 - VOA 한국어 홈페이지",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzNmFsNFZneUJ4N3U1QWdrWllsWF9ZTEE5S05qUjV0VGI5UzFzdjBGLVFpVTBpTzl1WnhtZDdQZ3J5TlRrVU9xU0NuOXVYdEls0gFTQVVfeXFMUDZhMk42cG9MejZLYWh6clByUVI3UmNpSjVsU09kamtyVW04REhPbEk0TXZ2bXY3TFFLZE5SSDA0d0FkR0p2cHRGeG5kc0Vwcmk5Y0U?oc=5",
-   "source": "VOA 한국어 홈페이지</source",
-   "pub_time": "22:09"
+   "keyword": "여행",
+   "title": "왕홍 사진 찍고 부캉이 보러갔다…2026 여행판 흔든 7장면 - 미주중앙일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBicjlVM3hWWXNtVVVfYmM1em9WWXNiS1lXd3A4YVZBTG9nTm51X210Y3VUYmJoTHFrcHBmNzN1eW9ZX1VUN2pyb2g4U0pnT1V1TDFXOFJodjEyMG03c2VzMnpB?oc=5",
+   "source": "미주중앙일보</source",
+   "pub_time": "05:00"
   },
   {
-   "keyword": "부동산",
-   "title": "李대통령, 부동산감독원 설립 논의…'집값 띄우기' 대응 점검 - 아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51b0dxWWdFMGpmamZBdkNOWjFYbFlZajZhS0o5cFlCU19abk5GeGRjcndkV3RXRVcxTDJ2LVI0bC0xY1ZGTWpJTVhoT0VnZXUzOG5sUTFJMEUzM25rSzFZTA?oc=5",
-   "source": "아시아경제</source",
-   "pub_time": "22:13"
+   "keyword": "사이버보안",
+   "title": "양자내성암호 전환 가속화… 반도체 기반 보안 솔루션 고성장 전망 - 올포칩",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LaVQyTEt1OTR5cUZsc3B2WVVEUFRkTC1TcmpkX2ZaTTd6bXgtZ2twV25WMTlvT1ZUalhTMjZWVkZIQmxvYjQtVm9DcHhGNTI0NF9RZGFvNExlYmpibUR1VXFXU1Y2QQ?oc=5",
+   "source": "올포칩</source",
+   "pub_time": "04:46"
   },
   {
-   "keyword": "금리",
-   "title": "美 11월 근원 PCE 3.4% 상승…추가 금리 인상 가능성 여전 - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrcFFNMXpVeV90d3dsM3dWY0JwR2RDSi1Rc0JCWjIxbTBmWHV3ck5CQW12Z0hFOXY1OHRYaW0wZDV3WjZqcjNyeTNRNHdBNUp0c1F2TFY0RkVKZw?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "22:55"
+   "keyword": "AI 반도체",
+   "title": "인텔, AI 반도체 연간 100만 개 생산 추진…엔비디아 독주에 도전장 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAya2xGMDdoN2I3emEtaDFmeXR6bGsyc2pNZk9Vd1FjTC1xNGMtZjR6bUtyYmxhY2RONk1QclNkZ3Byb0hTeEFfWGNlOXdUdVlOcFJXZGxTRUV4WEtUZ2FPa0hsUFl2ZHM?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "04:07"
   },
   {
-   "keyword": "의료",
-   "title": "\"지역보건법\" 양평군, 제9기 지역보건의료계획 수립 연구용역 최종보고회 개최 - 뉴스21 통신",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56Q2R5QkZGUE9WbkxrQUJSTVdOTU5uOGZ0Z0FISWhRLWZjQW1PbEZBdnhEMC1OOVptRkpmZXRLdFMzLWROMzdCeUs0ZF92R0xleWQ3d2J3?oc=5",
-   "source": "뉴스21 통신</source",
-   "pub_time": "21:43"
-  },
-  {
-   "keyword": "IPO",
-   "title": "日 증시 IPO 13년 만에 최저…'상장하면 오른다'도 옛말 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoa0E4M2VkbGhnTGY4N3JGaWlTVmJsWVZYdHVpQVNrbjFQcV9PVHZlb1RkMzgteHptNVhib3A3RGhQUXlyalJJd1RtbUZDWFJvdVBKeFBDSkFLRmlPRWZjNtIBeEFVX3lxTE1RamFtMFl3SE9vVmFVNjJVTWRGRXJwcHdoQmpUVnF3QVdaSFJQTHNQaEUxRUFwVURrLW5MVWNjUnRJa2VWa0ZMU1d2QTJkdG9DY2hCT01Qc0cxeEEtZjAtNmZqYmw3MlpZZUZ4YkptaTNRM1hJc3B1ZQ?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "21:37"
-  },
-  {
-   "keyword": "조선",
-   "title": "건국대, 학생총회서 ‘대법원장 탄핵 규탄’ 가결 - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2ZLeEdsdHRvX2tELTNPVUx3ZGJiaGV0aTNVLU1Dd1BBdjhaa0NKYXJURTcwQnA2bEFwbVpicmloSXRmYlZ5ZjV2aTFWVDV3WDcwNGJIRmhCNmN6NlJnR2hXREJ1NkYxUFYtSHpaX0pjb1VpZk5LUC12MmVrcnc5T0dkdFdKUTBid2c?oc=5",
-   "source": "Chosunbiz</source",
-   "pub_time": "22:39"
+   "keyword": "인공지능",
+   "title": "국어 내신 3등급에서 1등급으로… 비결은 AI에 ‘꼬꼬무 질문’ - 동아일보",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xa1JXSjRQSlhocDhfVFVvZF9uNUswNUpFMlhnOExVRGMxX2N0V05DNkYzMVNGbXBxUlNRMWt4NDluUGREazVjQ2tGS1hoTWFaYS0zT3hyTERKUGJlVEthYUFkbGppeVdNT05uVF8wbVpDZVJaTUE?oc=5",
+   "source": "동아일보</source",
+   "pub_time": "04:30"
   },
   {
    "keyword": "반도체",
-   "title": "브로드컴, 장전 385달러로 밀려…중국 반도체 규제 여파 지속 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81MGgwZk9iOG9VZ2t2bWxZWHVSWWtTMjVpSGJXNEdQaUVLdDBuN3BNeGtrNEw4WnhVTXVrMDNaZHBQZi04SzN3ZHRJV0s1VWV2SFRIQWlQT1hLV1dZUnJ1Ry1VdVdtTVE?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "22:01"
+   "title": "한국나노기술원, 국산 '8인치 에피소재' GaN 전력반도체로 제작·검증 - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tTVFTNldfQXpRSjhJT1FQSWd2NFlTNDQwX0MxYzJNSnFvSHBySUtGcVQtcjBfdHpTUWlsLU1NYmRhUlY5SkVUT1lhNGhOQQ?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "04:00"
+  },
+  {
+   "keyword": "젠슨황",
+   "title": "‘젠슨 황 리스크’에 엔비디아 신용등급 강등 - 동아일보",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82YkJHWjRmSlBpUnI3QUtpYnFBMFlaa1JhX2VabkZkR20teXllWVdsUE9vTUVlNG1TWnZHQU83SnRqYzFES2JuRWpvamxac2ZYOThJTzY3M09URjBHcHhDalB3d0VhRFExaENv0gFmQVVfeXFMT01vcVhnX0lNLXJMY3dPaTFBcFJLaHdvelJDVTI2dFdUbV9YMm9KRHd6Mk5zZGN0T3ZqSlM5VnVtZ1ktc2t5MHduejh0cE85dHJRazJnUjZpNFFFN19PNXduVGFGcWF3?oc=5",
+   "source": "동아일보</source",
+   "pub_time": "04:30"
+  },
+  {
+   "keyword": "바이오",
+   "title": "노나바이오, 아스트라제네카와 T세포 관여 항암제 라이선스 계약 - 바이오북미디어",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rVUxWYS1lX2JfcGVUYUZ4Y3AxOUx1ZmRNSmtHdDE4LWRlQlR1eVFWRHRNS3RQNlpOQjNqZEVQcnBrT0Y3eXNteGlnQXFzVjlqMnMyYjNB?oc=5",
+   "source": "바이오북미디어</source",
+   "pub_time": "04:08"
   }
  ]
 }
