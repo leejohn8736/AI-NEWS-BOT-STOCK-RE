@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-23T08:06:27.486105+00:00",
- "run": 827,
+ "saved_at": "2026-12-23T10:06:35.116471+00:00",
+ "run": 829,
  "articles": [
   {
-   "keyword": "트럼프 대통령",
-   "title": "트럼프, '특혜논란' 적십자 부지매각 계획 철회 가능성 시사 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Kd1BDQ0Q2XzNFV0FaVWJYM2Y2MTVLSEptaUxPQ2RDMFJsNUdJYUM0bFRtazMzNWZTZHJQQXplb08xM0JfMG5JT1hSTjlKUGhYOFJUdnF5ZkFzalXSAWBBVV95cUxPUjFUclFTX1l5UEFPWmgycGVZWFBQUHNzWkJ3dVZPMVh3WGhDcDloU3EyZ01Cai1hVmtQY2hnSEFzbWJLYS15UUhEMlBiTDFBQUR1SVN3anBDeUhJWUZoaXA?oc=5",
+   "keyword": "카카오",
+   "title": "'경영 효율' 내걸고 합쳤다가 6년 만에 쪼개는 카카오엔터…IPO 셈법 달라졌다 - 딜사이트",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIRER6a19UNGJfbEZHV1pJZm0tTlNkbGZhazZMWWFvSFJXLUxIUlNZT0JPaFdJck5Zc1gtQWdnbWJXSjRzYjk4eE5YTWJSZFk?oc=5",
+   "source": "딜사이트</source",
+   "pub_time": "18:30"
+  },
+  {
+   "keyword": "유가",
+   "title": "[마감시황] 코스피 5220선 반등…희토류·원전주 급등 - 자본시장뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13aWVYeS13MWZfSGdkbGdHN1JhLXE4UzBlWThrVVd3ZFVYSjZzbmM4YTdtbnctRXg4U2VpQmR4OEJjOS10SENFcW45eE1yM3BlLWlfQ1ROYnFxb2QzX2Z1aVdqUXpIeVpa?oc=5",
+   "source": "자본시장뉴스</source",
+   "pub_time": "18:31"
+  },
+  {
+   "keyword": "금리",
+   "title": "IRS 금리 1년물 제외 일제히 상승…단기 오퍼 우위 - 연합인포맥스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtM2Z0LVFRdndHT0FUWEQ3VlVYam9QOXZCRGpEVFJLZkRBVGkweVpiR0c4WUozbkJLYkp6Y2dUWmdrUmxyV2M5Q1lpZGRUQlpnVjZRUExGTll2aXhrOTFyRGw3dnVFdkRwUDZudFRpZVjSAXRBVV95cUxPN2NzTWNOcU1Rb0Q0U2FCMkY4Z0FaaWxQdVpsdVhkUmVQdklRcThnYUdCWnY0azkxdTlFbEdLd0R3QTZ5eWUtYW9FOXpiUHlmYk45djdLMXJvX25HUmc1dENIWVllbVFnZE1aSnRoZGFDWk5RUw?oc=5",
+   "source": "연합인포맥스</source",
+   "pub_time": "18:49"
+  },
+  {
+   "keyword": "안보",
+   "title": "북, 일 안보 3문서 개정에 \"재침기도…열도 전체 과녁 될 수도\" - SBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mMnIwTnpQM1BVbHROcEV0MFJfWUkyUWJ2TjBQUEQxSzZLZDdMc1V6Q0VITkYwbldQVDBoNkVsSDhNUDREYU12cHNGVnk2RThpN1BSYjNudXpqYUZJTFBRUzhueGVZZE55YlE?oc=5",
+   "source": "SBS 뉴스</source",
+   "pub_time": "17:47"
+  },
+  {
+   "keyword": "보안",
+   "title": "신한금융, 자본시장·AI보안 전담조직 신설 … 미래금융 성장판 넓힌다 - 뉴데일리 경제",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzb3BQMnFfSTVTR3hzOE5uQUtTMzJybWg1bUUxcXZLUHAxQkZvaHZpRXpjdEFsNTZEQ0pSdjhENlRvWjQxVnNSX2llYjJMOVlsanJfaWRxOHhkRzQ0RHRIOHcwb2FZUGpXYnc3R3p4OTNLSkJ6QW9FeHZsSdIBgAFBVV95cUxPUEFoa3FXemg3SVJXTTVkZm5ra3ZxbkN0YVhqWEhxSUV1aFBiUUJ0Y3RlSU1HYTlQMDlyU0NzaWlTRDcyTENKNnV5S1JLSUZ2WENzejFoVzJnZGZPZUFrTjlFUEU5ejUtT1I0clhrb1pCWjVmcHQ5WkVHdlhLWG5FOQ?oc=5",
+   "source": "뉴데일리 경제</source",
+   "pub_time": "18:05"
+  },
+  {
+   "keyword": "주식",
+   "title": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네 - 매일경제 마켓",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90QVExb0djeGdHSEl6cVBaWDk0N0xwQVh5NldabXJzNlFlZ09jN0s0NjVvXzduTExBWHd1bTFuak1jeVhYeWxfcjBQSWNGLUdBRXc?oc=5",
+   "source": "매일경제 마켓</source",
+   "pub_time": "17:55"
+  },
+  {
+   "keyword": "화장품",
+   "title": "제주 화장품 기업 50곳 성장 지원…브랜드 경쟁력·해외 판로 강화 - 뉴스N제주",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91blNxRE9WZFVZaTRZTWU4b2VmSFJXUFZSRFJmamRIVllXZVRfazhOZ296ZHVJMHBVdVNfakx3TXNTaUZHSkFjaHE0dGc5MVpiMnMwQ0dKZ1MtZkNRRGtRZUVNN1FIUFNxNkpSeQ?oc=5",
+   "source": "뉴스N제주</source",
+   "pub_time": "18:31"
+  },
+  {
+   "keyword": "증권",
+   "title": "[인사] 신한투자증권 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91dGNFdTdMVnNzdGNtRnZla3ZlSVQyZ1VIZUg4d1lhTlBSSTF2c3FCcXYzZmwwVFpaakJCT0xiY3FzR3FsRkEwMkVLQU9qUEQzTWdDdzB4aGs5cFnSAWBBVV95cUxQOUlLOC0wd2paRXhXVS1IWWRxdDJoTjROOXV3VDNJU1FTeHE3dHhlaHN2VUpDc2pHR3ZqeEZxeGxvM05aOFVLRzJfZ3pmNEpXWlNJcjJhWHpoVUxlUUlWdXU?oc=5",
    "source": "연합뉴스</source",
-   "pub_time": "16:21"
+   "pub_time": "18:00"
   },
   {
-   "keyword": "AI 반도체",
-   "title": "KT인베스트먼트, 사상 최대 800억원 펀드로 AI·반도체 투자 - www.ebn.co.kr",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pR3JDd3V0OVViQlZyRWl2cHJPR1RqZlVrbDF6MV9IM2RrOV8yZkIzdXVRSWZNdnRYdmRnbTRaejV0UzlPX0hhcktKSUp1eFhCQS1HRnFHSDZlVnhXZUxUS2prVXBnVGxP?oc=5",
-   "source": "www.ebn.co.kr</source",
-   "pub_time": "15:45"
+   "keyword": "수혜",
+   "title": "\"하나마이크론, 삼성 외주 확대 수혜…구조적 성장 기회\"[클릭 e종목] - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iS2lMRmxuSDNvTm1RMzRVYWlBVVdLRzV6U0xhR29lTW9XaklycjQyQ09fVVJIeWV1OFFwMGZtZXJzdnJheEVkWFFadEdMR2dWWHRVZF82M0tQbVg2TmJtMw?oc=5",
+   "source": "아시아경제</source",
+   "pub_time": "18:30"
   },
   {
-   "keyword": "여행",
-   "title": "울릉도·독도 여행하는 포항시민 여객선 요금 최대 20% 할인 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FY0xWTXoxc1F1LTFKdmhoQjF4OFI5dVNYMkQzc0EwOUtNZ1FSYXI1UjBmUHZwbFRGemNmUFJCM3NHc1czUDVzNkczSWR0VVdyRU00RjRmOV9TUWPSAWBBVV95cUxNZ2E4UDVOY0VfMDJJSk1HdmtQMUNwcnpVbTQydng3NjJtYXZQdUNrc0RSa0ZrY2JfTDJGSkM1SnFIZGRHdG1jdDVKY3V0bGxaODk1MmxmcDVacXNYSVoxMHI?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "16:22"
-  },
-  {
-   "keyword": "현대차",
-   "title": "현대차그룹, SDV·자율주행·로보틱스 검증 개발자 콘퍼런스 'Pleos 27' 개최 - 다나와 자동차",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRODZ1YUFmRkFnWm5TMFU0SVRqS0p6NU0tY2NxWWJEZzJSUGJrZlFUbWUyRFUzQ2xhcVd1Ukx5ekxfSDBxR2FYVTF0RHM?oc=5",
-   "source": "다나와 자동차</source",
-   "pub_time": "17:00"
-  },
-  {
-   "keyword": "기아자동차",
-   "title": "'EU서 기아 앞지른 BYD' 11월 판매 111% 증가, 중국차 영향력 확대 - 다나와 자동차",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OTjgtRHdtYmtOOVB1VTJyaFA5MDhnZFpqOS00ZDZ3TVZjWWVIMENnVUJCTHJBSTBLRjkwdXBEUzk4RG04MG05RFZ6ZXk?oc=5",
-   "source": "다나와 자동차</source",
-   "pub_time": "17:00"
-  },
-  {
-   "keyword": "원전",
-   "title": "'원전 현장서 묻고 답하다'…울산에 원자력안전참여단 출범 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nZThwTEw0cHBfb0hfVUxReGhvS1dLZjZGdDRUaTJObTljRUdvaGtWQXk5UDBndjBWdU85WDNnTjZ6aHdQaUFad0pZcjZtQ2trcnFLUDItYkg1eEnSAWBBVV95cUxQVzVaM0RpdGdlR2gyRHdPYlVJUlByLTZLQXZHS01MUlR1TWRfNzJMbzd0V2N2d2wwVnRqWmY5QVhWZ1JSbS03X2R5QWdjaXNTakNLQXFHN0t3cjM4VUZ6SXk?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "16:33"
-  },
-  {
-   "keyword": "방산",
-   "title": "코스피 5200선 회복…반도체 주춤에도 원전·방산株 강세[fn 마감시황] - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lVW4zMGptVW1xcmRqRXlMV2tMU0RvSWN3ZUJJbE92YnpkWHo4TXpYVmk1aUpJYlFxcDlEZjYzRGFMSW1BLVNoSXR2eTRMUjMyVHBOeUh1cG53dw?oc=5",
-   "source": "파이낸셜뉴스</source",
-   "pub_time": "16:12"
-  },
-  {
-   "keyword": "에너지",
-   "title": "[인사]한국에너지공단 - 전기신문",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Wd0NvUkcySVhpakZtMnU5d0ZXakI5R0xSME1ScFNVTDAyS1NQcWJxdlhNOW5tMDE2ZTBxeS1zU01sMWMtS1lOVFJoTkVuYVg5ZnNCOWg2cFF6RmRpOEVvMTZUZHlaazJ2Zll5YdIBcEFVX3lxTFBLNWtPWmU5endvZmFaNzNxMzdjQXBaZHF4NFNhWllOVEFwMFJWMlNjbmhOQS1GRzRRUzNiNEhval9hazB1VE5KNjNoTWdhajNBVllrMndlT2lYVVNzMlQ3M3B0XzlGVlRmYW9ZOVlacHE?oc=5",
-   "source": "전기신문</source",
-   "pub_time": "16:10"
-  },
-  {
-   "keyword": "헬스케어",
-   "title": "대웅제약, 당뇨병 치료 최신 전략 공유…GLP-1·디지털 헬스케어 집중 논의 - 중앙이코노미뉴스",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JcVNTeDM0aG41WGZLRHk5amk5Q2JIQ0daMTZsN0x4cUp6aU40b0EtU25nUzg4cUtDYm04UWJpZlJTTGJZTEJTeFhEU0JxMS1mc2NtQUliYVJmYktOZkJWRUJ0OGRBQmZ6WVBIa2cxWFMzdw?oc=5",
-   "source": "중앙이코노미뉴스</source",
-   "pub_time": "16:45"
-  },
-  {
-   "keyword": "사이버보안",
-   "title": "EU 사이버보안 규제 대응 발등에 불…삼성전자 전담 TF 꾸렸다 - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DQmVBVGMtY1pvQl9rUjlJYnVWU2NqWmhIZ2J6eFFUMGozelNfLXZscXgtZjRwWUpEYlNvdW91OUR3NFVPQTJydzlJeTVuZw?oc=5",
-   "source": "전자신문</source",
-   "pub_time": "16:00"
+   "keyword": "젠슨황",
+   "title": "엔비디아 신용등급 강등에…젠슨 황 “내 유고 대비 임시체제 구성” - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnFkaTE2QXlveE1zV21RbG84ZlNNWDRLRkNmSGMyRkVHdG5YN3Z2aktBSTJsdXhxaWJjc2dIQW94bW1vWnQxTlRIQTFJd1NfcGhVVzdBWlhrSW5FeDl5QzhITG9rM3I4c2F3VmNlcnVFR0t4MTI0RE1oQmZ5TUQ0RTdn?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "17:56"
   }
  ]
 }
