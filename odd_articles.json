@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-23T20:06:36.290702+00:00",
- "run": 835,
+ "saved_at": "2026-12-23T22:06:28.664063+00:00",
+ "run": 837,
  "articles": [
   {
-   "keyword": "철강",
-   "title": "[단독] 포스코, 최고급 방향성 전기강판 'HGO' 양산 개발 완료…변압기 '슈퍼사이클' 올라탄다 - 철강금속신문",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81TlhjRWpMOC13a0QxZUNwZ2NvdkdpYlVVSmVDYWpqRm55ZG8ycFV1R2kxdEJnRDhmZWtBTGNpME5DeFlOMkpVdE13OVJrQ3V5VUg5YWdXOGlNUS03WXVfU0FNbTRwVWpMaGc?oc=5",
-   "source": "철강금속신문</source",
-   "pub_time": "05:00"
-  },
-  {
-   "keyword": "통신",
-   "title": "스페이스X, 스타링크 군사적 오용 논란…우크라이나 위성통신 관리 강화 주목 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nTUtSc2JtUVdZaFI1QVpXcXllaTRGOUI2WXRQenlLeDBiRTBOQ3RWYkxhbU5ZdlljRElTVGhwOEd4cWtPWXVWVWFTOUEzYWhRQ1dCeDNMLVNZMlZqa2dfWkd6SGMwaE0?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "04:00"
-  },
-  {
-   "keyword": "현대차",
-   "title": "현대차, ‘민주당 인맥’ 로비스트 고용… 새판 짜기 분주한 한국 기업들 - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSWZTNExYSWJRcTNSQU1GVGVNY3FHSWFtTlpGY3pUV2VBYWpzdm56cnJodjlPNV9GSzNTaW1zYXNYY0FfVXR3dHNqa2Y4RENUVHRzRWU1WThZYXYyNW1HV0F2YkowMTZ1ZkQ0YW1xQms5bjQzV0c1VFJLcHJzc0c2Rld6R1U?oc=5",
-   "source": "조선일보</source",
-   "pub_time": "04:00"
-  },
-  {
-   "keyword": "여행",
-   "title": "왕홍 사진 찍고 부캉이 보러갔다…2026 여행판 흔든 7장면 - 미주중앙일보",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBicjlVM3hWWXNtVVVfYmM1em9WWXNiS1lXd3A4YVZBTG9nTm51X210Y3VUYmJoTHFrcHBmNzN1eW9ZX1VUN2pyb2g4U0pnT1V1TDFXOFJodjEyMG03c2VzMnpB?oc=5",
-   "source": "미주중앙일보</source",
-   "pub_time": "05:00"
-  },
-  {
-   "keyword": "사이버보안",
-   "title": "양자내성암호 전환 가속화… 반도체 기반 보안 솔루션 고성장 전망 - 올포칩",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LaVQyTEt1OTR5cUZsc3B2WVVEUFRkTC1TcmpkX2ZaTTd6bXgtZ2twV25WMTlvT1ZUalhTMjZWVkZIQmxvYjQtVm9DcHhGNTI0NF9RZGFvNExlYmpibUR1VXFXU1Y2QQ?oc=5",
-   "source": "올포칩</source",
-   "pub_time": "04:46"
+   "keyword": "석유",
+   "title": "반토막 난 '하얀 석유' 리튬…내년 '상저하고' 전망[클릭e시장] - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Pb28yQWNGNzgtSExvZ0ZLOG1mbmNCVndLTFUxSHNaQnMtRkN1dkdMUjFlZUZXN2hPcVFaOTFLdm4ySnpmbzJ2d19hNEpLcHhROGRKUWZOLTlrQTFHaFpaQQ?oc=5",
+   "source": "아시아경제</source",
+   "pub_time": "07:00"
   },
   {
    "keyword": "AI 반도체",
-   "title": "인텔, AI 반도체 연간 100만 개 생산 추진…엔비디아 독주에 도전장 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAya2xGMDdoN2I3emEtaDFmeXR6bGsyc2pNZk9Vd1FjTC1xNGMtZjR6bUtyYmxhY2RONk1QclNkZ3Byb0hTeEFfWGNlOXdUdVlOcFJXZGxTRUV4WEtUZ2FPa0hsUFl2ZHM?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "04:07"
+   "title": "엔비디아, 스페이스X 2500억달러 규모 AI 반도체 구매 전망…주가 강세 - 마켓인",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BWFVJZHFMTlk0MmZIbUdQNEFSbGNqRTktbGNpMk50bl9PUWdGNkZmVGJUeW8tMVcxNGxiN2ttVENhMUpDTFUwcEZaVmRhb09RZFRhTUl1ZHVLZmE2OFl1MmRyZk9SMF8zaWkzOUJwYnQ1X1U?oc=5",
+   "source": "마켓인</source",
+   "pub_time": "05:54"
   },
   {
-   "keyword": "인공지능",
-   "title": "국어 내신 3등급에서 1등급으로… 비결은 AI에 ‘꼬꼬무 질문’ - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xa1JXSjRQSlhocDhfVFVvZF9uNUswNUpFMlhnOExVRGMxX2N0V05DNkYzMVNGbXBxUlNRMWt4NDluUGREazVjQ2tGS1hoTWFaYS0zT3hyTERKUGJlVEthYUFkbGppeVdNT05uVF8wbVpDZVJaTUE?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "04:30"
+   "keyword": "원전",
+   "title": "[기획] 이베리아 대정전 겪고도 재생에너지…원전은 왜 필요한가 - 에너지안전신문",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kSmMtaS13dEJYNnRwdGpKX2tGVUZuUU44Ul81QWdhSzFFYmw1Zlp1UmUxUGxjM3BmSGNWNkRhdDVNV191WXRINlkxWnJwbmVfUU1la3ZYTWdBZXoyRlJzV1BOTmk?oc=5",
+   "source": "에너지안전신문</source",
+   "pub_time": "06:09"
   },
   {
-   "keyword": "반도체",
-   "title": "한국나노기술원, 국산 '8인치 에피소재' GaN 전력반도체로 제작·검증 - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tTVFTNldfQXpRSjhJT1FQSWd2NFlTNDQwX0MxYzJNSnFvSHBySUtGcVQtcjBfdHpTUWlsLU1NYmRhUlY5SkVUT1lhNGhOQQ?oc=5",
-   "source": "전자신문</source",
-   "pub_time": "04:00"
+   "keyword": "한국항공우주",
+   "title": "방산주 대체로 올라…한국항공우주·한화에어로스페이스 2%대, 한화시스템만 내려 - CBC뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42RW1kVmVQa2tJYXFWdzNieWNuVXpNaDRfZF9TaXAwVlJUUW9QaGRwRlFfZGVSdlRJR0ZTRHhaOXhNUGZvSThvV2h3ZEVjMkk3N0hTbEd5c2NTQS1HSlJrMXRTaFh3ZUsz?oc=5",
+   "source": "CBC뉴스</source",
+   "pub_time": "06:40"
   },
   {
-   "keyword": "젠슨황",
-   "title": "‘젠슨 황 리스크’에 엔비디아 신용등급 강등 - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82YkJHWjRmSlBpUnI3QUtpYnFBMFlaa1JhX2VabkZkR20teXllWVdsUE9vTUVlNG1TWnZHQU83SnRqYzFES2JuRWpvamxac2ZYOThJTzY3M09URjBHcHhDalB3d0VhRFExaENv0gFmQVVfeXFMT01vcVhnX0lNLXJMY3dPaTFBcFJLaHdvelJDVTI2dFdUbV9YMm9KRHd6Mk5zZGN0T3ZqSlM5VnVtZ1ktc2t5MHduejh0cE85dHJRazJnUjZpNFFFN19PNXduVGFGcWF3?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "04:30"
+   "keyword": "조선",
+   "title": "산업부, 국부 '조선기술'도 핵심기술서 제외...톡신만 막아선 행정 봉쇄 - 팜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ud2FNQ1RkLTRFLTVNdGtjdGRra2lUdUhUcWpOZWJRRzZfM1BOTEZtOHZEYjVTTmI3dFNRNHNKWjU1M1BBVzFPZkhCVnU4MklOc0dPRk5wQU9VQVNyaDZqaFRWYUlWc3NZeUpaag?oc=5",
+   "source": "팜뉴스</source",
+   "pub_time": "06:00"
   },
   {
-   "keyword": "바이오",
-   "title": "노나바이오, 아스트라제네카와 T세포 관여 항암제 라이선스 계약 - 바이오북미디어",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rVUxWYS1lX2JfcGVUYUZ4Y3AxOUx1ZmRNSmtHdDE4LWRlQlR1eVFWRHRNS3RQNlpOQjNqZEVQcnBrT0Y3eXNteGlnQXFzVjlqMnMyYjNB?oc=5",
-   "source": "바이오북미디어</source",
-   "pub_time": "04:08"
+   "keyword": "유가",
+   "title": "국제유가, 트럼프 '당장 이란 공격 계획없다' 발언에 3%대 급락 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vRlBjVGg2SlhrUWoxQVFNZ3RrakpNY253dmIwZTlkNEtLTjhJQkV6a1FwZkxiWDJ2MmZBNVozWTkxWVVnOXp2d0RpNXY2a2Zybm85SktfUldWOGvSAWBBVV95cUxQbVVyX0NiV0VlcW1qRWsyZzdaUUU5dXVraktaUTlIR0EyRy1iXzZoaENzYVN4NjA4ajN4MVlRMWNRSW54SXlBWURMS3l4RFZSSzlHdlFSTTg0TEVnRURIZGI?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "05:42"
+  },
+  {
+   "keyword": "배터리",
+   "title": "[2027 해외 유망주] CATL 차기 승부수② ESS·차세대 배터리에 거는 기대 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMbzRwcXd4VVEtS0l3MXVFaTEzTWFWejhlTnVXT3g5MXpBZGw5dU5vRTZtT1FpaGg3czdFXzlXbm5UUGNGSEVMM3ZRWlZtN3JiSnBia2ZFSlFaMjN5?oc=5",
+   "source": "뉴스핌</source",
+   "pub_time": "07:00"
+  },
+  {
+   "keyword": "비트코인",
+   "title": "Zcash 공동 창업자 “비트코인, 양자 위협에 대응 못 하면 도태될 수 있어” - Investing.com 한국어",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MaHNoTTNLNGtDR29JbC1MdUpBNUVMcXRRRWladDZ4czBEWkRQNk1lTWNFZ2Y2NEFJQUNJRnZacllVTWZHVUQwQXdoRzlaeFJVdFVFNzUza2ZwYUN5MTczeGFiMTJXZC0tVWljTzROdGVCbVU?oc=5",
+   "source": "Investing.com 한국어</source",
+   "pub_time": "05:56"
+  },
+  {
+   "keyword": "상장",
+   "title": "[1224주요일정] 제논 신규 상장 등 - 인포스탁데일리",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uMklhWWt5TmxsbWNBQkNHQnREOXdienpkMGJjaDJXdzkyQUJWSG5SWXhacWhxZ2I0NVlUYkhIRkRNSVdJM0cyRDFiRjRjWW9oZlVhQ3hOM0pJODBlOXBYa2dYYkFQakhFVVR0bnR3blJaVWw5YXc?oc=5",
+   "source": "인포스탁데일리</source",
+   "pub_time": "06:00"
+  },
+  {
+   "keyword": "에너지",
+   "title": "풍력발전기에 부딪히지 않아도 새는 죽는다 - 기후에너지데이터뱅크",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ONkNuOG9sMjU0aXZTV0doRlJoU3A3STJQbzlzbmw3Z2ZHZkQxNXBrMVc2dWt5LUhzaXZvY2tJNHBHRTZjMmZ6d1hkbGhOLURUZmJjNzBRUTlXRV9NUGc?oc=5",
+   "source": "기후에너지데이터뱅크</source",
+   "pub_time": "06:10"
   }
  ]
 }
