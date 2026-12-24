@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-24T20:06:24.777497+00:00",
- "run": 855,
+ "saved_at": "2026-12-24T22:06:31.826385+00:00",
+ "run": 857,
  "articles": [
   {
-   "keyword": "로봇",
-   "title": "르네사스, 인간형 로봇 반도체 시장 선점 나선다…일본 아톰과 맞손 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxUnJ6T2VEYV9WZjdVMkEyckwyUFQyUngtVnlBWUZmSEt1eWdBVU1qMWdjYzI2Vy1zNU5VYUtIQktkejB4dG41VjQzdnRvbHRCV1UyS09Va0RmUnBqUjl6U0NwZmcxeWc?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "04:30"
-  },
-  {
-   "keyword": "사이버보안",
-   "title": "GPT-6.2 Cyber, 64.8%로 GDPx Cyber 앞서: 태스크당 $45.80 - OrcaRouter",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UZElTNDFWMjRELTBGMHkwYnFLNk1PYkRWdThoWDJob2JlUVUtVmVlSHh1ZXlkYlhyWWFnR1pRTzh1SXVodWpVSFNrNWNxU0VBYk4xcnUzaXRpT0tUN2RBaC0tLUdHbzJ3bnBjTzZ4SjRoNVpVRXZ2TlRzcHY?oc=5",
-   "source": "OrcaRouter</source",
-   "pub_time": "04:20"
-  },
-  {
-   "keyword": "트럼프 대통령",
-   "title": "트럼프 \"칩 수출통제법에 서명할 것…거부권 행사 안 해\" - 연합뉴스TV",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jdl9NeEprZ3U3MkJxWDVSOUZzem4tbXVvX29jS1JJclBjWUtjU1JuSk1CTWxOc1d6eXc1VjdHTDBMbHFVY1N2YkpEUW5vX0pVM3BON0d2bXNBUDBhRV9xQkl4ME83Sk0?oc=5",
-   "source": "연합뉴스TV</source",
-   "pub_time": "03:36"
-  },
-  {
-   "keyword": "의료",
-   "title": "[건강포커스] \"안전한 의료 조언했던 AI, 환자 반박에 권고 철회\" - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wTWhMcEZPb04tYU5OcF80S01jdG03eVp1Qm5fN2htZXZ1Ty1EX2NmczZtcks4WWlXZlhPR1lKRjNGUklsRU5Qa2pqQk1WdGVkUUw1MEFPUzVYaXPSAWBBVV95cUxPa3FhNHlyQUhrTmJvQnlmelg1TW1UQ1EwS29UX3FGQ3BRZ1BYNzVCSFFnZmdKNGlzWFlKSHVJa3RqSUpDempNcENFaktObTFiUnlVWU5QQXFJSkdxRncyTzI?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "04:00"
-  },
-  {
-   "keyword": "반도체",
-   "title": "르네사스, 인간형 로봇 반도체 시장 선점 나선다…일본 아톰과 맞손 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxUnJ6T2VEYV9WZjdVMkEyckwyUFQyUngtVnlBWUZmSEt1eWdBVU1qMWdjYzI2Vy1zNU5VYUtIQktkejB4dG41VjQzdnRvbHRCV1UyS09Va0RmUnBqUjl6U0NwZmcxeWc?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "04:30"
+   "keyword": "삼성전자",
+   "title": "삼성전자 주주들 ‘새해 선물’ 받나…75조 주주환원에 쏠리는 눈 [줍줍리포트] - 서울경제",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16Z2ktWkZFeE10ckFaU1dvUjRDYWNjN01QUzYxdnBQaWVsdXN1dTNiRW9DV3N3X0c3Z3ZXT19MNjBISWdOZXdTcmlvNlpKSndoeEHSAVNBVV95cUxQVG9BYXNabmpjNTF2TjdDZlNNcE9rT3dqTTJqeGRwRk1YM0FfbTFXSmE1bkY1UGU2OHBYQkpMQk15bzlJaTd0MC1yRDA4ZnBqeFNOZw?oc=5",
+   "source": "서울경제</source",
+   "pub_time": "06:02"
   },
   {
    "keyword": "금",
-   "title": "비트코인 45%·금 16% 하락…S&amp;P500만 웃었다 - 블록미디어",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kRE5sa0tyYTNQeUdQSkZ0S0I3b2lXcmE0ZTBuQl9teG1HZEdpMjBMcW5ObFhaZV9haHlUc1Z1T1FSNmhiM20zWG14U3pwMEVzNWhSLWt6alA?oc=5",
-   "source": "블록미디어</source",
-   "pub_time": "04:36"
-  },
-  {
-   "keyword": "생성형 AI",
-   "title": "중국 생성형 AI 이용자 7억1100만 명, 쇼핑할 때 AI에 묻는 사람은 - 얼리어답터뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KdzFTcU1sNzVxVklLVXBfbmFSdVAtUXBqcFlOT1JCRUlIWEVqLWZ0OVJLQ2VxaXRMZVBxM0Utb05EMS1Idk5CeE5R?oc=5",
-   "source": "얼리어답터뉴스</source",
-   "pub_time": "04:36"
-  },
-  {
-   "keyword": "원전",
-   "title": "[뉴스룸에서] '답정너' 원전 공론화 - 한국일보",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hN3dfMGkwTHdMZERLNG1MR09zZE9ZWlhIVWhxVk1KQkUyVDN5YVBmeVliUXJBZkpET0xrYUx3ZmpKSTc4NW56aUFEN1RCZ0V0cFd2aVF1ZUVydEROekNNSW53UEEzNEVoWkd3SU530gFzQVVfeXFMT21pYkNSSk9wcnpKazV4eVNxQWtBOGxMUU4yNnBjWFJfRXJTc3hCM1VjR0J5eW81SVMtbGdfZFdqSERSSWZxZWRtZkx6aEh2MVMxVmQ5TzYwSUtna0N0cGNsQTJFeXd3MUVNeENhLW4xS3dhUQ?oc=5",
-   "source": "한국일보</source",
-   "pub_time": "04:30"
+   "title": "한 돈 100만원 넘던 금값 '뚝'…한은은 왜 13년 만에 금 사들였나 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wbklxRzgzamtOeDdwaUl1Q2pNWm0zQk81cndqcksxZFl6U1N0cUlVYWtacmF3LXhIT2RhaHNiQnVSTF9lUkxxOHFSazJzMS1NODVSU2tKRlZyY1p1SDRxUtIBeEFVX3lxTE53NnBuMFVtMkRTcUh0ajRnZHVJNDBKaVBQbmRyazlvX2YtMkhOSC04cm5yZDNrTkF5cjB4ckJmMmc5MXJ4WjJoc2VFdkh6U24zVkhHeHJ4azFSVmFIYThfSU1WLUVTbFN2dkxWUGdHSFB3bGRHaTZXVQ?oc=5",
+   "source": "뉴시스</source",
+   "pub_time": "06:00"
   },
   {
    "keyword": "전쟁",
-   "title": "산타가 전쟁 선전물이었다고? - 한겨레",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44S2NCZ3dORmtNV0EyVGExUDJBX05NVW5paE05OE50Qmt2LVpKRzc3dHVXTGxHNXlGN0FNUTQ1SGpGSEJWWXI5d21BYUtwLVV4bkZWS0FZQldXYWVmVDNsSGxLUjhKdw?oc=5",
-   "source": "한겨레</source",
-   "pub_time": "05:00"
+   "title": "[단독]\"없어서 못 먹어\" 사람들 줄 세우더니...트렌드 전쟁 승자는 두쫀쿠 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1eXpSM29lRERHMHRLZHpRNUNjblJYMzBYUmotUXJjRTgxZmpiTDU5dmRCMV93TzA5NEpyVzdpWnpubGNXTHl1UFBtdFg5OWt6OTBXY05SaGhwbURBU0ZOaWRQS0ZwWjl0d3fSAW9BVV95cUxOYWRXN1l4eW5QWHBQOGs4ZkRhUTNoOW5HdEVkV1N3cUhfTFpJSENpMFJNWk9FZ2xiWmFwS1g3LURqWENWYXc0Qmgtbkt2M3FoM0g0ZngtNHhDbDlXR1ZKdWhyMFRnSlk2T0Mwc2JmUTg?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "06:00"
+  },
+  {
+   "keyword": "피지컬 AI",
+   "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI' - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5scjZIWGR6SzRmZ3Y3d2hJS2VCeHFjYWtMTEo1enhYTXNNM05hV04tWHV3VWoxTjd3akhXZ3pkTHRLeFVFcjFqRkliWktjM0ZJRFJWbm1TMVZPeVk?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "06:01"
+  },
+  {
+   "keyword": "여행",
+   "title": "양산시, 일본 후쿠오카서 관광객 유치 나서…부산 연계 여행상품 제안 - 웅상뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XX2tTT2ZNUlZyZmNmYVVhdkZWNGxNVkFBb28wcEJRbGZ2dzliT3dCV3pWcTJCaktFWjdTQk1SdzBBZTRrTVBFYUxDNzNxaWRidzRWZUpR?oc=5",
+   "source": "웅상뉴스</source",
+   "pub_time": "06:39"
   },
   {
    "keyword": "AI 반도체",
-   "title": "AMD, 차세대 AI 반도체로 엔비디아 추격…2027년 데이터센터 경쟁 본격화 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM081UUJHaFpLbjRTekhXQ1B1bFR4eEZyRXFlUU03RWFLY3dMZmk3NEM4eFlBZVNmZ2ZaeXBxYzBRTkNBZHBwSmVBaldWc0paN1JnQU85NnhrbTFaVGZDcGFCUkNhaHM?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "04:12"
+   "title": "AI·반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서 - 서울신문",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IMTNDN2dPRU12UFpSM2hwX1NKTkpkdzFzbkFxNTFIV1NWbm1oRUxaU3pzU3hRT1VpVWNDSFF4RUIzdWN4cUR0bzBCVENPU0d3VGphVkZUU2U0WWRRWHdycnJvUGRMcWZBdTlzdHJYWnFNeDNpcXlTb2ZFUQ?oc=5",
+   "source": "서울신문</source",
+   "pub_time": "06:33"
+  },
+  {
+   "keyword": "네이버",
+   "title": "충북교육청, AI로 업무는 줄이고 수업은 다채롭게 : 네이버 블로그 - Naver Blog",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR204S2UxVDluaXRjUmhhOGg2bUVZR21ucWtodTM0LWhBOUR6bTJsZmlFUVhQalJueVFXamFGaDF2TWhVWmZVTHJJSWNBTG92NGlpUDM0TzVpZVk1SW5hWU14VUN6RnZHN3ZGX05jYVFkb2RXS1pmb3JPM0dhUFFqdXFDb3V4aUpfOXV4eDdHQQ?oc=5",
+   "source": "Naver Blog</source",
+   "pub_time": "05:45"
+  },
+  {
+   "keyword": "자율주행",
+   "title": "“꽤 능숙하게 잘 달려”… 기자가 타본 국내 첫 무인 자율주행택시 - 주간동아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FR3c1clJVbG00ckVYLW1IQS1GeHh4YXJoeThueVBxUFB1QzBQeVdEWE1ZbmdKR3BYcFVVekkzbzFDVnltX21zcHA2b1lRLVo5bl80NEdR?oc=5",
+   "source": "주간동아</source",
+   "pub_time": "07:00"
+  },
+  {
+   "keyword": "데이터 센터",
+   "title": "[깐깐해진 IT보험 ㊤] AI 시대 덩치 커진 IDC, 보험사는 문턱 높였다…배터리·UPS가 새 변수 - 디지털데일리",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FWW04ci1XSjU5SWxYNUk5RktlNVdUcHotdWkxUUdvMHBBb2Nsbkg5Uk40Zk8xS2dZakVnX2RnTkZRTWllYW1tdnRMTGlwMVpwMElGQTMwS2JyTlZ0UmEzQzFrcnY?oc=5",
+   "source": "디지털데일리</source",
+   "pub_time": "06:00"
+  },
+  {
+   "keyword": "방산",
+   "title": "‘4세 경영’ 막 올랐지만…바이오는 임상 난항·방산은 적자, 코오롱 이규호의 숙제 [비즈360] - 헤럴드경제",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrRXptLUpOeVpoVWVfc1FjenRDNFh0SGo1eDZydk1hLU94OUhEYW04N3JLZWhwYXdGdFZkbDlJcHdQUDlyclJCNUI5am1XeGY4Ulp0WFZ3?oc=5",
+   "source": "헤럴드경제</source",
+   "pub_time": "06:30"
   }
  ]
 }
