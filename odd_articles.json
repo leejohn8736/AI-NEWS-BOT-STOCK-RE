@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-24T14:06:44.305046+00:00",
- "run": 853,
+ "saved_at": "2026-12-24T20:06:24.777497+00:00",
+ "run": 855,
  "articles": [
   {
-   "keyword": "인공지능",
-   "title": "마벨, 맞춤형 AI 반도체로 승부…데이터센터 시장 공략 가속 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44R3dXelFpaHllV3dVVkRtN2ZYakdZN01WMUJpSHl0ZjA0dk1tVDVqMGNWNFlweGRhYU9rSmswUjFQOS12bHY2QUd5Q0drVnBTX1hjbWxoOVZzdHFxRHVhMFBYSjBRSE0?oc=5",
+   "keyword": "로봇",
+   "title": "르네사스, 인간형 로봇 반도체 시장 선점 나선다…일본 아톰과 맞손 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxUnJ6T2VEYV9WZjdVMkEyckwyUFQyUngtVnlBWUZmSEt1eWdBVU1qMWdjYzI2Vy1zNU5VYUtIQktkejB4dG41VjQzdnRvbHRCV1UyS09Va0RmUnBqUjl6U0NwZmcxeWc?oc=5",
    "source": "제민일보</source",
-   "pub_time": "21:47"
+   "pub_time": "04:30"
+  },
+  {
+   "keyword": "사이버보안",
+   "title": "GPT-6.2 Cyber, 64.8%로 GDPx Cyber 앞서: 태스크당 $45.80 - OrcaRouter",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UZElTNDFWMjRELTBGMHkwYnFLNk1PYkRWdThoWDJob2JlUVUtVmVlSHh1ZXlkYlhyWWFnR1pRTzh1SXVodWpVSFNrNWNxU0VBYk4xcnUzaXRpT0tUN2RBaC0tLUdHbzJ3bnBjTzZ4SjRoNVpVRXZ2TlRzcHY?oc=5",
+   "source": "OrcaRouter</source",
+   "pub_time": "04:20"
+  },
+  {
+   "keyword": "트럼프 대통령",
+   "title": "트럼프 \"칩 수출통제법에 서명할 것…거부권 행사 안 해\" - 연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jdl9NeEprZ3U3MkJxWDVSOUZzem4tbXVvX29jS1JJclBjWUtjU1JuSk1CTWxOc1d6eXc1VjdHTDBMbHFVY1N2YkpEUW5vX0pVM3BON0d2bXNBUDBhRV9xQkl4ME83Sk0?oc=5",
+   "source": "연합뉴스TV</source",
+   "pub_time": "03:36"
+  },
+  {
+   "keyword": "의료",
+   "title": "[건강포커스] \"안전한 의료 조언했던 AI, 환자 반박에 권고 철회\" - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wTWhMcEZPb04tYU5OcF80S01jdG03eVp1Qm5fN2htZXZ1Ty1EX2NmczZtcks4WWlXZlhPR1lKRjNGUklsRU5Qa2pqQk1WdGVkUUw1MEFPUzVYaXPSAWBBVV95cUxPa3FhNHlyQUhrTmJvQnlmelg1TW1UQ1EwS29UX3FGQ3BRZ1BYNzVCSFFnZmdKNGlzWFlKSHVJa3RqSUpDempNcENFaktObTFiUnlVWU5QQXFJSkdxRncyTzI?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "04:00"
+  },
+  {
+   "keyword": "반도체",
+   "title": "르네사스, 인간형 로봇 반도체 시장 선점 나선다…일본 아톰과 맞손 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxUnJ6T2VEYV9WZjdVMkEyckwyUFQyUngtVnlBWUZmSEt1eWdBVU1qMWdjYzI2Vy1zNU5VYUtIQktkejB4dG41VjQzdnRvbHRCV1UyS09Va0RmUnBqUjl6U0NwZmcxeWc?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "04:30"
+  },
+  {
+   "keyword": "금",
+   "title": "비트코인 45%·금 16% 하락…S&amp;P500만 웃었다 - 블록미디어",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kRE5sa0tyYTNQeUdQSkZ0S0I3b2lXcmE0ZTBuQl9teG1HZEdpMjBMcW5ObFhaZV9haHlUc1Z1T1FSNmhiM20zWG14U3pwMEVzNWhSLWt6alA?oc=5",
+   "source": "블록미디어</source",
+   "pub_time": "04:36"
+  },
+  {
+   "keyword": "생성형 AI",
+   "title": "중국 생성형 AI 이용자 7억1100만 명, 쇼핑할 때 AI에 묻는 사람은 - 얼리어답터뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KdzFTcU1sNzVxVklLVXBfbmFSdVAtUXBqcFlOT1JCRUlIWEVqLWZ0OVJLQ2VxaXRMZVBxM0Utb05EMS1Idk5CeE5R?oc=5",
+   "source": "얼리어답터뉴스</source",
+   "pub_time": "04:36"
+  },
+  {
+   "keyword": "원전",
+   "title": "[뉴스룸에서] '답정너' 원전 공론화 - 한국일보",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hN3dfMGkwTHdMZERLNG1MR09zZE9ZWlhIVWhxVk1KQkUyVDN5YVBmeVliUXJBZkpET0xrYUx3ZmpKSTc4NW56aUFEN1RCZ0V0cFd2aVF1ZUVydEROekNNSW53UEEzNEVoWkd3SU530gFzQVVfeXFMT21pYkNSSk9wcnpKazV4eVNxQWtBOGxMUU4yNnBjWFJfRXJTc3hCM1VjR0J5eW81SVMtbGdfZFdqSERSSWZxZWRtZkx6aEh2MVMxVmQ5TzYwSUtna0N0cGNsQTJFeXd3MUVNeENhLW4xS3dhUQ?oc=5",
+   "source": "한국일보</source",
+   "pub_time": "04:30"
+  },
+  {
+   "keyword": "전쟁",
+   "title": "산타가 전쟁 선전물이었다고? - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44S2NCZ3dORmtNV0EyVGExUDJBX05NVW5paE05OE50Qmt2LVpKRzc3dHVXTGxHNXlGN0FNUTQ1SGpGSEJWWXI5d21BYUtwLVV4bkZWS0FZQldXYWVmVDNsSGxLUjhKdw?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "05:00"
   },
   {
    "keyword": "AI 반도체",
-   "title": "마벨, 맞춤형 AI 반도체로 승부…데이터센터 시장 공략 가속 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44R3dXelFpaHllV3dVVkRtN2ZYakdZN01WMUJpSHl0ZjA0dk1tVDVqMGNWNFlweGRhYU9rSmswUjFQOS12bHY2QUd5Q0drVnBTX1hjbWxoOVZzdHFxRHVhMFBYSjBRSE0?oc=5",
+   "title": "AMD, 차세대 AI 반도체로 엔비디아 추격…2027년 데이터센터 경쟁 본격화 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM081UUJHaFpLbjRTekhXQ1B1bFR4eEZyRXFlUU03RWFLY3dMZmk3NEM4eFlBZVNmZ2ZaeXBxYzBRTkNBZHBwSmVBaldWc0paN1JnQU85NnhrbTFaVGZDcGFCUkNhaHM?oc=5",
    "source": "제민일보</source",
-   "pub_time": "21:47"
-  },
-  {
-   "keyword": "보안",
-   "title": "미래에셋자산운용, ‘AI 사이버보안 ETF’ 2000억원 넘어...3주 만에 두 배 - 비즈월드",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wYjNRY05xdy1NUHpJYVpfX05VblRnalFfcWR5VmxFaDM4elVESHB5cld3TV9hQkdPM3U5QkFzR2RzdGlvUnQtMFZ5c3RSN21xcHlKZWtTWkNvb1JlcGN2NmRRSjZDRVZGVXc?oc=5",
-   "source": "비즈월드</source",
-   "pub_time": "21:42"
-  },
-  {
-   "keyword": "석유",
-   "title": "14차 석유 최고가격 동결... 휘발유 리터당 1724원 - 도농라이프타임즈",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jbVEtOFhrZXp4eTNKcHp1NzRYX09sNThlVnVtN2Eyb3RPZERkeWpjb3ctNWNYVVRVbVdqMld4Ul9ya3FWakFwWG1MWTQ4SGlHczVFT1k1UWgxSXlyeDJHT2lUMmdrejFXelZDQg?oc=5",
-   "source": "도농라이프타임즈</source",
-   "pub_time": "21:53"
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "스페이스X, 엔비디아, 메타, 바이오젠 外 - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFNkJoRFJCV0poLVgtX0EtdkdpNS1yOVUweWhNd3ZmalJQOWlyaGJiZ0k5V3o3dFNja3hzQjU3RWhHZFhIMHJTZ1diR3VXTXVPQXZ2QmFlc05sb0xrY0g2dWsyLXlPZHpzb1V2M2lXQUJHbUk?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "22:11"
-  },
-  {
-   "keyword": "금리",
-   "title": "스카이(SKY), ‘유의 해제’ 넘어 지배구조 대수술…26일 금리제어·2,500만 달러 표결 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GSGZ5eFd5US1XSHdHZjE3U0Rlc1ZYN1psZmhkYl9OdWVFbTI4enF0RHhGME8xSElFbHZoTkQyLUg3Rk1NSjBPeWR2ODJfb003cFJvRVoxYXFqUTBsT1JRVTYzbzBFMTQ?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "22:24"
-  },
-  {
-   "keyword": "부동산",
-   "title": "보령, 30년 넘은 원남동 사옥 떠나나…'이전설' 솔솔 - 데일리팜",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBra0hUMVhwaXNwQjVYQ2wwcmUxeWl5LUpwdHZFS3pROUpoenVPZnM2UDF5dDJ4VnQ1OHpkN0pPeE1aQXdXMm5CaHZYZkRzWE5qZzRJc3JR?oc=5",
-   "source": "데일리팜</source",
-   "pub_time": "22:40"
-  },
-  {
-   "keyword": "유가",
-   "title": "비트코인, 유가 하락·기술주 반등에 4만8000달러 돌파｜Global Money Club - 중앙일보",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aOXRtT3Qyc0tMTHJMeElkM3lMY3k5ZFRrNVBXbVFJUmtvNXRJUEpmTmMwY2FsMlE0bGhnRGFrcVNScGVtZ19ZZ3Z0YW9oeVpkTmNrR0ZaV0hnT0U?oc=5",
-   "source": "중앙일보</source",
-   "pub_time": "22:37"
-  },
-  {
-   "keyword": "SK하이닉스",
-   "title": "SK하이닉스 100억달러 펀드, 삼성은 계열사에 맡기는데 하이닉스는 왜 외부운용사에 - 더 이코노미",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81bTlXYW96TVFMUnRWQ25RdHQ1VnhQVGJSMHdnOUJPb1FrT1JTamFiYUhrY0VRekFLbU1kdl9ENVJQdmpYaXJ6NnYta0QxWk9xMERaNkFleGxtSDhZSktQQ25GRjBFeGtlSGtzVFZkWdIBc0FVX3lxTE5INDdScjFwMmRROUFrc0lmMkkzSWNXSDZVNjY5REduTjJxbjRHUk5nR1E5SnJCUmhhVERlWDM1bkpqalJuZ0hENHViUTVJUDVzZk1NM1MwdUE4WTlaN3RhS1dSb1o2ZVNMVWFrY1BqeVpQbTA?oc=5",
-   "source": "더 이코노미</source",
-   "pub_time": "21:54"
-  },
-  {
-   "keyword": "여행",
-   "title": "[단독] 신혼여행 간 직원에게 \"경위서 내라\"…'직장 내 괴롭힘' 과태료 받은 한국교육시설안전원 허성우 이사장 해임안 의결 - JTBC",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UM21rSmJWZHB3OUFqZGk5MmY0d0s4M1FxOUZtWlhOMkdnQnZZNUZSVUYyemdsdE9QSEdRMHdRdm9RODlrZzBXWWRiNEdSblRaM2RIYw?oc=5",
-   "source": "JTBC</source",
-   "pub_time": "22:40"
+   "pub_time": "04:12"
   }
  ]
 }
