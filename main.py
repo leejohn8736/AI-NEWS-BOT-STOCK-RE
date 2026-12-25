@@ -26,10 +26,12 @@ IS_TEST = RUN_MODE in ("odd", "even")
 # Gemini: 위에서부터 차례로 시도. 모델 이름은 자주 바뀌니 오류(404)가 나면 여기만 고치세요.
 GEMINI_MODELS = ['gemini-3.8-flash', 'gemini-3.6-flash']
 GEMINI_RETRIES = 3          # 503(서버 바쁨)일 때 같은 모델을 최대 몇 번 시도할지
-GEMINI_TIMEOUT_MS = 60000   # Gemini 1회 호출 최대 대기 시간 (밀리초, 60초)
+GEMINI_TIMEOUT_MS = 150000  # Gemini 1회 호출 최대 대기 시간 (밀리초, 150초) - 60초는 짧아서 504가 났음
+GEMINI_THINKING_LEVEL = "low"  # 답변 전 '깊은 생각' 단계를 낮춰 속도를 높임 (끄려면 "" 로 비우세요)
 GEMINI_AUTO_EXTRA = 3       # 위 목록이 모두 실패하면 계정에서 쓸 수 있는 flash 모델을 자동으로 최대 몇 개 더 시도할지
-OPENROUTER_AUTO_COUNT = 3   # OpenRouter 무료 모델을 자동으로 몇 개까지 시도할지
+OPENROUTER_AUTO_COUNT = 5   # OpenRouter 무료 모델을 (제공사가 서로 다른 것으로) 자동으로 몇 개까지 시도할지
 OPENROUTER_TIMEOUT = 45     # OpenRouter 1회 호출 최대 대기 시간 (초)
+OPENROUTER_RETRY_WAIT = 4   # OpenRouter가 429(잠시 제한)일 때 한 번 더 시도하기 전 대기 시간 (초)
 # OpenRouter 모델을 직접 정하고 싶으면 환경 변수 OPENROUTER_MODEL에 쉼표로 적으세요 (비우면 자동 선택)
 
 # 시간 상한 (워크플로 15분 제한 안에서 끝나도록)
@@ -371,15 +373,33 @@ def build_prompt(articles_list):
 """
 
 
+def build_gemini_config():
+    """답변이 오래 걸리는 '깊은 생각' 단계를 낮춰 시간 초과(504)를 줄임. 쓸 수 없는 환경이면 None"""
+    if not GEMINI_THINKING_LEVEL:
+        return None
+    try:
+        return types.GenerateContentConfig(
+            thinking_config=types.ThinkingConfig(thinking_level=GEMINI_THINKING_LEVEL)
+        )
+    except Exception:
+        return None
+
+
 def call_gemini(client, model_name, prompt, deadline):
-    """Gemini 호출. 503(서버 바쁨)이면 잠깐 쉬었다가 다시 시도, 404 등은 바로 포기.
+    """Gemini 호출. 503(서버 바쁨)이면 잠깐 쉬었다가 다시 시도, 404/429/504 등은 바로 다음 모델로.
     deadline(시각)을 넘기면 더 시도하지 않음"""
-    for attempt in range(1, GEMINI_RETRIES + 1):
+    config = build_gemini_config()
+    attempt = 0
+    while attempt < GEMINI_RETRIES:
         if time.time() > deadline:
             print(f"⏱️ AI 시간 예산 초과, 모델 {model_name} 시도를 중단합니다.")
             return None
+        attempt += 1
         try:
-            response = client.models.generate_content(model=model_name, contents=prompt)
+            if config is not None:
+                response = client.models.generate_content(model=model_name, contents=prompt, config=config)
+            else:
+                response = client.models.generate_content(model=model_name, contents=prompt)
             if response and response.text:
                 return response.text
             print(f"⚠️ 모델 {model_name}: 빈 응답")
@@ -387,6 +407,21 @@ def call_gemini(client, model_name, prompt, deadline):
         except Exception as e:
             msg = str(e)
             print(f"⚠️ 모델 {model_name} 호출 실패 ({attempt}/{GEMINI_RETRIES}): {mask_sensitive_info(msg)}")
+
+            # 이 모델이 '생각 단계 설정'을 거부하면(400) 설정 없이 바로 다시 시도 (시도 횟수에는 넣지 않음)
+            if config is not None and ("400" in msg or "INVALID_ARGUMENT" in msg):
+                print("   ↩️ 생각 단계 설정 없이 다시 시도합니다.")
+                config = None
+                attempt -= 1
+                continue
+
+            if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
+                print("   ⛔ 사용 한도가 찬 모델입니다. 다음 모델로 넘어갑니다.")
+                return None
+            if "504" in msg or "DEADLINE_EXCEEDED" in msg:
+                print("   ⛔ 시간 안에 답이 안 끝났습니다. 다음 모델로 넘어갑니다.")
+                return None
+
             is_busy = ("503" in msg) or ("UNAVAILABLE" in msg)
             if is_busy and attempt < GEMINI_RETRIES:
                 wait = 5 * attempt
@@ -397,12 +432,20 @@ def call_gemini(client, model_name, prompt, deadline):
     return None
 
 
+def _model_version(name):
+    """모델 이름 속 첫 숫자(버전)를 숫자로 바꿈. 예: gemini-3.7-flash -> 3.7"""
+    nums = re.findall(r"\d+(?:\.\d+)?", name)
+    return float(nums[0]) if nums else 0.0
+
+
 def get_gemini_models(client):
     """지정한 모델 + 계정에서 실제로 쓸 수 있는 flash 모델을 자동으로 추가 (모델마다 하루 한도가 따로 있음)"""
     models = list(GEMINI_MODELS)
     try:
+        # omni/preview/exp 계열은 무료 한도가 0인 경우가 많아 제외
         bad = ("image", "tts", "live", "audio", "embed", "native", "robotics",
-               "computer", "vision", "imagen", "veo", "gemma", "learnlm")
+               "computer", "vision", "imagen", "veo", "gemma", "learnlm",
+               "omni", "preview", "exp")
         found = []
         for m in client.models.list():
             name = (getattr(m, "name", "") or "").replace("models/", "")
@@ -413,7 +456,7 @@ def get_gemini_models(client):
                 continue
             if name not in models:
                 found.append(name)
-        found.sort(reverse=True)  # 이름이 큰(최신) 모델부터
+        found.sort(key=lambda n: (_model_version(n), n), reverse=True)  # 버전 숫자가 큰(최신) 모델부터
         models += found[:GEMINI_AUTO_EXTRA]
         print(f"🔎 Gemini 시도 순서: {models}")
     except Exception as e:
@@ -422,7 +465,8 @@ def get_gemini_models(client):
 
 
 def get_openrouter_models():
-    """OpenRouter에서 지금 쓸 수 있는 무료 텍스트 모델을 자동으로 고름 (직접 지정하면 그것을 우선 사용)"""
+    """OpenRouter에서 지금 쓸 수 있는 무료 텍스트 모델을 자동으로 고름 (직접 지정하면 그것을 우선 사용)
+    별칭(~로 시작)은 같은 모델이 중복되므로 빼고, 제공사가 서로 다른 모델을 골라 한쪽이 막혀도 다른 쪽으로 넘어가게 함"""
     manual = (os.environ.get("OPENROUTER_MODEL") or "").strip()
     if manual:
         return [m.strip() for m in manual.split(",") if m.strip()]
@@ -435,9 +479,13 @@ def get_openrouter_models():
         with urllib.request.urlopen(req, timeout=20) as resp:
             data = json.loads(resp.read().decode('utf-8'))
 
+        all_ids = set()
         free_models = []
         for m in data.get("data", []):
             model_id = m.get("id", "")
+            all_ids.add(model_id)
+            if model_id.startswith("~"):
+                continue
             pricing = m.get("pricing") or {}
             modality = (m.get("architecture") or {}).get("modality", "")
             is_free = str(pricing.get("prompt")) == "0" and str(pricing.get("completion")) == "0"
@@ -448,7 +496,21 @@ def get_openrouter_models():
                 free_models.append((m.get("context_length") or 0, model_id))
 
         free_models.sort(reverse=True)  # 문맥 길이가 큰 모델부터
-        chosen = [mid for _, mid in free_models[:OPENROUTER_AUTO_COUNT]]
+        chosen = []
+        seen_providers = set()
+        for _, mid in free_models:
+            provider = mid.split("/")[0]
+            if provider in seen_providers:
+                continue
+            seen_providers.add(provider)
+            chosen.append(mid)
+            if len(chosen) >= OPENROUTER_AUTO_COUNT:
+                break
+
+        # OpenRouter가 목록에 무료 자동 선택 모델(openrouter/free)을 제공하면 마지막 예비로 추가
+        if "openrouter/free" in all_ids and "openrouter/free" not in chosen:
+            chosen.append("openrouter/free")
+
         print(f"🔎 OpenRouter 무료 모델 자동 선택: {chosen}")
         return chosen
     except Exception as e:
@@ -511,15 +573,23 @@ def generate_ai_integrated_report(articles_list):
             if time.time() > deadline:
                 print("⏱️ AI 시간 예산 초과, OpenRouter 시도를 중단합니다.")
                 break
-            try:
-                text = call_openrouter(prompt, model_name)
-                if text:
-                    print(f"✅ AI 생성 성공: OpenRouter {model_name}")
-                    return text
-                print(f"⚠️ OpenRouter {model_name}: 빈 응답")
-            except Exception as e:
-                print(f"⚠️ OpenRouter {model_name} 호출 실패: {mask_sensitive_info(str(e))}")
-                time.sleep(1)
+            for attempt in (1, 2):
+                try:
+                    text = call_openrouter(prompt, model_name)
+                    if text:
+                        print(f"✅ AI 생성 성공: OpenRouter {model_name}")
+                        return text
+                    print(f"⚠️ OpenRouter {model_name}: 빈 응답")
+                    break
+                except Exception as e:
+                    msg = str(e)
+                    print(f"⚠️ OpenRouter {model_name} 호출 실패 ({attempt}/2): {mask_sensitive_info(msg)}")
+                    # 429(잠시 제한)는 잠깐 쉬었다가 한 번만 더 시도
+                    if "429" in msg and attempt == 1 and time.time() < deadline:
+                        print(f"   ⏳ {OPENROUTER_RETRY_WAIT}초 뒤 한 번 더 시도합니다.")
+                        time.sleep(OPENROUTER_RETRY_WAIT)
+                        continue
+                    break
     else:
         print("⚠️ OPENROUTER_API_KEY가 비어 있어 OpenRouter를 건너뛰었습니다.")
 
@@ -815,7 +885,7 @@ def main():
     ai_content = generate_ai_integrated_report(articles)
 
     if not ai_content:
-        send_telegram_msg(f"⚠️ <b>[AI 일시 장애 ({run_label})]</b>\n이번 짝수 회차 브리핑은 건너뜁니다. 다음 회차에 다시 시도합니다.")
+        send_telegram_msg(f"⚠️ <b>[AI 일시 장애 ({run_label})]</b>\n이번 짝수 회차 브리핑은 건너뜁니다. 다음 홀수 회차에 새 기사가 이어서 발송됩니다.")
         print("⚠️ AI 생성 실패로 짝수 브리핑을 건너뛰었습니다.")
         return
 
