@@ -1,4 +1,4 @@
-#  AI-NEWS-BOT-STOCK-RE  
+#  AI-NEWS-BOT-STOCK-RE  ( 1차 홀수 기사,  2차 짝수 브리핑 ) 
 
 ## 1 회 차에 기사 발송후  2회 차에  주도주 수혜주 파생주 발송
 
