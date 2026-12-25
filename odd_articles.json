@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-25T00:06:29.717864+00:00",
- "run": 859,
+ "saved_at": "2026-12-25T02:06:37.901095+00:00",
+ "run": 861,
  "articles": [
   {
-   "keyword": "생성형 AI",
-   "title": "예보, 생성형 AI 안내 서비스 '예솜AI' 출시 - 아주경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9neXlRZmlsWDhzS3RkTTRXbFd6R0x1aUd1OXg4WmtFMk4xeTM3cnY0SnlWdnJFR2FZbDlINzh4d1AteGtaYU9uMThxRXlzd0lOYXpSVFNZWjFxZw?oc=5",
-   "source": "아주경제</source",
-   "pub_time": "08:00"
+   "keyword": "인공지능",
+   "title": "내년 AI 투자 둔화냐 질주냐…엇갈리는 월가 전망 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0NDdpbUREbUxzX0N3TnZ4MG9iRFIzV0ZWUmJRWmNqR3AtcHBxSTY5RVZtRDRFSC0ybUM3NDRZaUREODRNNWRORHZwdG82akJtRjhta0QwN1NsZTjSAWBBVV95cUxOYXJEOHZJZGxlNVVMUXgzWERyT2c1aWw5MnkyVVIwbjl6UTVxandFdGQ4YkVHMmNXZnZQWDNNM0xUQkZJakJrMHl5RXRURGZPYW5sYXNXcUd6WDBoTHl1TGo?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "10:47"
   },
   {
-   "keyword": "부동산",
-   "title": "올해 대구 부동산 미분양 감소·입주물량 급감…\"구조 변화\" 예고 - 뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41RGdRS1lmN2VvMHdsaTJXcVV5elRScHQ5MDM2d3dOYTlRTkhSdFI2dkFEUEhTbWUzZzg2SU4zR1V0X2RCQ2xxSDVoMmQ1aEU0QkZ4S1FtbGFWaUgxLWdJ?oc=5",
-   "source": "뉴스1</source",
-   "pub_time": "08:30"
+   "keyword": "보안",
+   "title": "해킹 코드 6천원에 13분이면 됐다…AI가 연 치명적 ‘보안 악몽’ - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hOGYzcTlSTTVPaXJxQ0stV2hlOG4zUklOQk90c3d5SUZVSnJTU0NOajJuREZ1UlExWWlISHd3c0N2bTVBQ2RITGFhem5HR1RMTnhPbFIxd0ZVQ0trb05oeA?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "09:47"
   },
   {
-   "keyword": "AI",
-   "title": "\"몰카 촬영 너무 쉽다”…네덜란드, 메타 AI글래스 판매금지 - 지디넷코리아",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkdHZEX2xwM2J5QkZpcnNXRnFXWHdMeXZxVHNLek8yb2RUWmRTWjRnMFA1eHJpdFRaTk5YUmU2MUZEUHlpYVo2Q0NoOHpiUDJIV0V0OVhR?oc=5",
+   "keyword": "로봇",
+   "title": "'CES 2027', 로봇 분야 참가기업 2배 이상 증가…휴머노이드 기술 경쟁에서 양산·부품 공급망 경쟁으로 확산 - 로봇신문",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93elV6YmFBNEZ5VjBwRHNBY21yWWdRbDk1d1JMMDV1bkVHZU9XMzZ1cWtINXVTR3lfMGJBUzF5VU5YaEtfdTVFMkhPbzR0TGx1cTdqRmRqSzBaeWZMZmtwNXdpcXlLRnF5UGFHRg?oc=5",
+   "source": "로봇신문</source",
+   "pub_time": "10:54"
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "VC 투자자 터스크... 엔비디아, 새로운 CEO 필요·젠슨 황 퇴진해야 - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Walgzd3hvOXRnZ2tqUTNTQmtoSkhaSGN5dUZRcTlrLVBHV0cwWEZOXy1VM3NzUVAzektpZlhxZFBjazZNV0JpZWhpaFNNTkFFZ19aMzZIbzQ5QQ?oc=5",
+   "source": "파이낸셜뉴스</source",
+   "pub_time": "10:47"
+  },
+  {
+   "keyword": "자율주행",
+   "title": "테슬라, 사이버캡 첫 개인 고객 인도…구매자 집까지 자율주행 - 스타트업레시피",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IdG5QUzRrQi1sTzlWdUNSNk80WE84LTNzejVhZXFjN0NtcFkxcXZ0VkRxNHhMTFdza3dkY2w2el9YSzM3dnNFbHFYc3pvLUR6UnRFdklqTmxkQUt0RVE?oc=5",
+   "source": "스타트업레시피</source",
+   "pub_time": "10:00"
+  },
+  {
+   "keyword": "카카오",
+   "title": "카카오게임즈, '도깨비의세계' 새해 로드맵 공개…1월 '일상초월' 업데이트 예고 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zU1NodW9FRG5JSFpNQTNETExRODdndXBtVWxOdmJIcldLeTlRSC02dDhuWTVoMHRraXZ4YkVtUjkydTBLSlEzNUpvU3M5Zi0wX0Vvd0xB?oc=5",
    "source": "지디넷코리아</source",
-   "pub_time": "07:45"
+   "pub_time": "10:17"
   },
   {
-   "keyword": "네이버",
-   "title": "방한객 2000만 시대 … 네이버, 지도 앞세워 외국인 소비 잡는다 - 뉴데일리 경제",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjZDNOREhOelpGdjNJRkdZSDBfd09veDJNYlltNjBWM2lNNU9zWXRtcVBsTUFXeFhhazBoNnFranpqNGc1b2RrNjlGMVg5QlBtWGc4dHFsRkNKVE5DYkktelJ5ZHh0c1ZqWUFKR1VfdzVKbVpzSWlVcUdUZ9IBgAFBVV95cUxPLTJDQ3dCdnY4UTJlUGRFMWxuX2p5bldGNEc5M0paOGlRQ3lyVXhSUGM2YjFDMF96WmRwNEZVV3RHRDlCUXhOTDk4WkFrc2g0ZU16VTJSR29za0NCVDdQQXFzM2cwTlVld3NoMmVYdjJjaUx1aDZENWRZSEhVbW5wZw?oc=5",
-   "source": "뉴데일리 경제</source",
-   "pub_time": "08:00"
+   "keyword": "트럼프 대통령",
+   "title": "트럼프 \"반도체 통제법 세부사항 대통령에 달려\" - 연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51UkdMUUplQkM5c0d5YzdCTjRZWlpsVXV0UUFGS1ZjeW9lcXhfcDZOZW1BUThVZ2NGZkltdHQ5MkJmamRYR1hpU2I5czE4VkhySlpBbDdIS2UzN2V1bzdSTXdyT25oNDg?oc=5",
+   "source": "연합뉴스TV</source",
+   "pub_time": "10:37"
   },
   {
-   "keyword": "외교",
-   "title": "외교부 수입규제대책반, '알기쉬운 EU의 수입규제' 발간 - SPN 서울평양뉴스",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tbkV6b0pQMm1GUzNLdzd6cnZNMDBTSS01TG5hOEtlYjB0VTlZTE50RkRfcnRLLVZUaWczclFlSHZPQXBES2xxSUlKOUF6YXYtY0JQU2pXcE96ZE5HT01kNTBiWFlUMjZmRVo4?oc=5",
-   "source": "SPN 서울평양뉴스</source",
-   "pub_time": "07:41"
+   "keyword": "토큰",
+   "title": "보이저, 자금난에 사업 종료…토큰 사전판매 환불 없다 - 블루밍비트",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YSFJvNFV5a21zMjZicFJucFNCZ2xuR1BKbGdtUUp5NUR1RUZRRlJ5NEJEYkN5SWlnX0pKZ0ExZHFkNkd3RXRRX05oQzFSQjRf?oc=5",
+   "source": "블루밍비트</source",
+   "pub_time": "10:14"
   },
   {
-   "keyword": "전쟁",
-   "title": "신천지 도마지파, 6.25 학도병의 증언으로 되새긴 전쟁의 참상 - 천지일보",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYaGZFbFp3NG83SXZxclRkX3ZPOGV1cHBDazhNS0c4WVdpNFRxU0RTdmV4WmM5T1lrM1FsUWJFU1Y3SFBzTWVHN3dmSnI0UkdibnVSZTNoQko4eXMta3BHcktFMzF3RHJsdGc?oc=5",
-   "source": "천지일보</source",
-   "pub_time": "08:52"
+   "keyword": "의료",
+   "title": "화성특례시, ‘제9기 지역보건의료계획’ 최종보고회 개최 &gt; 뉴스 - 더코리아",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LdkJFc0NkVENXN09aOXR6NUlJdEJIRUhGVGR4YS12andsRTR0S3FJMUVLOTlhTGZGQms1ODB5V0FFYmhuN2Vabnl3NA?oc=5",
+   "source": "더코리아</source",
+   "pub_time": "10:44"
   },
   {
-   "keyword": "사이버보안",
-   "title": "AI 시대 방어도 상시 검증해야…노릭, 자율형 보안 플랫폼 ‘세이블’ 공개 - 뉴스탭",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CZ3JkZ0gxdU54RWtJS0l5Rm5OcGh3bWtHZlNfNW1SSGVwUzBLM1BqeHFhdEhlcGpsbVV1VUJXcnJKWlBvNGRtTXBMWHQxRTNUUVRySVUzZnk0Q1lTTkVRUmFkUXVybTk0NWIyRA?oc=5",
-   "source": "뉴스탭</source",
-   "pub_time": "07:47"
-  },
-  {
-   "keyword": "현대차",
-   "title": "현대차그룹, 올해 美 판매 190만대 첫 돌파 전망…4년 연속 최다 경신 - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzSlFCWVFwNEtzMjJBOWw4OFBkVEFGenJEd085NWJxN1VFT215UzhNa3cwOTBRT0IwQWxkR2p5WEhYb1hOZHV0UVVyXzE1QQ?oc=5",
-   "source": "전자신문</source",
-   "pub_time": "07:52"
-  },
-  {
-   "keyword": "게임",
-   "title": "게임 이용률 50%선 무너졌다…K게임, PC·콘솔서 활로 모색 - 디지털데일리",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YSEl3UWN0U2lnN3N3WUJaWEltdG9ncDRlNG1CN1lzaU1UMnJEMHpSNk1tTzRTY0dERUhVNE1sUjhBZXl0dHlOWmpGbFVmX2YwVjJITTJkWGQ3ZjlvS0M1LUJrMlM?oc=5",
-   "source": "디지털데일리</source",
-   "pub_time": "09:00"
-  },
-  {
-   "keyword": "비트코인",
-   "title": "크라켄 랩트비트코인(kBTC), 에이브 상장 관문 ‘타임락’…무제한 발행 권한·브리지 틈새 지적 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tOEtsV2VMS2pzcjAtMnhtQjdSYllxc21hb3pvMzNvSnA1ai1CR25CWmV6ZU02T3V2cFBrTk81NUxVNjhiU083Yy1US3VuZGZ5bTBxOVJyOWxHZVUtVWpVWDQzZEJtelk?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "08:24"
+   "keyword": "해킹",
+   "title": "해킹 코드 6천원에 13분이면 됐다…AI가 연 치명적 ‘보안 악몽’ - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hOGYzcTlSTTVPaXJxQ0stV2hlOG4zUklOQk90c3d5SUZVSnJTU0NOajJuREZ1UlExWWlISHd3c0N2bTVBQ2RITGFhem5HR1RMTnhPbFIxd0ZVQ0trb05oeA?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "09:47"
   }
  ]
 }
