@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-25T14:06:26.597240+00:00",
- "run": 873,
+ "saved_at": "2026-12-25T20:06:28.428747+00:00",
+ "run": 875,
  "articles": [
   {
-   "keyword": "네이버",
-   "title": "네이버클라우드, 사이버 공격에 고객사 관리자 정보 일부 유출 - 서울경제TV",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JT1J0RGczZnE3QjdZbWQ5ZGlEbFhwV3laOURXRFEyR1NaMVJNUUEyWVlWOGc0aWFCekFjS1NRcGYxS0MxVjAyUVJyZkM5Ql9ubWdQVllKMGJIRjZUVGNJSERNREo?oc=5",
-   "source": "서울경제TV</source",
-   "pub_time": "22:29"
-  },
-  {
-   "keyword": "반도체",
-   "title": "中 관영매체 “美 반도체 수출통제, 기술혁신의 디딤돌 될 것” - 매일일보",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByS19SS2dTdGd1YkhiM0tpSjB6eWFib0FfUmZpSTVXcUlrb3FldmN5Y2tFLW40Mm1MUVJ2d2xvcmxBY1V6clJqenQ3OFBJSlpmYWNPSXhTNkl0VE9GMU91U0NScHQ?oc=5",
-   "source": "매일일보</source",
-   "pub_time": "21:43"
-  },
-  {
-   "keyword": "사이버보안",
-   "title": "[기획분석]‘막는데 5개월, 뚫는데 반나절’… AI 해킹 시대, 방어의 무게중심이‘코드’로 옮겨간다 - www.sisaworld.kr",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xaUFudWhmRWo3ZVBMcnA2dE9PLWRkcldYMUM3MEJwY0stTjFnSGJKazFfS25nak9MVWdRSDltRjlsS0tPVFhWX3lRMDB5YmZuTWlFUlliZGZuT2l1NGhFZDZtRGgtb0ZFaFE?oc=5",
-   "source": "www.sisaworld.kr</source",
-   "pub_time": "22:32"
-  },
-  {
-   "keyword": "해킹",
-   "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출 - 보안뉴스",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zNVRkaXpHTkllOEdGOXVwbjlvRmxxTV9sVjBESXE5ZzB6QTB0Y1FpeklFSGkyNkFraVFXQnpESm9JZnBwZ2hLTF9faW5jb0x2VnlIVDk2eEprZktkNVpjd0ozNVZpYmxsYlpB?oc=5",
-   "source": "보안뉴스</source",
-   "pub_time": "22:41"
-  },
-  {
-   "keyword": "인공지능",
-   "title": "“반도체 개발하랬더니 키스하고 사랑 나누더니”…합동결혼식까지 올린 AI - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55anExbzZBSkJETkNYTzY3RVA2U0JCSzRfTUY2MS1mVzRvb0JtOTlrc2lhc3B2amtQeHFxRWZocG9faFRZMDA0aVlGNXdvQQ?oc=5",
-   "source": "매일경제</source",
-   "pub_time": "21:52"
-  },
-  {
-   "keyword": "데이터 센터",
-   "title": "美 원격 AI칩 통제에 동남아 데이터센터 260억 달러 지연·취소 - https://www.sisaworld.kr/",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sZkd2MVdYLVFuclVKS3ZZbEV5ZUMtLXpQT2RvVG9ETHozYTRkaWZmUkhyOWtGNm5KelZmQnY2WW1oMTNpYkNfamxmSWlfbVJZN3RDVUlHMHFya0Y3YTBCMGRhU0tIRUJqb2c?oc=5",
-   "source": "https://www.sisaworld.kr/</source",
-   "pub_time": "21:39"
-  },
-  {
-   "keyword": "남북",
-   "title": "정선군, 남북9축 고속도로 정선 구간 반영 추진 - G1방송",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zbHRrNkM4RFdSQWJnUzNHRkt4eFFsOV9pV0xka3VJRUdoaWM3RU53RUxEb3NWSDlBcVdpOVp0X1htSnQ3d1UzaW03N2xla2tQLXpySmhNbEZSY1QwQXZScXRTMTlhSzJLSWZUQmdKS1V3eDRlc3l1TWFB?oc=5",
-   "source": "G1방송</source",
-   "pub_time": "22:39"
-  },
-  {
-   "keyword": "게임",
-   "title": "리듬 타고 D.O. 친필 사인 받자… 도경수 게임 '슈퍼스타 디오' 팬들과 만나 - www.xportsnews.com",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rdlFaWmxRMUZLUHdEWGpXNS1xNE81ODdoSXV6TjVZMmVCcUVDdWtDRlhxM3A5VVhCN3F0R1Zla3BuOWRLR1lKaEoxWkhNRFZta3F5Qw?oc=5",
-   "source": "www.xportsnews.com</source",
-   "pub_time": "22:22"
-  },
-  {
-   "keyword": "의료",
-   "title": "대구시, 의료취약계층 지원 강화 - Tbc.co.kr",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc28ySWlpb1FHY0xaY3hveS01LTV4U1Y5dnd0X2RrdjNkenRzbVRadEtnZHIwNEtUUXVaOVVWeFVZSFRtcU9yMGFKYXVFUERBZWViYW5ha2FibFVXUWR3N2xJYmdsNnJHXzN2Zmt3Z293QzJzdlFvWlV4ZndpRTRFRkE1dVdTUQ?oc=5",
-   "source": "Tbc.co.kr</source",
-   "pub_time": "21:51"
-  },
-  {
    "keyword": "상장",
-   "title": "TNX社群貼文 - 땡스 메리 크리스마스 상장 받았다ㅏㅏㅏㅏ❤️ - Hyu - Weverse",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00cGZFTDZaenZXSi1FeUpHcDVyVHBpRnoxNWhwaDJDWEFOVlk0VzZZV25FcnJITkVMX05SVzQwRDY2NG43YzM0RnNKbWFmV2JTUmdSc3VHU0NaVE9BQVpr?oc=5",
-   "source": "Weverse</source",
-   "pub_time": "22:00"
+   "title": "손정의의 5000억달러 AI 데이터센터, 자금 조달 난관…자회사 상장 보류 - 디지털데일리",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zUG9sU1dpQ2kzVUxUY2gxSGQwZHF0NVYtTUVxUEEwQ1JULXd4dmlCNG1iLWpjc21ma2hUWnN3TFpfMXRSODNxR2dKUUtnUjZVd0RIYnN5YUIySldUQVlJRFo4NWo?oc=5",
+   "source": "디지털데일리</source",
+   "pub_time": "04:35"
+  },
+  {
+   "keyword": "주식",
+   "title": "SPX(S&amp;P500) 매매 전략 정리. - 네이버 프리미엄콘텐츠",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMGRZRGJvQU5xQmltdnRrXzNPWUo1aWlrWmlFTDFvWWZlbHl0QzQ2VDRjYkg4NlV1NE5LQmpRWG4wV3dSRUZVcHNGUFNneS1mYlhnZFFEWFNtc24tLTNVYWl6RUlacEwwc0RQS1dQeUEydVFMeVZmd1dpWjF3c3ZYeGh2cThqMi11TGtqbg?oc=5",
+   "source": "네이버 프리미엄콘텐츠</source",
+   "pub_time": "04:28"
+  },
+  {
+   "keyword": "부동산",
+   "title": "지방 중대형 아파트 공급 비중 56.7%···3년 만에 최저 - 스마트비즈",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkYklqMGtwemxtWXg4b2dWU3I4TE5EX20zSnhVd3Zfc0wxZDlabWxLdkdjd3dISHhyX0dfSkhNOE9ab0R3a1ZRNnRvT3ViV3JFb2tiMTZqNWlIZ2loNXc3b2N5d1VGZElpTFdfaw?oc=5",
+   "source": "스마트비즈</source",
+   "pub_time": "04:00"
+  },
+  {
+   "keyword": "여행",
+   "title": "김지호, 해외여행 떠나더니 이게 무슨 일…\"러닝 나갔다 개에 물릴 뻔\" - 마이데일리",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXd21ONC12TDUzYUxmUUtLVUlqNEp1cHlWalVQcDhUMi15VE5STnVPSlRiRS1hY2NVX29RQlZOX1laQnQwRmdUVUoxS2M5ZW82ZHpzdTBVYVRCRG9FUmlsbg?oc=5",
+   "source": "마이데일리</source",
+   "pub_time": "05:00"
+  },
+  {
+   "keyword": "AI 반도체",
+   "title": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응” - 디지털데일리",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ITWlta0g3Z0w5em91WFFzTld4TUNsVUhMTlh0cDczbG83WkZGQ3hfUE5JNHZPMlJsRVZrM3kyeVIwVVBrYlRObWN6SWRNajdZZVJKVTFhZXoyRkZ3b1RmWkF0Vng?oc=5",
+   "source": "디지털데일리</source",
+   "pub_time": "04:57"
+  },
+  {
+   "keyword": "네이버",
+   "title": "공공 클라우드도 뚫렸다…네이버클라우드 “관리자 계정 일부 피해” - 디지털데일리",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90c0kxVXVoMHZFLUNDSjdFYU1jSTY2TC03Q1RFTVVfQm93bkFBSUd2MXpfNG9jbF9sZHJ3WFM3SXIxWkl6Y2VlcEFFQU1PeUhadXZDNlFfbXZJRlowb2FMckVMelE?oc=5",
+   "source": "디지털데일리</source",
+   "pub_time": "04:19"
+  },
+  {
+   "keyword": "비트코인",
+   "title": "월가로 진출한 비트코인…제도권 편입에 탈중앙화 정신 시험대 - 블루밍비트",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tbXVLRGd6czl2TDVNRnM4bml6VXJQaHczaUF0WlVKekxhR1hoOVNnYUpEbExyc0I0cm9Oc0RVcjY2MmlXTEo2UkxXVkREaWdj?oc=5",
+   "source": "블루밍비트</source",
+   "pub_time": "03:38"
+  },
+  {
+   "keyword": "항공",
+   "title": "미국 성탄연휴 덮친 폭풍…항공 대란에 폭설·홍수·정전 피해 - news.sbs.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb0hqaF9iSnhmd2RONlZnS253M2VVME51X0owdVUzTUxxeWtZSHJUOGN1eUJxYWllSGZtNGhKMm15SHVMdHZfSTRLSVVXOWVoQnhnVlB1clM1V1lWSFZTUjgyWUVYN0Y2cDFLWWlFcGJGdE9hdkt2RHRQa0Rud3U2akc4c0w3UndGQUVvcUFn?oc=5",
+   "source": "news.sbs.co.kr</source",
+   "pub_time": "03:46"
+  },
+  {
+   "keyword": "배터리",
+   "title": "배터리 100% 전기차, 내리막 회생제동 제한될 수 있어 - 비건뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWW1FNkw3S2FvWk5vZWEwbHlzcXlBMXE0eXRmSjd3ZHkyaGY5VE1jMGFlY29pS2xpT191aDJYYmVBbWZrTEpVYVNKUU1NN1JWbjF4TUlZb1ZjN2NmR3lXWHNmOTVSZw?oc=5",
+   "source": "비건뉴스</source",
+   "pub_time": "04:59"
+  },
+  {
+   "keyword": "삼성전자",
+   "title": "삼성전자 갤럭시, 7년 보안·저장장치 연동으로 승부…보급형까지 장기 지원 확대 - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMjY5ZVpQaGtuUXZRQ0drNWpIejdpeURQQnlaaXQtQXJzZmVTQzVtRE1HNTNhSXJHQXE3SHdlV2l0VGdJSTlKNEU2Ynl2ZU5KbzRLWWtjRWxxcEp6TUhZa0VEUmlqeFlYVE5MaDZTelZPVVl0Sl9aeE0tUG9YVHdtZTZlZzRTSVRt?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "04:25"
   }
  ]
 }
