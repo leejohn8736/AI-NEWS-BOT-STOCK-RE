@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-25T20:06:28.428747+00:00",
- "run": 875,
+ "saved_at": "2026-12-25T22:06:29.933906+00:00",
+ "run": 877,
  "articles": [
   {
-   "keyword": "상장",
-   "title": "손정의의 5000억달러 AI 데이터센터, 자금 조달 난관…자회사 상장 보류 - 디지털데일리",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zUG9sU1dpQ2kzVUxUY2gxSGQwZHF0NVYtTUVxUEEwQ1JULXd4dmlCNG1iLWpjc21ma2hUWnN3TFpfMXRSODNxR2dKUUtnUjZVd0RIYnN5YUIySldUQVlJRFo4NWo?oc=5",
-   "source": "디지털데일리</source",
-   "pub_time": "04:35"
+   "keyword": "배터리",
+   "title": "갤럭시 핏4 유출, 화면·배터리 키웠지만 가격은 약 94달러…전작 미국가보다 비싸다 - 위키트리",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1NW1BM1M1UVNkM3JtSzFHQzF5YWs1RzNiNXI1bkw1bXpmdm1kWlVpR1JsOTVwWTJRT1JpOGRHWmZCZHpaUElPZHRuWUMxT1ZtZS1GOWRn?oc=5",
+   "source": "위키트리</source",
+   "pub_time": "06:01"
+  },
+  {
+   "keyword": "외교",
+   "title": "中·日 갈등 내년에도 계속된다…시험대 오른 이재명 정부 실용외교 - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jYmp4MThzSzdHY1hGQXhwbldSb1JRVUlYRXlsTXFlUG5nMzJJUDRzR29INzN6LXVXLWt4eXRuRllsNjFQcTExTmU0R3E5R3YyVVVCb3RUc3hRcURLMGpwSmk4cW1JTU0?oc=5",
+   "source": "뉴스1</source",
+   "pub_time": "06:00"
   },
   {
    "keyword": "주식",
-   "title": "SPX(S&amp;P500) 매매 전략 정리. - 네이버 프리미엄콘텐츠",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMGRZRGJvQU5xQmltdnRrXzNPWUo1aWlrWmlFTDFvWWZlbHl0QzQ2VDRjYkg4NlV1NE5LQmpRWG4wV3dSRUZVcHNGUFNneS1mYlhnZFFEWFNtc24tLTNVYWl6RUlacEwwc0RQS1dQeUEydVFMeVZmd1dpWjF3c3ZYeGh2cThqMi11TGtqbg?oc=5",
-   "source": "네이버 프리미엄콘텐츠</source",
-   "pub_time": "04:28"
+   "title": "절세계좌에 남은 해외주식, 연내 팔거나 일반계좌로 옮기세요 - www.ebn.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42MHpSWUw0X0hZT2w5TUFVTTlaNFJUTy1LcXc5Y3lhNWVlMklzRU1vRVhXVVdMaWY5NWpRSVl5Sk9vZDU2WUI4YXBPQXVVZUlnMHNCR3VFM2pOd0lobkVsN0J2bzFTemJE?oc=5",
+   "source": "www.ebn.co.kr</source",
+   "pub_time": "06:00"
+  },
+  {
+   "keyword": "기아자동차",
+   "title": "기아 쏘넷 60만대 돌파…'수동 왕국' 인도 깬 자동 23% - 한국신용신문",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hWUpiVXdBQTVHNlN6WEYxQlVuNlBIWk5nMkNsNDZyZnFOa3hDZDFJNVh6LWY5T0JMOS0xSUQ2bm5HTFhoMVlIdWViTEU3bFQ2QlQ4UXFualVEZVRNem03TXprbE5tUDdQdzVJ?oc=5",
+   "source": "한국신용신문</source",
+   "pub_time": "05:47"
+  },
+  {
+   "keyword": "원전",
+   "title": "헝가리 팍스Ⅱ 원전, 기초공사 끝내고도 중단 기로 - 에너지안전신문",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iVzV0X1E4ZVAwdkNrWGNvNlREdkFxUzBXVDhBYVY5TUdSLTFKUnowMjJaem41ZjV3bXIydmJwbnNOVW5QQmRrQnBWbmpxbWhaMjByVTgydlM3UXBYamd0R0ZNV2w?oc=5",
+   "source": "에너지안전신문</source",
+   "pub_time": "05:56"
+  },
+  {
+   "keyword": "의료",
+   "title": "[결산] 상급종병 지정 너머…지역의료를 지탱하는 2차병원 - 메디파나뉴스",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EYjVTRGQtVG9QbUJ3M0lrWTFxc2w4MnpObzFDR2oyMnF4U3lSSk05cnlJQUdxbTNJd3RXTExtTk5neXRTQjA2SnBQcGx5aF9sdnU2S2FscUVDdy1VMFFLYjhUMHBUZ24zdW9r?oc=5",
+   "source": "메디파나뉴스</source",
+   "pub_time": "06:02"
   },
   {
    "keyword": "부동산",
-   "title": "지방 중대형 아파트 공급 비중 56.7%···3년 만에 최저 - 스마트비즈",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkYklqMGtwemxtWXg4b2dWU3I4TE5EX20zSnhVd3Zfc0wxZDlabWxLdkdjd3dISHhyX0dfSkhNOE9ab0R3a1ZRNnRvT3ViV3JFb2tiMTZqNWlIZ2loNXc3b2N5d1VGZElpTFdfaw?oc=5",
-   "source": "스마트비즈</source",
-   "pub_time": "04:00"
+   "title": "[AI로 본 부동산] 서울 알짜 공공기관 부지, 주택공급 새 활로 열리나 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vVkl1ZkFGZExNZU5kZlNZaWZBWWFRTkZzaVB1dXAxSVE2akgyMW5yOXhnempmNm9QVWpXSEQ4UGlfS0xJYlZaMERnZGdKaGFzQ0dOZkh3ZE4xRlhF?oc=5",
+   "source": "뉴스핌</source",
+   "pub_time": "06:00"
   },
   {
-   "keyword": "여행",
-   "title": "김지호, 해외여행 떠나더니 이게 무슨 일…\"러닝 나갔다 개에 물릴 뻔\" - 마이데일리",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXd21ONC12TDUzYUxmUUtLVUlqNEp1cHlWalVQcDhUMi15VE5STnVPSlRiRS1hY2NVX29RQlZOX1laQnQwRmdUVUoxS2M5ZW82ZHpzdTBVYVRCRG9FUmlsbg?oc=5",
-   "source": "마이데일리</source",
-   "pub_time": "05:00"
+   "keyword": "데이터 센터",
+   "title": "사상 첫 매출 2조원 앞둔 선박 AM 강자…이젠 ‘데이터센터’까지 넘본다 [그 회사 어때?] - 헤럴드경제",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Kd0g3S242a3V3c2V2b0toWTFTQWZEYzlDb3pQdmFTRGVydkN0aS1nLVVhNzdLWmRoYnNEd1Z1Tjc0RlhOUlBiRUFzY3pwUGRQeTZEVkp3?oc=5",
+   "source": "헤럴드경제</source",
+   "pub_time": "06:30"
   },
   {
-   "keyword": "AI 반도체",
-   "title": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응” - 디지털데일리",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ITWlta0g3Z0w5em91WFFzTld4TUNsVUhMTlh0cDczbG83WkZGQ3hfUE5JNHZPMlJsRVZrM3kyeVIwVVBrYlRObWN6SWRNajdZZVJKVTFhZXoyRkZ3b1RmWkF0Vng?oc=5",
-   "source": "디지털데일리</source",
-   "pub_time": "04:57"
+   "keyword": "증권",
+   "title": "내년 '8000피' 가능할까…대형 증권사 8곳 전망 보니 - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsalRVSER0VmVzQTlabjVpMXZYZTFLdDRacTRKempTQWN4OEgwZGFDN21Qc3FHTV9EZm0xNG9JeDVhMDA3OXZpVG1jTzVYYkl4MGtHYXFaV2VPdw?oc=5",
+   "source": "파이낸셜뉴스</source",
+   "pub_time": "06:30"
   },
   {
-   "keyword": "네이버",
-   "title": "공공 클라우드도 뚫렸다…네이버클라우드 “관리자 계정 일부 피해” - 디지털데일리",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90c0kxVXVoMHZFLUNDSjdFYU1jSTY2TC03Q1RFTVVfQm93bkFBSUd2MXpfNG9jbF9sZHJ3WFM3SXIxWkl6Y2VlcEFFQU1PeUhadXZDNlFfbXZJRlowb2FMckVMelE?oc=5",
-   "source": "디지털데일리</source",
-   "pub_time": "04:19"
-  },
-  {
-   "keyword": "비트코인",
-   "title": "월가로 진출한 비트코인…제도권 편입에 탈중앙화 정신 시험대 - 블루밍비트",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tbXVLRGd6czl2TDVNRnM4bml6VXJQaHczaUF0WlVKekxhR1hoOVNnYUpEbExyc0I0cm9Oc0RVcjY2MmlXTEo2UkxXVkREaWdj?oc=5",
-   "source": "블루밍비트</source",
-   "pub_time": "03:38"
-  },
-  {
-   "keyword": "항공",
-   "title": "미국 성탄연휴 덮친 폭풍…항공 대란에 폭설·홍수·정전 피해 - news.sbs.co.kr",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb0hqaF9iSnhmd2RONlZnS253M2VVME51X0owdVUzTUxxeWtZSHJUOGN1eUJxYWllSGZtNGhKMm15SHVMdHZfSTRLSVVXOWVoQnhnVlB1clM1V1lWSFZTUjgyWUVYN0Y2cDFLWWlFcGJGdE9hdkt2RHRQa0Rud3U2akc4c0w3UndGQUVvcUFn?oc=5",
-   "source": "news.sbs.co.kr</source",
-   "pub_time": "03:46"
-  },
-  {
-   "keyword": "배터리",
-   "title": "배터리 100% 전기차, 내리막 회생제동 제한될 수 있어 - 비건뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWW1FNkw3S2FvWk5vZWEwbHlzcXlBMXE0eXRmSjd3ZHkyaGY5VE1jMGFlY29pS2xpT191aDJYYmVBbWZrTEpVYVNKUU1NN1JWbjF4TUlZb1ZjN2NmR3lXWHNmOTVSZw?oc=5",
-   "source": "비건뉴스</source",
-   "pub_time": "04:59"
-  },
-  {
-   "keyword": "삼성전자",
-   "title": "삼성전자 갤럭시, 7년 보안·저장장치 연동으로 승부…보급형까지 장기 지원 확대 - 글로벌이코노믹",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMjY5ZVpQaGtuUXZRQ0drNWpIejdpeURQQnlaaXQtQXJzZmVTQzVtRE1HNTNhSXJHQXE3SHdlV2l0VGdJSTlKNEU2Ynl2ZU5KbzRLWWtjRWxxcEp6TUhZa0VEUmlqeFlYVE5MaDZTelZPVVl0Sl9aeE0tUG9YVHdtZTZlZzRTSVRt?oc=5",
-   "source": "글로벌이코노믹</source",
-   "pub_time": "04:25"
+   "keyword": "상장",
+   "title": "[2026 IPO 결산②] IPO 주관 순위 지각변동…삼성證 1위·KB證 6위 - 뉴시안",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sRjR1Wk84ZTdOTFMydHE1bnhFNUxoZWRnQjJXenlCQmZ1MnJ4QkYzTVB1M0QtbUVDaTYwc003cU1HRDZWZUNYQkw0MkFPcEZFQ2hiUTNCQnlBeW9HVkRkSnZjYmdNcFdjQmFtSw?oc=5",
+   "source": "뉴시안</source",
+   "pub_time": "06:39"
   }
  ]
 }
