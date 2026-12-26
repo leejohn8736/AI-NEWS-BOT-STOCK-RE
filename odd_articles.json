@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-26T06:06:30.457639+00:00",
- "run": 885,
+ "saved_at": "2026-12-26T08:06:25.861313+00:00",
+ "run": 887,
  "articles": [
   {
+   "keyword": "사이버보안",
+   "title": "연세대 두 달 만에 또 해킹…대학으로 번진 사이버보안 경고등 - www.ppss.kr",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16am5WaG85eFZXeXVWREstWTZJRFZQZ2hVYUJyODNvc1FtQlktd0c0S2FiYVUzcWlJbVEyZ0EzUUdwYng0S1hkOGwzYkVCYzZQVkZuZ2NkM2FOdmdWNEw0bFpTT2Y?oc=5",
+   "source": "www.ppss.kr</source",
+   "pub_time": "15:53"
+  },
+  {
+   "keyword": "에너지",
+   "title": "뉴욕 데이터센터 규제법, 20MW 넘으면 재생에너지 70%·세제혜택 박탈 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aMWNUSjhyYTdkb2Y4UjRfbWNQZ1BUcGJvbjEtRXhHRnJ6ZXhwbG5EM3F3b2d4YmN3NmFxY1dJN1Zqa3F2eVhTM1dnbTJNZDVNLTFzQjluMkE5VTdtV1FfZG9IaFV5dUU?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "16:01"
+  },
+  {
+   "keyword": "현대차",
+   "title": "개미 현대차그룹주 팔고 안랩 담았다…큰손은? [한경우의 돈 되는 데이터] - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBra0hfRy1TQVpDQXZWYkFiZHZjTjhyWTdLOUpucl9ORlA5eHdCa3ItVnd1M1gtZ1JUcjNCNFJvZnVsN3dPR09ZLUpjQjJtaDUyTnZGaWJYVmtoZw?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "17:00"
+  },
+  {
+   "keyword": "데이터 센터",
+   "title": "뉴욕 데이터센터 규제법, 20MW 넘으면 재생에너지 70%·세제혜택 박탈 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aMWNUSjhyYTdkb2Y4UjRfbWNQZ1BUcGJvbjEtRXhHRnJ6ZXhwbG5EM3F3b2d4YmN3NmFxY1dJN1Zqa3F2eVhTM1dnbTJNZDVNLTFzQjluMkE5VTdtV1FfZG9IaFV5dUU?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "16:01"
+  },
+  {
    "keyword": "생성형 AI",
-   "title": "창원교육지원청, 생성형 AI로 학생지원의 문턱을 낮추다 - 포인트경남",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VQlJ0TDg1ZVB4aXVXQVFIbTJCVHlxTDk0Rmg3dFB2aDFPcVFSaFRwRVRjMm1DdHB6TWpocVVEV2hGSWIxM3R3SXBFbS1YbU8zTkREUzhMcjA3R29PV1F6SndseTRoV3lWOE12UmMzdXM?oc=5",
-   "source": "포인트경남</source",
-   "pub_time": "14:22"
-  },
-  {
-   "keyword": "토큰",
-   "title": "비트코인, 1,199개 바이낸스로 이동…가치 784억원 - 토큰포스트",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3SldUaEx0N3RGeUNrdkFXdGl4UC1aX0VGVW5BSF9FN0I5WGtiQ3ZEaDVXbGx2NXVRcURXYk9xY0lZSG1FTUk1LXBEUkExbWFQUjczMUgyRG1oSEI5bVQxTtIBZkFVX3lxTE9UREJpUUZWdktsd05JVGNiNnduaHhMXy1wdHVYUDZGN1lvbEpnU3VIUWZRMmlRN1l0UHROZ1EyZ2lnUmtfV1ZCVVpFS0dOeXFILWZIRHk2RmYtLXFNQWhVbzZaTUJRZw?oc=5",
-   "source": "토큰포스트</source",
-   "pub_time": "14:22"
-  },
-  {
-   "keyword": "뷰티",
-   "title": "호텔도 K뷰티 모신다…숙박 상품 차별화 나선 특급호텔 - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LR0VXVEdKaWtsVENybW9KT0dEcVdiWnVhWXNFRzFCSHFTWHE1bjJMZ0pNdnRBRGFIOUVBLW85ZFRuSl82WVJjMnBaVWpaUQ?oc=5",
-   "source": "전자신문</source",
-   "pub_time": "14:45"
+   "title": "AI가 만든 콘텐츠, 출처부터 명확하게…中, 챗봇·업무용 AI 콘텐츠 표시 표준 추진 - 인공지능신문",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zcldURnhFTXFrTy1Eamd0UzA2UlZob3UwUGhLVkhrSHB6LVYtQllzNmJGRlppS2RLR1VqMDBIVkpzMWtGdEtudTdGdko0TzA1RU9FQl9NVDVtSTFxTm5EWnNRcGNKN2M?oc=5",
+   "source": "인공지능신문</source",
+   "pub_time": "16:49"
   },
   {
    "keyword": "증권",
-   "title": "외국인 주식 팔 때, 개미는 또 빚냈다 - 이코노미스트",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41NUJIQ1pxUW5OcDN1UTR3ajE4Sk9Yc3BMLUh2LUhhVWRUMTE0WFRUc2s1Zy1odDJ3aXJVNlhmNXo5bDVZWTY3SUR0SnV5Zk9tYS1Db3hRZWtVM3Zmdkh2MlZ3?oc=5",
-   "source": "이코노미스트</source",
-   "pub_time": "14:57"
+   "title": "“그룹장 8명 중 7명이 겸직”…강진두號 KB증권, IB·WM 새판 짰다 - 디지털데일리",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NWVp3SnhUQ1ExSWNrV3RqS0ZjSmduS19lbWRlNWZHYVBwZF9PZmxwZmNCdFRFWV9pWlJVY2hxZWJ1cUFua3hHOHNmSW5DR1Z3Vjl0cVVjSjFDQWtXODZ5cVJpZUw?oc=5",
+   "source": "디지털데일리</source",
+   "pub_time": "17:00"
   },
   {
-   "keyword": "안보",
-   "title": "정상회담서 재개 합의한 한미 안보협의…불확실성 여전 - 전국매일신문",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWMkJMdS1OMEJ3TlRiQ0hQQ2FISjN2UHdHQVRJb0I5YVpZTWVmb3g1V1BJalNzTE9vQ1UwVlU5NXNpY2VhbFJnVnZFQUVtQVBSZzFOYXlMWXRqNDd3dFRtOFlZT2RIVTBnRFlpMWln?oc=5",
-   "source": "전국매일신문</source",
-   "pub_time": "14:05"
+   "keyword": "자율주행",
+   "title": "[NNA] 중국 자율주행 산업연합회 발족, 가교 역할 담당 - 아주경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tUXVlZFZIdllDem1VbnBkd2k1d0xxWC1wSUYzbHkxSm9XWTNFbmhjM1dCUWlQeUZPbXl5SG5ibFNVV2ZDMmh6NExPMmR0RkdubmRNU29OZWhPUQ?oc=5",
+   "source": "아주경제</source",
+   "pub_time": "15:40"
   },
   {
-   "keyword": "화장품",
-   "title": "배민 화장품 1시간 배송…B마트 주문 42%↑ - 전남일보|진일보",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FTmEwb3NSTUp4Q0pKZ216clBudTB4OVhpbnlzczEyQWRVTUoyaUtYWGp2ZHNtRHR5Z0tKNUg2dDhlSEFfc1hCU193d0RWb0ZkQ3hkUm9VM0IweFZMVUFZMWMxY2FGUXFYOHpXNHdfVQ?oc=5",
-   "source": "전남일보|진일보</source",
-   "pub_time": "14:27"
+   "keyword": "여행",
+   "title": "마장호수 출렁다리, 눈 내린 호수 위를 걷는 파주 겨울 여행 - 여행레저신문",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2RMM29EbGxpZlh0blNCMV9jR01MUTVtc3JfQ0NvR2ZwS2pqaWZMNXY2eEpWUWgzQWxXd0o5RlZMeXZqNHU1OWVwUDlyZ1NHLUtsbXNUQ2dGcGVRNGx6SG9mS3J1N1dkZ1FHOGJ0T2FMeXh6bXpxZXAyZjFRMWJJRXVuemlncG8?oc=5",
+   "source": "여행레저신문</source",
+   "pub_time": "15:56"
   },
   {
-   "keyword": "유가",
-   "title": "트럼프 '이란 즉각 공격 없다'에 숨 고른 유가, 한 해 40% 오른 성적표는 남았다 - 글로벌이코노믹",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVUxVdTNNNndvMGhTeE14cVNlRVYycWd5TEo1SUVnUFYzRG9oVGdYM01kb1ZaeW5FX0J1LWhWUGsweV82czNNNHJCWE1qcnpua3FUeUVlODllZW12SVhWMk5uTGpGMkozTmF1cDQyUTJUbmxJY3MzWnUzS2hobmdtNnZ3?oc=5",
-   "source": "글로벌이코노믹</source",
-   "pub_time": "15:03"
+   "keyword": "네이버",
+   "title": "'해킹 노출' 네이버클라우드, 민간·금융·공공 대상 긴급 보안 조치 발동 - MTN 머니투데이방송",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TeUFwa2NqcFlPZlMzVkhyV0NydEtCcE1wcGhtdmpPLWVuRERXbWQ1RkhmRnoxMF8xS0lyd1pISGZMVmV3Yms4bUczcFJwZWdJR245MTdwSkI3VzBkUGVJ?oc=5",
+   "source": "MTN 머니투데이방송</source",
+   "pub_time": "16:03"
   },
   {
-   "keyword": "외교",
-   "title": "한미 외교장관 발표 온도차에…외교부 “각측 강조 요소 부각이 관례” - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YcmJaUTgwUWVidVRDdzY0R0ZEb1BLRkllREtwOHV0Q3pSdm5uTldGZzd2MDRLM1JmRlJaNDFqWGN0Ul80NEVudHU4Nm1NcVZIelBXRm1qTGV2ZHNmSmx6Yk1lb0lQamp1YTgxT2ZsSHJtV1FsOGlR0gFmQVVfeXFMTnZocGFUTnV2LV9Ud0d4Z2FKODA2bm94YmpjTFBRazlqSTRCYVFBYnh2NXF1dFRKZnFxSVFLaUVzaVBqSjZ5cWNNdWFOazVCTlhuQ01rZFJPZDlQVjNYZko4dlpaeG1n?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "14:49"
-  },
-  {
-   "keyword": "전쟁",
-   "title": "이란, 전쟁중 내부단속 고삐…시위대 처형에 대규모 감시도 - 연합뉴스TV",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uZmhvc0UtbVhfVW5BUkxhU2Zkem1wckNac1VzOFJqVzdRdGdySldTcy1zZXQwTWVudGdhRWZpUjhQaTA1NjRnUi1sdlMzdXFoZDdBSDQxcjJIUjFDZXBQNEJMQ0picE0?oc=5",
-   "source": "연합뉴스TV</source",
-   "pub_time": "14:01"
-  },
-  {
-   "keyword": "상장",
-   "title": "앤트로픽 급등에 서학개미도 한주간 3천억원 순매수 - 연합뉴스TV",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qS29fVFZYOWhQZi00MFYyVEMwSUoycXpQT0tTUnl6OXUxRnlPa2ZKQTBRQ2J4R214SDBUWTZlYTdoVWVMQmxLYU1qb0lnMDhFaUZCZ1c3dVFhanhQYjFrMVFSeFdjWDg?oc=5",
-   "source": "연합뉴스TV</source",
-   "pub_time": "14:42"
+   "keyword": "조선",
+   "title": "몰도바 수채화 작가 이온 카르첼란 개인전 〈Life〉, 거제 조선해양문화관에서 순회전시 개최 - 거제뉴스광장",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fWUhHZkwwRzk3RFlaMDA5VXdBQjZhWGJHd1g5bTZESWp2VVFCZlRab3E1SThVNVQ4RTJfMnBXZXUxLWNEcEM5TXBqa0U1ZnNydDNheWxtVHJ0S1czU2U3dEdLRWhvTFVKUXlIU2xR?oc=5",
+   "source": "거제뉴스광장</source",
+   "pub_time": "16:33"
   }
  ]
 }
