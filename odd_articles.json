@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-27T14:06:39.905331+00:00",
- "run": 913,
+ "saved_at": "2026-12-27T20:06:27.982352+00:00",
+ "run": 915,
  "articles": [
   {
-   "keyword": "사이버보안",
-   "title": "삼성전자도 뚫렸다…제조 대기업 덮치는 해킹 공포 - 포쓰저널",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yYURYNklUVlMyUlVldklkNkxIN3B5enJkZzlQbjRnaEtIQnhLX0RlSnRLeXpEcXRrZXVNRHQxRDk4MmlXcGVZTXQySGlKeUUtSktjS1k4c1NSa2dQd0pQeVh0SQ?oc=5",
-   "source": "포쓰저널</source",
-   "pub_time": "21:55"
+   "keyword": "철강",
+   "title": "[단독] 포스코, 500만톤 美 태양광·수송관 시장 공략 기반 마련…고내식 도금·고인성 열연 특허 확보 - 철강금속신문",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzalVNRllXUWN1NTJTUjFDQlc4MVczenVGczc4VnVjcVB3QkV3aTB6em5XZWl1cUdfXzRXdzdlcGlob3JER25MMGdJS2FGM2R6YWdCVWhkUmhUYWl6S0hzSl95M2tKMFhPMkE?oc=5",
+   "source": "철강금속신문</source",
+   "pub_time": "05:00"
   },
   {
-   "keyword": "카카오",
-   "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성 - 데일리시큐",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yUlpOQjVGX0lQSUdrdEJiZkhoU3o0THpYWmxwTDlaRFJXYU5qRlZrWmJxZU1uUEg4NHBJRDBrekhVekNHQU5CeUVwczlaTWltWlBhYnlHb1pSdXFjR0JiTVlaMmhpMmdhbjdfWg?oc=5",
-   "source": "데일리시큐</source",
-   "pub_time": "21:55"
+   "keyword": "현대차",
+   "title": "현대차, 엔비디아 기술 먼저 쓴다…2029년 자체 AI로 자율주행 승부수 - 데일리25",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pQzJPT0poLVd1S0FFeEtKRi15VFUxbGRhc3U0NURoN3ppNE52aWUtT0pBVmlRbUJQNldCUTJKV09pZG82TjhBa2xiSExOVzVLOXAzU01BZG5DampKOUZfNGM0SW1EckJpd1pCMkNR?oc=5",
+   "source": "데일리25</source",
+   "pub_time": "04:45"
   },
   {
-   "keyword": "자율주행",
-   "title": "서울시, 자율주행택시 호출 플랫폼 3개 플랫폼으로 확대 - 경찰뉴스24",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YNFdpNjhPdHl5aWpYRkdELWJoLWljNGtvNURKNWdOclJ4VC02RE1sNVQ2ZDRQazRxcUYybFY2X190SV9zY1U1ZElPUEZ1eGtXU1dTM1QydWE4a3lwQUpuYVFaWml1QUlDQVFEVTZYR08?oc=5",
-   "source": "경찰뉴스24</source",
-   "pub_time": "22:18"
+   "keyword": "유가",
+   "title": "카리브해 긴장 고조…국제유가·해운주까지 영향 미칠까 - 핀포인트뉴스",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tRWt1Y3hSSk9nU1otYk50TXBEU3FZc3Zsb1FMdW0wbkpOQWh3c0w4RDdFZlliT1lqQkFhLV9VaVd3Y2p3YUhyWkdWZHVNVTZsS0d3UnJIcVNzY0JQbnpzOHlIbzR2OXhra3Z1U1lSSWlGOWPSAXdBVV95cUxQd01pa3IxM3c1Y2tlUEhUeFVZNHJkSU4tUS1UdXhkOGxrT0QxZy0xUUxxUzdzYmVvOVZ6R1ZoTVRvVHJOdWxVRS1wSWJqSFJYdXVIMVd0VUJraTFxMEkzdWZNaHRaRnFqbDBTc25KVXFfcGpaUW1jaw?oc=5",
+   "source": "핀포인트뉴스</source",
+   "pub_time": "04:48"
   },
   {
-   "keyword": "비트코인",
-   "title": "비트코인(BTC), 올해 거래일 46%에선 반도체주보다 덜 출렁였다 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3UE1hRkFXVHZCNkczRmZiUkVuaVZVMDVwV3pvZDBYWmtNMWIwZG95TUE0RXNTUEs0N3A0M3poQmExdmtjNnpVRnVCcmVOWnRDbkxVZGZfX1Rza1FrX01pTTVFUTdReFE?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "22:24"
-  },
-  {
-   "keyword": "삼성전자",
-   "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출 - 한겨레",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
-   "source": "한겨레</source",
-   "pub_time": "22:14"
-  },
-  {
-   "keyword": "반도체",
-   "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출 - 한겨레",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
-   "source": "한겨레</source",
-   "pub_time": "22:14"
-  },
-  {
-   "keyword": "게임",
-   "title": "“청소년까지 나서면 끝난 게임 아닌가” - 인터넷타임즈",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11Q1ZnYThkRXBKM0NDNy1YOHVCUXFSQWhiSzlib01VdUFDT3dXLW44RWluLTVfcWxIRnpiSjRFa2l1Yk5IaVFQTkRHUUpfT05RVnlGYXJoMUdHQTVISFRQeXJJRGVTWVFwQWhNSQ?oc=5",
-   "source": "인터넷타임즈</source",
-   "pub_time": "22:46"
-  },
-  {
-   "keyword": "원전",
-   "title": "창원대, AI 원전기기·부품 연구센터 사업 선정 - 경남매일",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yNHpfS0lZZXpKeEg3dklmRklNZ1Nzc00xSnZITnZjX29FMDlkZXJhNEVYd3QyUXNnRzZseXI4c2xBdWY5bWlGTnZBWExaRmxhbDAxdzFNb0ltUHNYSWEtcjVVbGJDQ2xkdVE?oc=5",
-   "source": "경남매일</source",
-   "pub_time": "22:49"
+   "keyword": "배터리",
+   "title": "[2026결산-⑧배터리] LG·삼성·SK, 전기차서 'ESS'로…성장축 이동 - 신아일보",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZZXNHYS1IVEZCaU1Xd3lwU0lLUDFuVjBXVk9PeU9Nb2syT24xb0M5andTeTJ6WV82MTZ4ZUJSRDU2c0FWYlRtaHlXYmlMUzRtTnlUcHQ1a25RYk5uYUFjWURYZnBqM1otb0dRY05uejI?oc=5",
+   "source": "신아일보</source",
+   "pub_time": "05:00"
   },
   {
    "keyword": "SK하이닉스",
-   "title": "SK하이닉스, 차세대 AI 메모리 'HBM4E' 개발 완료…조기 양산 시작 - 파이낸셜신문",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nUFJnNlNqLUdDRmxwUHpDcHJZQVAyODZIVFQ0MFRaQUpoTk1OczdTNXdvYmFYZ1lFWWpZUXplTi0xeWMwZjlOdUpwOFB4Q3V4RkZfSE9SWTRzTF9CdTZxeFpnZFVZbEx5LTdR?oc=5",
-   "source": "파이낸셜신문</source",
-   "pub_time": "21:52"
+   "title": "[증시 PICK] 미국에선 166만원인데 한국에선 117만원…SK하이닉스 주가 왜 이렇게 다를까 - 데일리25",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JUHo2RGI4REVxb3RRUDVRQlFqYkZVZ3RocHNYRmpFTW9fT1FQUktZdGpnUFRIbkxJUmRycGhjcWQzd0ZvMkEzZU1fRHp3MUw3RVo3WTNTaEY5ZjRvMHFnaHhMeVRoTmpEcmlQX0xB?oc=5",
+   "source": "데일리25</source",
+   "pub_time": "03:40"
   },
   {
-   "keyword": "화장품",
-   "title": "식약처에서는 합법인데 미국 아마존·쇼피파이에서 리스팅 정지당하는 화장품 직역 표현 6가지 - 마케팅 - 정보공유 - 아이보스",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WMWJNY3A4T1NfZk4wQlhmUXNyaDhiallFaGhWRk1BQnlFcm5kNFI4OEZKektCWEN2d1g0M1R0LWk5X1hvSzBBLW5ZQkUwSWc?oc=5",
-   "source": "아이보스</source",
-   "pub_time": "22:00"
+   "keyword": "해킹",
+   "title": "네이버클라우드 해킹, 공공기관 200곳 영향권 - 동아일보",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56U3dXWUVWRmRKUFctdE94anhTRWpnSVpMZnUzX3RXRmNNTTJoVWx4V2dZUUpIeDRydWlBenVnaXNzMlNRUjB1RGpzWXBXRHliSGZQMl9rN3g2Q3NoNkdBTFBMYzhqVXdoUHI3T2IzdUlYY2VIclHSAWZBVV95cUxOTjBQMzRiRmdZRi1CQThweW5NMkhsczBDVEFZTjY1YW95TEtpOGViOU03QUM4TUJpMTRxbk84cGFpQ2s4VDAyQU1aYXdlaFJXcGFhZzRybjRFWS1EaVZGd2dYTFJhUlE?oc=5",
+   "source": "동아일보</source",
+   "pub_time": "04:30"
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "현대차, 엔비디아 기술 먼저 쓴다…2029년 자체 AI로 자율주행 승부수 - 데일리25",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pQzJPT0poLVd1S0FFeEtKRi15VFUxbGRhc3U0NURoN3ppNE52aWUtT0pBVmlRbUJQNldCUTJKV09pZG82TjhBa2xiSExOVzVLOXAzU01BZG5DampKOUZfNGM0SW1EckJpd1pCMkNR?oc=5",
+   "source": "데일리25</source",
+   "pub_time": "04:45"
+  },
+  {
+   "keyword": "인공지능",
+   "title": "[과학카페]우리는 지금 누구의 AI를 가르치고 있나 - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSVMwNnpiVDVqUXRiUU5WTmFqVi1pdlR2MjFhWnRhRkhwYVhkTFhUZk9NeXEyQmdYOUp6dk5qeHJmS0ZCVTVQM2VCdjM0TGFQMHpTa2Q3dVBjZFVIeVRzVkpvVWdRY0pDRXZLM1FaR2c2cWVhRlFNX1lEeWpRVTlxOQ?oc=5",
+   "source": "이데일리</source",
+   "pub_time": "05:00"
+  },
+  {
+   "keyword": "반도체",
+   "title": "[데스크의 눈]벼랑끝 절실함이 '포스트 반도체' 키운다 - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUEdibEUwa1pwX3VJR0hvLWFTQ0RlTW8xX2tQWTJBdU9BYVdycjVuS2l2Q2thQjVXYXBpNGZqVElGbWpoZlA3Y2F0SXhSdnZ3YVR0cnVfcmtZU3kzYjdkN01OTlZkMld5NEhmLW9ieWlHY3BaTExGd3FfZVJtZkFnSA?oc=5",
+   "source": "이데일리</source",
+   "pub_time": "04:49"
+  },
+  {
+   "keyword": "헬스케어",
+   "title": "\"혈압 재듯 근육 기능도 3분 만에 뚝딱\"…네이버·대웅제약도 탐낸 이곳 - 유니콘팩토리",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0za3NTYTNHanE0SElSaFNFaXFOU3hmOWFKQXcwOXg3d3NFTFZXa29YdUV6TmJsVDdtSHA5Wk1lT05fanRFeC1ZRjNNWElhUU5ld21GY3JQMWJfTURSaE9NdFhWZVJ2c1pRUFNQMg?oc=5",
+   "source": "유니콘팩토리</source",
+   "pub_time": "05:00"
   }
  ]
 }
