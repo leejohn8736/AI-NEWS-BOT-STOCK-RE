@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-27T12:06:25.170513+00:00",
- "run": 911,
+ "saved_at": "2026-12-27T14:06:39.905331+00:00",
+ "run": 913,
  "articles": [
   {
-   "keyword": "주식",
-   "title": "피터 틸, 팔란티어 주가 반등에 5,470만달러 평가차익…5주 만에 수익률 44.7% - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RZnJFTFZZMkhZMlNpZkFJNDFPeHFaUnEtcmo1d2lhVWE1cVVKcXdnekdERGgyaTRGR2NJZzlhSkpGSWZ4Ty02a0JueHNBQzJkamlrU2RSZUMyTkk0ZTFxTEVLaTBld00?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "20:08"
+   "keyword": "사이버보안",
+   "title": "삼성전자도 뚫렸다…제조 대기업 덮치는 해킹 공포 - 포쓰저널",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yYURYNklUVlMyUlVldklkNkxIN3B5enJkZzlQbjRnaEtIQnhLX0RlSnRLeXpEcXRrZXVNRHQxRDk4MmlXcGVZTXQySGlKeUUtSktjS1k4c1NSa2dQd0pQeVh0SQ?oc=5",
+   "source": "포쓰저널</source",
+   "pub_time": "21:55"
   },
   {
-   "keyword": "인공지능",
-   "title": "SK스퀘어 'AI 네이티브' 속도…투자 업무에 AI 전면 접목 - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44aGlrSlJVeGJQRDlXTUJDdTRteElBQk9LRjhRbEVfbzhpa2V4a0JGczlJaDJTVGJxS1RaV3paRktDOW5tQ0g3eHZ5MUx2bkp1OEE?oc=5",
-   "source": "매일경제 마켓</source",
-   "pub_time": "20:08"
+   "keyword": "카카오",
+   "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성 - 데일리시큐",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yUlpOQjVGX0lQSUdrdEJiZkhoU3o0THpYWmxwTDlaRFJXYU5qRlZrWmJxZU1uUEg4NHBJRDBrekhVekNHQU5CeUVwczlaTWltWlBhYnlHb1pSdXFjR0JiTVlaMmhpMmdhbjdfWg?oc=5",
+   "source": "데일리시큐</source",
+   "pub_time": "21:55"
   },
   {
-   "keyword": "생성형 AI",
-   "title": "\"AI 모르면 생존 어려운 시대\"…소버린 AI와 평생교육원 실전 모델 주목 - 유스연합",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10MUFnVFhRNGpNbnZ5WnF0cXhEYVI3Vko0OG9MTFZOY2Q4Smd3c3J1YU8zcFdwdmhlVEpGc2FmUTFPZV93SkxNRzFaTFlwZWowMFhN?oc=5",
-   "source": "유스연합</source",
-   "pub_time": "19:38"
-  },
-  {
-   "keyword": "안보",
-   "title": "전남광주통합특별시, 대드론 방호체계 구축 등 통합방위태세 강화 &gt; 뉴스 - 더코리아",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1SUWhKaHNodHpPZjRDaXNKQjMzcWJwSW5JTTFrOGtuMV9WS1FVZTR3STcxRGV3elNGRWdRZ0RwTjh1UmVE?oc=5",
-   "source": "더코리아</source",
-   "pub_time": "20:37"
-  },
-  {
-   "keyword": "AI 반도체",
-   "title": "\"내년 美 소비 줄고 증시 출렁인다…AI 거품 꺼지면 韓 반도체도 '휘청'\" - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MQXRCN2ZITFNPb3EzcldOYl9ZejdSUzZQbldXLU9CaXZ1bkpwdFphLUViTV9KTl9tT0lrbEplTUU0cDN4OFZzekdxa1p4WlJmMVVTT21zY2tUZUV1YkFqN9IBeEFVX3lxTFBWVVpNQzlvNVdrakNyU3ZoREgtUFN0MmN1Njc1Ung4NXpZM2UwRzR1bi16UXliS29LaThmNnc1b18xMEZ0dTdCOHRUWV9TUHp3U05vc3BQTXppd1gtSXQ3UFA2d3pmMzE4VVcwWEE4MXNaS2VPS216dQ?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "20:38"
-  },
-  {
-   "keyword": "여행",
-   "title": "연말연시 해외여행 절반은 일본…중국, 3위로 부상 - 연합뉴스TV",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzM2JSeEp6WWgzSFAtRXl1LVNKLTRIblFXcGVqZWlsNXlYTjNEMUVROXBwYU1aRW8zOW5iMVhGaHNOSGlDcEliYmp4SDhHUDhZbDhNbnFyUVZMMGVyTjlheUlTSTBQU2s?oc=5",
-   "source": "연합뉴스TV</source",
-   "pub_time": "19:44"
-  },
-  {
-   "keyword": "네이버",
-   "title": "네이버클라우드 해킹, 공공기관 200곳 영향권…이메일·전화번호 유출 - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVUdYWTJWN1VhVmExNVdmUUIwRWRqOG9VVXJLZjRvQ2FOUUFSNWZLNW1iMllJYzdEQ3BpMHRTb2xURkRxSnBOQmtJQU1XdmxERDhzN0ttX2F4YnNSVWxVdVY5a2JOcmVzZUJaOWpKTlZjdnpPTXA1OXplQzZmdUVLR1pBOE9iS0dQbnJ5NHRTT2liZW1JRE8tbWxmWWNxSy1FNVBlMjRCSlUzeF94aTBfaEMxUllxYnJOUnMzVkpYSmQ5Nmh4aVJZ0gFmQVVfeXFMTVVtZTRxMDF5a3I3SU00Q3dPNHctZjd3clYwY2Y4NEVVNkJPWHl5bENHMGk2MkxVQ0RhWEJZeEszbmliak9FeWk3OHI4akR4WjZlLWxrajdzUDdlMjYwQUdUblctRDhn?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "20:02"
+   "keyword": "자율주행",
+   "title": "서울시, 자율주행택시 호출 플랫폼 3개 플랫폼으로 확대 - 경찰뉴스24",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YNFdpNjhPdHl5aWpYRkdELWJoLWljNGtvNURKNWdOclJ4VC02RE1sNVQ2ZDRQazRxcUYybFY2X190SV9zY1U1ZElPUEZ1eGtXU1dTM1QydWE4a3lwQUpuYVFaWml1QUlDQVFEVTZYR08?oc=5",
+   "source": "경찰뉴스24</source",
+   "pub_time": "22:18"
   },
   {
    "keyword": "비트코인",
-   "title": "가상화폐 가격 소폭 반등…비트코인 1.8%↑·이더리움 2.0%↑ - 아주경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJcmJKX1gyaENFZ0FrQVVXYTduME8xa2NwVi1yNFp3NmJ2UWdVcGtXc3V3Z2t1TFczUDB1SVFvMEg5S2dzTUhkRmhldWxpU25ZR2p4X1Q1ZExRQQ?oc=5",
-   "source": "아주경제</source",
-   "pub_time": "19:40"
+   "title": "비트코인(BTC), 올해 거래일 46%에선 반도체주보다 덜 출렁였다 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3UE1hRkFXVHZCNkczRmZiUkVuaVZVMDVwV3pvZDBYWmtNMWIwZG95TUE0RXNTUEs0N3A0M3poQmExdmtjNnpVRnVCcmVOWnRDbkxVZGZfX1Rza1FrX01pTTVFUTdReFE?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "22:24"
   },
   {
-   "keyword": "바이오",
-   "title": "바이오노트, 이사회 재정비…검역·수의 전문가 합류 - 데일리메디",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tTDZfQ25BdG95eGhCeXJJeGFvTHRtWnU3NzRqOFRaZko4OWoxNjdmcnhoRHI5U1RXVmVDUjFicGZmR0ZZWEc1MEIxdW01dUlnc0g3NGdORFVsWWlUbjBfVGVNU3VFQ0xTcDM3cFRsbVVidVN4?oc=5",
-   "source": "데일리메디</source",
-   "pub_time": "20:10"
+   "keyword": "삼성전자",
+   "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출 - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "22:14"
   },
   {
-   "keyword": "부동산",
-   "title": "[2026 부동산 결산①] 고강도 규제에도 치솟은 집값 '깊어진 양극화' - 프라임경제",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wNkdrN2V0bm15cnVpMzMtQVZKVjlfWTJzSlpBZlhOWjkwVlZWak1Sd3dnMXZBbE41bFBCWllzX0NDTTV0M1V4cjN0U2RVOUFha1B5b1QtenZQc0wwcnJkcFlYQ2xfU3lKcndHbA?oc=5",
-   "source": "프라임경제</source",
-   "pub_time": "20:05"
+   "keyword": "반도체",
+   "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출 - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "22:14"
+  },
+  {
+   "keyword": "게임",
+   "title": "“청소년까지 나서면 끝난 게임 아닌가” - 인터넷타임즈",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11Q1ZnYThkRXBKM0NDNy1YOHVCUXFSQWhiSzlib01VdUFDT3dXLW44RWluLTVfcWxIRnpiSjRFa2l1Yk5IaVFQTkRHUUpfT05RVnlGYXJoMUdHQTVISFRQeXJJRGVTWVFwQWhNSQ?oc=5",
+   "source": "인터넷타임즈</source",
+   "pub_time": "22:46"
+  },
+  {
+   "keyword": "원전",
+   "title": "창원대, AI 원전기기·부품 연구센터 사업 선정 - 경남매일",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yNHpfS0lZZXpKeEg3dklmRklNZ1Nzc00xSnZITnZjX29FMDlkZXJhNEVYd3QyUXNnRzZseXI4c2xBdWY5bWlGTnZBWExaRmxhbDAxdzFNb0ltUHNYSWEtcjVVbGJDQ2xkdVE?oc=5",
+   "source": "경남매일</source",
+   "pub_time": "22:49"
+  },
+  {
+   "keyword": "SK하이닉스",
+   "title": "SK하이닉스, 차세대 AI 메모리 'HBM4E' 개발 완료…조기 양산 시작 - 파이낸셜신문",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nUFJnNlNqLUdDRmxwUHpDcHJZQVAyODZIVFQ0MFRaQUpoTk1OczdTNXdvYmFYZ1lFWWpZUXplTi0xeWMwZjlOdUpwOFB4Q3V4RkZfSE9SWTRzTF9CdTZxeFpnZFVZbEx5LTdR?oc=5",
+   "source": "파이낸셜신문</source",
+   "pub_time": "21:52"
+  },
+  {
+   "keyword": "화장품",
+   "title": "식약처에서는 합법인데 미국 아마존·쇼피파이에서 리스팅 정지당하는 화장품 직역 표현 6가지 - 마케팅 - 정보공유 - 아이보스",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WMWJNY3A4T1NfZk4wQlhmUXNyaDhiallFaGhWRk1BQnlFcm5kNFI4OEZKektCWEN2d1g0M1R0LWk5X1hvSzBBLW5ZQkUwSWc?oc=5",
+   "source": "아이보스</source",
+   "pub_time": "22:00"
   }
  ]
 }
