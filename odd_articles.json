@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-27T08:06:28.058422+00:00",
- "run": 907,
+ "saved_at": "2026-12-27T10:06:20.528380+00:00",
+ "run": 909,
  "articles": [
   {
-   "keyword": "게임",
-   "title": "\"내년 K게임 흥행 우리가 이끈다\" - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pWHZIMWVFNl91aTNvN2c0N3FZbWRYX3UxR3JzUTlZZ1NON0JOS19nXzAtR2ZwWUJudnM3eHlBcWVMTXdHc21UZHdmMkFfZw?oc=5",
-   "source": "매일경제</source",
-   "pub_time": "16:43"
+   "keyword": "반도체",
+   "title": "브로드컴, AI 반도체 성장 속 주주환원 확대…배당 정책에도 관심 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpQzhZMHFsSmJjNS1yQXlLa2R4SjE0cjFWaFFad1FsVE5Zd2c1Nk5RYWdmLXZRUl9RNzZDZUpObmVSRTBDdmhCZEJRS3lKTDJidGhPSXY4cEhTWWZDSVg0MDVidkhrQQ?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "18:42"
   },
   {
-   "keyword": "구리",
-   "title": "신동화 구리시장, 딸기원1지구 재개발 현장점검…주민 건의 청취 - 팔당유역신문",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xVzdvbkVQZVA3U1ZKeFVPeGc2QjV5NXBzbGtoRVNzYmRGQjFhYTR5TnlFT2V6YTExdkxtaU9IcHZqUXBmNF9YMXA5dEE1X3dobmNJal9oTlNuaTd4OF9EV1NyMFp5U09uOU9N?oc=5",
-   "source": "팔당유역신문</source",
-   "pub_time": "15:46"
+   "keyword": "로봇",
+   "title": "스스로 알아서 일하는 가전·로봇…CES 2027 ‘피지컬AI’ 격전 - 국제신문",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOanI3UlJDT1pvM2V4WVdVOGx3UFhZZUtKUHQxTmRsdlNzUjVwMjNqQXJjdmdZUHF2TDRSUHhhTHJjTGxrZ0FaOGNoYWM3WlI2aENQQXdfNGltc1YtOWZHRlIxWE1JY2VybHJpS2lTXzRULUJndEJqbDNIOWwxSmZjeTJkZjJlRzJham5ILURLQWN4OWRfM05heA?oc=5",
+   "source": "국제신문</source",
+   "pub_time": "18:59"
   },
   {
-   "keyword": "여행",
-   "title": "이번 겨울, ‘깡촌캉스2’ 촬영지 따라 떠나는 보령 여행 - 충청매일",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LRmU0azFXZ3RaVk9RNFZjbFFzcTl2T2NuTWI1UmE4YnNaT1I5TlByUGdQS19MSEkyalNDTW9xbmwwRnBTTGlNXzBERUUtdFNrcG0xY2x5czc0UDlwUDZ5OF9nTzR4bGN6OWc?oc=5",
-   "source": "충청매일</source",
-   "pub_time": "15:40"
-  },
-  {
-   "keyword": "인공지능",
-   "title": "이해민 靑수석 \"독자 AI 기술 확보 중요…핵무기 보유 여부만큼 차이\" - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5WjFuWVRSSUFvakFZUURPRVFkdHFUS2ppSUE4ZHRXUzRYczBNcVpUNzFCQkpZTlpCbEgyNVpVWUNhVFg4ZE9LOHNUQnB3WF9iZHJsWDBUZ2NDdw?oc=5",
+   "keyword": "안보",
+   "title": "[fn광장] 한국 안보정책의 4가지 기둥 - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nX0cxRzRyN0lyel9BeFU4dkNMTWFpZVJidk5FRFcwbkhSY2hOSFpUTnlCQ3dxUkk2eG5HYUdVYkN1WE5VQ3dvX19MVHc1UGNOMk56ZHZiYVA1dw?oc=5",
    "source": "파이낸셜뉴스</source",
-   "pub_time": "16:03"
+   "pub_time": "18:54"
   },
   {
-   "keyword": "금",
-   "title": "[주간 금시세] 순금 한 돈 68만6000원…美 금리 인상 우려에 1.01% 하락 - 더페어",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nYjBBdFhiMlhkQkFoaHc0cm1aTzZQUnpvakNJVlNOWldPRWdQUTAzS0I2ODhMczFlR1N1XzB5Umd3M09JMFJyYWZVSGs5YVFDRW1hUEo3TnFpOE5lMnRSUXhjQUJXNl9WczhkVjFJaVbSAXRBVV95cUxPbzlBa1k1UVJPM1VMaGl6OU1VOVQ2U2RhNHlQTTVHOU1mMHh6LXVuYkk2TG9ENzZTZVA1WE80ZGtMYV9xS0pEdEZVelhGdHcyYnBaTjRKMjJNNDRsME9TdnhXeE1fUFlKWS1LSkxyc2tqVThZZQ?oc=5",
-   "source": "더페어</source",
-   "pub_time": "15:52"
+   "keyword": "비트코인",
+   "title": "비트코인 채굴 난이도, 사상 첫 연간 하락 전망 - 블루밍비트",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4RDhqb3JXckNyTmI0ZUYyU2hRaDNtRDJ1dGlkaW42R2VmNnhENHFpcjVaTy1jRHNsTnJ3cG1QLW9YVHA1RHlfLV9XUENyNzRY?oc=5",
+   "source": "블루밍비트</source",
+   "pub_time": "18:43"
   },
   {
-   "keyword": "원전",
-   "title": "\"원전 등 프로젝트 설계 강점 … 해외 엔지니어링 사업 확대\" - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2Tkh2eEpTSk1jOEhxdlptejAyU1h6czViX081OVEwLUxhNWZsclk4Y29zcWpLay10b3JwN1dDTzFOVC04dzQ2UHVEU21Id2dTWmEyTXh3?oc=5",
-   "source": "매일경제</source",
-   "pub_time": "17:00"
+   "keyword": "남북",
+   "title": "남북 고속도로 확장: 모든 자원을 동원하여 인프라에 획기적인 변화를 가져오다. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM1R1Wl9oRTIzTkc3RHpkM29JcVVZaTUwSlZvX083TGRVcHNfMDZnQ0xUYkpCOGM4MER1c0J3Rld5RVRIbUFoOFJtMkdYa1FZWVhiZGxkUFFwdjh6c2RsUHpnbEFYTEhaeFk5eV90UWtOTTZuaWlidjZkUWl5WVpWQ0RsUGhtNDZYaDFhMmFhWmdSQWVCQXJr?oc=5",
+   "source": "Vietnam.vn</source",
+   "pub_time": "17:36"
+  },
+  {
+   "keyword": "뷰티",
+   "title": "오송화장품뷰티엑스포, 국제인증 전시회 최초 획득 - 서울일보",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RRHVfam1lbVlIWGZRN2tTSkJUazhfYWJBeWNaQmpBdWtySmRIMUxwdTBOdzhsT3V3ZG5tbUhrWW1jZEZmWmJ4QVRHRkt0V2g2akkzNHpRcl93SVRraTBWT2FuRlNNcURvT25j0gFvQVVfeXFMT2JPUVhQbXVLU19xaUdHeExFbjA2UlViVkJfenBxdlJ2ZEdzRDBGYndZdW1SZ2VEcThSVUZmSDU2UkZkdXB5WFVBS1hmcDNMbkpTME5URUN4R1FUeVJZUFh1MkdaMjV4T3FtdDh5MlFr?oc=5",
+   "source": "서울일보</source",
+   "pub_time": "18:14"
+  },
+  {
+   "keyword": "철강",
+   "title": "내항 물류길 끊는 재개발… 철강 수출업계 발등의 불 - 경인일보",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MR3NScjIxcWNJUWI2VER4MktlNm5ieVBwYVZJSEhnR2RYbHRvUzREVzJVR2xRUjd2dnpCWWRULVlJSDNuN3dpUzFFaUVlUjlFc1E?oc=5",
+   "source": "경인일보</source",
+   "pub_time": "18:24"
+  },
+  {
+   "keyword": "FOMC",
+   "title": "뉴욕증시, 산타 랠리 지속될까…FOMC 의사록·AI 규제 변수 - 산경투데이",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkdlU2RV9HTy1IblJzQS1PNHh4NGdkQlg2b0tyVDNOR0QwbUlOeW5nR2t4WWRFeUVrRnEzZWlXTkZXT2MxSW9iRnc4U1pKaTFXYWZIQlJZZU13VHJkUElnazJCN1NiaVhqZ1ROVEJuZHDSAXRBVV95cUxNYzNJSE9ydEZ5aEpNM3NsWHRPdm1WTFhrcDE3V1g5Y09CbkZIMUE3eTZ3UHJickRkNF9TZTRUU1hTTFBiNktQZW1kanNLdXpaWWczZ3ZQNU9HYUtaSnhpNEc3eDlmN29rTnhKTEhna1QtNWlWLQ?oc=5",
+   "source": "산경투데이</source",
+   "pub_time": "18:56"
   },
   {
    "keyword": "의료",
-   "title": "의료연대 제주지부 “제주 첫 상급종합병원 지정 환영” - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JNXU0MUVTcFowV2o2YjFuckZNNEZfMHhtd2tiTHd3dUQwbzB3d0xGc1FVMDFHbE53S2xRdnJjZ1I5QjB3cnlvX2pobUF3eWxKc0JaM296X0hoMGV4OFBlOFAtNkNLUkk?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "16:05"
+   "title": "목포시 건의 통했다…통합지원금으로 서남권 의료 격차 해소 청신호 - 매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HazhHQ2FieDg1TnpaNUF5QXpNSWNvMU9SWHQ5dWJCLUhiN3hrYzQ5YmtRdHdCLWxGVWk3d3g3eTFMUXExZjVRQ0FoYzlJcmhXRG5VVlNndlJxQWdOUW1RRU13RHU?oc=5",
+   "source": "매일일보</source",
+   "pub_time": "18:47"
   },
   {
-   "keyword": "AI",
-   "title": "\"매그니피센트7은 잊어라\"…월가, 내년 AI 초대형 기술주 주목 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WTzlpWC1rLUlpYkdUS1RTQUJJNFZqM0d1NnRNaFdkTDU5NGJnXzBaYjhYTUhwVTBaOHlNSUU3bDZ5NUI2LUtSSC1OYjVCQ2lneVZxVEI5U2hpdGPSAWBBVV95cUxPcnRvaGNjaWFEYlNRLWszb0tSNG5fV1ZKOF81TFdJc0h3WkNsQkpTc1NzNVAxU2RaNGY0NnlkZ0F1ajlDSDVzNGV0YTRPT3ozVE13OFc5ZmJnQl9zY18yWXA?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "16:53"
-  },
-  {
-   "keyword": "수혜",
-   "title": "전기료 인하에 한숨 돌린 철강업계…전기로 확대에 수혜 더 커진다 - 이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tU29WRFhpeUowaUpPaVFUNXRPbTFkcU1XQ2t4N1A2LS1EZ2dUNmFsZzdMM21TeTVxekg4UHJtUnU2U2JVSzhzaGtXbnBqUFZZR1NPMw?oc=5",
-   "source": "이투데이</source",
-   "pub_time": "15:56"
-  },
-  {
-   "keyword": "AI 반도체",
-   "title": "[단독] 구광모 회장, 로봇용 반도체 추가 베팅…LG, 美 시마AI에 투자 단행 - 아시아투데이",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnTU1ndEJSdjYwb21iRkxLU1hFZ0pULXpVX0VDOEUxS29vclVsdkJYbFpVaXE4OF9vanVQR2l4YXh4dWN1YzIxaGhKMGF4R3pGS1VxdS03OC1FU09xdjVZR2dOZDdyQjNYOVhDZzdn?oc=5",
-   "source": "아시아투데이</source",
-   "pub_time": "16:26"
+   "keyword": "전쟁",
+   "title": "러 기업인들 “전쟁 2년 더”…푸틴은 종전 시점 언급 안 해 - 중앙일보",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pUExyV2s0dW5UaHBnbVl5RkVCc2RmYUI4Y0l5c2J0OFN5QUxkMm40YlhtUWVuZVplcmMzMkFYQ2Y0Qmp6ZjJyRTdqckduV0pPOHJEVE1R?oc=5",
+   "source": "중앙일보</source",
+   "pub_time": "17:38"
   }
  ]
 }
