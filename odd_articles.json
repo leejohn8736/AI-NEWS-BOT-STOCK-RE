@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-28T14:06:34.791211+00:00",
- "run": 933,
+ "saved_at": "2026-12-28T20:06:30.139221+00:00",
+ "run": 935,
  "articles": [
   {
+   "keyword": "AI 반도체",
+   "title": "남가주 화물 절도 표적 바뀌었다…엔비디아 AI 반도체 노린 조직범죄 - 라디오코리아",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxcTl2eWFRbFVOYm9GdjRFNkVTZ1E1OGswODNZZEx1aWRTYS05aTQ0N2o3cmwybUdzZTJsUDhUMUE5UE1KU0pKWTM2MGNmU0R2bExGRUp1a3BieXVMMm9EWlZyTDE?oc=5",
+   "source": "라디오코리아</source",
+   "pub_time": "03:57"
+  },
+  {
    "keyword": "자율주행",
-   "title": "경기도교육청, 미래모빌리티 이끌 자율주행 실무 인재 양성 결실 - 부천포커스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrXzFNb1ZhRXQtSFV0S2V2QnlWOE9LWVNNRWJCcjlvWXJSZE1UNUpQNEZNVThTb1RrZENScElxenJyR04yQkdQbHZFSjJwN3Qtb21TMWlJOEdwZERXOUZxTE5Ebm5sRVMwWHc?oc=5",
-   "source": "부천포커스</source",
-   "pub_time": "22:37"
-  },
-  {
-   "keyword": "주식",
-   "title": "SL Science, 20대 1 주식병합 발표에 개장 전 4.7% 하락 - Investing.com 한국어",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rM2xleUJkeFRydll2V2xBZzg2cGpLSWY5YXg4bXk0RWF3bzJsUFNycFhsb3lCV0F4WkRyQ0JkQ2Nta0Y3WFJYbDBvOXNCS0NpMWI2Wkk4UmE5Zi1TMmlTUXNDY0hGSWNnLS1SV3Q2UVhUT21MeXVj?oc=5",
-   "source": "Investing.com 한국어</source",
-   "pub_time": "22:30"
-  },
-  {
-   "keyword": "부동산",
-   "title": "[부동산라운지-12월3주]서울 아파트값 하락폭 확대…송파·강남 중심 약세, 전세는 상승 - 비즈트리뷴",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rQ2NKRHFJNmR1NU9ocWY1VGtoMU9IZ3VhTWlZVDI1aHJ2MGVwNjFRLVBQb0ZES1F5RFhrVzBGZGRocjFtcnF3NTIwT1YydlhRRUV3NmZTX0xLcjVwRjdublM2dkE0eDgwd2tIcHJRRS0?oc=5",
-   "source": "비즈트리뷴</source",
-   "pub_time": "22:28"
-  },
-  {
-   "keyword": "카카오",
-   "title": "카카오클라우드, 이용자 개인정보 유출…K-클라우드 해킹 '비상' - 매일일보",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8ycTJfNG5pWWp5clMzbGNYWGIyZkItTmo5c3ZqcWxUOFRyRUFmSlNCVXQzVHVValRMYUMtUFdyTE9SQkdfdEpsM0VjVER4amVhRWtyaEw4cmtzOFR4cGhMRzJRbk8?oc=5",
-   "source": "매일일보</source",
-   "pub_time": "22:59"
-  },
-  {
-   "keyword": "의료",
-   "title": "양산부산대병원 박세진 교수, 의료기기 아이디어 공모전 장려상 수상 - MEDI:GATE NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fR1ZqTzBBMzJva1k1VmNFa1BVN01OdkZ1anYweDR4eTNrOWtrSXcxSDJwSmVtQkZNMmVMX0VSMXlwbDU3bWExd3NjSG45RW9KZFQ1SF9Gdw?oc=5",
-   "source": "MEDI:GATE NEWS</source",
-   "pub_time": "22:40"
+   "title": "국토부, 2027년 자율주행 실증 차량 3,000대...4~5곳 추가 지정 - 교통뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PZjhsclduVjZqV3A1OHJiM01RQ1NRaC1QQlpWOVFnOXNaWHFnT18zajVyVTFXRmVLdWpSbUhxWC16SklxLU9NQVpNVzI5ZXFBN3ozbWxWYnVpUWV6UGs4ajF0M2hRd0NnRzFsUg?oc=5",
+   "source": "교통뉴스</source",
+   "pub_time": "04:00"
   },
   {
    "keyword": "바이오",
-   "title": "논 재배 참깨 수량 11% 늘었다… 바이오차로 토양환경 개선 - 한국영농신문",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGQy12eGk3OUVIbGEwR2drWENDaWVtUklrd2tEN1dQZk5iejluWmlkdTl0YllsSi16akI3ZWZEeU53dmV1SDQyV0pKdlZWaHM2WUZCZUxITnBkSEJJZWNRUGRCUGt6RWZrVlQ4X3ln?oc=5",
-   "source": "한국영농신문</source",
-   "pub_time": "21:41"
+   "title": "합병한 셀트리온·분할한 삼바…뒤바뀌는 제약바이오 '매출 1위' - 데일리팜",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FVUNZWFpFY0wtZ2lEenh6U0hnbkVHQTBmc2RnR3JjNGZ6WVNEbC02c1JGYTB1UEJOb2hhWGxkak1WVFI1RFlBUk5faUUwUDNXOURzekRn?oc=5",
+   "source": "데일리팜</source",
+   "pub_time": "03:45"
   },
   {
-   "keyword": "트럼프 대통령",
-   "title": "트럼프, 전격 공습…쿠바 \"확전 자제·침략 격퇴\" - 연합뉴스TV",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FRkFTV1JRcGo4WHk2dzJnQjFLaFluM1FBRzRITmItU0dkZnZhdG8xRXZNRWh4Z3FyWThNN2haRTZLNWpnWkJlWEp1eHR6OHh6Ykp2TkdIaFZVdkpPeUg0Y1NBajgtd0k?oc=5",
-   "source": "연합뉴스TV</source",
-   "pub_time": "22:00"
+   "keyword": "전쟁",
+   "title": "[美 쿠바 공격] 불과 140㎞ 美 앞마당…스페인 전쟁부터 130년 갈등 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUUWV3ZEJJa2FDM2pRak9HSTAzWXhkWlo4QXd1VmNFdnpOOVlSM09fbVh1NmNxNV84NDVyWkhXY085X09NWWEyZkpqNDh3RXcwenpHQTdKR05xejDSAWBBVV95cUxOUW1LMDV5MlYtX1JtWEhWa0daLW81VkdLY0RGNGFNOXBKQi0yOHdPSTViMHVQQ0x1SjhMZ0lBaWU3V3lrdU5uUks3a2hZbHo2THM1VjhpdElpcmFDVzdhbHM?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "04:10"
   },
   {
-   "keyword": "증권",
-   "title": "한투증권, AI 투자정보 서비스 누적 조회수 1억회 돌파 - 로이슈",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvTjZ3U1hKZ0RmWThlblRYWDJUdVRZQzFtaXNrNWZzVnZfWFhwSXRoSThITEVJZDdFRzI3amQ4M2gzc0sxb0lHZm9ORjQ4dDRpSGY0UDMtVXBTX0pPdE80QjFSQnZ1TzNYSUJWRmtDMmszUkhXcHNMTDl3?oc=5",
-   "source": "로이슈</source",
-   "pub_time": "21:57"
+   "keyword": "엔비디아",
+   "title": "남가주 화물 절도 표적 바뀌었다…엔비디아 AI 반도체 노린 조직범죄 - 라디오코리아",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxcTl2eWFRbFVOYm9GdjRFNkVTZ1E1OGswODNZZEx1aWRTYS05aTQ0N2o3cmwybUdzZTJsUDhUMUE5UE1KU0pKWTM2MGNmU0R2bExGRUp1a3BieXVMMm9EWlZyTDE?oc=5",
+   "source": "라디오코리아</source",
+   "pub_time": "03:57"
   },
   {
-   "keyword": "화학",
-   "title": "기후부, ‘녹색화학 자율진단 안내서’ 배포 - 기계설비신문",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EbWh0T2lRNC1LWjhobVNEN0stblFoX0VRVHdJNlp2NGtfY2ZEeEprU08xaE1Xa0ZzNDFPVURQNTRlZzFTUTVsMThOdDZqTEhGMlRDRjlfTmVoTmRfdHJxSkhUekE3ZGFvaTVYWQ?oc=5",
-   "source": "기계설비신문</source",
-   "pub_time": "22:58"
+   "keyword": "반도체",
+   "title": "전남광주 올해 최고 정책은 ‘반도체 클러스터’ 조성 - 동아일보",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NRkxRWHZjZmVTa2lmS1UzUnRTeXd1TVc4SU1SVFVKMkNZYmFaN2NPRXRlZm4xN2dCNlhHZGVxekFiZlZ1Ui1idmdJXzJYallyRldqdHlXQ056eDN0MTBheW5tN1VqZktRS1NwelFZUkI2ZWVtLXfSAWZBVV95cUxNUlR0cUx4ZXl5aC16M3ladjBaWWpMMG9XZUNXVXhWb2FzdUF4X293TWNpSE9tSndiYXNsWFB6dlhsb09ySTZWVHBXMDhuc3U0Q2VVa2lsMHpfRmsyMFlWTjlzMEItSnc?oc=5",
+   "source": "동아일보</source",
+   "pub_time": "04:30"
   },
   {
-   "keyword": "외교",
-   "title": "국내외 고려인동포, 등록금 부담 없이 대학교육 - SPN 서울평양뉴스",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtMGZuNGZwdGpSZ2NzTV9heGlpclpCblM5MmowUHNfYVNHYXZxVngzMlJZNE9JNGFqUGtIMEVuMnN4YmRJeDRzX0xUcGpINzVyMGppLXJKd1JjSUFka0hjbW42X3ZQQzdKb0JF?oc=5",
-   "source": "SPN 서울평양뉴스</source",
-   "pub_time": "22:37"
+   "keyword": "석유",
+   "title": "경제난 쿠바, 美 석유 봉쇄 이어 최악 위기 - 동아일보",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sbGoyYnItX3dHZVlFbDVJVmlfZ3YwbkJOd01vcVVXQTM4UkRTOUlTTlk4RXoxQ3FsMjJwTS0tajE5ZEoyYWNJSFpTVzQyUFVxYk5fbUxPWDJPVW5OUEZUNW1zMlk5OC10ZC1WZkYwNFE0MFB1VkHSAWZBVV95cUxPZ0RsOFVVdjh2WmlOaE5leTZ1aEVLYV91OHptQVhUREF4ZHd0bXRweVAzbnBBLWRHY254QUtWeXoxRUdKVHNuc2dEalZFRUhobzdrbl9nQ1N5Z0VmZzFjSXc4M2d4SEE?oc=5",
+   "source": "동아일보</source",
+   "pub_time": "04:30"
+  },
+  {
+   "keyword": "AI",
+   "title": "美 11월 상품 무역적자 사상 최대…AI 설비투자 영향 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UWExqekI2VjV4NE42YkNsV2xYMXFia3NoR1B3d3BldjNXS2x2dmNwb1JqcWFGMXE2Z0NuRVJieWZGeDVWN3AtSk81ZFZ3OVNvQ3pVLXFHai1YTjDSAWBBVV95cUxPcVhQM1Q1dWpVc3RiNWc2aVZmT2JPc0dXZXYzQzdFSkRKM1M5WXJyU1d0TmlIb3JUbGVoRHBfV3ZrMm1uTWdJYWtuSDByekVNb2pHM1NVdWV1cGhLWWlBRnE?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "03:40"
+  },
+  {
+   "keyword": "보안",
+   "title": "건강검진처럼, AI로 꾸준한 보안인증관리…\"비용·인력 40% 절감 가능\" - 유니콘팩토리",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xRGpLdVVrNTJhWWZ2aUFUeHhobHBsVmQxSTU5SWFaTEdvLUxCTXQ1MlNGSWZkLXFlMkx6VUF1djlvN2VfUk5zNldPeDUwT2FySjJZcnpvTDJKSVJaX242VVRCY3JiWDBRM2U4VA?oc=5",
+   "source": "유니콘팩토리</source",
+   "pub_time": "05:00"
+  },
+  {
+   "keyword": "조선",
+   "title": "산업부, 조선 명장 8명과 숙련기술 AI 전수 논의 - elec4",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aWDk4NG5wTjdvd3NKeTlkWllUVHF5Zko3UXJCVkl5a1Rvbm1Wc0t1WjRnMDNVSVBXeXNySjhRY2ZfVENTQ0pjMmFHNTBjdXBFSW1NQS1rYkFJTkJuWGhlX0RoaGk3U0VobGQ2Tk5R?oc=5",
+   "source": "elec4</source",
+   "pub_time": "04:17"
   }
  ]
 }
