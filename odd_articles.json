@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-28T20:06:30.139221+00:00",
- "run": 935,
+ "saved_at": "2026-12-28T22:06:29.451892+00:00",
+ "run": 937,
  "articles": [
   {
-   "keyword": "AI 반도체",
-   "title": "남가주 화물 절도 표적 바뀌었다…엔비디아 AI 반도체 노린 조직범죄 - 라디오코리아",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxcTl2eWFRbFVOYm9GdjRFNkVTZ1E1OGswODNZZEx1aWRTYS05aTQ0N2o3cmwybUdzZTJsUDhUMUE5UE1KU0pKWTM2MGNmU0R2bExGRUp1a3BieXVMMm9EWlZyTDE?oc=5",
-   "source": "라디오코리아</source",
-   "pub_time": "03:57"
-  },
-  {
-   "keyword": "자율주행",
-   "title": "국토부, 2027년 자율주행 실증 차량 3,000대...4~5곳 추가 지정 - 교통뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PZjhsclduVjZqV3A1OHJiM01RQ1NRaC1QQlpWOVFnOXNaWHFnT18zajVyVTFXRmVLdWpSbUhxWC16SklxLU9NQVpNVzI5ZXFBN3ozbWxWYnVpUWV6UGs4ajF0M2hRd0NnRzFsUg?oc=5",
-   "source": "교통뉴스</source",
-   "pub_time": "04:00"
-  },
-  {
-   "keyword": "바이오",
-   "title": "합병한 셀트리온·분할한 삼바…뒤바뀌는 제약바이오 '매출 1위' - 데일리팜",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FVUNZWFpFY0wtZ2lEenh6U0hnbkVHQTBmc2RnR3JjNGZ6WVNEbC02c1JGYTB1UEJOb2hhWGxkak1WVFI1RFlBUk5faUUwUDNXOURzekRn?oc=5",
-   "source": "데일리팜</source",
-   "pub_time": "03:45"
-  },
-  {
-   "keyword": "전쟁",
-   "title": "[美 쿠바 공격] 불과 140㎞ 美 앞마당…스페인 전쟁부터 130년 갈등 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUUWV3ZEJJa2FDM2pRak9HSTAzWXhkWlo4QXd1VmNFdnpOOVlSM09fbVh1NmNxNV84NDVyWkhXY085X09NWWEyZkpqNDh3RXcwenpHQTdKR05xejDSAWBBVV95cUxOUW1LMDV5MlYtX1JtWEhWa0daLW81VkdLY0RGNGFNOXBKQi0yOHdPSTViMHVQQ0x1SjhMZ0lBaWU3V3lrdU5uUks3a2hZbHo2THM1VjhpdElpcmFDVzdhbHM?oc=5",
+   "keyword": "네이버",
+   "title": "양띠 주식부자 1위는 네이버 이해진…100억원 이상 보유 74명 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2R1RQSnBXZ3QyVWhMbVE4OUVkVWNhOWJFTlZkanZwckZaUHVheEViVDY3TVJKcG52MnVMekZBbE5EMkR2UlFaSFFuWWNVNkJRZE44TWY5YWxwUlXSAWBBVV95cUxOOVlLTDFuRXozN2dRZGZSMURvSnZfOThPeXh4N1ZGQWNPTGxYMWkxOFFFckVud1FfYnZsNEVaZVZTMGNDQ2x5T0xWbm1sZ2ZqdUlyc1ZuUnlMZTRHaU1weUY?oc=5",
    "source": "연합뉴스</source",
-   "pub_time": "04:10"
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "남가주 화물 절도 표적 바뀌었다…엔비디아 AI 반도체 노린 조직범죄 - 라디오코리아",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxcTl2eWFRbFVOYm9GdjRFNkVTZ1E1OGswODNZZEx1aWRTYS05aTQ0N2o3cmwybUdzZTJsUDhUMUE5UE1KU0pKWTM2MGNmU0R2bExGRUp1a3BieXVMMm9EWlZyTDE?oc=5",
-   "source": "라디오코리아</source",
-   "pub_time": "03:57"
-  },
-  {
-   "keyword": "반도체",
-   "title": "전남광주 올해 최고 정책은 ‘반도체 클러스터’ 조성 - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NRkxRWHZjZmVTa2lmS1UzUnRTeXd1TVc4SU1SVFVKMkNZYmFaN2NPRXRlZm4xN2dCNlhHZGVxekFiZlZ1Ui1idmdJXzJYallyRldqdHlXQ056eDN0MTBheW5tN1VqZktRS1NwelFZUkI2ZWVtLXfSAWZBVV95cUxNUlR0cUx4ZXl5aC16M3ladjBaWWpMMG9XZUNXVXhWb2FzdUF4X293TWNpSE9tSndiYXNsWFB6dlhsb09ySTZWVHBXMDhuc3U0Q2VVa2lsMHpfRmsyMFlWTjlzMEItSnc?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "04:30"
-  },
-  {
-   "keyword": "석유",
-   "title": "경제난 쿠바, 美 석유 봉쇄 이어 최악 위기 - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sbGoyYnItX3dHZVlFbDVJVmlfZ3YwbkJOd01vcVVXQTM4UkRTOUlTTlk4RXoxQ3FsMjJwTS0tajE5ZEoyYWNJSFpTVzQyUFVxYk5fbUxPWDJPVW5OUEZUNW1zMlk5OC10ZC1WZkYwNFE0MFB1VkHSAWZBVV95cUxPZ0RsOFVVdjh2WmlOaE5leTZ1aEVLYV91OHptQVhUREF4ZHd0bXRweVAzbnBBLWRHY254QUtWeXoxRUdKVHNuc2dEalZFRUhobzdrbl9nQ1N5Z0VmZzFjSXc4M2d4SEE?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "04:30"
+   "pub_time": "06:00"
   },
   {
    "keyword": "AI",
-   "title": "美 11월 상품 무역적자 사상 최대…AI 설비투자 영향 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UWExqekI2VjV4NE42YkNsV2xYMXFia3NoR1B3d3BldjNXS2x2dmNwb1JqcWFGMXE2Z0NuRVJieWZGeDVWN3AtSk81ZFZ3OVNvQ3pVLXFHai1YTjDSAWBBVV95cUxPcVhQM1Q1dWpVc3RiNWc2aVZmT2JPc0dXZXYzQzdFSkRKM1M5WXJyU1d0TmlIb3JUbGVoRHBfV3ZrMm1uTWdJYWtuSDByekVNb2pHM1NVdWV1cGhLWWlBRnE?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "03:40"
+   "title": "[단독]젠슨 황, “한국 AI칩 추적 불필요”…삼성SDS·네이버의 AI칩 소유권은 엔비디아?[김주완의 AX 인사이드] - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14NTlSckZBeVN2ZmlTeEJqdHBqZXVlOUhXOXJ2cDh2a1M0eVJYTkwycGZhTU1kX2tlbE93ZnVEVFdWVlFKMTVFR01tRVdNZUhkNk1SSGFiUlVmUQ?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "07:00"
   },
   {
-   "keyword": "보안",
-   "title": "건강검진처럼, AI로 꾸준한 보안인증관리…\"비용·인력 40% 절감 가능\" - 유니콘팩토리",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xRGpLdVVrNTJhWWZ2aUFUeHhobHBsVmQxSTU5SWFaTEdvLUxCTXQ1MlNGSWZkLXFlMkx6VUF1djlvN2VfUk5zNldPeDUwT2FySjJZcnpvTDJKSVJaX242VVRCY3JiWDBRM2U4VA?oc=5",
-   "source": "유니콘팩토리</source",
-   "pub_time": "05:00"
+   "keyword": "상장",
+   "title": "상장회사 합병, 이제 시가 아닌 '공정가액'이 원칙 [서이헌의 법과 기업] - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wb0N3R2gyb0w5S2lZR2ZlMmtXaW9QeXA4YWllWG5UTE1Bc2NjbDFiblIzMkllbGJYa3VfRWwybVFRblVxME1HWE85aWpMS052emNWQnpCaVNGUQ?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "07:00"
   },
   {
-   "keyword": "조선",
-   "title": "산업부, 조선 명장 8명과 숙련기술 AI 전수 논의 - elec4",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aWDk4NG5wTjdvd3NKeTlkWllUVHF5Zko3UXJCVkl5a1Rvbm1Wc0t1WjRnMDNVSVBXeXNySjhRY2ZfVENTQ0pjMmFHNTBjdXBFSW1NQS1rYkFJTkJuWGhlX0RoaGk3U0VobGQ2Tk5R?oc=5",
-   "source": "elec4</source",
-   "pub_time": "04:17"
+   "keyword": "반도체",
+   "title": "“스페이스X, 엔비디아 특별 대우 파트너사”…반도체 우선 공급·가격 할인 - - 마켓인",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qZS0wOWNWSE5vZXpYX3V2cWtSZDh4VVluaUpaOXllLUVZYi0tMWpVcUZjUXBMVFpyY1pId1phd3RhRER5Q0YwRWtQU1Znb3RweVY2aHZUMnRRNmxwcWYwRFFrQzJ5eE5wYk40ZmMxbnRSX1E?oc=5",
+   "source": "마켓인</source",
+   "pub_time": "06:38"
+  },
+  {
+   "keyword": "배터리",
+   "title": "배터리 300만 개 깐 독일, 정작 37분 버틴다…대형 저장소로 판 키우는 유럽 - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbmJwMlZtNGQtaGpkMVp0OG1oLVc2VFlzYXZtWW8xN3JNNGFLcElMaGR3eE50X1BJZkhvVEFSMEl2ZExPdEdNTnBreW9GTzhNeGR4bERBOHVhTmg4Y3hodVJTdGtvbHM3UXMwZUlWMFhMQW1OUWl1Wkdwam9LeTh1Y29n?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "06:34"
+  },
+  {
+   "keyword": "기아자동차",
+   "title": "매출 300조인데 이익은 내리막…현대차·기아, 내년 수익성 회복 시험대 - 아주경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rM0tKVWNWcm9CTEwxY29ydUM2NlVtT0gtZm90SUYzNkdnTjlmZVpHY1M3UDBiSGU2QlMzWVpIVWd5UjB0dkhEdXpQWmhYaHJuV09URmRfNGo2UQ?oc=5",
+   "source": "아주경제</source",
+   "pub_time": "06:00"
+  },
+  {
+   "keyword": "데이터 센터",
+   "title": "[AI 시프트] LG그룹 3조 들인 파주 AI데이터센터…구글이 쓴다 : 네이버 블로그 - Naver Blog",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOakhDanFtTDdxOWlxOGV1RmNaNWhmTF83cndJenRadnFKWlNmc3ltOG5RVHF2bGVEekFIQmEySG1aVnMwVnU0MnhBWnhRa2d4a3lSWnBmVFNPTl9oeG5yaEpxdDdrb2h6SElWbU5JcmM0aDdfV2VOZTZqLTduTWJRZmxscTg5QXdvQUVNZzFRWQ?oc=5",
+   "source": "Naver Blog</source",
+   "pub_time": "06:28"
+  },
+  {
+   "keyword": "현대차",
+   "title": "[마포나루의 아침] 현대차의 오늘을 보는 어제의 시선 - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSmhONWtKSllmd2dveHc2NmZieFJSMk4taXVpWXZtd0o3bmY2TjkwWS1IRlU1RW1iUk5taEN3RmdSMWtXZnp3b3RManl5akFKQXp3bUVqRDVvTlNRNW9wZ3k4WHRPMlpqeEp4NWMyR0dnRFFvRURXZjU5Z1VkR1hfZVpfQk8?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "05:57"
+  },
+  {
+   "keyword": "철강",
+   "title": "美 50% 관세에 건설 불황까지…생산기지·수요처 다시 짜는 K철강 [2026 산업 결산] - 쿠키뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vMlY0cjFMSzVya0VteGVGdWJ3bFFKa0VKc09pZHFVTGxSZEE0enhhSW9YMnNieGotTXZ6US1YOWtNYkNBdDhmXzVfb2t5R3FGRW5YYmh5Q1VCeFoyOWQ0dDhtVQ?oc=5",
+   "source": "쿠키뉴스</source",
+   "pub_time": "06:00"
+  },
+  {
+   "keyword": "사이버보안",
+   "title": "프루프포인트, 데이터 보안 바로니스 63억 달러 인수 완료 - 와우테일",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpbWx0b2FBOFE0VHg4NEJDek1qS0JoQ3QxLW1JZGFTTXlhX2xGejZrb0FNeFVDemhqZ09pYjc5THYwRlZKZlhMUkpyQWhtSWs?oc=5",
+   "source": "와우테일</source",
+   "pub_time": "06:41"
   }
  ]
 }
