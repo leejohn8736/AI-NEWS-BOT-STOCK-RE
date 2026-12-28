@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-27T22:06:34.600025+00:00",
- "run": 917,
+ "saved_at": "2026-12-28T00:06:24.102075+00:00",
+ "run": 919,
  "articles": [
   {
-   "keyword": "현대차",
-   "title": "현대차 로봇·자율주행 기대에 ETF '들썩'…주간 수익률 15%↑ - 뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNTHlSb0JLQS03Wk5LSkdndDR6RFJheG1hbFBsVVQtWjhZYkZ3ZHRZM0h0TmNNOHRYR2VnRElYX0lpaXMyVkh4WmlXR0hIWEppSW5FbFVRRlQ5czZELWQw?oc=5",
-   "source": "뉴스1</source",
-   "pub_time": "06:00"
+   "keyword": "화학",
+   "title": "[2026 철강·석유화학 10대 뉴스] 에틸렌 249만톤 줄이는데 샤힌은 180만톤 준공…기로에 선 기간산업 - 폴리뉴스 Polinews",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlczQ1ZkIxOUpsMmFJbzhhZ3BWem1YcTJmNmlJODdMeXVlU3gxcUwwTmZUa2ZqRHFVWXdfSVEwQVl2T05SSUFNUDNpUGtrcXZtRGdVWUZFejFMTGhiUkZjbFNOd3daQnp0cG9KMmxB?oc=5",
+   "source": "폴리뉴스 Polinews</source",
+   "pub_time": "08:30"
   },
   {
-   "keyword": "배터리",
-   "title": "벼랑 끝에 선 배터리 소재기업들[기자수첩] - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yb2ROVm9HbEVyT3ktYVE2WEI4aVVHczVzbG41ZnloWUdfS2lxM3JrZWRvTFE3SlhyeW9LRHRWMGNEc1E1MlVoUmRzcVMtR09naGNkM3E2X2hEcVhPbXZ0cVdfNTZrWEZmd3Zz0gFwQVVfeXFMUG1BeFJBbmMzOVFYdzdLMml0TDJvMUdoRy1RNTM0Z3ZNalEyckxob3hROFM2bTR5MnVldnVtaVRBSkNmNF9DUjdFeXVUaGI3bkFIX1JLNnM4RlZ6SDJrOU9vYjZqZHkzc2VzcUxUcVI1Yg?oc=5",
-   "source": "머니투데이</source",
-   "pub_time": "05:50"
+   "keyword": "철강",
+   "title": "[2026 재계결산⑦] 포스코, 철강 빈 자리 상사가 채웠다…첫 파업도 - 연합인포맥스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9meUVtaFJJU1JpN0RwcWdpN1l3X2xGSzlrQW0wUHhnakxoVzVma2NHeDdzQW1vZjlwTGVKb0czeXVmLTRSSlVtYWc3WW9lMHNFQ2VuMXRmbEVJRTVJRDNmSFRna0NOOWZjRGhVdEVpd1I?oc=5",
+   "source": "연합인포맥스</source",
+   "pub_time": "08:08"
+  },
+  {
+   "keyword": "증권",
+   "title": "IBK증권 \"파라택시스이더리움, 2027년 수익성 개선 기대\" - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KdGpGVm9mQkRnZFBRUnZhSW02UUZTdm5XbG9rVEY1N1NYY3pEdjlmdGlqcERNa2VqVmVpeW5ucFhQcl9pOWZLWXRUOS05QnpVeTNsa2dVVlQtSWPSAWBBVV95cUxPbWtXRWJjeTZYWDZEVFIxSHNveWpKQ3pVNjdMcWxmYXdxUTZ1eTJvdUtVbUh3SE1UTHZDdzlwWlVqUDk0OUY3NWxnc0tuZEdlYU5RTmRpY2pnVGdYVXVUekc?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "08:27"
+  },
+  {
+   "keyword": "항공",
+   "title": "인천시, 개발제한구역 항공사진 판독··· 변동사항 1860건 확인 - 인천투데이",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ibHppOGlUcGM0NjdBNm1ycjNMcnJYSy1iWGh4ZWoxVnFXNmc4cnZHa3A3T2hreXBWSm5vMTZxcjctMmdYSHNiSEctSlI3RGVxWjREa0ZQRVo4bk50cDVabGJGYkgtb1hvYkt3QkdYb0I?oc=5",
+   "source": "인천투데이</source",
+   "pub_time": "08:44"
+  },
+  {
+   "keyword": "IPO",
+   "title": "[리포트 브리핑]파라택시스이더리움, '주관사 IPO Update: 신제품 출시에 따른 업그레이드 수요 기대' Not Rated - IBK투자증권 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBObGEyZC16NWRJWThFbzY5NTNHeDA1bGJGbGpIRXpEaUd4M3VPQm1jVVBLVWEtUFpmdEYxc1lDVURpUmFkQW1rZ2ktMzF5SHhUcU94SjNjM1NiS2JQ?oc=5",
+   "source": "뉴스핌</source",
+   "pub_time": "08:46"
   },
   {
    "keyword": "부동산",
-   "title": "재건축 코앞인데 \"지금 팔아요\"…은마아파트 집주인 속사정 [시장톡] - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qQWFBVDJpd18xSkhUTURRRHFBZEVKVkVmMVBiRVZMaU9lTjFidl9uLU9qS2V6Q1g2cUNRNnJMcWJpaFZETG1RLS1zeXk3Y3d4UFBRbjFRR1BHUQ?oc=5",
+   "title": "日서 축구하던 시절 25억에 산 건물…최용수 '190억 잭팟' [집코노미-핫!부동산] - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pVWpvbFA0cEYtblhTMERtTFJpOWRZVjg5OU11b3ZoeU1reDd3Nk0tLVpKeVdYUVVxZ3BoZDZ6MS1CYTZWbm1jcVdLdnNXRnNCOVV0Uk1ZQUV5Zw?oc=5",
    "source": "한국경제</source",
-   "pub_time": "06:30"
-  },
-  {
-   "keyword": "금",
-   "title": "“금 사모으라던 부모님, 말수 줄었습니다”…연초대비 24% 녹았다 - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81Z3poaVg2VVFZME1Mc2k4U1BZZ2kyZk04NElxRTZTZE1hYXZUT0F1RklMMURiV05hSURtdVZVb1Y5bDJMYlVfa0I5Q29xcF9kZkE?oc=5",
-   "source": "매일경제 마켓</source",
-   "pub_time": "06:09"
-  },
-  {
-   "keyword": "사이버보안",
-   "title": "[기자의 눈] 해운업 디지털 전환, 사이버 보안도 함께 가야 - 아주경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41Z1JiMndDcGlBaUdzSnA1STNmaFdUZ3RXRF9hSVVSNlhiOVhHX0NjR1Bob2dWQ2ZxanI2YTZUajNpYlM2cVZfSHMwaHhXV0d2Y0JPV1NFT0Ntdw?oc=5",
-   "source": "아주경제</source",
-   "pub_time": "06:00"
-  },
-  {
-   "keyword": "에너지",
-   "title": "한전연료, 에너지경영시스템 국제표준 ‘ISO 50001’ 인증 취득 - 인사이트N파워",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWZS1keDBPUy1Qb2dqWnNNYm5QY3o5emR3RVg1eU1nVXNmSGswUjRpZkY3b0xTclhBRzh3Nm12YjByRnV6NU9mbzh4TWZuU19sWGFjVU1CTkpxSFpvY2JHdTd3VThQdw?oc=5",
-   "source": "인사이트N파워</source",
-   "pub_time": "07:01"
+   "pub_time": "07:41"
   },
   {
    "keyword": "조선",
-   "title": "데이터센터 이어 원전도 바다로… 조선업계, 부유식 설비 판 넓힌다 - IT조선",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JOU5HVjRSVHdINm9XSGFueHF4V1RIWVdTcW1NZkwzSC05bUJuNmJlRy1LLWxzOHFTb2l4QXNtWldwOGFZTE9UeU45Q1FGR0hZZkdXVG05UmhfSTdWZ21JYmpscGlaajV0VXh3Q0VaOFPSAXRBVV95cUxPOHlmWEltMGlMODhnVm1ZNzJqU09rUVVtejhMSHhWUS1xcGVfV1p1MzNpTHlSUkktQ1VTZ2liODRkazliVEg4TXYzRjdfNjFCN0s4SHN6cHczLUpnXzRpc2F6VlloSExUMXA1d0t3c21xQ3RZcQ?oc=5",
-   "source": "IT조선</source",
-   "pub_time": "06:30"
+   "title": "조선업, LNG운반선 중심 수주로 재평가 기대-SK - 마켓인",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBza1hNck10UHEzNXQ2ZDlnUlR2SV9Lc0liTnZYbGRjZFowVmM2T19zWDVxSWtvU3d1Q0NqTkV2bzlTblV3V2JWWE5nTFk0a056SEVGTVVCQlByc1RtZFhNRjhZalRIOGlzUGVRcTVJNXdKMWs?oc=5",
+   "source": "마켓인</source",
+   "pub_time": "07:48"
   },
   {
-   "keyword": "자율주행",
-   "title": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게 - 서울Pn",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53SzdrbmFWbi1ONnRvX1FuZEQzVEc2Q1NOUDZXcVdlWEtnY1JOWm5oVmw4aE5zeEtnb3MwTjUyUHAzY0E3d0pfMDdMQlJWaFNtTkVvSVMxY1hFcTY2d0VjRndn?oc=5",
-   "source": "서울Pn</source",
-   "pub_time": "06:09"
+   "keyword": "기아차",
+   "title": "한화증권 \"현대차·기아, 내년 하반기부터 수익성 개선 기대\" - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nRUVzRDE5a1RxTHdJYnc4NzJNcjkxV0hGQXZhZ0w0RXZNMkxwUlBGY2cxMjlRWTRuaEtET3FXaS1qRDdtUWxlVW9ISE85TGJiYmYzQkdueEJRSm_SAWBBVV95cUxPT19sc3ItWGVWUFVBalFEbWJINTNVUHJYdUZ0MHNWbGhiZkszZ2lJRnl2NUt6WThVU1dzSFRxbFJhaWtPbUFSRHRFRExXNVQtS0x4QUY3LWVnNzJFbWg2eVQ?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "08:37"
   },
   {
-   "keyword": "AI",
-   "title": "‘AI 둠스데이’ 대비하는 실리콘밸리...현금·총·벙커 이어 ‘로봇군단’ 대비 요새까지 - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYzVLZk5OYzBZVXo2X3JTa3NSS0FnVDRobmZ6U2NLeloyamNMbGp1V1Q4azdMSjY1Q1ZXZDBZNGFXZVdOdWRaYnYtM2pzLW5pNmd2NHpnSldpd3JIaGFJc05jTHl5SldRYS1oU19OOFlhTEpIT2EwT1FJQ01GX2doeHhjZw?oc=5",
-   "source": "조선일보</source",
-   "pub_time": "06:00"
+   "keyword": "금리",
+   "title": "디지털엑스 “내년 비트코인 금리와 AI가 가른다” - ER 이코노믹리뷰",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DMHo5Rm9JNDBfT2NDYkp4dkVXbmtBVVhuMXliNFdENzdFTGRsTnA2LVQ1N244T19pT25mdERrQndubVVKYTgtS3ZDendqb21LY0w2N2MxRmtKRkV6Wm5tdmFfSWRISjAyX2oyVQ?oc=5",
+   "source": "ER 이코노믹리뷰</source",
+   "pub_time": "08:40"
   },
   {
-   "keyword": "뷰티",
-   "title": "[송년특집] 2026년 뷰티 업계 10대 뉴스 (상) - 약업닷컴",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNF9PbmM2VFVSN1dINjctc1BvLWRXWmhVejQxcVpFMUFoaUIwZWd5SlBkZEMyY0M1OTVDTy1xVGZSVlVUSXFQa0ljcWdRSmR3YU9ITmNzeUMzVE9rOGJfcWpaWkN5d3I3SUhJRVN4ZGpRNjBIVjVHeWRGdzBqS1Zyc3J5bkZjSWg4cjR4VHdZZkNwXzQ?oc=5",
-   "source": "약업닷컴</source",
-   "pub_time": "06:01"
+   "keyword": "의료",
+   "title": "시민들이 선택한 전남광주 최고 정책은 ‘반도체’…의료·돌봄도 주목 - 브릿지경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBodlBKNW5FV1A4bWpDVjhaWjRZcE1xX1pULXg3NnF4dUEwRVZ3VWs1LU1uQzYtTW9EWnE0cVdYWjYtYnk5TEw3VEZsWjNqQkdnUHY4bXRGYV9Ndw?oc=5",
+   "source": "브릿지경제</source",
+   "pub_time": "08:49"
   }
  ]
 }
