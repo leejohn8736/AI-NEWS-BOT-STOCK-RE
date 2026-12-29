@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-29T12:06:39.425566+00:00",
- "run": 951,
+ "saved_at": "2026-12-29T14:06:35.504643+00:00",
+ "run": 953,
  "articles": [
   {
-   "keyword": "원전",
-   "title": "(최인식 AI경영이야기) 대만은 탈원전에서 돌아섰다… 대한민국은 아직도 에너지 이념전쟁인가 - 한국소통저널",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BNXV6ZndrdGtldzBjM1FhT0E0UEpDdzBMY1ptaTRWU3ZVWV9GY01aUUlOVDZhRXBUWDM5dkdHWkpGQlZDRlB5bE5hbVpPZlBmbDdCdnRUMk5nbXdRLUxDTWp1ZldlWjlZ?oc=5",
-   "source": "한국소통저널</source",
-   "pub_time": "19:48"
-  },
-  {
-   "keyword": "의료",
-   "title": "순천향대부천병원, '의료비용 분석사업' 공로로 건보공단 감사패 - 헬스경향",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mZlNkTGk0cmJSMFg1ZDNzSFlQTnZmUGV6Q0Q0c0syb1JZalBzZU94VmNORkQ1RlBHc0ZLVWh1c2FmOGZtdTNjWWVLNG1BNTBRTWNZYm8yNGV5anR4d3RUR1NkaENtU0RvYjlN?oc=5",
-   "source": "헬스경향</source",
-   "pub_time": "19:37"
-  },
-  {
-   "keyword": "화학",
-   "title": "환경산업기술원, 생활화학제품 식품 오인 위험 AI로 사전 점검 - 로이슈",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80SjlPcVRrZzFJNzNCSGNiclJpR3hHNU5oSnIxeHRJNjlJRVJoNFRkTDNiY3Y3UTZXc1NVTEVLdDhyTG4wWi1jdmdEMlZ6UWZ6SFB2dkVTbjE0Y3dXVkFBWUtmcjcyc0djc3RPRUJqeVI2V2k1ODNFelRn?oc=5",
-   "source": "로이슈</source",
-   "pub_time": "19:45"
-  },
-  {
-   "keyword": "FOMC",
-   "title": "Australian Dollar edges up against US Dollar, FOMC minutes eyed - tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMkpTbG9qWjMyXzJreXpROFppZHFGaEg5ald2M0VIdTdvTWVQU3g5WnJ4U2ZWWlhkYjRiV0xMMXN4bTljTGJDRjhZUmV4eG85QzdzVXVfY2hVOGxkcTlFaGozQnA3ZFFSZU11Z2xXc0pzWG1OSTdQVzBVZDZqazFjVEFuQVQtdGJrZHBKSFNCSk1DS21ZVWIzNkJSaUxQeC1CakpXTEVJV2hUcF9RbkZIZVoxZXR6aV9jTHlJV0RFb3l5eE5ITWdJ?oc=5",
-   "source": "tmgm.com</source",
-   "pub_time": "20:22"
-  },
-  {
-   "keyword": "화장품",
-   "title": "을지대, ‘코스메틱의료공학기기’ 융합과목 신설 - 성남포커스",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWlZQUTlCUElSUHJqZktGSUduMFRyUnNrb0hzLTV1U21Bc3EwYnJqUGlQbUtDQi1saTkwMW9zbGJXR0F5X3JnczExQVpvVEl0RkZEVVdBX0xVN2FuUTE0VEZYa3ZVRzh6bHpGajhVQ3hZOWpDUXItYlptOHN2MmE0eTNZZzhMZE0xRFVnX2lqWTNMR3M?oc=5",
-   "source": "성남포커스</source",
-   "pub_time": "20:05"
-  },
-  {
-   "keyword": "해킹",
-   "title": "법무부 출입국 누리집 해킹당해…외국인 개인정보 39만8천건 유출 - 한겨레",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTb0J2aWlXOG9NRXNpYXhUSEswWVZDNUdQbnI1Q2VzcVMwS0pWSHRmVy0tX3lnU1R2Vno2bm84MFFIaDYyYUN5dmQ4Vnd0TDh5bE9henZQdi1Sb01GNVhqOFlIUk82dHpCbUtTWEFXREFMZw?oc=5",
-   "source": "한겨레</source",
-   "pub_time": "19:42"
+   "keyword": "데이터 센터",
+   "title": "도, AI데이터센터 유치 등 올해 주요 성과 - G1방송",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4V3JUTm93UXAtUm1Ncm9Cajl0NUVpS2VUU012V2RtQ3ZaSm1GV0paZEZuNVBnRlRLM1o0N1A2M2E2VEpHMlV6bHp4Y0RENk1LbFlvRzZiTmlraUNodkNIMDBMdEU?oc=5",
+   "source": "G1방송</source",
+   "pub_time": "21:42"
   },
   {
    "keyword": "AI",
-   "title": "삼성, 1만명 넘는 ‘AI 청년 인재’ 육성 - 경향신문",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4dUhsSmJUd1ZENTkwWmIybHhkSWlDcU5KblJVcEV1OU1LLUdJSHAzLUFzRmlpaTJMUzhQV0w1aGQwelp2ZjNfTmhCdWV5bU5oSXFRX0ttWS1tZ9IBX0FVX3lxTE9veWM0VWtDSzRaWC1wVFJ1VjRjUUtlZC1sel9qRXduemo3UGl0V2loUEpxMEdsNkZXS2hFVkVoNTRoY1VyUVp3RWZsUW1FcDZHNzlmb3k1d0E2cnJMT1Vz?oc=5",
+   "title": "‘Training Young AI Talent’ Samsung SSAFY graduates 15th cohort…10,000 have found jobs - 경향신문",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWlNVWGREZnFDMWE5cHNPeE1qdDhINnNZY2ZUSWNiS1djQnlIVmZFNmZBakRYLVV0R0dyTHpQMVJxQTNvTW1zX09EUzhsZFBwcFVZWW1PWGs5S0pSVE1PYWt3Vy04NTQwVFVKQlhMRzd1RW9rVGVkclc3SDFFUFd0RHc2eklxVkNvY3FscUtTT1Vkb3hvV0YyUDlaV3dOZjZiVm1lZkEtbUhhUkFvWC14aw?oc=5",
    "source": "경향신문</source",
-   "pub_time": "20:17"
+   "pub_time": "22:48"
   },
   {
-   "keyword": "조선",
-   "title": "경남도, 수입산 조선기자재 국산 둔갑 차단 및 수출 경쟁력 강화 - 국제i저널",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xT1d2eG82aTNKUWFGUmtGejE3VWVyLW9ER1FLOE1uVlhpdkNZTFdTcE5UOVR4cm9Ha1J6RlpEdGw4Ui04R0Z2OTU1dEZUZ3p0MTYxSmJ2OU5nWVhieF94NDYyNzVwMlU?oc=5",
-   "source": "국제i저널</source",
-   "pub_time": "20:38"
+   "keyword": "배터리",
+   "title": "'배터리 아끼고 화질은 선명하게' 고려대, 차세대 OLED 기술 개발 - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NZkhIRTBPYjc2Mll3M1V5dnN2UUpBcTNtbFBneHROdTZ4Yk14UVp4dEJqcDRvRUhqTUVlTmcxelluVGdPZmNQN2lpWHlwRTVtb1B5cTZhR1R6Zw?oc=5",
+   "source": "파이낸셜뉴스</source",
+   "pub_time": "21:49"
   },
   {
-   "keyword": "데이터 센터",
-   "title": "[AI 내일] 조선소에서 데이터센터로 - KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtd0xUbGhIelI2X2VrRDM2bEYzV2lkV0tSNmpWUGJzMFZydlNuMGo4Z0dWUVhyajRFLXdXLXFrUzhEQk5FdHZuYmtrRkVwNm1rd1l2MUFLcE4xMHVudmlpaFF6R2pGMGJEazVF?oc=5",
-   "source": "KBS 뉴스</source",
-   "pub_time": "20:21"
+   "keyword": "방산",
+   "title": "LIG D&amp;A, 국방부 청년 직원·민간 자문단 초청 - 디일렉",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IRmNWaUR3alEyM1BQSENHUmQ0TmFjZkIxYi1Kei1WZldLX2ZGMFA0SEFWM3dkVFM5M1RlRnNlMDdNR1JuMjktdDVaTGlyalJZZHRNc242OFZVeENmT2JoS3NBUTFYUQ?oc=5",
+   "source": "디일렉</source",
+   "pub_time": "22:41"
   },
   {
-   "keyword": "네이버",
-   "title": "스레드에 네이버 최수연·토스 이승건 대표 사칭 계정 등장…금융사기 주의보 - 서울파이낸스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41RF93Zm9GM1lmRnZsblI2UFd6OFl6OUpPVEhVYlpYZXR4SEFSbURPMk9od3RSd005THh2Yl83UG9sOGRfZm5mUEk2YUhVUnZXSXdSOXVMZ0dadTcyRXBYWHNSS3QzUjQyMmc?oc=5",
-   "source": "서울파이낸스</source",
-   "pub_time": "20:37"
+   "keyword": "비트코인",
+   "title": "아르헨티나 투자 시민권, 비트코인(BTC)·스테이블코인 대금 불인정…30일 시행 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xRzFucnZfdm9yZjAwSWtHNkJDMmppMHRvdm9GVHlYQlNzc0dhQnkyUDFxUnowdU5Sc25GTjFVRWdSd0ZZd2lRN0dYN1B1eDQtT3A3bGFteUpiZGx5LTJ0S3g3NERVV2M?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "22:15"
+  },
+  {
+   "keyword": "사이버보안",
+   "title": "스프링거 네이처, 사이버 보안 사고로 닷새째 '네이처' 접속 중단…논문 투고도 마비 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81SldCVHhJYjRJOEQ3YWZ0MzFrS1hQMmRVb09za1JCTnJsWnVZUW0wNl9qbGszRTN4UkxCZWhNbDY5eFVoQVM5N3VDYk5RQWJlWnBCTUlnTjJDVkE0RkZzMzZMM2NaQQ?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "23:00"
+  },
+  {
+   "keyword": "토큰",
+   "title": "[시세] 베니스 토큰(VVV) 19% 치솟았다…34.50달러 지킬까 - 코인리더스",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1GYkdqM0l5NHhOektCUXNRNnNYaFZ6XzBBaHBJM3AyeUQ2M1BadUt2TFh5cmI2ZmV2Y0R6ZmpGVEhwZExPbkYyem1B?oc=5",
+   "source": "코인리더스</source",
+   "pub_time": "22:03"
+  },
+  {
+   "keyword": "금리",
+   "title": "뉴욕증시 프리뷰, 美 국채금리 급등에 선물 일제히 하락…반도체주 약세·아이온큐 7%↑ - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iQVpYOU9qRG80RUtzSFE1X0RHLW1tRW5mUWxUSHB4R3ZzVDMtZnlza2VTU2VwQ0ZKN0p1aXVoaUtXdzBTMmZkZHRNV1hITW5yS2lvS0N5M1VUdC1D?oc=5",
+   "source": "뉴스핌</source",
+   "pub_time": "22:53"
+  },
+  {
+   "keyword": "보안",
+   "title": "센스톤, OT 보안 국제표준 인증 획득...\"국내 보안솔루션 최초\" - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FQWtFQm03aWpERE0tZ1ZaRjk5UHpLbzh1UzhzNVd4X0xCOUZqV05HNG1CcjFUanZUbVBKZG5vRHlDOGV2dU4wWDFLOE9fanlMeFpHeURR?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "22:10"
+  },
+  {
+   "keyword": "로봇",
+   "title": "서울 강서구 마곡역 보행로에 AI 제설로봇 등장 - www.facton.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fbUdQX2I1ell5VEZicDRRUkk3UWdjd0pvMG96U2tMZHlYN2ZJQnI3LUhHdnFfRkdKQWp3bWN1anhhVjIzR3NNTm53MTR0MTF0Y2JqM25PbHVINy0yM1pkdmhKbFQtRTFm?oc=5",
+   "source": "www.facton.co.kr</source",
+   "pub_time": "22:50"
   }
  ]
 }
