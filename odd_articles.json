@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-29T10:06:26.007635+00:00",
- "run": 949,
+ "saved_at": "2026-12-29T12:06:39.425566+00:00",
+ "run": 951,
  "articles": [
   {
-   "keyword": "현대차",
-   "title": "골목길까지 3D 데이터로…비지트, 현대차증권 등 시리즈A 유치 - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUTHFpY2U3VEk3TEE5Z0FvcDNtUEliUnpRRTFUd3BDa3FTNGwyZWxkUGo2OWNkaTRHMHQ3UElsdFhKdW4tc3F3LVI1UHlrYTR0WXU3a0gxbmxSU3o1UW8tWTJ0a3VYc1BJQmfSAW9BVV95cUxPeU1xdHAxQXhFVk5wbW5xd1h6RjRCM0d0bEoxQkhCUVd4eUNDa2tOaDA2WExQM0FwcXd3dW96M3JqQ1NUMlRURGVxVS1IUHprTnhNNlJSdjJFa3hjbFBTMHdNMzJRMU9PRGwzRE94aEk?oc=5",
-   "source": "머니투데이</source",
-   "pub_time": "18:30"
+   "keyword": "원전",
+   "title": "(최인식 AI경영이야기) 대만은 탈원전에서 돌아섰다… 대한민국은 아직도 에너지 이념전쟁인가 - 한국소통저널",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BNXV6ZndrdGtldzBjM1FhT0E0UEpDdzBMY1ptaTRWU3ZVWV9GY01aUUlOVDZhRXBUWDM5dkdHWkpGQlZDRlB5bE5hbVpPZlBmbDdCdnRUMk5nbXdRLUxDTWp1ZldlWjlZ?oc=5",
+   "source": "한국소통저널</source",
+   "pub_time": "19:48"
   },
   {
-   "keyword": "토큰",
-   "title": "내년 2월부터 토큰증권 시대…개인 투자할 상품발굴은 과제 - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pR2ZBODdnNDd5bl9tQ2N3RkVaRTFfaFpUN2RWQWtOTlBwOWpXLXRLamNNcWNjckg5YklNVXhkYmlRUDc2dVhmR0VXdXVhWG5ESWNNdG0zUXQ5Zw?oc=5",
-   "source": "파이낸셜뉴스</source",
-   "pub_time": "18:13"
+   "keyword": "의료",
+   "title": "순천향대부천병원, '의료비용 분석사업' 공로로 건보공단 감사패 - 헬스경향",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mZlNkTGk0cmJSMFg1ZDNzSFlQTnZmUGV6Q0Q0c0syb1JZalBzZU94VmNORkQ1RlBHc0ZLVWh1c2FmOGZtdTNjWWVLNG1BNTBRTWNZYm8yNGV5anR4d3RUR1NkaENtU0RvYjlN?oc=5",
+   "source": "헬스경향</source",
+   "pub_time": "19:37"
+  },
+  {
+   "keyword": "화학",
+   "title": "환경산업기술원, 생활화학제품 식품 오인 위험 AI로 사전 점검 - 로이슈",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80SjlPcVRrZzFJNzNCSGNiclJpR3hHNU5oSnIxeHRJNjlJRVJoNFRkTDNiY3Y3UTZXc1NVTEVLdDhyTG4wWi1jdmdEMlZ6UWZ6SFB2dkVTbjE0Y3dXVkFBWUtmcjcyc0djc3RPRUJqeVI2V2k1ODNFelRn?oc=5",
+   "source": "로이슈</source",
+   "pub_time": "19:45"
+  },
+  {
+   "keyword": "FOMC",
+   "title": "Australian Dollar edges up against US Dollar, FOMC minutes eyed - tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMkpTbG9qWjMyXzJreXpROFppZHFGaEg5ald2M0VIdTdvTWVQU3g5WnJ4U2ZWWlhkYjRiV0xMMXN4bTljTGJDRjhZUmV4eG85QzdzVXVfY2hVOGxkcTlFaGozQnA3ZFFSZU11Z2xXc0pzWG1OSTdQVzBVZDZqazFjVEFuQVQtdGJrZHBKSFNCSk1DS21ZVWIzNkJSaUxQeC1CakpXTEVJV2hUcF9RbkZIZVoxZXR6aV9jTHlJV0RFb3l5eE5ITWdJ?oc=5",
+   "source": "tmgm.com</source",
+   "pub_time": "20:22"
+  },
+  {
+   "keyword": "화장품",
+   "title": "을지대, ‘코스메틱의료공학기기’ 융합과목 신설 - 성남포커스",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWlZQUTlCUElSUHJqZktGSUduMFRyUnNrb0hzLTV1U21Bc3EwYnJqUGlQbUtDQi1saTkwMW9zbGJXR0F5X3JnczExQVpvVEl0RkZEVVdBX0xVN2FuUTE0VEZYa3ZVRzh6bHpGajhVQ3hZOWpDUXItYlptOHN2MmE0eTNZZzhMZE0xRFVnX2lqWTNMR3M?oc=5",
+   "source": "성남포커스</source",
+   "pub_time": "20:05"
+  },
+  {
+   "keyword": "해킹",
+   "title": "법무부 출입국 누리집 해킹당해…외국인 개인정보 39만8천건 유출 - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTb0J2aWlXOG9NRXNpYXhUSEswWVZDNUdQbnI1Q2VzcVMwS0pWSHRmVy0tX3lnU1R2Vno2bm84MFFIaDYyYUN5dmQ4Vnd0TDh5bE9henZQdi1Sb01GNVhqOFlIUk82dHpCbUtTWEFXREFMZw?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "19:42"
   },
   {
    "keyword": "AI",
-   "title": "베일 벗은 카카오 AI 비서 ‘하츠’…베타테스트 순차 진행 - 지디넷코리아",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PMDFkU1VMdTNYRi0tRlZHTkhFZ2tDcjJEb3lPQk5aWFdBNTlGTTlGSmFPS2FMdTdZNUNfdWp1R2d5Qm5CeVpRb2RUZDM5aHJwMjBoWHhB?oc=5",
-   "source": "지디넷코리아</source",
-   "pub_time": "18:28"
+   "title": "삼성, 1만명 넘는 ‘AI 청년 인재’ 육성 - 경향신문",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4dUhsSmJUd1ZENTkwWmIybHhkSWlDcU5KblJVcEV1OU1LLUdJSHAzLUFzRmlpaTJMUzhQV0w1aGQwelp2ZjNfTmhCdWV5bU5oSXFRX0ttWS1tZ9IBX0FVX3lxTE9veWM0VWtDSzRaWC1wVFJ1VjRjUUtlZC1sel9qRXduemo3UGl0V2loUEpxMEdsNkZXS2hFVkVoNTRoY1VyUVp3RWZsUW1FcDZHNzlmb3k1d0E2cnJMT1Vz?oc=5",
+   "source": "경향신문</source",
+   "pub_time": "20:17"
   },
   {
-   "keyword": "SK하이닉스",
-   "title": "코스피 5200선 회복에도…외국인, 삼성전자·SK하이닉스 7000억 팔았다 - 녹색경제신문",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FbFZwdmJhM3UxWmExQ0ZLYmJfcnh6WGdCcllOOUtoVmRzVmx0ckxKLWJ2ZWJoWk92MXJFSnNWNlZ2NUN1ZjZNWlhicHgxVTdCSkhMS1lyU3M0eWREYU9DLWtKcU5tVy1T?oc=5",
-   "source": "녹색경제신문</source",
-   "pub_time": "18:20"
+   "keyword": "조선",
+   "title": "경남도, 수입산 조선기자재 국산 둔갑 차단 및 수출 경쟁력 강화 - 국제i저널",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xT1d2eG82aTNKUWFGUmtGejE3VWVyLW9ER1FLOE1uVlhpdkNZTFdTcE5UOVR4cm9Ha1J6RlpEdGw4Ui04R0Z2OTU1dEZUZ3p0MTYxSmJ2OU5nWVhieF94NDYyNzVwMlU?oc=5",
+   "source": "국제i저널</source",
+   "pub_time": "20:38"
   },
   {
-   "keyword": "금",
-   "title": "금투협, 비상근부회장에 김승호 현대인베스트먼트자산운용 대표 선임 - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ2s0LUpMbUhadnNLa003TEh1MFdNdlJTcFozaWw0elVZX0dMaGRXemE0UzV4LVhlMzlJZThMeW81YXlpTGs0Z2hjSVNOOVBKVDRIX2RBWlo4VlAtdm1oaVM5VG84Zlp3R0VYaUlPcmhpWTd1QW1IM2FCWmZ3QWFzLVhXMDhjT3Rn0gGcAUFVX3lxTE5MTlVVbTJVLUhFOV9TZUdBVUFWcl9yZFlZU3djV2tRR0tWYXhBa2RKazd4VUxQTHdIVE85bGNYVndnUXl6MWxHb3E1SE1EUVZiaFFHdVdYSEYxREZtREtCOURLcFpPYm01TjVNZWM5MXRNTy1Lc2g3Z29iWG91ZFdCWEpCZkJvZEdXbkhxdEdsaVVhdE9aMmFUWGh5cw?oc=5",
-   "source": "Chosunbiz</source",
-   "pub_time": "18:23"
-  },
-  {
-   "keyword": "철강",
-   "title": "[기자의눈] 철강에 드리운 탄소판 ‘토법고로’ 그림자 - 아시아투데이",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GMjdVT2pRTXJtN09ia2c2RV9sdGNtYUZLb3lFUVFsdlJOSUIyM3Jhak1wNjNWQVBsTm1VYWlsYW15Mjdva1RJXzA0WnZEeVRNRS0zcTVrMi1iemRRdnlHWnpEMFpEMFFuTEprTmpn?oc=5",
-   "source": "아시아투데이</source",
-   "pub_time": "17:48"
-  },
-  {
-   "keyword": "금리",
-   "title": "국고채 금리, 증시 반등과 외인 매도에 일제히 상승 - SBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10Z2hxRFlmY2VoZy0wM3FCVnpMOUtWUjVvOHI4VFNVLXVmMjBzVFRjNmNUODVRdWxWSERLcXMtNE02UzFzc29wa0M2emJPQ3pGcndWUVI1cmxoMzQ1SUQ0V3hrNW5FVFVIYlE?oc=5",
-   "source": "SBS 뉴스</source",
-   "pub_time": "18:10"
+   "keyword": "데이터 센터",
+   "title": "[AI 내일] 조선소에서 데이터센터로 - KBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtd0xUbGhIelI2X2VrRDM2bEYzV2lkV0tSNmpWUGJzMFZydlNuMGo4Z0dWUVhyajRFLXdXLXFrUzhEQk5FdHZuYmtrRkVwNm1rd1l2MUFLcE4xMHVudmlpaFF6R2pGMGJEazVF?oc=5",
+   "source": "KBS 뉴스</source",
+   "pub_time": "20:21"
   },
   {
    "keyword": "네이버",
-   "title": "텍스트·이미지 넘어 '현장' 공략…네이버, 피지컬 AI·AX 투자 보폭 확대 - 블로터",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8teE0tX0M0VHJhUURCSGVWREwyVGV6V1NOa3I5ekpKd0QtZWprMGx6T1MyYnpqQTM5bU5URU1ZLXFQbjNsN29HZHNQdXc0TnB4Wmkzak1yMFFXR3dtUTdmMlNQUzJhMEl40gFsQVVfeXFMT2I0cWFsX3NCSmRfdlNXY0Z4OC1LeTZzbkpsWHpLYXZCY1BsX09DOERFbkF0QjlkeUdNUV9mVFhseENLcWVEdllsMTl6SkduM3prZEx3RFBZVnZEV2lfM1VQT2VIZVlYQnNNYWF2?oc=5",
-   "source": "블로터</source",
-   "pub_time": "18:48"
-  },
-  {
-   "keyword": "비트코인",
-   "title": "[코인시황] 비트코인, 4만8000달러대로 후퇴…美 국채금리 5%에 채굴 난이도 사상 첫 연간 하락 - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15NGhsY3VsMEd4LUlDdnRfTFlMeVpWamMwM0w2dEZ1NkY2NTNtY0tZR3dqRGE1XzZGSXVzbEJray1zZmdVeWpwNVVaMjBxR1d4Q3cxS0RfRFhnZWd6?oc=5",
-   "source": "뉴스핌</source",
-   "pub_time": "18:34"
-  },
-  {
-   "keyword": "피지컬 AI",
-   "title": "약장 살피고 시약 계량하고…제약업계 '피지컬 AI' - 서울경제TV",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJN2tSZmdWcGZmWG8yblMweDdPb0VMV2l6cXg1MG82Y1NxZWFady1OUU1iRFNwb2V2ZS1FRU9uT2FTVnJtSV9lQ2wyZ0trZ0dJXzRMbEZMYVRrQU5JOGdQWTNveE4?oc=5",
-   "source": "서울경제TV</source",
-   "pub_time": "17:56"
+   "title": "스레드에 네이버 최수연·토스 이승건 대표 사칭 계정 등장…금융사기 주의보 - 서울파이낸스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41RF93Zm9GM1lmRnZsblI2UFd6OFl6OUpPVEhVYlpYZXR4SEFSbURPMk9od3RSd005THh2Yl83UG9sOGRfZm5mUEk2YUhVUnZXSXdSOXVMZ0dadTcyRXBYWHNSS3QzUjQyMmc?oc=5",
+   "source": "서울파이낸스</source",
+   "pub_time": "20:37"
   }
  ]
 }
