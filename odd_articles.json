@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-29T06:06:29.596136+00:00",
- "run": 945,
+ "saved_at": "2026-12-29T08:06:46.853008+00:00",
+ "run": 947,
  "articles": [
   {
-   "keyword": "반도체",
-   "title": "배터리 장비 엠플러스, 반도체용 로봇 첫 공급 - 디일렉",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BR1ZmTVo3MEI4dVNvUVdldmpDNXBLRmw2dDBqWFNOSzFQXzMyRGhzTjVidGhXUlZ3NkF1QU1tRXhydkEyUWhmVjJjdk5DaHF4QW5sMGVOV19nM2hhak4ybzhTck52QQ?oc=5",
-   "source": "디일렉</source",
-   "pub_time": "13:53"
-  },
-  {
-   "keyword": "방산",
-   "title": "美 쿠바 공습에 방산 ETF 급등세…상승률 1·2위 차지 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fa2xueHNzTWJUaUJKQ00zVG93NjZfbmYweThvT1IwSHM5aGxFeVZtbzdrNW5KVzVfZ1A4UFdKc1V1R2tOc2NkQURRRDkzVlZvMVRRekRqcnNBQlHSAWBBVV95cUxQUG9UTU9OdXlVLU5NZjhkYlFhbU5qdzBUcm9md1hMczhyeW5mOEV6TjM2LXcyZWhMV0dQLXUwMXhhd0I4SUNRLUNSeGgyTXRCSWRxN3RRcUFfMGFPSTVxYm0?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "14:20"
-  },
-  {
-   "keyword": "데이터 센터",
-   "title": "데이터센터 도심 확산 본격화…주민 우려 불식이 관건 - 서울경제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2UHRfMnFxTU95WDZTX2xLMFl6YkRIcmdtamo5TmtnUng5cU11TUd6V0NiVEJFeVFKUmNHSk5xMmU4cUZvbl83VGtORFJ6VVRfSEHSAVNBVV95cUxPdUNsdWpnSHJxQ1ZWRmV4b0lVU3RsWTQwTmdURjlOWGRKaGYzT3R5WE1weEtnS3h1Vmd0aUVJSXNGSWpIUjBUQ0tNeUhOeVB0QjZiWQ?oc=5",
-   "source": "서울경제</source",
-   "pub_time": "13:36"
-  },
-  {
-   "keyword": "AI",
-   "title": "환경공단, 내부통제연구원과 AI사업 감사체계 고도화 - 전기신문",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yLXpUTFNSRnd4Y1RjQnRrelFjZVZJVEYydmFnRWpHWVJ0cm5ZQ2lLODR0b21sUUp3WFZtVC1Uby1fS0hUU05OeElRMTEwc1g0MUNSOEJISktVeDZ4MTdnQjRfMDlaRDQzTEFiTNIBcEFVX3lxTE14Y0VnSnJEbHh5NTZHWXFJcFE0bWR3UC1oVFloVnhvZGtJeUdDSnAyN3RSWnd5a3ZDRXNBdkdTN25vN3NELXVoOXdaSDg1VmRPTzFXOXBlZ01pTWl4NFM1U0hLcUZaZGdibFhiblZaYjA?oc=5",
-   "source": "전기신문</source",
-   "pub_time": "13:53"
-  },
-  {
-   "keyword": "주식",
-   "title": "베스트셀러 낸 유명 주식투자 강사, 8년간 주가조작해 94억 '꿀꺽' - 한국일보",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92Z2h0NXRwTmE5VDd4NngyMzl4Mmx0a2x4b0RqN3ZZSEFYYlBJa25ObVUyeklpal9tSERrSjlVeml1YmtNNVlHZ0w5LXl2cmYwQXNUb2FPRG5fV190TEhNRkVPUmFCMWZFa21oU1930gFzQVVfeXFMUEVENmF3cGhLTDYzRlg1bEpudHphbU9YZ0o4bkJpbEV6Z215UXhrYWtFQTY4MEhwWjVDVUxxNnJwTFdSUDBCWTNVNW1nSEVzQ0gyM19oeDVRWmJ5XzVIaUpTZGZ5U2FocTkxdlZDQ2RQNkNQQQ?oc=5",
-   "source": "한국일보</source",
-   "pub_time": "14:44"
-  },
-  {
-   "keyword": "전쟁",
-   "title": "\"美, 이란전 준비 부족…해결 못하면 中과의 전쟁도 어려워\" - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVDZTZE9XQ0dWbVNHbDh4Smw3SUFlQThkS0ltbl80U0Z1dVBNamNLUjI5SWZ5dWdtdGlnWVZUT2tfYWRWclNhVnpoQWFvOVBBeDQxTGZ1VEZOWDF1clgwc3VpZjRPYW83MWlHWTdYMEY0REo4UmVVUHBLZXVuRGVpamszenA?oc=5",
-   "source": "조선일보</source",
-   "pub_time": "14:03"
-  },
-  {
-   "keyword": "헬스케어",
-   "title": "리브위드·리브올, 몽골 수흐바타르구와 ‘AI 헬스케어센터’ 구축 협약 - 서울경제TV",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CTTJKX3lxWFpXWnFtQlpCR1RiY1ZWX3dZTlBQdDg2aW9kZ04yZjB5WlZlT0NZYkthRERmQlNZTWxVZGM1ejVvbktsMkoyQmdkaDk4ZEVVNXZ5a01udEFzSU12aDc?oc=5",
-   "source": "서울경제TV</source",
-   "pub_time": "14:57"
-  },
-  {
-   "keyword": "인공지능",
-   "title": "[배종찬의 보안 빅데이터] 흉악범죄보다 무서운 AI 범죄의 경제적 습격 - 보안뉴스",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxNEpLY08ycHo2RTBlWHYzUmV0NFY4b2loUzB0NGhFXzI0cGZkdjJEM09HMmRLVjBaMk92cE1TVzZWOURaY1JpYmljWmZ3SXVxOG9BYXFpQVhhTHhoRWRJWUhEdEN6LXM1cFdv?oc=5",
-   "source": "보안뉴스</source",
-   "pub_time": "14:00"
+   "keyword": "상장일",
+   "title": "비트맥스, 최대주주 신주 4,868만주 1년 의무보유…추가상장일부터 적용 - 파이낸스투데이",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PeXVKTF9PWUZhMlBpY0lsVGlRR1g5U0JMQkg1QnR0Zm9JaVZFc0tYUTVxNjdBUXNJNmJBSndrdGJsUEtPcjBKR3VTXzZEVXRSSmJEaXEwemQ4TlRmZWpYVUhrSXAyUVZ4TUUxbw?oc=5",
+   "source": "파이낸스투데이</source",
+   "pub_time": "16:26"
   },
   {
    "keyword": "증권",
-   "title": "토스증권, 외부 침입에 거래처 정보 유출…997명 피해 - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zSEVPa0ZVY3R3TktBQ256bEhwZnBxRHJHSmlEeFc5VUVDQy1aVnFPSWVjNnp2NkRZd0JKTUJqSkVTVmktMkRUUUViSklNNl9maDdNcEVNNnVsT3lL?oc=5",
-   "source": "뉴스핌</source",
-   "pub_time": "14:46"
+   "title": "토스증권, 임직원 997명 개인정보 유출 사고 발생 - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNam1fU25teFlKbUx4MjBlSmpKSkpPR0pwQ2FPTFNQWkF2MEpoRENZaklSYU11Z1QxUmNPNmpHdmY2dE9kNHFMY19xLUwxMmVfY1NLVzNoWkJGSDlUODFBRC1QUmgxZGpNVjBhSXMxbEgyVUVlVFlENWxvWGZBZ0lZN0dLMnBUaS1x0gGcAUFVX3lxTE43WVZXcl9aeGR1UERyOElwNy15ajJLWDN1ckxzaVFqVnd1NmQ5VDdlWEswUU5MTDh2ZVk5dlZ1UVlmMzZOSVR3U2FfVEt0XzBWRkhOcnRmdFhGZHliQUdWWHVkbVF5NzRWX3dXVlBQR2FyWDdILUN0eTU0eFlzb29yd01adjE5WGxfWmZINU1XUFQzMTZ5c3J5eGRhZw?oc=5",
+   "source": "Chosunbiz</source",
+   "pub_time": "16:23"
   },
   {
-   "keyword": "바이오",
-   "title": "바이오 수출 83% 수도권 독식…'거점 5곳' 몰아주기에 지방은 벼랑 끝 - 매일일보",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0weE1MRlI4dkJkWjdiTmN3V2pOSEZzYWFZdDVtRUtEUlFUbDVBV2NtWVpDX3NwU21yZmRNUjhmYmtsNkJRV0RHLWc3cWVCdVFVU1kyTzhLcDN0WlZmc2dSd0pmMHg?oc=5",
+   "keyword": "의료",
+   "title": "K의료AI, 새해 해외 매출 성장세 잇는다…유럽 국가검진·美 진단시장 주목 - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5EYkM1VTJSMExiOWdyc3BvSlFMMHhZeXh1Yll5U2prUXJjQXJaYXZiUTBuUEZ3WlhHSTZTaWE0bGotQWhjcE0yODR5bEZDUQ?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "16:00"
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "젠슨 황 스캔들에도…'서학개미' 엔비디아 샀다 - 마켓인",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XMzNDdWVHeGFJWUFmaFUwUmQxZnVlMC1LU09CRkJQemNQMU9MOHlLc0NQVFQ1THRTcHY1X3ZMaHZkdzkzWnJnVk82akt1bjB3Zi1PQ2JjbzFQeG1SRVphYXdHTkFpTV9UbGt6M2xUeTB4eUU?oc=5",
+   "source": "마켓인</source",
+   "pub_time": "16:09"
+  },
+  {
+   "keyword": "FOMC",
+   "title": "FOMC 의사록에 주목해야 할 한 주 - KB Think",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92YnNNZ3JYeDNacWtzTGEwM1lJRG9XblFqN3NkUzJfZE1NZkt1Vk9pWFF4aVJ0cndMQXo5RHk4YTg1cnBqSXFZS0RlMmVIU0ZMc2NabmVJUzFUQmlic1F0TmdVWld0Zw?oc=5",
+   "source": "KB Think</source",
+   "pub_time": "16:44"
+  },
+  {
+   "keyword": "피지컬 AI",
+   "title": "네이버 D2SF, 피지컬 AI·기업 AX 스타트업 2곳 신규 투자 - 매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RU2NucXhTWlItZnh6Qk9MYlRaX0lTZ0J4V2FwMUxEVkFISGN2a21rNGJSRzM0RGx0d3lpbmFSUDQ0bHJJdE83MUxXUHZqNUJQYUswVkFBZGgyQ19XTV9WSHphbWM?oc=5",
    "source": "매일일보</source",
-   "pub_time": "13:58"
+   "pub_time": "16:30"
+  },
+  {
+   "keyword": "보안",
+   "title": "보안 패치 배포와 현장 적용 간 시차…“공공 보안 패치 기준 개선해야” - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uRm5idHhVcWxIZUV0aTVIUmRKcm9abFZaaVdBdG9FY3VSN0dqTE9pVjFZN285bWhXd3lUdXB6YVlnbm1TLUFwb0xuNl85Zw?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "16:00"
+  },
+  {
+   "keyword": "유가",
+   "title": "쿠바 맞아도 국제유가는 하락⋯“주요 산유국 아니잖아” [美 쿠바 공격] - 이투데이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xUGNxNFpQUGpHdDhkMHdEbXc1emkxMTFFT0U5WW1Pam16WG9WMldiVE12QjFXbkFxZ2NaSjYwUmptZ1p2ZmpRWDM2M0ZCYThqWTQ5Uw?oc=5",
+   "source": "이투데이</source",
+   "pub_time": "15:40"
+  },
+  {
+   "keyword": "방산",
+   "title": "[영상] FA-50 이어 천궁-II까지…K-방산, 말레이시아 정조준 - 더구루",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PcGo5a3Y3MXd5bmZpYkJRUlppNG5xQUZyNkpjZVZBcTFzZnlpQ19WbVVPdlAzMFhEak5kYlRhc3NqQ2FmSXNSWEQ2XzBmMnRpd3ZqYW9MWVA3dEczalFSQmpZVQ?oc=5",
+   "source": "더구루</source",
+   "pub_time": "16:00"
+  },
+  {
+   "keyword": "2차전지",
+   "title": "[마감] 코스피, 대외 악재에도 1.9% 상승… 2차전지·방산株 강세 - IT조선",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91clB6S2c3MXI4T2Z1YWFPYzNrUUdURGVoSFhtVU14MWJjWjM4S09FenhyOE9MbXZ6MHAtQXFoakMyRmhhX0tpdl9LZ1pNSzVzLThwX3ZOeEdMSC0zYm94NWNTYnB0aEVFcFVadU5KamfSAXRBVV95cUxNU25qbTFxbHdIV29meDFCekZncXk4bFNhUWZfQjBPeDRLSzFKRl9zMElwOEVjRzg3c3ROWlFLNHVaZ1BmTGp4Z0s4eXNabS1MdVNHSDU3WTRjUFQwWDZaanA2cC0xVGFpUkFFNDkwX1ZqVDA0OA?oc=5",
+   "source": "IT조선</source",
+   "pub_time": "16:35"
   }
  ]
 }
