@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-30T04:06:28.691247+00:00",
- "run": 963,
+ "saved_at": "2026-12-30T06:06:29.031772+00:00",
+ "run": 965,
  "articles": [
   {
+   "keyword": "2차전지",
+   "title": "\"배터리 셀 말고 기계에 먼저 실탄 꽂혔다\"…연말 마지막 2차전지 주도권 이동 - 핀포인트뉴스",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwcm9PVy1wYnZ0VDZqOGFJQzA5WkRnWEtiMGhWTmh3WklUYW9wd296OXBVMXd0N2poTXlOY2FmLTNWaXhoUWUxSXY3Z2xDM3RBX0toajZwRTFxUDBZQzduTF9NVUJnWW9jc3hrMWl4R0g3bVU?oc=5",
+   "source": "핀포인트뉴스</source",
+   "pub_time": "14:43"
+  },
+  {
+   "keyword": "주식",
+   "title": "국민 연금 수익률 10%대 깨져…국내 주식 투자심리 악화 등 원인 - KBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZd3hkMUxiUkJsNERFUW1rMUhDaGxSZGtOdm5rUVZ0eC00QTFpMkRGYjN1RVhZRHhPSzlpenl4dzhHTzhtYVBrOTJEbThkdkhvU0ExRDdSSzVQZTg?oc=5",
+   "source": "KBS 뉴스</source",
+   "pub_time": "14:38"
+  },
+  {
    "keyword": "조선",
-   "title": "HD현대중공업 노사, 국내 조선업계 최초 ‘산업전환 특별협약’ 체결 - 메디컬투데이",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CZDFIYUtIVW1UbnlEeF9UNURqcGVSSVUySGVxajlfVzlBMjNsWjJFN2ZIeFdETzMxVDhNNWdVOEhXbUZhc2VvVENpVjUtc2xTUmNmMGphY25kcFhEcmU2NXJ3NDlWUWpscjc5Yw?oc=5",
-   "source": "메디컬투데이</source",
-   "pub_time": "12:08"
+   "title": "진주박물관, 유튜브 ‘화력조선’ 시즌 7 공개…조선시대 전쟁 이야기 흥미롭게 조명 - 쿠키뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uT3NnaXN2aklNNHJtM1pscHo2T3lSeHNMMVJRVVVlcE1aM1ZPUFh0RGlSbmNNbVQ3WnJSU2R0Q1gxeExURVRxS2Q4WU9xSGRqellUYWc3TEdNUkJ3R0UtOWVoYw?oc=5",
+   "source": "쿠키뉴스</source",
+   "pub_time": "14:34"
   },
   {
-   "keyword": "보안",
-   "title": "AI 비서가 대신하는 결제…TTA, 보안 표준 만든다 - 지디넷코리아",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vdDljQ3lrVWFtWTRQaldrekkzQW1Dd1MyNDVPUl9RR0NkZmRXRWlrVjV4Z3dXWmpVeTBmZkJmTk5iMmUwUmlsZlJxcHBzUmh1cks2a2JR?oc=5",
-   "source": "지디넷코리아</source",
-   "pub_time": "11:52"
+   "keyword": "헬스케어",
+   "title": "인바디, JP모건 헬스케어 콘퍼런스 첫 참가…체성분 빅데이터 협력 모색 - 이투데이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rdERXMHJpUlZ1dmlnRi1sMWc3cGJ6bldMMlhNVWtaRVNEb3ZzWmt0YmRIbUpWcTNzeE5xeTV6QmlUSS0tTEh2Q3kydU5DS2VVSk9Lag?oc=5",
+   "source": "이투데이</source",
+   "pub_time": "14:41"
   },
   {
-   "keyword": "구리",
-   "title": "'구리생활지도' 서비스 대폭 개선…접근성·활용도↑ - 이데일리",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQendieTNvZEczcjM0enJRWWRYY2cyR3RrOUVhVVdHY3RDOVE0UmhvY2Y0VWJYTk5jMzRNRDk2eXhhSENCUkE1WktCeGtVMUZVUzdUQlVtU3RudENIUXNJTlg1T3RjRnNTd0JEMEE2MTZkTVhaMWZVeERwWE43UVhTUQ?oc=5",
-   "source": "이데일리</source",
-   "pub_time": "11:42"
-  },
-  {
-   "keyword": "금리",
-   "title": "해 넘기면 이자 더 낸다…부산은행, 새해 첫날 서민대출 금리 인상 - SBS Biz",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SVlc0X3RiN0t6NWNFWGdseE1mMF9KdXlOMjZyazU3M25uS3pZNVVMR2xLTEc3cGtmQnNmeEJCZkVibS1JaFEtZ2lwcS1ya1NsLUNr0gFYQVVfeXFMUF8zcTJZaGNIWXNidnUtNFd6WTRUbFhTa19NRlZKTzFBbE41VFJxdENKMTNPVG10QjB1ZzJGQk9wR0JFcjkyS2tXMDMwR2VHQkRfX0dJSFhlcA?oc=5",
-   "source": "SBS Biz</source",
-   "pub_time": "12:07"
-  },
-  {
-   "keyword": "여행",
-   "title": "상하이 외래 관광 1000만 건 돌파… 한국인의 주말 여행지도 달라졌다 - 여행레저신문",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Tdi1uUFVXVWR3eU1uSG9jM1MtX0swVHlzcUpLVEdNOXRmc1lFZEVIN1RpNXRsMmVYM3FsNXc4LU5jelJfWllZSjNBUWpSVElWZVdQMTctbXhyd21ydmFGLWpyaGJXVmJLazFDWXhvdzVFSjBT?oc=5",
-   "source": "여행레저신문</source",
-   "pub_time": "12:54"
-  },
-  {
-   "keyword": "생성형 AI",
-   "title": "서울성모병원, AX 시대에 발맞춘 의료기관 생성형 AI 활용 가이드라인 제시 - 헬스이슈앤뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YVkl2Z0Ftb0RxNmZvcFMwVHpYX3k5QTlZTGx3T1k3SmhBcjlBLVBkLVA5cDRQT2NjcmJOSHI4U0VtbFVRTG9HbFR2MUtUTnA3Sm04WEdfaVNTMjZQdExxTFFMWGJfdUVQ?oc=5",
-   "source": "헬스이슈앤뉴스</source",
-   "pub_time": "11:53"
-  },
-  {
-   "keyword": "기아자동차",
-   "title": "현대차·기아, 포드 '턱밑' 맹추격…美 자동차 시장 '지각변동' - 더구루",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lNXgwZllyUGRiT3JPOGg5U2Vwb3JVaXNFWVR0MFk2ZGgyV2phVmcxeWJrOWRiWnc3TndfUFh2SjA2QWZVWlZnTklwd21jdkZFZFBtVVdCTFZGVHdEWExSMQ?oc=5",
-   "source": "더구루</source",
-   "pub_time": "12:32"
-  },
-  {
-   "keyword": "삼성전자",
-   "title": "상황 따라 모드 달라진다…삼성, CES 2027서 ‘오디세이 게이밍 모니터’ 6종 공개 - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDSWJ3cGFWU09YcnEwVGlYTzdUQ1ZzczlwZngwWWtWXzNkMWRSZWs5NTA5NVBkRTVUaV9zNDJuMkgwanJVOS1SMk91MS12WndIOEhyYTNaZHg3S2stNkJXejdVM0oteFBiM1Q5S3RsZ9IBZkFVX3lxTE9jS1cwMDFZdGpiQmdGaFlZdnNtMnJ3SXZ6VEUxWWRqbnI0RGZFOERJYTlvX1JRZDBOVnVaQkVHUE9nMExKS3NHVXk4WnZoVTY3SXVVdDFSWHBWRXJmTEdRRTUwMkdkUQ?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "12:03"
-  },
-  {
-   "keyword": "안보",
-   "title": "내년 공공용 주파수 90% 이상 안보·안전 분야에 공급 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XUFlDUE56REc1b2F3dnY1MDRuSFBkdDRKa3lYbE9WMVhUQWJHUkFLNUVBWnVoWUY1LVNSbzI2RWpUajNmbERvdF9NSUFqSW50cEJvajVEWnpBMmvSAWBBVV95cUxQYm50VlhWcmZPekw5LVZZRGVqS3ZmQW5rbXJnaFE5YlN5N0xqUlRsQWRkTUVXX28zUUhhMFNtY1d4aS1WMUlTdDJwMmxSbllEdnJGS3RZTGJUSHFrSFBYV3M?oc=5",
+   "keyword": "증권",
+   "title": "두나무, 미국 알파카와 투자 인프라 협력…토큰증권 시장 주목 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uZVF1U3RIVlhfeDdaSUJvWnMyUm1neEZuSS1ldno0RnFHcWFHUzNfVlZBUHdlSVlGTnYxSi1DY2d2WFlNeDRrcmEtUkFmcGVvMldoWWJpeEhfYUHSAWBBVV95cUxNSnpUNmNXbGtJekROVEtZTGhoenl5V284Q0g1TWEzbndOWTBBTDNfNEpRaVJESE5qWHpYaGRzU0tmU1RXNjRHaDkwX3pWRDVfR2hvMzNESG1OYUNOcnhVYks?oc=5",
    "source": "연합뉴스</source",
-   "pub_time": "12:00"
+   "pub_time": "14:16"
   },
   {
-   "keyword": "피지컬 AI",
-   "title": "피지컬 AI 로봇 해킹 막는다... 안랩, ‘EPS for ROS’ 출시 - 보안뉴스",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PczNFanN3R2kxUDNlV25sekN4V1pISE5PYjlKSUs3Rl9BMHZhc2VFYjRILVk4RWpEU0NPanB4ZzhWZkpxN1FKOFlZYmdoR1VDaUs3MTZ6a0tEZU5TY05rZXU5WGFib2hOTTZn?oc=5",
-   "source": "보안뉴스</source",
-   "pub_time": "11:43"
+   "keyword": "뷰티",
+   "title": "가격 그대로인데 “65% 할인”…뷰티업체 6곳에 과징금 15.8억원 - 동아일보",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jQzZSSTJhTkozdzU3ci1lNW5ObGVsd0VnaHUzeUFIdkpQYVhDTmgteWdGZDJuSElIbUlkR05CMUtoR1VoV213VGgxQlBrMDg1TkpLMEJsVWhxNEFxZ1QxMTN1NUFxRnVKam5jTXhoOThtdkpWbHfSAWZBVV95cUxObE5XR2paY1VZMUlBTmgxeG5GYW5BaTVSZUVwMWhTZ0JWT053TDFFS1JsVk14a05jVFdGa2htNGJlMTdDZmJDVnU1bTJTU3NKMjhoTWlmMjNrR1ZtQzNTc1UxSFV3bEE?oc=5",
+   "source": "동아일보</source",
+   "pub_time": "14:26"
+  },
+  {
+   "keyword": "반도체",
+   "title": "BNK금융, 금융지주·은행권 최초 국산 AI 반도체 도입 - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YSEFvVk1oUDFDRjlUaXJhTXFaSzRBc0ZlMjdPeEZ2YXp3SUx1TGlvcHYzRkl2amR5OGVDc2xtLVFDdV91Sm1hRTdyLWhNUQ?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "14:01"
+  },
+  {
+   "keyword": "로봇",
+   "title": "인튜이티브, 외과의사 로봇수술 교육 강화…학회 인증과 연계 - 팜이데일리",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MUlZpUFkzVnlyZW5vUkxoSHhPbms1THhWZHFWMWdvb3R2TDZ1Q3dHWmptX3Y0NFlPUHdEMDY4LWlncDhzQXhpQlhoNzdXcm16SEFrZE1udmM1b2NFQnFDeVBpQ2MtaTBsa1pfd193?oc=5",
+   "source": "팜이데일리</source",
+   "pub_time": "13:50"
+  },
+  {
+   "keyword": "젠슨황",
+   "title": "젠슨 황 사생활 논란+美 정치권 압박 겹친 엔비디아…AI칩 시장 판도 바뀌나 - 아주경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qdHZya2t4aUdMbXFUVXlGX1lneDV3WE9rYmpGWVFtdkU4Y3E5ZFFFNk1SdEljQ1JJbVYxazBqVFBWRTBtT3BnOHA5QjQ1YV8wQmxTamlVZVN1UQ?oc=5",
+   "source": "아주경제</source",
+   "pub_time": "14:06"
+  },
+  {
+   "keyword": "네이버",
+   "title": "네이버, 물류기업 딜리버스 인수… AI 기반 배송 경쟁력 강화 - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa09rMkNnYTlFMDBvaGRIc0l3ci1SV0oxVFRUUVdyeHNyOWJCYnVYbm81ZjhTV2NlTDI1a2NNS2w0REtUTUYzaFdQMTFZd1VwQXlYN0U4NXVLTjRYVEhDN1dnS3VnZjNFaW16WGR4aXhDamFrc0pXYUlTb0hNVk5GYU930gGWAUFVX3lxTE5pSlBiQXppYklBeU5rNm1kZ3BCUlE5S2tHSWdPLUFONUE5SzhVX2pPQkxva1VoekUxUk5jV2tMQmRxU3JCYnotOXhvZmtJM0FILTVsRWpwaUtycXBhY21Bb3NWem1sSXpZTTE2X3RmUDhVWFIxZEYwaE53Q3pTNkpVQjA5TG12MEQtOWY2ZC1SNUQ1eVF2UQ?oc=5",
+   "source": "Chosunbiz</source",
+   "pub_time": "14:17"
   }
  ]
 }
