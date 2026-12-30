@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-29T22:06:33.432197+00:00",
- "run": 957,
+ "saved_at": "2026-12-30T00:06:33.867091+00:00",
+ "run": 959,
  "articles": [
   {
-   "keyword": "석유",
-   "title": "원유 넘쳐도 ‘비축 수요’ 대기··· 내년 국제유가 급락 없다 - 브릿지경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ta3c1ZldWWHFobEJqMGtCWU1LNXRNWmxzR09HbWEydjZldElESTlFS2VIZ29LcU93LWNyTlJ6djBaUExTSjRURDdIcnN1T2o2RmQxeGtmWEYtZw?oc=5",
-   "source": "브릿지경제</source",
-   "pub_time": "06:15"
+   "keyword": "주식",
+   "title": "[뉴욕마켓워치] 고금리 앞에 산타는 무력…달러↑채권·주식↓ - 연합인포맥스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YZHhhQl91Z0dvN0d1R1hmUDhUWnl5cHVxN0QtRUdVRk5aYlZMeXBwV0pTUTY0S0RsNXlBUGRibS1jakVLelZmbENKMERXRDdKTWpJTTB1LWRwN2xEZ0EtNWlHUkVMUkI2OTVTcE0yalk?oc=5",
+   "source": "연합인포맥스</source",
+   "pub_time": "08:47"
+  },
+  {
+   "keyword": "SK하이닉스",
+   "title": "신한證 “SK하이닉스, 목표가 300만→190만원…中 데이터센터 증설 차질에 출하량 전망 하향” - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDd4YmY5MF9oX3ZFdEJDbEtrc1NsdlJtazI1aTBPb055cnFzdGk1d2piZkZnZHU2UjdTdFdka193Z0hGcGhpY0o3eWF3WEJMMkVaVU1uNW10SUI3T2taVzZZek82b1llLWY1eTYtX1dxMWJpa25sYVRxWWZqblpvaThUVW5RWS1v0gGcAUFVX3lxTE1sUC0weExOSTQwUTRlZ0dNU0JfNW1DaUxoeF9KZGw0dFZvcG5BQW9mWVNrbWwxR2pseXpCM0kxZEpKdDNXb3ZuYXBvdGpBQUp1bmltSU4ydUdNTm5YTUlES0hvc0Eyc0h5REZGbE1sRkxiRHpnc1FwamdfNm5JM1NUN1JwbzdJQlJDUzFWM19vVUFZTldjQzVjQUNubw?oc=5",
+   "source": "Chosunbiz</source",
+   "pub_time": "08:35"
+  },
+  {
+   "keyword": "금",
+   "title": "KAIST·POSTECH \"움직이는 장기 이상 감지 '금 전극' 개발\" - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LZmhzV3dDWE5xcnNVcExMcDRBV1pfdW5zYnN3MnFIckVkYmVkMGZkUVBsWnhaYnpJQ3BPUk9hMmF5b2JvUWxkMk9PampCbXBuTVBlWTZVVnZvdFNFaXg2NQ?oc=5",
+   "source": "아시아경제</source",
+   "pub_time": "08:25"
+  },
+  {
+   "keyword": "안보",
+   "title": "합참, 미래 안보 위협 대응에 민간 지혜 모은다 - 신아일보",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1STFhiS0czeU95NWNSY1BlcjUzSDlZOFdZZXl6QXUyU2swZXhoYnAwYV9IcmpDTmU1TDRTMnlSRG9LbDdhTUFiS0JIUGlXZE5sV1owUTFUMlU2Q0I4QXJTcm1LaGlONEV3R0VWYnE5N2Y?oc=5",
+   "source": "신아일보</source",
+   "pub_time": "08:52"
+  },
+  {
+   "keyword": "금리",
+   "title": "실적·금리·AI 투자로 읽는 내년 시장 - 네이버페이 머니스토리",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoTTlxejdVOGhITGlLRnI5WWh3UndrRlNfMl80bjItRVZtWV9FaXY0YmNYN2RXX3BQc2lidEpIN2RlM0puU1I5cm5kZURLZ0xSMVE?oc=5",
+   "source": "네이버페이 머니스토리</source",
+   "pub_time": "08:53"
+  },
+  {
+   "keyword": "반도체",
+   "title": "[신년인터뷰] 임지락 화순군수 \"소부장 유치로 반도체 산단 배후 거점 육성\" - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GSW5MOF9ta1Q2QVZIY1JwN3FEMTE0UFBRS2h6Z2hCTjlRckFnX01FeWVlRWxtQUNrNWdKSDFoQkxHTGxtanpfRHpESGt0VmV3aXhBV3FHNGZJVWM?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "08:00"
+  },
+  {
+   "keyword": "에너지",
+   "title": "후티 \"사우디 에너지시설 3곳 공격…아브하 공항 운항중단\" 주장 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40b0k3NEpUSVBfdlhlNVhEQzNVTmpxQVp3Ml9OVzZyWnlyM29KOXZ5Y0gtN1prWWp5eWwzTk5XVUl0ZEJJSDllNjh1Q2RxemRkMjhybDBaSC10NHPSAWBBVV95cUxPRjNBTUxEbjJpalROQnpEMVBfX1pfcjZvVVZLbEV4SFpxSjhUcmVlSjJqT01fc2ZwNjJfNmQtRFhtNWZadE9vNGpVcjhRUExKLWhDM1ljTTJpLXVWbVNtaDY?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "08:05"
   },
   {
    "keyword": "현대차",
-   "title": "중국車 대응에 자율주행·로봇까지..2027년, 현대차그룹 '새 도약' 분기점 - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GRXlLZU5wcFZUb2RZd2VDVXRub0I4VG1saDRMRUhSemI0anhYSG9fMlhGOVRIbXBMNGhaTXluLTBTd28yVk9ZYzlaRXV5MGprRWJ1bUZhMDdjQkg1TFRtQWlfeUItTEN2SW1VVdIBckFVX3lxTFBEcHRyaERyRXFNOGFrQmhPZGM1ZmptOUttRHFkcmZQNmZuRENoZ24xTE94OVVJM0dSdS0zeEc5a3lrXzdaMTRmUmFjU0F3bmc2YUVVN2NtdlJabHRWeG5tNzhxVXFnNUxnVjBVV3Fuc3FJQQ?oc=5",
-   "source": "머니투데이</source",
-   "pub_time": "06:05"
-  },
-  {
-   "keyword": "생성형 AI",
-   "title": "교육부·과기정통부, 생성형 AI 안내서 3종 배포 - 디지털포용뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SeHZZY3IyeFRPMVBiX0VfenljY0ptY3BVQWlKWVVLcnAzTm9kUFgwR2VGRlZhYnZuVlJjVTBtc2ZxMmxPQTFPOVg1d1haQQ?oc=5",
-   "source": "디지털포용뉴스</source",
-   "pub_time": "06:46"
-  },
-  {
-   "keyword": "부동산",
-   "title": "31억9000만원→26억7500만원…내 아파트도 아닌데 '초긴장' [주간이집] - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LZnZxX3dOTHZSVm9HczZERWZucUpQQk4yYzk4blh2bkhaczJtalVvaUhQTEJfeUotdU9WUVpiRU1WOU9CRFc2U0JhVmQzSVUza1VEQ184b3prZw?oc=5",
+   "title": "휴머노이드 양산 원년 온다…\"로봇 ETF 현대차·LG전자가 대세\" - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1MGM5R3lTbzRjVFp3alExZnZmQm5uTHA4Q21obkV6ZkwzZERTb3RvaTkxa2VyNzE0Y2E0LTUtTHgyZkNnMWNUeEpiZng3OEw4dGc3eTFWalJBQQ?oc=5",
    "source": "한국경제</source",
-   "pub_time": "06:30"
+   "pub_time": "07:52"
   },
   {
-   "keyword": "AI",
-   "title": "미국 대입도 'AI 부정'‥강남 유학원 무더기 적발 - MBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zRWZKYlhoNGRJblJzUVFETUc0bEM3SUpjcmcyMzFveGNUZVlEZFpUVlRCbEJKT1JkSllIelRZdDE1UUdPX3dQbklKUEhlcFpMTVZqTWlWX2ZXM043MjVQRjA2bFhtWXNXSjJ1dV8wY0VreGc3R3ZFMHBWd9IBe0FVX3lxTFAwdUZxRFJGUkNEVTJSTXV2Ym5nUFczU0tVckM3X0JQbkt2SE1CSFhwQ3RyRkpvSldCNXlNaXNRWFg0WE5pMkk5UUxtbXhrd1VHZ0wyZlZrNXQxZFNacXNUam5qeTU0TEFva0VtRTZLeXNBdTdzbXJ3SDRxTQ?oc=5",
-   "source": "MBC 뉴스</source",
-   "pub_time": "06:46"
+   "keyword": "트럼프 대통령",
+   "title": "쿠바 공습으로 끝 아니다?…트럼프 \"체제 변화가 핵심\" - JTBC",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zQVE1NXFfb184SC1aYUhYWjI1alQwRTZlVFZxS3F4UmI3d2VEYkxFN2JVa2ZDMmZqTjYzeGpEdWl1MVZQZTZRWTBfQjJ1ZmdheHIwRg?oc=5",
+   "source": "JTBC</source",
+   "pub_time": "07:44"
   },
   {
-   "keyword": "IPO",
-   "title": "자본시장 키운다더니···IPO 자금조달 7년 만에 ‘최저’, 코스피 상장은 단 1건 - 경향신문",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZNVlpRldQZ3dIQkxNdWdyVENBTkV0cjRvNUJaTXBvR0ZtN3UxRjJWVG9pU1U4bTk0Nkg1ZUtFSUhvNjROM3lnRUdzYnhiX09lSzQ5WnpxVFRYd9IBX0FVX3lxTFBDV0pCTVRGdld3cU8wMEp0VVNNV0lpTzVvdDgxQVlmTTd4N0MyWHVZQWxrak05a3ZkSU9JMm1aR05wX3BQcEVhS21FTjJQeHp1OHNSTnBYQ2F1TFhpMWtR?oc=5",
-   "source": "경향신문</source",
-   "pub_time": "06:00"
-  },
-  {
-   "keyword": "토큰",
-   "title": "비트코인, 2027년 말 10만달러 도달 계약 29% - 토큰포스트",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkRHljQ1dfbDVQYi1IXzYwUmxLTXBwT2pLR0VjYnJQc2pvYk5pZGs2dnByd2VHeF9xMVl4dXR0aWJJM1ZhZFRvY2o1TXJORjE0c2N3SXhSVTBicVd0VnJxTdIBZkFVX3lxTE52X0VtOFFLQW0zWk5LTjdCbFRxLWwtSkVjUU9mR1hlZXh5OEhtdFo2bVdtMXlzXzlBeTI3S2lWTGpfMXY0VDhXSFpJYUMycnZSLUd6TE9XaGg4ZEw3aGRXVTNrcnphUQ?oc=5",
-   "source": "토큰포스트</source",
-   "pub_time": "05:45"
-  },
-  {
-   "keyword": "외교",
-   "title": "[2026 북한] ②시진핑 손 잡고 푸틴에 대표단…김정은 ‘양다리 외교’ – RFA 자유아시아방송 - Radio Free Asia",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjlCam1sTy1nUzB5MDZOX19EZExNZXp1TWhuR1g1TjVFT0NEeEFuRlplUENXY09WRHVGZkFEZGt6OTBjMXlTcjBQNXpucUlFYXlDX2F1VE9sS0ZrT2lieFR6QmVQVjZfQ2JuWHhGMHZjNWVSLUstYTAtZklabWVzMF9KelhiamxIbC1hTWJVWkM?oc=5",
-   "source": "Radio Free Asia</source",
-   "pub_time": "06:47"
-  },
-  {
-   "keyword": "조선",
-   "title": "공정위 조사에도 달라지지 않은 ㈜한화의 '이름값' - 인베스트조선",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS0hGQmVaQl96UV9UVWFILUpYX0lNYWdYRjVGVG1NNmduNmItOHhXQ3hQQTFsOTU2dlROU0FjUXJmRDFOSTJRQ0JQRHZZR3lFdDZ5aGhqX21lenJoTHJIU3ZoTVpzNkRKU2ZZOHhwV0VDLVloY2cwU2NGMm5EQk9melpNaw?oc=5",
-   "source": "인베스트조선</source",
-   "pub_time": "07:00"
-  },
-  {
-   "keyword": "유가",
-   "title": "[속보] 국제유가 하락 ⋯WTI 1.2%↓ - 이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LcDdjZUFyTlZCblJJVTJwVDNoS25XZk50N0VyZ083NTZSQ3FyenRnTTBYQ09nWW53cXJxTmJkZWx4SnlGR2NXWkRiLXp1S2NrR1c0Rw?oc=5",
-   "source": "이투데이</source",
-   "pub_time": "06:08"
+   "keyword": "철강",
+   "title": "산업부 1차 철강산업 기본계획, 저탄소 전환·경쟁력 강화에 초점 - 매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MaUcxNFgtRmNyTDFZV3liaG5aOTVXRENWSVlzLXd4N3dFVkJncjBISGtLbDA5WFR5QWw4b1RwX2RNbUY4MGJPdlZiRkVXTldpNDhFdHdfYXROdlN2VXR4Yy1URGY?oc=5",
+   "source": "매일일보</source",
+   "pub_time": "08:07"
   }
  ]
 }
