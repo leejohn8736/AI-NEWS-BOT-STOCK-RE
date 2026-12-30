@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-30T20:06:35.087159+00:00",
- "run": 975,
+ "saved_at": "2026-12-30T22:06:47.862509+00:00",
+ "run": 977,
  "articles": [
   {
+   "keyword": "구리",
+   "title": "칠레 구리 생산 23년 만에 최저…AI데이터센터 구축에도 악영향 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OZExNenNpbkxCY1ZvcVQ3TWpLN08wYXU3RHFBdXpNdXkyaFdiZFN4Z25kQmkwM3hUbVp5T3hkbWkwdHFjcHpvaGhtOTNkSEFHWUdodGhOR2xJVXfSAWBBVV95cUxOX0FXNEl6YlJINjlpSGJKRGlUZm5NNzBrTlNWcnJsNHRHRl85UkRKZFRON2ExWWQ5NThkaldZVU1nYUh5MDYxdFh2UVE0aUk3UV9zT25kNnhjQzhvSWluRWo?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "06:39"
+  },
+  {
+   "keyword": "금",
+   "title": "[금/유가] 연준 추가 금리 인상 전망에 금값 5주래 최저…유가 3%대 급락 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZQl9OVER4bG9USS1FN2RyT1NUWHVjckdzNGtwaWNKWFZmQllWYjBvM1I0bDJNUno5V2VkeW42bGxveldOV2FrcUYzNUtDQnBLbVlSV18yNzh6NjRi?oc=5",
+   "source": "뉴스핌</source",
+   "pub_time": "06:24"
+  },
+  {
+   "keyword": "FOMC",
+   "title": "연준, 12월 FOMC서 추가 금리 인상 공감대…빅스텝도 거론 - 동아일보",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxVmF1TUhHWGE5VmtNN3d6MlktRFN2bFloMkszZnc4SW05X2xNS3praWxkR29LT0JjMVpNT1RNTHZDRWNhX0FPanNUZy1URUZoWUdFd3dSeUJjYXdCZHBGNTBIbHd6bTFOdWtxRm1ZeEhBQzjSAWZBVV95cUxNak12MTh0SkJCeFNUaHhBM3ZydDc3RThHTHRGaWJQZVV0SDZuNlFxUktkNHc1dElOOUxIQmI2TXFvRkZKeTBobXpWN2NvMjRDSUdYbXVNTDlSRU54OUZfOThhNG1SYWc?oc=5",
+   "source": "동아일보</source",
+   "pub_time": "06:36"
+  },
+  {
+   "keyword": "철강",
+   "title": "[지금 일본은①] 2026 철강 10대 뉴스, 통상규제·글로벌 재편·탈탄소 핵심 - 페로타임즈",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yMnMwUHkxelJDY0ZNYnQ1cmRYamFLY2Jvb1V4dG96Z20zNzZBOW9QWVVHS2Yxd19jOXMwQUdiNHJOZFJZd2lnZU1NZXZCS29tdWxhSGdGam5idC1fLTBKX3dmQThiYjA0QkJmUQ?oc=5",
+   "source": "페로타임즈</source",
+   "pub_time": "07:00"
+  },
+  {
+   "keyword": "의료",
+   "title": "건보 등재 추진에 주가 날개 단 의료 AI주…실제로 돈 벌까 [종목+] - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xSUVHTlplNnhwa2JSTUs3VF9GdmUzWEwyZmt0NXJGcF9iRTZfamNCUE5fQlBFdkYwNEhoS3E2VlZCa1FReFpxSFdwb1Fwci1XamhDMnpzVXhHQQ?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "06:30"
+  },
+  {
+   "keyword": "유가",
+   "title": "[속보] 국제유가 급락⋯WTI 3.26%↓ - 이투데이",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzSWFZZmJxemk1X25HdTNTeHoyZ2xqSHJpYzJNR0xfR2ttVkV1TzJIX1ZuS0Joa2lTd29neVRhNmN1RzJGQ0dwZ21wODdBWWZrcXlwNF9TSFJoNFpjQVUxU0ZWSDhmSmJVS3k0M1N3?oc=5",
+   "source": "이투데이</source",
+   "pub_time": "06:05"
+  },
+  {
+   "keyword": "보안",
+   "title": "AI 에이전트 권한 남용 막는 ‘외부 거버넌스 8대 보안 통제’ - 지티티코리아",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Fby0xX05mLV8zQWo0OXNHQnBpdDlsVmJEaWIxbE5PV1dnQ2xyR2JZY01BUHFqWWxad3dURVkyYUpKTkt5QUttNmttME1Mc0ZoVmI0YmZwX0loOWpsbjRCdzZlNlh5eFdwaFE?oc=5",
+   "source": "지티티코리아</source",
+   "pub_time": "06:30"
+  },
+  {
    "keyword": "AI 반도체",
-   "title": "오픈AI 칩에 21조원 쏟아붓는 오라클…한미반도체도 주목받는 이유는? - 핀포인트뉴스",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hSVRVdHhpUnROTDV5TUdVRE05QVFEN3FCOGNGSWMxd0xwRUFEd2t1aUVUZlRKYkYzeXQtYUhPSE9XU1JXdkRzY2hvMld3ell1UlliQnVCdDlXOHpteWpNZGY5czNvaVJXUUlVTGVvc2ZLLXc?oc=5",
-   "source": "핀포인트뉴스</source",
-   "pub_time": "04:37"
+   "title": "[2027 해외 유망주] 화펑시험관제기술① AI 반도체 자립 물결에 '테스트 장비' 날개 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yclNYNFhIWnRaQUFzUUg3VE41WFFOQlYwUzhGR1cyemNrTG9vV3hZUEVudl93SXphVzdxdkxRWFhXU2pjRWhweXhxRmVCbEZuLWdSeTAxQXN6MmRW?oc=5",
+   "source": "뉴스핌</source",
+   "pub_time": "07:00"
   },
   {
-   "keyword": "현대차",
-   "title": "현대차 독일법인장 “중국차 공세는 기회…아시아 브랜드로 시선 끌어” - 한겨레",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13cFhsS2NTVGZhUEpZZFpaSXNSa1cwWW51cHNtRHN5Rm9KSkd0R2dWTmdtaVktUEFwUFBIZ2J4UzhlTlowZnBZVlBOSHJBd0dRRFNoUDlHcHJZQUhZQV9HWDl3?oc=5",
-   "source": "한겨레</source",
-   "pub_time": "05:00"
-  },
-  {
-   "keyword": "피지컬 AI",
-   "title": "[전망 2027·피지컬AI 리포트②] 엔비디아 로봇 플랫폼 확대…셰플러 수주잔고 4억유로 - 초이스스탁US",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50T1o3M2JNV0c5Uko3WjdpN0JqMU4wOTZBbXlQelQtRzJoUXpBYUpoaG1XSF8wSk5RV1JKeWpRMXJDcnA0TWxodmVuMmpYYllRMFJtRmJkb0dldnpBTGZ0d3ZiX2dBWlU?oc=5",
-   "source": "초이스스탁US</source",
-   "pub_time": "03:40"
-  },
-  {
-   "keyword": "비트코인",
-   "title": "좀비가 세상을 점령해도 비트코인은 살아남을까 - 블록미디어",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9URjFrV0JXSTZwUk1VRmxXY1l5RmhGeTVGNEZmaDF5ZFpnVndMMkF6UzZpejJJNndMTVc2bGI2NG94LTZkYy1jWG1lX1M2bmNvYWk0OUt4VHE?oc=5",
-   "source": "블록미디어</source",
-   "pub_time": "04:03"
-  },
-  {
-   "keyword": "로봇",
-   "title": "무인소방로봇 기증… 사회공헌에 기술 접목 - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yTFJ2ZWhndlpfOXI2YWs3RzBLN196Z0dmU0RTSjhwMWNWaW5DVkVIT05ZeFNNOFpqOTh3YUZDYXBHM0xneVRFR3FBWlNUWjUySmNqQThxVGVFY2JNa1Q3X2FpM3Zpa3dfWHFn0gFmQVVfeXFMTmN2TGoyLVNaQ3dtT0JIU0pubG1UdGNLYnpDbjlGSk1Qclg1c0Z1TWVXWmlaNmhIdHZTbHNSZi02TWFPLU04SE5CRVZYNzBCcnZaQzJWaGdWTF9GXzBtNzRGdVNHcFRB?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "04:30"
-  },
-  {
-   "keyword": "네이버",
-   "title": "공정위, 네이버-두나무 기업결합 불허 - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JbGFNMkprZ2F6eTJycTZkcE10dTIzTldYdTdPZFp3MzNIX2tuU0U2N2RxSGhjUldaZFQ1bXJhbEliRHRsbkNwN0toRjVZMlBXZUxHR256WTlBQ29BeF9lWTZPc1VxeklpYWFfV1Q2akI2bDc2cEHSAWZBVV95cUxNcTNibWxPR20xeVJlb29OWEJnZGJOYUZaNm1KdjJRbU1JM090MGJuZEJfNDZXSzE0VDRtbmpZX1N6djFaNVpIOHlkUzVLcTQ0X29YN3Z3dWI5Nmg4cWFHU1ZVRVQ3NXc?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "04:30"
-  },
-  {
-   "keyword": "배터리",
-   "title": "항공기 ‘보조배터리 반입 한도’ 꼭 확인하세요 - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vanBfVWNzT21vY20xWW03UXRwSHkxZEp5eERadmUtZFhHejhXQU5MX3dXVE5uR0RkRy1WT2xJemJ3OW1WaEM4azgzQkJadVV1WFYwd0R1ZU1PRklabUJobXI4eUtWOFNyQUpR0gFmQVVfeXFMTllvWUJfM3NxSU9sQjhXUEVpMzZJNFB4czRiSGo2eERuRjQ4d3JKOVFZNVZDNFh1VUppaThiQ0s2TDVXSHdtdVNtMTNwWXRhaHd5TGZ0VklfTWJxeFFvZkVpbzRkUUV3?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "04:30"
+   "keyword": "SK하이닉스",
+   "title": "[비즈+]동부건설, SK하이닉스 용인 Y2 수주…반도체 공사 1조원 돌파 - 비즈니스플러스",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qU0JxSjVSZkl3SVJqUkVYR0wxMGl1NHNGV0NrUzVwY3dzQ1QtZ2tubGstZUxkcWtNR25kdldkYmQ2ZThIQWl0VEhLV2dsTmtmXzdCM2ZEcFhhaFU2RUQtRkY4RFBWR3FmQ1IweDVn?oc=5",
+   "source": "비즈니스플러스</source",
+   "pub_time": "06:19"
   },
   {
    "keyword": "바이오",
-   "title": "美 바이오시밀러 규제 완화 확정…K-바이오, 中·印 도전 거세진다 - 글로벌이코노믹",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNGJVWU5PZENucUlnRTMwZUVFT2pXQUJnamhYVWZWTnktemJrOWZVMXpTMDlJc1RCWTFXZE56LVFMdTlLQU9HNXFXd2JEYlJzZmc5RVJJdk9kcmNfWTNIbWVKd29rajdTcHIyMHlDUkVrRlFxSkNsb2U3NkoxZWNnRlh0dzU?oc=5",
-   "source": "글로벌이코노믹</source",
-   "pub_time": "05:00"
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "[전망 2027·피지컬AI 리포트②] 엔비디아 로봇 플랫폼 확대…셰플러 수주잔고 4억유로 - 글로벌이코노믹",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOczRDQk90WFNyZUFxY29sdmdHTzF3d3ZJNTlfNVdlTnVRaUMxYTNfWkNXM2ZrMGFoWjBxZlpWdWdwTGwxUExyYTUyVDU0QVAyNHd3Vzd2NnpCNkh2emFwUnZXUERFZGl2UzN5cklwLWxGb2IzdWhyV2V2UEsydXNVM2t3?oc=5",
-   "source": "글로벌이코노믹</source",
-   "pub_time": "03:40"
-  },
-  {
-   "keyword": "해킹",
-   "title": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성 - 데일리시큐",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMDZhSGNPWnViSTdSeWYxS0NKRjNCdlBIclJfWlptUV81S0JUTTQ1WEdZVERIWVF1ZDhkdm1PSmNveU1JQjJDck9wVUFxUDJ1M2V3NXl3RGU4NzA1Mm9iNXZMSHdneTZYM0xLZA?oc=5",
-   "source": "데일리시큐</source",
-   "pub_time": "03:50"
+   "title": "고가 희귀약에도 바이오시밀러의 볕이 들기를 - 히트뉴스",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iT3dDak9nWFNfemtsb3FOaXhNYTdHTjVZYUc3M0l2YnV2VUVPNy1jR3VubHBic3hoUWhmNEktTTdWVmE5SS16VEVNMDZ6UmxsWXFxUXRQTVp0MnpVNTYzTlUxSjlIc0xfRGc0?oc=5",
+   "source": "히트뉴스</source",
+   "pub_time": "06:06"
   }
  ]
 }
