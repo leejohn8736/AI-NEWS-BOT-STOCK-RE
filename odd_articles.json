@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-31T12:06:29.515559+00:00",
- "run": 991,
+ "saved_at": "2026-12-31T14:06:30.866086+00:00",
+ "run": 993,
  "articles": [
   {
-   "keyword": "부동산",
-   "title": "전국 아파트 매매가 보합…서울은 하락, 전셋값은 상승세 지속 - 프리진경제",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XOVVuZ1RPaVZfY1ZSZDRVcEdxZklWYkM5cEQ4eUZ6cGcyQTRXcmNOWHo2UE9nRUd6LUJ5UWRMVGI1OC1vVFJnakxnMnRMZHZoZGRiRkJDT2ZEMTV3b05uTnROZnpoZXlTNU1GNw?oc=5",
-   "source": "프리진경제</source",
-   "pub_time": "19:42"
+   "keyword": "배터리",
+   "title": "1월 1일부터 100Wh 초과 보조배터리 기내 반입 전면 금지 - 미주중앙일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uQ0pCUFlpT2RpREZ3b09yR2paMWpFblVWcUtkNDdwbVVITDNtX2ZSNzFXVnEwMzZxdHJ0Q2VXUFV4VkhrMWhJUE1QcWY4QnczRVlhZFljakpUVmR0SXcyVjJn?oc=5",
+   "source": "미주중앙일보</source",
+   "pub_time": "21:52"
   },
   {
-   "keyword": "제약주",
-   "title": "뉴욕｜美 제약주 몸값 16배…2027년 특허절벽과 신약 전쟁 - OBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VaG1yX3kzMzhiWWZVNmphLTdqNFFvUlZyRHFUczhWOEJQT2FxeUdIdzBuTXVfcl9oQkpIbFliRkI0VkRkYmhGdGFrWkpFZWZpVFRkVzVZZ243d3VNTzVPUy05ZFdScG1UUGc?oc=5",
-   "source": "OBC 뉴스</source",
-   "pub_time": "20:36"
-  },
-  {
-   "keyword": "화장품",
-   "title": "(주)비나우, 성동구에 7090만원 상당 화장품 기탁 - 서울동북신문",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVMWJxLXNPM0pUZVVPbDU5TE1XTG9uNkhBMGdGdW5vWkt6QUhTNkRob09LblVUSnFHLXF6Z2xNZkltVk9SalJoRENyRXRaWlhTRGtjVlNGTW5FY0lsLS1feWZwRnp2d05TTHU0Uw?oc=5",
-   "source": "서울동북신문</source",
-   "pub_time": "20:27"
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "엔비디아 SceneAnything, 영상 한 편을 편집 가능한 3D로 바꾸는 데 AI 비용 약 47달러 - Martin Cid Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNV3FidmpiVXQyN1lQMU9JLTQtQ1VrMkt2V196Q09xV0hGNzEyQ3JVM0w5VktEN0JmS1Vzd0lYc3pfQWlQVnVlbWV4RmUwaWxiUnJrdXZ3TUpuY2IyMUdrajh6S05uN3RoV2ZUblZmVVRYaVZBdnY1MHNQUkdacjQ3MTc3cmhPTFhsUFRZdDRIT2hFRzVwd1QyQU5nN0VidENYNHliYTZaX3FkYzJmLU45Q2l1Nlc1dGZWSUZIMS1JTHdrdjZfVmppQkJlSlRMVndzU2JIVmxmekpMbnVpSTRaNVVNZlo2NzZVSlZqbHFqMmp6b001TkU2ZldEeWR6T2hVUWFxcVBtRkNZTEtXWG0wdVF4V2ZHdVg1VTlSTnNnMGk2b00?oc=5",
-   "source": "Martin Cid Magazine</source",
-   "pub_time": "20:11"
-  },
-  {
-   "keyword": "반도체",
-   "title": "폼팩터, AI 반도체 검사시장 공략…HBM 생산 확대에 기술 경쟁력 주목 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByY0xwOGNnd2NPWDV3bUZweHN5LU1LNWpYbTFSclFBQVNoSzFONVVzVmRBSDVHQXBGemNtRHN0WFJTMGFOR0J5bFNiVUItbFd4R1EwR1BaX1hGQWpGOU1NS2hLM2w0QQ?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "20:56"
-  },
-  {
-   "keyword": "인공지능",
-   "title": "앤트로픽, 사이버 침해 위협에 보안 강화…AI 개발 안전성 주목 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qQ0tiS2d4MEhrYkFUbWdBRzVSRlVVM2JEMmhiWXpfdE5MSU55SmE3Qmo5T2tvMlJTLWt1S3lkbWRIM25SMHplREhsaTRoTTRBM2xqLWk1LTM1N1ZWMk9RVXB4NUtPQ2c?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "20:06"
-  },
-  {
-   "keyword": "네이버",
-   "title": "오늘 밤 23:30 마감! 고향사랑기부제 위기브 네이버페이·상품권 추가 이벤트 40종 한눈에 보기 (지자체·제휴사 최종본) - 고향사랑기부제 위기브",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIVFk1U09fVnBrakdRejZocHIyS1RELWdxUXE5X0JMV3o5M2hueWxudWNrT2oyWXlmTnJIMTd1RXVJdzVSTGw4WGh4LUZ3X0pfU3o2TGNB?oc=5",
-   "source": "고향사랑기부제 위기브</source",
-   "pub_time": "20:39"
-  },
-  {
-   "keyword": "삼성전자",
-   "title": "갤럭시 폴드8 울트라, 미국 컨슈머리포트 폴더블폰 1위 - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zWVB5Sm9SS1NDSFJpN3RqalpobDdzWUxXWWdlb0RSNkxyOExuUnhETGo5UXF4N01KTzI3dmsxLTF0QjJxcnhrcmN6ME9uZG9Iemc?oc=5",
-   "source": "매일경제 마켓</source",
-   "pub_time": "20:43"
+   "keyword": "석유",
+   "title": "석유 최고가격제, 새해 첫날 휘발유부터 풀린다…경유·등유는 연장 - 한겨레",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByeGRfejZyUG5USlViemdLYmRVQzQ0cXI1ZjZqdG1vbThjcUtrYWpoR3JjTTQwM0lNaHJ2ZXZ6VE1yZVNRUEdGbnBhdnFPMWlmMEhYNjY3VUF2bUVuc0JnQWsxZjE1M19yRy1QWVVoOVI1QQ?oc=5",
+   "source": "한겨레</source",
+   "pub_time": "21:43"
   },
   {
    "keyword": "뷰티",
-   "title": "김건아 훈증궁 대표, 뷰티명장인 페스티벌 3관왕 영예 - 부산경제",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50THNGUl9vVGt6TkJOek5HVzc1RVlXX0JtanVIVDZPSU9mQ0NZbGE5UmVoM2ZXZDI1RDUxcGNDNHJCMGFvRUFNUHQ5bHZEM0JjSmY3VXdIWTVNUzZV?oc=5",
-   "source": "부산경제</source",
-   "pub_time": "20:05"
+   "title": "[ET포토] 이세희, '화이트 뷰티' - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YVE9xNVZVZ3NIY2NoSlk3aGt0RExVWXNJSUk5bDBTbVBrUXpVMDh1TXppbWtQTUIxN0FHTzVTRkFlSWhwVGxmQXFUcy1Fdw?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "22:38"
+  },
+  {
+   "keyword": "의료",
+   "title": "새해 꼭 알아야 할 보건의료 제도…달라지는 혜택과 규제 - 데일리팜",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZQm1RanVGaWVCMXU4NXVwanhZQmNfTm00dmF5allRMUhTcEJOSlMtSlQ4cWlQWFN5QkxHbFNlZXc5RF9Zd25XOUpQZWlBemJ1?oc=5",
+   "source": "데일리팜</source",
+   "pub_time": "22:25"
   },
   {
    "keyword": "AI",
-   "title": "[박지민의 차이나 AI 전략실] 바이두는 AI 쇼호스트에게 어디까지 상품 설명을 맡길까? - 동아일보",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fWjlCbVRZT1ZlaWo3eTctMTRuZC0xYld4dU02LU9qamNUODRKX1VsQUhaMXJWTXV2N2ZSRDdjZVQ2N2ZBUW40a1JqQUM1UDY0eW9lSExqTzEzTUpwUVpfMElSekM0SG85ckJGZThQQdIBZkFVX3lxTE1SUGpPNXlDSGFvVDNKV3lqNzRRV0tLR0RfZEJXSzhzeDJNS1ZDdTFoNDFMTzFjd1hRMHJ4dll5QWlpWW85SGFneFR2blNJZEczR3ljSnBualhoWFpoemUtc21QZnh6dw?oc=5",
-   "source": "동아일보</source",
-   "pub_time": "19:53"
+   "title": "“출동해주세요!” 경찰 부르는 AI…진짜야? 가짜야? - KBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4cHJVTDdVR0J5OEJMM2dXdTFlV2sxLWQ0VmRvbnhGTm53UktjbWg5bjc0YTZjbXcyY0tjSEttOW0yMXNKSk5fT0V3WTFCWDQxOGhfNVVKRkZIaVJmcktQNHNUZGE0dw?oc=5",
+   "source": "KBS 뉴스</source",
+   "pub_time": "21:37"
+  },
+  {
+   "keyword": "SK하이닉스",
+   "title": "용인 SK하이닉스 반도체클러스터 건설 현장서 40대 외주 업체 직원 부상 - MBC 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50aWllQ3NDOFZBQ0VhMklfenNENUZKM2R5aDlaNDYyTXY0V0JNYVNwbWw2dGpvaU9oZXhBM3BsbldyTHdwZW82ZENQNjVCbXpoaXR0NWdiWGlfT3hwSE1VUEFCMFRGb202YkdoZmlzeE5kNmFqSVgzaNIBeEFVX3lxTE5HVUN6czFWbVIyZEJxbDY4a1VQRzFJdHJnUVhab0dMTVVtV0F3dUg1X3ZDTGdyOWs1Ri10dk9memd6Rkx0NTdKNmxhQm9MVEtpM2EyR1VKOE1vTjNOcllCdXF6dmM5U0lOMjVrVUxwTVM0dWNKamdvVA?oc=5",
+   "source": "MBC 뉴스</source",
+   "pub_time": "21:53"
+  },
+  {
+   "keyword": "게임",
+   "title": "K-POP 넘보는 해외 한국 게임 인지율...무려 71.9% - 게임와이",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84bWR5RWVTamdGWTJXYklVM2lXRktQUDhibU9kUEZCTVpjYl9tR0UtTGhZdHVvRDlseHJQWklJdVBsdC1Mb2Z0eTkwaGdzX3RablBFQjRjRU1PekFRcUpJOUpRclBvUTTSAWtBVV95cUxOVmgyMXY2anlDTS0zWFhwRm9abVBMSm4tWk9QNmFsUUdCYWxZaGo2eldoY1JxaTVTOGNfSDZ6VmZUTWdjYU5rSC1jaXR1VjVVbkdBV1I3Q0NWTTF4SEZiNUJzNlBNazlhRzdtNA?oc=5",
+   "source": "게임와이</source",
+   "pub_time": "21:54"
+  },
+  {
+   "keyword": "상장",
+   "title": "비트겟, 내달 알트코인 4종 상장폐지…RT1 상장 10주만 퇴출 - 블루밍비트",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsdTJ2Y3R1WmU1azd2ODhiRk1WVHVycjI3Z2psbEhZdVhabmIyQng0MzlTaFNVSlNpMm15XzlYU2g5d0ZFNERwcnhOeDAzYXdQ?oc=5",
+   "source": "블루밍비트</source",
+   "pub_time": "21:57"
+  },
+  {
+   "keyword": "원전",
+   "title": "규제 당국, 인도네시아 부유식 원전 설계 초기 평가에서 장애 요인 없어 - IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxQTWkyamxPNlNBNVF4RmN1UGhrUHRsYzI2UlZrdXlkRi02Skc5SkhqeTZRdFBRZlRraXpOaFhvRXpCV2dDc0FRNjk4U2lBcTNpeEhoSWhDYUF2dmFHTTUtYVpmQWFONC1JVl9sY0d1VGJXT2tZeGUwY3hHUVUyY0JGdXFBcUdyUjM0V1c0bEppaVBpTF9HU1A0S3JLY01pcVlTMU90dVdjaEd5NXpfNTZFeGpMak9NcUc2RGNOd3BKbHkydHZzeHVDVVFPclhLMTJlQnFPWEFabElPczllVUx6RHhWcTVCcVBNbzdPNkxpSVRYUHdFWjdRTXlFbjR1LVhTR2pYenViTUFNTmEzQ2VHOWZ6SmowNTFsOE1fZHlSeHAyUzhmSmhVSDFfZXNrVDVNOXRHaXZPa0hKWnNkX1AyUFdfZ0ZDcVp1RTJna1h2Ujh5ckh3XzZ3ajdPdmt5RzBzVGJRMHczT09JSmhIWUhHMzNtRUxoeGZWQUppYWhnNnZyLXFxUTBfbUp2N1NvUTdxYW1vajE0TF9Xc2xBTlV3bzBlUTR2X19uNHMtLTJleHBlNkpP?oc=5",
+   "source": "IDNFinancials</source",
+   "pub_time": "22:30"
+  },
+  {
+   "keyword": "전쟁",
+   "title": "“누가 죽을까, 전쟁 일어날까” 예측해 5억 벌었다…트럼프, 베팅 금지법 서명 - 매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmS3pNSHdWYnprQks4R2lMNWI0NXFfRnRFeVZ5RzNZYTlMLWVNeFk2T25WeF9yRnlLRkJjS0VkM3p4RmR4UTkxNVBqQUxKMkhnd3c?oc=5",
+   "source": "매일경제</source",
+   "pub_time": "22:32"
   }
  ]
 }
