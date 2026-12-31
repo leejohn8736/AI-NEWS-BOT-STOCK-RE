@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-31T14:06:30.866086+00:00",
- "run": 993,
+ "saved_at": "2026-12-31T20:06:21.462145+00:00",
+ "run": 995,
  "articles": [
   {
    "keyword": "배터리",
-   "title": "1월 1일부터 100Wh 초과 보조배터리 기내 반입 전면 금지 - 미주중앙일보",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uQ0pCUFlpT2RpREZ3b09yR2paMWpFblVWcUtkNDdwbVVITDNtX2ZSNzFXVnEwMzZxdHJ0Q2VXUFV4VkhrMWhJUE1QcWY4QnczRVlhZFljakpUVmR0SXcyVjJn?oc=5",
-   "source": "미주중앙일보</source",
-   "pub_time": "21:52"
+   "title": "[전망 2027·배터리 지형도③]LG엔솔·삼성SDI·SK온 ESS 반등, 중국보다 3배 높은 미국 원가가 관문 - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN2E4TGN0OEtFNjNjN0U0SjRlcXNKSUFqZVRiaUZPU29zNldkdlpfZTJTRHBndWw3Ml92WmpJbF9hM2xycl9GSlJDb1VzUDAtZ1ByaEtwMWluaHJYLXdIaFJwS3dJVUdrb0E1WlR5M1Z4WXV5Q1NsWlRMeXZzVzdJbzZR?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "04:00"
   },
   {
-   "keyword": "석유",
-   "title": "석유 최고가격제, 새해 첫날 휘발유부터 풀린다…경유·등유는 연장 - 한겨레",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByeGRfejZyUG5USlViemdLYmRVQzQ0cXI1ZjZqdG1vbThjcUtrYWpoR3JjTTQwM0lNaHJ2ZXZ6VE1yZVNRUEdGbnBhdnFPMWlmMEhYNjY3VUF2bUVuc0JnQWsxZjE1M19yRy1QWVVoOVI1QQ?oc=5",
-   "source": "한겨레</source",
-   "pub_time": "21:43"
+   "keyword": "안보",
+   "title": "[2027 세계 경제안보 질서 대전환⑤] 제조업은 중국의 9분의 1…14억 인도, 부품까지 만드는 ‘세계의 공장’ 노린다 - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOWFKbHNMMFJ0Q053QTNKdU5MNVVRbFRtR0tXejRrSEpYUlo1Q2hwNlBPQ0I5cGhEUnY4SlZ5Vzh2S3NIQzVJY0dia2hjbHhYaWw1MUtvOURPb1ppTFJhclBRYTJqRlVCVkhJdmpWQ1JDRDlUdE04TkhyazFFN1lyc3h3?oc=5",
+   "source": "글로벌이코노믹</source",
+   "pub_time": "03:50"
   },
   {
-   "keyword": "뷰티",
-   "title": "[ET포토] 이세희, '화이트 뷰티' - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YVE9xNVZVZ3NIY2NoSlk3aGt0RExVWXNJSUk5bDBTbVBrUXpVMDh1TXppbWtQTUIxN0FHTzVTRkFlSWhwVGxmQXFUcy1Fdw?oc=5",
-   "source": "전자신문</source",
-   "pub_time": "22:38"
+   "keyword": "인공지능",
+   "title": "새해가 설레는 K반도체 젊은 주역들… \"AI 똑똑해질수록 우리 칩 가치 올라가\" - 한국일보",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aYnFlTTBuN3R2UXR4Q1h1UU9sTlFuUEhGazFsM25scW5tb2NIbXEwMllXemZEUmZyTnJJY3o5bTJMamxuaFd1SGxhUm1teTVxdmNxTnNsWHJpblVDTzZpNnRjSXh0Ympxb0JSVEx30gFzQVVfeXFMTklpY1FGSTFmWjBRZXR3THBKMFRnQU1PRUxMQm5fSjBzV3hmX2JKTzZtbll6OHY2aHVCSDZkY3lJM1N3a2hyUEtFVkR4RHFQbU50NWFuX3g0TVF2ZDVoYXVrOHJlV1lyU3NiVFlBTFhHRHlZaw?oc=5",
+   "source": "한국일보</source",
+   "pub_time": "04:30"
   },
   {
-   "keyword": "의료",
-   "title": "새해 꼭 알아야 할 보건의료 제도…달라지는 혜택과 규제 - 데일리팜",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZQm1RanVGaWVCMXU4NXVwanhZQmNfTm00dmF5allRMUhTcEJOSlMtSlQ4cWlQWFN5QkxHbFNlZXc5RF9Zd25XOUpQZWlBemJ1?oc=5",
-   "source": "데일리팜</source",
-   "pub_time": "22:25"
-  },
-  {
-   "keyword": "AI",
-   "title": "“출동해주세요!” 경찰 부르는 AI…진짜야? 가짜야? - KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4cHJVTDdVR0J5OEJMM2dXdTFlV2sxLWQ0VmRvbnhGTm53UktjbWg5bjc0YTZjbXcyY0tjSEttOW0yMXNKSk5fT0V3WTFCWDQxOGhfNVVKRkZIaVJmcktQNHNUZGE0dw?oc=5",
-   "source": "KBS 뉴스</source",
-   "pub_time": "21:37"
+   "keyword": "데이터 센터",
+   "title": "美FCC, 스페이스X 이어 스타클라우드 우주 데이터센터 승인 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJSUg2TTExNXY4OTQ3YVc0bjVlNkJzRFJKcDh0Qnpvcnh5dGhFS2Z6OFQ1WFZTdjdwSjdyZnJLOXBoZXpiLUtKdEptWU5GaHpVa0dBdVFCYjAydknSAWBBVV95cUxOTzdHZ0FlWWhUVnA3Y1RIRUVPSF9UbWpELUlTNUNaZVJzLWZHYUI1MjBLbEM5eDVNSUJGelNlTXJ3T2E1QzJWdW9xNERFOXhjWl9FeGNMYmdWVEVub1hZcm0?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "03:41"
   },
   {
    "keyword": "SK하이닉스",
-   "title": "용인 SK하이닉스 반도체클러스터 건설 현장서 40대 외주 업체 직원 부상 - MBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50aWllQ3NDOFZBQ0VhMklfenNENUZKM2R5aDlaNDYyTXY0V0JNYVNwbWw2dGpvaU9oZXhBM3BsbldyTHdwZW82ZENQNjVCbXpoaXR0NWdiWGlfT3hwSE1VUEFCMFRGb202YkdoZmlzeE5kNmFqSVgzaNIBeEFVX3lxTE5HVUN6czFWbVIyZEJxbDY4a1VQRzFJdHJnUVhab0dMTVVtV0F3dUg1X3ZDTGdyOWs1Ri10dk9memd6Rkx0NTdKNmxhQm9MVEtpM2EyR1VKOE1vTjNOcllCdXF6dmM5U0lOMjVrVUxwTVM0dWNKamdvVA?oc=5",
-   "source": "MBC 뉴스</source",
-   "pub_time": "21:53"
+   "title": "잠들지 않는 K반도체… \"3년전 '적자 악몽' 생각나, 작년 호황만 같길\" - 한국일보",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3dGs4LXl2VmlFVW1rYTZnQ1A2VDl4enBidDZIbGc4cXh1clhnM01odXF2dy1Rd19iTmVqcjExOW5BUl9peXJreE5wYy0xQlEtV1U5NUJqUFRJVmVCb3AwR0dFcUNLWG4yUU1iMEVn0gFzQVVfeXFMTUNLOElIel9EMW4yd1E4X1FWUHNlamhEbkhyTzZCR1NEdmFDbjNic1BmREtqeUZOZExpbGhrX0g1ek9JR2hSM0k0WkdRS1RhT283bWN0d2wyOGVMdUlwYnpIa0hmdlc5VzRLZUktcVdBd1RpSQ?oc=5",
+   "source": "한국일보</source",
+   "pub_time": "04:30"
+  },
+  {
+   "keyword": "구리",
+   "title": "[2027 정미년 신년사] 신동화 구리시장 - 에너지경제신문",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DMkJJa05QVU9oQU42OFFIU1o4d1lxSHJwN3hNS21vTGxweVpVVlJ5YUsxeEJDa2Zfc1ZiMHlNNWc4aG9nT24wNG9KVWFuLUhwb2ItdllUZ3A1ek0?oc=5",
+   "source": "에너지경제신문</source",
+   "pub_time": "04:36"
   },
   {
    "keyword": "게임",
-   "title": "K-POP 넘보는 해외 한국 게임 인지율...무려 71.9% - 게임와이",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84bWR5RWVTamdGWTJXYklVM2lXRktQUDhibU9kUEZCTVpjYl9tR0UtTGhZdHVvRDlseHJQWklJdVBsdC1Mb2Z0eTkwaGdzX3RablBFQjRjRU1PekFRcUpJOUpRclBvUTTSAWtBVV95cUxOVmgyMXY2anlDTS0zWFhwRm9abVBMSm4tWk9QNmFsUUdCYWxZaGo2eldoY1JxaTVTOGNfSDZ6VmZUTWdjYU5rSC1jaXR1VjVVbkdBV1I3Q0NWTTF4SEZiNUJzNlBNazlhRzdtNA?oc=5",
-   "source": "게임와이</source",
-   "pub_time": "21:54"
+   "title": "[붉은사막] 중동·아프리카 시상식서 7관왕 달성했다 - 게임톡",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsUWYtTXNlSHVKVTdnUXlMOVN2Wmh0ZlZ2TFV2cFQwbktTY0tTMnVYRDBFU0RwejJ4bmo4ZVRhUlR6Z1RvRDU0NXhNbUlBUDhLck93cWV5cG15TnU3N0I5NFk1VjlxWEk3X3RQSA?oc=5",
+   "source": "게임톡</source",
+   "pub_time": "04:06"
   },
   {
-   "keyword": "상장",
-   "title": "비트겟, 내달 알트코인 4종 상장폐지…RT1 상장 10주만 퇴출 - 블루밍비트",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsdTJ2Y3R1WmU1azd2ODhiRk1WVHVycjI3Z2psbEhZdVhabmIyQng0MzlTaFNVSlNpMm15XzlYU2g5d0ZFNERwcnhOeDAzYXdQ?oc=5",
-   "source": "블루밍비트</source",
-   "pub_time": "21:57"
+   "keyword": "AI 반도체",
+   "title": "새해가 설레는 K반도체 젊은 주역들… \"AI 똑똑해질수록 우리 칩 가치 올라가\" - 한국일보",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aYnFlTTBuN3R2UXR4Q1h1UU9sTlFuUEhGazFsM25scW5tb2NIbXEwMllXemZEUmZyTnJJY3o5bTJMamxuaFd1SGxhUm1teTVxdmNxTnNsWHJpblVDTzZpNnRjSXh0Ympxb0JSVEx30gFzQVVfeXFMTklpY1FGSTFmWjBRZXR3THBKMFRnQU1PRUxMQm5fSjBzV3hmX2JKTzZtbll6OHY2aHVCSDZkY3lJM1N3a2hyUEtFVkR4RHFQbU50NWFuX3g0TVF2ZDVoYXVrOHJlV1lyU3NiVFlBTFhHRHlZaw?oc=5",
+   "source": "한국일보</source",
+   "pub_time": "04:30"
   },
   {
-   "keyword": "원전",
-   "title": "규제 당국, 인도네시아 부유식 원전 설계 초기 평가에서 장애 요인 없어 - IDNFinancials",
-   "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxQTWkyamxPNlNBNVF4RmN1UGhrUHRsYzI2UlZrdXlkRi02Skc5SkhqeTZRdFBRZlRraXpOaFhvRXpCV2dDc0FRNjk4U2lBcTNpeEhoSWhDYUF2dmFHTTUtYVpmQWFONC1JVl9sY0d1VGJXT2tZeGUwY3hHUVUyY0JGdXFBcUdyUjM0V1c0bEppaVBpTF9HU1A0S3JLY01pcVlTMU90dVdjaEd5NXpfNTZFeGpMak9NcUc2RGNOd3BKbHkydHZzeHVDVVFPclhLMTJlQnFPWEFabElPczllVUx6RHhWcTVCcVBNbzdPNkxpSVRYUHdFWjdRTXlFbjR1LVhTR2pYenViTUFNTmEzQ2VHOWZ6SmowNTFsOE1fZHlSeHAyUzhmSmhVSDFfZXNrVDVNOXRHaXZPa0hKWnNkX1AyUFdfZ0ZDcVp1RTJna1h2Ujh5ckh3XzZ3ajdPdmt5RzBzVGJRMHczT09JSmhIWUhHMzNtRUxoeGZWQUppYWhnNnZyLXFxUTBfbUp2N1NvUTdxYW1vajE0TF9Xc2xBTlV3bzBlUTR2X19uNHMtLTJleHBlNkpP?oc=5",
-   "source": "IDNFinancials</source",
-   "pub_time": "22:30"
+   "keyword": "비트코인",
+   "title": "비트코인 3배 수익 낸 서동주…미국선 부동산, 한국선 주식 투자로 '폭망' - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JWkp3LTdGYjlXd1RUeTRId1VVc21hY3R3UWJQa1VIOVhCbEU0REZ0d0NkTzJNSll3bXRJN0xlZ1R6dUlrSTd2SFd3bDJhLUZ4c0JKYVduUTREbEtyMThmQ0ZVVEM?oc=5",
+   "source": "뉴스1</source",
+   "pub_time": "04:00"
   },
   {
-   "keyword": "전쟁",
-   "title": "“누가 죽을까, 전쟁 일어날까” 예측해 5억 벌었다…트럼프, 베팅 금지법 서명 - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmS3pNSHdWYnprQks4R2lMNWI0NXFfRnRFeVZ5RzNZYTlMLWVNeFk2T25WeF9yRnlLRkJjS0VkM3p4RmR4UTkxNVBqQUxKMkhnd3c?oc=5",
-   "source": "매일경제</source",
-   "pub_time": "22:32"
+   "keyword": "로봇",
+   "title": "반도체發 투자 여력, 피지컬 AI·로봇에 집중 투입해야 - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWpXUUtFTDZ4M0ZBOERfV2FLYmJyMkxkM0F2N0NvVFZYcXZ0VXJqVU9SWXFHdVJNSWxNMmd0dWRCZE1ROGRLTERVekFwVVJYVXNxOVlnLVRYb2hadU5lWlltaURwUC1VU0hPZmZPWm9vQkg0QktsU0VhRGlBY3R1NQ?oc=5",
+   "source": "이데일리</source",
+   "pub_time": "05:00"
   }
  ]
 }
