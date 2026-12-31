@@ -1,76 +1,76 @@
 {
- "saved_at": "2026-12-31T00:06:19.029249+00:00",
- "run": 979,
+ "saved_at": "2026-12-31T02:06:43.061507+00:00",
+ "run": 981,
  "articles": [
   {
+   "keyword": "바이오",
+   "title": "“K바이오 기술수출 늘었지만…내년 중국과 경쟁 더 치열” - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uajZHMjBnRmw2UTBjOWJ0WERkTXBxVzdtMTB0QVVWZ0U3dUdOWUdMVTlVZ1J5ZGxIekR1d2hwVm5RZi1mZExOTGZ6azVDRnZUQTVqUldsaUVWdw?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "10:00"
+  },
+  {
+   "keyword": "구리",
+   "title": "신동화 구리시장, 전통시장 찾아 연말 체감 경기·상인 애로사항 청취 - 경인매일",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OazRaLWItQVR4ZVNrTTRHRnNZZHFyVGpyd0dYSFNvUGRFTUlIdDdSWldWNlZDZVh4YlF5SEx0aHc4VG9hdnBrVWJ5bTlxeks5TDRJYkwyUDhpTml3cldWQWU0cG9KTHho?oc=5",
+   "source": "경인매일</source",
+   "pub_time": "10:36"
+  },
+  {
+   "keyword": "토큰",
+   "title": "스트래티지 연계 상품, 24시간 5.1% 상승 - 토큰포스트",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sY2gxMjBEZUJvMTRpQ3hwMzV1ZDJzT1pzTlFMY3pEbTZaUjFjd2RMd3VtZVJEb1A1LXRBRVlSaUtxS29ybG5icFo4M1NUM2VjeXRZM1VKaEg1VHRaRXp5atIBZkFVX3lxTE94akhzSlNxcS05WldzUktBRW5DREUtNHUtMUtxak40OFR0Q01ER09EdDhhUkRpcV9zZmdHWC1SbXBZX3VKQVBtSkRXbVFwYy02X0hiNFZYMExSMXBHR3htbzF5SHdZQQ?oc=5",
+   "source": "토큰포스트</source",
+   "pub_time": "10:48"
+  },
+  {
+   "keyword": "트럼프 대통령",
+   "title": "이란 관영매체, '트럼프 암살' 묘사 AI 영상 공개 - MBC 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZakpCeDhXNFlfcFljcDJPeHpnS2tEb1RpTWxYSG1OMnkzWmlMbGF1bjZTYkVtZEpIMHFFMndTeG50Tmh2ZUJCX3Z5YU5nVFVuSzJLS3NhdG1KeEZwVnFka2UxTVVLaTAyRlFvOEMxT0hEakFlUmfSAXZBVV95cUxQYVN1cldQRTdyQVZ3QU1zcXYxWDRIaFk0OUlQdHBqdU1HQ2FWd3FENzY1djdIQ1JjNjRCUDZuRGtpQnJJcmpubUExdnR5YmZmZVZGYzBCdEpMTHlSZ0ZtU3dKWkp4cDY1bkhxSkx2RWdyV3NQMUpB?oc=5",
+   "source": "MBC 뉴스</source",
+   "pub_time": "10:02"
+  },
+  {
    "keyword": "AI",
-   "title": "구글 이어 앤트로픽도 해킹 표적…AI 기술 탈취 위협 확산 - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RTmp5dURWSU5SeWxlRlVDWnFYQU9NNEV6SnFWY1YyZEhZaksyNFkxYmprRUp5MFJpNHlTRDNOaW44ZlhHbGpDSGhKODU2QVRIRzBJU1doOC14aW5GeXZ1LW45bzYwX3d4TEhDN0lHSGRvNTQ?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "07:46"
+   "title": "AI가 위협하자 AI 보안업체로 돈 몰려…루브릭·센티넬원 급등 - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10VFBkS1FUdVJHekpQTnpGZ0Z6TG90Z3ZXTjBHNmVLd0N4dGltVTlaYWt5UUVELWtHTjFpTWxiaHRhcUYxVGhkVW4tY3h6RVFSMVN0NWp2aXRsQQ?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "10:21"
   },
   {
-   "keyword": "젠슨황",
-   "title": "젠슨 황과 만남 뒤 알리바바 계약 따냈다…메가스피드 거래 추적 - 알파경제",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kSHg0MzNJTDlhRWpLeTlOdC1sV210elF5QXhjVEdXaHYxZDZ0ZUZZOTFZSkFjbGw5ZGZONUZHM3RtNk9mMFRZOUhGaGpxc2cza0tuUXpwdGZ5N0g2Wk5BVGQ4ODgtWkI3a3ZhbV93?oc=5",
-   "source": "알파경제</source",
-   "pub_time": "08:40"
+   "keyword": "남북",
+   "title": "[염홍철의 아침단상] 남북협상 문서 공개 계기로 본 당시 상황 회고 - 세종포스트",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wd0lWUGE3a3NtWTVkaGtZbXFTV2JXYVI4SWZ1MkZiZmtaOTdOdE9Xc0ZXZHZ1cXZ1WU5KVUpzNWdMZjA2ZHR2b1Jnb3pFRVlWcFh2SG9ZVlJ2SzdsemFLU0RRX1dROHQw?oc=5",
+   "source": "세종포스트</source",
+   "pub_time": "10:19"
   },
   {
-   "keyword": "뷰티",
-   "title": "11번가, 새해 첫 '월간 십일절'…패션·뷰티 상품 할인 - 지디넷코리아",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuQ2pESWhwaEg1d09HNDUzVUR5YzU0cHdTYU95Y0toRXRXX2tDdDN3YXpYNEhnT3VpUUJOcVJ2NG1jWm1LMmhzLTM0eDZ4UXRiLWhaRDB3?oc=5",
-   "source": "지디넷코리아</source",
-   "pub_time": "08:27"
+   "keyword": "전쟁",
+   "title": "2027년 1월 이달의 6.25전쟁영웅 선정 - 서울Pn",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZOUdTRnd3UTgtWVRGclR4ZlhVSlBOLWJNWmNKLTM3cHh1WUNkTW96cUU2WHdBdVZoYVdLQUFMWW05MHB3SEg0dGNHelJnSWtpQXp4VlVRdWNONFhwUGJpRGpB?oc=5",
+   "source": "서울Pn</source",
+   "pub_time": "10:08"
   },
   {
-   "keyword": "엔비디아",
-   "title": "엔비디아, 핵융합 연구 속도 30배 높인다! - 데일리카",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UQ1FubXZyNzdFVVVlWk1IR2pJcldCbkRZM1NBTnkyU0NMU1oxZ2JzZzF6cEFhNXlicHUwNDRFcGVldTRSaUVxaENwN1BZN2VhLWN0NVkzNFZ4SlduMk9wMEZfWGpMcWZlMDBzVjJYQUp6dWRyTGc?oc=5",
-   "source": "데일리카</source",
-   "pub_time": "08:07"
+   "keyword": "보안",
+   "title": "아정당, 정보보호·클라우드 등 국제표준 인증 3종 동시 획득 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lVlM4QWRPREJWZVYzRGpwY3pjQjhUa082THhiTmV0MVZLNEk1a2d2MXhSS0tZXzNoT3NVa1VQMEd0c24tdGhDM3k5Q2E1QzN1SmNXYm1EdVFJZjh6SUpLY0QyNWlUU3BOZ1HSAW9BVV95cUxPSHFCYmw3LWE4ZWlweURPR3ZFZmpCd1FaXzhDRlVuQXh4WkRUekNvUXdEdG1vM0N4RUwxRlJWMnRSTDNYV3V0Z0JGOWdyNmtaeldRTzVkRm1IekNTSHp1RlhUY21Cdlg2eEpBZ3JoYW8?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "10:16"
   },
   {
-   "keyword": "여행",
-   "title": "고속철도 세종 연결선 반영! 더 가까워질 로컬 여행, 위기브로 여행 경비 무료 챙기기 - 고향사랑기부제 위기브",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83MUZmbm00UzdKRS1kNUE5YlQ1ZmFfYmM3Z0J6NjVzUWZySXdWTlFNNlo4clc1aW5HUlBVYmthVzlFN2x6TVhJVTJWRnMyNVJUYzR6Nzln?oc=5",
-   "source": "고향사랑기부제 위기브</source",
-   "pub_time": "08:57"
+   "keyword": "삼성전자",
+   "title": "[현장에서] 이재용 회장의 신경영 선언을 기다린다 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14NEc2ZTNObTJ5VDltVm1DQmlYSmJta3ZyeHVIa2M2U01GekFKdHJkQ09ubXRiX3VxY1BhUm5QdGhlZnZ0WUpqRkFqVXVoSVMtb0xWVklKdERRMjd1?oc=5",
+   "source": "뉴스핌</source",
+   "pub_time": "10:59"
   },
   {
-   "keyword": "로봇",
-   "title": "삼성SDS·LG CNS, 한 달 새 주가 50% 이상 급등…AI 보안·로봇 수혜 기대 - 지디넷코리아",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kQTQ0ZnE4ME9WTGdNeFBiMm82aXdNd2VhMllrVS1BRHotdDRxQndjeWtfT3BkUWU4VGNjeGdyMWd4Mjl4ZEYzMkxiMkhPak93Qk9BMmFB?oc=5",
-   "source": "지디넷코리아</source",
-   "pub_time": "08:50"
-  },
-  {
-   "keyword": "SK하이닉스",
-   "title": "SK하이닉스, ASML 장비 약 69억 달러 구매…애플, 삼성 D램 30% 인상 수용 (12/31) - 네이버 프리미엄콘텐츠",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTFRZMXdaMVRWZTlDWEdaN3U4d1hHYVdYV0JBX1FSd2lsc29objdacklzelJ6OGNoVFFZMmMtZkpMd1lFQ1lFNFdVUmVSR1gtYWF0a1RYSUxiVGU4a2VLOUduOEdQUEdpRlVaQWRuQ0dzeGNuUTZvYjJldUd6YzlFb2Y5Nk1vUXM?oc=5",
-   "source": "네이버 프리미엄콘텐츠</source",
-   "pub_time": "08:16"
-  },
-  {
-   "keyword": "원전",
-   "title": "中, 가압경수로-고온가스로 결합 ‘원자력 복합발전’ 본격화 - 인사이트N파워",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xai1DdDFodkl5Z21UZ2ZMMThTalBrYVZkRzFlYmc1Zzk4NEp5Si1iQXJfY2ZXbnZJeElJbHl0NlcySldhSmRWVGozOVFZeFpZVl9rbzNRRHJ1N1l3aW1jTl9oX1cwUQ?oc=5",
-   "source": "인사이트N파워</source",
-   "pub_time": "08:01"
-  },
-  {
-   "keyword": "반도체",
-   "title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\" - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xOWdySlFjQVhpUFVXbC1JRWxUaHd4aXA1N3AxdVNSS3ZpWWVXQ05hNjFhZnhqNHlvMFNOeUFtRnFnU0o4S2YtM2YtNENTTThsemc?oc=5",
-   "source": "매일경제 마켓</source",
-   "pub_time": "08:34"
-  },
-  {
-   "keyword": "화학",
-   "title": "금 채취 현장서 유해 화학물질 사용 증가…주민들, “마시는 물도 불안” - 데일리NK",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8taWE5NXhuUU1mUEtMZ2RFLU5uakxQN0duX1VWcFNMQ1Y3czBUVGZReF9WalRUYVYxbGFvS1ZYSnBURmR6UndNdXJfTQ?oc=5",
-   "source": "데일리NK</source",
-   "pub_time": "07:58"
+   "keyword": "FOMC",
+   "title": "12월 FOMC 의사록 공개 앞두고 달러 강세…추가 긴축 경계감에 환율 1333원 상승 - 내외뉴스통신",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYR3YxcDZucXBCa1d1d1ZxeGMtak4zNTdraWdBaTgwT0pDRVVUSzgxUy1Jb3RYS0IzSWZvNmViX0NZa29mUWZvNDFfMWMtdmpkUHBqTTZxUXBiLUZPMWhMSjBWQ01nd0dOM24xQdIBcEFVX3lxTE1NSk4zWFR5Vmt0UW5acW5jb18wWjlfS0RGdVg1cmRTbXBnSGEtQnpiNDFyX25OUlBRYU9Ib1U2WWg2cEFkZnE5dVRHSXZpSXNndU91azJKOWs4MmVpZTY5d1NQblMtTjdwYzJVMWx0QVE?oc=5",
+   "source": "내외뉴스통신</source",
+   "pub_time": "09:39"
   }
  ]
 }
