@@ -1,76 +1,76 @@
 {
- "saved_at": "2027-01-01T02:06:19.537974+00:00",
- "run": 1001,
+ "saved_at": "2027-01-01T04:06:25.730562+00:00",
+ "run": 1003,
  "articles": [
   {
-   "keyword": "금",
-   "title": "[오늘의 금시세] 순금 한 돈 67만5000원…JP모건·UBS 새해 금값 전망, 80만원 조건은 - 톱스타뉴스",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyYmhTNVdQLVltc0ZybG9aZHNIRWFCSFZlaUs1bENBMms4aTVQY3NMZE9xeWRYd20tZy14cG55czNlNjJMbkNqYXVCNXZOa2VXQUlyRU5oVlJvZzZVMndtV3JQNzZLUVFadXBwc1AxUXowUQ?oc=5",
-   "source": "톱스타뉴스</source",
-   "pub_time": "09:40"
-  },
-  {
-   "keyword": "의료",
-   "title": "[2027 신년특집] 산업육성 넘어 의료체계 혁신...AI 기본의료 전략 가동 - 의학신문",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0za19zcklKekJzZmV3RXA2QWxidF9xckNRNjQzZkJ0ZXJCcEJITXBPWTVNbWZYMTMwRkwzVE9WYzNlQkMwX3NvaEs2cGE3akpvZHRrR2JsOXZjNWR5aS1DUVFsOWtHZGs3YlE?oc=5",
-   "source": "의학신문</source",
-   "pub_time": "09:48"
-  },
-  {
-   "keyword": "젠슨황",
-   "title": "월가, 올해 엔비디아 전망 '낙관'…\"자사주 확대 등 반전 조치\" - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16Rm1QQjdSa1d4NjA2dVFRZjNXZ2gwcGVITTFDMjZ1REd3dGNaTDBZSzJLMzc3MHU0Vk9rVkZieFFMZDVwSGxsa1JoOEJwR2tYWUd1emxGR0JjVHfSAWBBVV95cUxQZjZ5b2VmdjR6Nm5QdW1TUDM5Yy1HSnJhOE90d1M1R2JHdjY0Ny13YjhwcGx6T3p4UXpyLWk5ZEdjd1BnaGN3RnlnWDVrTXRzVk5OUDdZWGhOVFRuLVMwY1g?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "10:44"
-  },
-  {
-   "keyword": "조선",
-   "title": "'톱10' 조선사…CSSC 1위, 헝리 2위, HD현대 3위 - 해양통신",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95TEQtT0VNMGp3VlZaNUF3TU5uMlFXR25jLUFjNjFNWjNvU0JOd0N4azFuRFZReUN3MXlrYk40WlowWjJPUjNfaU04bThTUnJoRnFGR2pPQkNIYU1pRWFYOA?oc=5",
-   "source": "해양통신</source",
-   "pub_time": "10:10"
-  },
-  {
-   "keyword": "헬스케어",
-   "title": "서울성모병원장 이지열 교수, 2027년 ‘가치 기반 헬스케어’ 원년 선포 - MEDI:GATE NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RdGJuREk5QTJhbXA5ZllrV2dqNmZzNFJ5cnVBMVd4RDljYzVWelkxWE4xNS1QU1Q0Y0xoaEluQXU1RHYzQnJZZnNqdzA2Wi1wZVdvU2Nfaw?oc=5",
-   "source": "MEDI:GATE NEWS</source",
-   "pub_time": "10:12"
-  },
-  {
-   "keyword": "외교",
-   "title": "[이주의 키워드] 우회 파병 논란 - 시사저널",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SM0JmTEJJVzZQRGtuT1AteDBtbVY5SWptSktrdXh4X3JJOTNvbXVickFiTmQya2VfTmVmUVFOR3V2YkVwU3UzMERuVUIzTU1henZqa2M3RlE2MjNjNE4zOThOOWozZVloQTduY0Fkb9IBc0FVX3lxTE1WbDhYcWx4dFlJbUl3R1J2YnB4SWtqTFNRZ1ZwVjd5M2lkUDJEV0ZMdS01bk9BY1BZdy1saHBBNHp3T1VVUkNQNlNhWjh6aW1jd0RjSWZmbVlXTE12SlBKNjBMU0UzdE5tYk1MZV9oSVZMYkU?oc=5",
-   "source": "시사저널</source",
-   "pub_time": "10:30"
-  },
-  {
-   "keyword": "보안",
-   "title": "금융위, 사이버보안 수준 '바닥'…매년 한 단계씩 추락 - 지디넷코리아",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Id2ZLSllHOG84d19NUDBWQksySVFWa2RiMy1WNl9wMWJSWGFicFp6aFl5UWtmbjRfR0hkalQ2ZVlybmRQMGhZQVo0NFEwQUFKaDNvTEln?oc=5",
-   "source": "지디넷코리아</source",
-   "pub_time": "10:36"
-  },
-  {
-   "keyword": "삼성전자",
-   "title": "노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wOW0tUTlrMHVYaG5RdWo3U0g3UGlfQTZ5LVhRcDc2UzZ1TTVUWkNkeHF5Skk2bGxKT0x0RVFsN0hzRU9oelNCNmZsem5FdTk1bHBIVWpJZ1Z6LTTSAWBBVV95cUxQbkhWSzBPU2s1NGdCdVMtbTJlOWZLUFpQNmZDaWJfNFpmSUVkbS1UcVRxVmZtaGJKdXQ1LXY5Y2E2X1RaWDFWN1BnX3FSUTh4NWJ0Ukl2ajVXUmNqR0Q0RzM?oc=5",
-   "source": "연합뉴스</source",
-   "pub_time": "10:10"
-  },
-  {
    "keyword": "AI 반도체",
-   "title": "[AI 선정 2027 핫이슈] 'AI 반도체 2차 패권전쟁'·'피지컬 AI 현장 진입' 등 - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13WkF1X3RlV3ctb1llMWo4VFZMVGlabVJUX2FSVnV4d2czYXl0VzJUbV9CeVVyMHRHX2lWcUJYb3FRcXlXQnNrUVFuOXRWUQ?oc=5",
-   "source": "전자신문</source",
-   "pub_time": "09:54"
+   "title": "AI 반도체 후공정 투자 경쟁 가열…대만 아덴텍 1조 원 조달 - KPI뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pQkdEblZYeTd0Z3AwTGtydkVBY1N2Y1hFbWhHTXoxa0pEZGd0ZmJHWi1ZMnFMRnZBaE5JRUhpM3Q4dDAtOWNuMWZTY3BRNmdPdlFDVXFmc9IBU0FVX3lxTFBNSmJSdmJhOEQ3TWtBS2ZNTGJVRG1GWXR2dUw2dmlMcGwwUTJqdGtSZjBXTlkzYmNPZUxjNGdqbU1MWFZyTEw4SXFGeUpUUXVIZ3ZZ?oc=5",
+   "source": "KPI뉴스</source",
+   "pub_time": "12:18"
   },
   {
-   "keyword": "바이오",
-   "title": "신약 지원 '1조 메가펀드' 눈 앞…\"3상펀드 2천억 결성\" - 데일리팜",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41LVJ2M1BDNS14MTZZZnduSFJ2MnBrYmlZMndVaDRwVXZrNXh0RF9zdUJqLXF3dnpjMWVQV3AzbkhoNXJUMTNhM3VWY0xiRWlYcXN1dk5n?oc=5",
-   "source": "데일리팜</source",
-   "pub_time": "10:00"
+   "keyword": "SK하이닉스",
+   "title": "댓글 : SK하이닉스 일본 공장설 133일째 미확정…답변 기한만 6개월로 늘렸다 - 네이버 프리미엄콘텐츠",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdThSWWRjQjF6N0F3S0lLbU5JV0g0eEtIZ0ozbjAxdFdQckF1aVdoTFloOEV0MzQ1WW80eERaVHBtcDVZaFdLTG5ITEljeDZRYjlPOWtrcVh5ZHVCOTVSZ2x2dEh1eUdwTi1jeTFlTUNuUDhESkVDVlFKTTVINTlfX19RUWdLT1d2Zy1INGdlcTc?oc=5",
+   "source": "네이버 프리미엄콘텐츠</source",
+   "pub_time": "12:13"
+  },
+  {
+   "keyword": "토큰",
+   "title": "다카이치, 적극 재정으로 성장·임금 선순환 추진 - 토큰포스트",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FVmhKaVhOSWdQWm5EbVNTbDBpM1V0c2lOdmo0MkFzbkYxdHVacGNpc01ocnEwNnRwYTAzOW92Y0dOSFdPOGlGTENIblBmVHRaZVBxUmFfVdIBXEFVX3lxTFBtallLYXdTc0prNUVFdk11ZGMzeFRELVRSNGJaM09nWTJsakhsUi13X0EwNXpPZHl6WEV0U3ZUUmRqS1d5bnNleWIwLUdLb2o0Y2t3d1JmcXhUQ2F5?oc=5",
+   "source": "토큰포스트</source",
+   "pub_time": "12:19"
+  },
+  {
+   "keyword": "AI",
+   "title": "카페24 \"AI 홈페이지 빌더, 7개월 만에 누적 가입자 1만명 돌파\" - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Md0ZmTm83QjlDR2l5R2hxRkstZzVVeFNKYjIwNnVabVZ4NUI4TW1tMXg4VkhEV2ZSNFpaZ2RKSGt6V0pOQjE0c3JGRXFCLVVEUC1vN213?oc=5",
+   "source": "지디넷코리아</source",
+   "pub_time": "12:03"
+  },
+  {
+   "keyword": "게임",
+   "title": "농사 게임 하다 진짜 농부가 된 美 청년들 - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV0VCSVpqdFlYYUx6eGNpek5xcnBFRE9YWFduZGlpOF9kbFNRVnFKUV9CY25NU19YZVBqTmd0OW9kWnhaWkpQOGlab3E2RGdRd1B3THVnX2JZbzZ3Wkg1clVLdWRpRGcxbVlTSk1VRm1RalM5M0VyNUJVWFItbW0yYw?oc=5",
+   "source": "이데일리</source",
+   "pub_time": "11:50"
+  },
+  {
+   "keyword": "화학",
+   "title": "[한국경제 한 수는?] AI에 달린 기상도…반도체·조선 ‘맑음’, 철강·화학 ‘흐림’ - ER 이코노믹리뷰",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuOV9LOGF3empnazUxUXVuVnpncVdqcFhwcXBlM0pkT3RPOTIyMXRyY0lfcTFOOEpMVnkyMy1aTnRiSHVmd1NWMFhBN3AzcjZ0bEoxVXBDYmNmUk1aeHI5bkFxX2ZUMGlMbThieg?oc=5",
+   "source": "ER 이코노믹리뷰</source",
+   "pub_time": "12:00"
+  },
+  {
+   "keyword": "트럼프 대통령",
+   "title": "트럼프 \"이란 공격 임박한 것 없다\"…이란, 역내회담 추진 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wQjRQMkR0OXBDazR5OWltRlRjY0F4bFRwM1Q3TGFvMGxxQS1xbkEwcGFDRjVrODUzZHU2WVVCaHhhY0hldWROVVFyU1lzLXFlZnFfTk5yT1NuOVXSAWBBVV95cUxONkFSenprM0ZSeWtLQ3VKSk1fU19DTWptTGFyOXdqSWJpUU45a3MzYTlrWVJkUGhEMHFpcTlQMXpDWFc1R24waWZrcjFOd1BKMU5BOC1NVUlkZ21ZUjVhaGg?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "12:41"
+  },
+  {
+   "keyword": "로봇",
+   "title": "'로봇 스스로 축구' 공개한 테슬라 '한국어 더빙' 들어보니 소름 - MBC 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SSlVuOTI2c04wUXp2Wl8xOHBxYU1FMERMWF81bEs3azA0eXg1eFRHNVExbVVKMkZGNkdaSm94SVRhS2tWMHY1THVfb2FCUGZEcUpSMVZkVWQzeFU4T2YwM1IyWm5SMjJmc3ZjbFVoc21aaDU2LWfSAXZBVV95cUxPbFRvOGl6cHVuSUx3em44akVKU2p1Y25WNmVvZnR2b1BGRXAta1BYZVhVd1dHaGFOMDRBMDRvdXBfMGRhUUdIa2pydkdhNHl5RFBMeExjcFdfT2ZtUC1IQ2d6NUFzejBCOGswQWpBM2xQZDNyZU5n?oc=5",
+   "source": "MBC 뉴스</source",
+   "pub_time": "11:46"
+  },
+  {
+   "keyword": "여행",
+   "title": "새해 첫날 설레는 발걸음...\"해외여행 떠나요\" - YTN",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UdG5pSkZlR19kTkp1OUtHM01VQ0pHa2Zqc0VCeHdKbXBYRWNrMEluZHpNWFNOUU56WmZsdC1aSTFsY2dkYjg3SVctUjR2ZXRVNDZBMzlJb2FuX0RaOEE?oc=5",
+   "source": "YTN</source",
+   "pub_time": "12:58"
+  },
+  {
+   "keyword": "비트코인",
+   "title": "크립토퀀트 \"비트코인(BTC) 2027년 고점 7만4천~9만9천달러…바닥은 2026년\" - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GQVZYN3dEM3h2NFZTT2ZxdzBMa3VIOU9MRkRqN2FTOUF1Yll5UlJTLWhLcFVQYkRZc3hLSHZoV1Z0V0Vnd3BrS1NwcU9reHhaUHBTR1JaZnJZTUx0c2tFYU5yWVd4ZGs?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "12:16"
   }
  ]
 }
