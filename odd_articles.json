@@ -1,76 +1,76 @@
 {
- "saved_at": "2027-01-01T00:06:23.369268+00:00",
- "run": 999,
+ "saved_at": "2027-01-01T02:06:19.537974+00:00",
+ "run": 1001,
  "articles": [
   {
-   "keyword": "트럼프 대통령",
-   "title": "트럼프 대통령 \"쿠바 드론, 마러라고 표적 정보 보고받아\" - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qR1Yzdlg1bDNxN3BpdkJmS0MtNGgwYmg1Z0RIbkEyTW91a2hIeUpRcGdzc1llN19fNUZhQlVmZ1piZHRiWGJ2eVlLU1ZTUVlFcV8xNlMxRVhKME5qSl8wZGxuSzVpWk5N0gFuQVVfeXFMTkNuX05DS2xqQkFwOU11Uy1EckJsOElDRlRNR0VxdEsyYWUyU0dGZURlbDN4TUtJb1JxMEwzd0VKOXR6RVBVcVN1SE9SWnBfbWFKNWlaT2ZYYkh5UV9feXdzZnNzTUVXUGFvNnlzWWc?oc=5",
-   "source": "머니투데이</source",
-   "pub_time": "08:55"
+   "keyword": "금",
+   "title": "[오늘의 금시세] 순금 한 돈 67만5000원…JP모건·UBS 새해 금값 전망, 80만원 조건은 - 톱스타뉴스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyYmhTNVdQLVltc0ZybG9aZHNIRWFCSFZlaUs1bENBMms4aTVQY3NMZE9xeWRYd20tZy14cG55czNlNjJMbkNqYXVCNXZOa2VXQUlyRU5oVlJvZzZVMndtV3JQNzZLUVFadXBwc1AxUXowUQ?oc=5",
+   "source": "톱스타뉴스</source",
+   "pub_time": "09:40"
   },
   {
-   "keyword": "게임",
-   "title": "스팀에 쏟아지는 AI 게임…연말 신작 10개 중 7개 - 지디넷코리아",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZUVFfdjJqaVYxSDZRZHA0eUw5SG5ZcnAxelRYdVV6MFo4a3Q0UFVUY0ZtbFFJbnBFanBrdmQ0dzVoMHh2X0E1RE5vQ09pQzJjRVRzTmt3?oc=5",
-   "source": "지디넷코리아</source",
-   "pub_time": "07:56"
+   "keyword": "의료",
+   "title": "[2027 신년특집] 산업육성 넘어 의료체계 혁신...AI 기본의료 전략 가동 - 의학신문",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0za19zcklKekJzZmV3RXA2QWxidF9xckNRNjQzZkJ0ZXJCcEJITXBPWTVNbWZYMTMwRkwzVE9WYzNlQkMwX3NvaEs2cGE3akpvZHRrR2JsOXZjNWR5aS1DUVFsOWtHZGs3YlE?oc=5",
+   "source": "의학신문</source",
+   "pub_time": "09:48"
   },
   {
-   "keyword": "에너지",
-   "title": "[이슈] 전기화 시대가 오고 있다 - 에너지데일리",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HUnYyenl6WjVESkY2alhGMDFyY2phcGttbm1XR2R1VVYxQXZ4TlBkXzJ4TzVHcHUzYkZBbHdscEZsRzBYTkliZW9iYTkzMFh6M3ZISHNEdXl2UGM0clIwWlFfT3dhNlBhUDNvWDZ4dW9KUQ?oc=5",
-   "source": "에너지데일리</source",
-   "pub_time": "08:03"
+   "keyword": "젠슨황",
+   "title": "월가, 올해 엔비디아 전망 '낙관'…\"자사주 확대 등 반전 조치\" - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16Rm1QQjdSa1d4NjA2dVFRZjNXZ2gwcGVITTFDMjZ1REd3dGNaTDBZSzJLMzc3MHU0Vk9rVkZieFFMZDVwSGxsa1JoOEJwR2tYWUd1emxGR0JjVHfSAWBBVV95cUxQZjZ5b2VmdjR6Nm5QdW1TUDM5Yy1HSnJhOE90d1M1R2JHdjY0Ny13YjhwcGx6T3p4UXpyLWk5ZEdjd1BnaGN3RnlnWDVrTXRzVk5OUDdZWGhOVFRuLVMwY1g?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "10:44"
   },
   {
-   "keyword": "석유",
-   "title": "우간다, 1월 22일 첫 원유 생산…동아프리카 석유시대 열린다 - 재외동포신문",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYSnl5RlltdF8zSVJfTU9LU2xSNmktWTllemMxVlpUZmk2c0lsQ050MVplNkNaV2hoalVIc1J0cE1WclZqVElnQWl6dGtDb2YtdnAwTUV1NElUUTM0ZHlGa3M0LWFkcXlBNVJOUg?oc=5",
-   "source": "재외동포신문</source",
-   "pub_time": "07:53"
-  },
-  {
-   "keyword": "삼성전자",
-   "title": "위드텍, 삼성전자와 맺은 2026년 AMC 설비 유지보수 계약 33억으로 확정 - FA저널",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vWTdFWUFZamdydnRNV0dJSHAySlhCcGs4S2hXLXR3R1VzS3VWemFJaUZvbUY5NUV2eGZiU2s1OGpuSHJtaGZLaDFRcWYzLTZZdHVtdU5SZW91RzBOa3VpdGYwZG9xRDlELU4w?oc=5",
-   "source": "FA저널</source",
-   "pub_time": "08:19"
+   "keyword": "조선",
+   "title": "'톱10' 조선사…CSSC 1위, 헝리 2위, HD현대 3위 - 해양통신",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95TEQtT0VNMGp3VlZaNUF3TU5uMlFXR25jLUFjNjFNWjNvU0JOd0N4azFuRFZReUN3MXlrYk40WlowWjJPUjNfaU04bThTUnJoRnFGR2pPQkNIYU1pRWFYOA?oc=5",
+   "source": "해양통신</source",
+   "pub_time": "10:10"
   },
   {
    "keyword": "헬스케어",
-   "title": "웰리시스-강북삼성병원, 디지털 헬스케어 혁신을 위한 업무협약 체결 - 미디어데일",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3eEFBR1FoaDFUdUc5cXJJN2FaZUREYVNzUm56enM0UHk1bkJCMmh3OXFIUkU0VFpvMG1xNmROWmRTOHoybTB5ZWlWOHpXT3hjaW41VllxZHVQVHJ4bEtXWnZOejcwX3FBS0sw?oc=5",
-   "source": "미디어데일</source",
-   "pub_time": "07:55"
+   "title": "서울성모병원장 이지열 교수, 2027년 ‘가치 기반 헬스케어’ 원년 선포 - MEDI:GATE NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RdGJuREk5QTJhbXA5ZllrV2dqNmZzNFJ5cnVBMVd4RDljYzVWelkxWE4xNS1QU1Q0Y0xoaEluQXU1RHYzQnJZZnNqdzA2Wi1wZVdvU2Nfaw?oc=5",
+   "source": "MEDI:GATE NEWS</source",
+   "pub_time": "10:12"
   },
   {
-   "keyword": "자율주행",
-   "title": "운전석도 핸들도 없다… 안양 자율주행 셔틀 ‘주야로’ 타보니 - 경인일보",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81am81SEcwYUxNa2ZTM3NXUVdwZnZ2NGRiOEZiR05DU190dTVWQTgyeHMtdEJMVEY2bWFVQ3lvbGs2YUh1N3VvUjYyQmZGdGFQZlE?oc=5",
-   "source": "경인일보</source",
-   "pub_time": "08:53"
-  },
-  {
-   "keyword": "인공지능",
-   "title": "AI에 흔들린 '공정' 신화‥이제 어떻게 평가하나 - MBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3RTdnYnVFRE9JQ09iZ3hvWFo5cmpzd0F5OV81b1JiUTk5ZWlZYXlQc2hOUlZJWVZmc1VXWWMtOERkV1dRNXVOaGd2OUxvUEhxTk1RSDFmenJqLWJkSWdjRFFlTTlReHVRd2RvYS1ycG9uTGpVcXA2U01hONIBe0FVX3lxTFBIWnJXU0NMeW1ySExoNHZDVXJwcVBnQVViYTQ0dGlBeFVLN1R0d0ZCSmc0dEo0ZkdtR2E0VWpkT29DNlVETUpsY3RmVkhpWVgyYzRwZlptZ3Jpd3FGVHg5SmV5cFhiam1saWdOTEVGQmEwdnlrNkR4QlNMSQ?oc=5",
-   "source": "MBC 뉴스</source",
-   "pub_time": "07:40"
-  },
-  {
-   "keyword": "바이오",
-   "title": "수출 주춤한 바이오에프디엔씨…의료기기 신공장 승부수 될까 - 팜이데일리",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMXzVBTDJIbXAtNlZmR0ttNjNxX1p1QlB3ZS0yUUFzUWJ6dy1NNGtKOUx3RDkycVppZnlYeXZSTzkwQzlwWjdMV1FaX3RabDRKSGgzdXMxcVMwMnhNTElFVllXdzUtUDFyN3hQRFBR?oc=5",
-   "source": "팜이데일리</source",
-   "pub_time": "08:05"
+   "keyword": "외교",
+   "title": "[이주의 키워드] 우회 파병 논란 - 시사저널",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SM0JmTEJJVzZQRGtuT1AteDBtbVY5SWptSktrdXh4X3JJOTNvbXVickFiTmQya2VfTmVmUVFOR3V2YkVwU3UzMERuVUIzTU1henZqa2M3RlE2MjNjNE4zOThOOWozZVloQTduY0Fkb9IBc0FVX3lxTE1WbDhYcWx4dFlJbUl3R1J2YnB4SWtqTFNRZ1ZwVjd5M2lkUDJEV0ZMdS01bk9BY1BZdy1saHBBNHp3T1VVUkNQNlNhWjh6aW1jd0RjSWZmbVlXTE12SlBKNjBMU0UzdE5tYk1MZV9oSVZMYkU?oc=5",
+   "source": "시사저널</source",
+   "pub_time": "10:30"
   },
   {
    "keyword": "보안",
-   "title": "안랩, 로봇 보안시장 진출...'EPS for ROS' 출시 - 지디넷코리아",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nSGVrQzZpWXVKVmE3TEN4VlE2aDZsOGl3R2psR1VjZ01iZlAydm5sSXhOVkRXRUdNbTB2RnpCd09RU2lkUUZTTGVHOENNTWpEQlhBNnRn?oc=5",
+   "title": "금융위, 사이버보안 수준 '바닥'…매년 한 단계씩 추락 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Id2ZLSllHOG84d19NUDBWQksySVFWa2RiMy1WNl9wMWJSWGFicFp6aFl5UWtmbjRfR0hkalQ2ZVlybmRQMGhZQVo0NFEwQUFKaDNvTEln?oc=5",
    "source": "지디넷코리아</source",
-   "pub_time": "07:38"
+   "pub_time": "10:36"
+  },
+  {
+   "keyword": "삼성전자",
+   "title": "노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wOW0tUTlrMHVYaG5RdWo3U0g3UGlfQTZ5LVhRcDc2UzZ1TTVUWkNkeHF5Skk2bGxKT0x0RVFsN0hzRU9oelNCNmZsem5FdTk1bHBIVWpJZ1Z6LTTSAWBBVV95cUxQbkhWSzBPU2s1NGdCdVMtbTJlOWZLUFpQNmZDaWJfNFpmSUVkbS1UcVRxVmZtaGJKdXQ1LXY5Y2E2X1RaWDFWN1BnX3FSUTh4NWJ0Ukl2ajVXUmNqR0Q0RzM?oc=5",
+   "source": "연합뉴스</source",
+   "pub_time": "10:10"
+  },
+  {
+   "keyword": "AI 반도체",
+   "title": "[AI 선정 2027 핫이슈] 'AI 반도체 2차 패권전쟁'·'피지컬 AI 현장 진입' 등 - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13WkF1X3RlV3ctb1llMWo4VFZMVGlabVJUX2FSVnV4d2czYXl0VzJUbV9CeVVyMHRHX2lWcUJYb3FRcXlXQnNrUVFuOXRWUQ?oc=5",
+   "source": "전자신문</source",
+   "pub_time": "09:54"
+  },
+  {
+   "keyword": "바이오",
+   "title": "신약 지원 '1조 메가펀드' 눈 앞…\"3상펀드 2천억 결성\" - 데일리팜",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41LVJ2M1BDNS14MTZZZnduSFJ2MnBrYmlZMndVaDRwVXZrNXh0RF9zdUJqLXF3dnpjMWVQV3AzbkhoNXJUMTNhM3VWY0xiRWlYcXN1dk5n?oc=5",
+   "source": "데일리팜</source",
+   "pub_time": "10:00"
   }
  ]
 }
