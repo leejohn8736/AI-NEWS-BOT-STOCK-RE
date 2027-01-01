@@ -1,76 +1,76 @@
 {
- "saved_at": "2027-01-01T08:06:31.517770+00:00",
- "run": 1007,
+ "saved_at": "2027-01-01T10:06:22.685718+00:00",
+ "run": 1009,
  "articles": [
   {
-   "keyword": "의료",
-   "title": "홍승권 심평원장, 2027년 가치 기반 의료체계로의 전환을 이끌겠다 - MEDI:GATE NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnMEVyWWdsNENqVElYYTJZX19NdW9KR1VtVHB5UW1UVnNoNHQ1TVZhS1JsMnFxT1NLYW1XcVpob21EWlljYmVIbDVlc21kd0ZSOEcxX0FfRQ?oc=5",
-   "source": "MEDI:GATE NEWS</source",
-   "pub_time": "15:45"
+   "keyword": "여행",
+   "title": "나이 들고 거동이 불편해도 여행할 수 있도록…무장애 관광 표준조례안 마련 - 한국공공정책신문",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaUGlQUjBMQXJVLXlDcW1MS29kZHdBUTVwNGtvdkVremxyRG5XemtZeWhZMkdkdWRSQ1Y4d0VoZ0JpdDk0?oc=5",
+   "source": "한국공공정책신문</source",
+   "pub_time": "18:00"
+  },
+  {
+   "keyword": "트럼프 대통령",
+   "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산 - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YUTZubU1ZNlZfT184emVuZXQ4bkdLZEN3N1Foam90SnZpaTNmMkdfaUtvUEZOVGwzNGdIczhRV1A3ejd5eVNsVXR6aEU5M2hVNlFZRFJndUlRZw?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "18:02"
   },
   {
    "keyword": "인공지능",
-   "title": "'세무사 수석', 애인·가족에게 AI계정 20여개 빌려 부정행위 - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GOUNZeUhJbGNtcXJWRk5VaDdLbV9SZzdqM1Z2Y1lQZUgtVjcwa3ZTVEEtVUtrSm5YRmdOV19hNzJwbDI2aEhoUDlsMjZrRXJpeHc?oc=5",
-   "source": "매일경제 마켓</source",
-   "pub_time": "16:51"
-  },
-  {
-   "keyword": "화장품",
-   "title": "화장품만 팔지 않았다…김병훈이 바꾼 K뷰티 성공 공식 - 이코노미스트",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10WUoyVHA3d3Zld3pEaHlBNl9oV3ZzZ3pqQ3czUTZ2UmdxMm1PYmxGT24zSm8yMlJTNDRkeW9KWTJLdFVlMDgxWUl1Ujk0dDJtRUxLc3NuLU5IUmRSNUFqVkNn?oc=5",
-   "source": "이코노미스트</source",
-   "pub_time": "15:36"
-  },
-  {
-   "keyword": "주식",
-   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일) - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3djFrWlJSZkNVcTRTSk5rMmVjVDZoZWJ0X1JjZkQ2TUJtZnNqQ3ZnN01RTXNDVEY0Z3pfQjhPVXhNU0psUEx5YlVMLWNLQmpLdDFXSFZMbDhQQQ?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "16:40"
-  },
-  {
-   "keyword": "보안",
-   "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1 - AI타임스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GbmlmclphNGVhRk9lZF9ZQjNOazlHZmY3emlYS0ctNWFEamlYVU9vWmdaeWQ3NmUtQXZNRFg5SFZYVlRxY0VxQ052MHBLdzZRTzhiQ2l3Zi1WTGVhN2tISEpDUC1nb1ZSemc?oc=5",
-   "source": "AI타임스</source",
-   "pub_time": "15:38"
+   "title": "아포덱스, 과학연구용 AI 모델 '플래시 1.0' 공개…2000억 파라미터 중 70억만 활성 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zNFREVkR6M2NXVlMtcmFxYVFlWXNyOGprQ3BUYkdlZXRrZldlSTRrSFlFMktMQVByaW5vbVNGdmVlNG1idHZzM3lwamJEbWtIZndiWmtUSWdCaEZDMm5HeEJnU3JmUQ?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "18:03"
   },
   {
    "keyword": "배터리",
-   "title": "美 전기차 성장 둔화 직격탄 … K배터리 계약해지에 '흔들' - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9taXJYUmJMVC0xMmFFYm95c2hEejdNTVdmblBzcFlzZ29fVkJKZDBRV19vdHNXMjdZV3N3aU0yc3hTV25rRkFxY2kxcVQzbnA0UVdlSXNB?oc=5",
-   "source": "매일경제</source",
-   "pub_time": "16:40"
+   "title": "캐나다 | 콘도 주민의 전기차 고민… 배터리 충전소가 풀어줄까 - 밴쿠버 중앙일보",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UVXNzZENpRXgxUWRWMk9HamlZOE1ZM1c2SUdPMHN6aXBiVUxIU040OEEwTWIxVWtFeEhFU2w1NHMzUnJjVjlQajNVX1lOT1RYQllELVdFQXJhMEowZWEtOXFIU3BkVEVzMjlibDdfSGRjS0hiZndj?oc=5",
+   "source": "밴쿠버 중앙일보</source",
+   "pub_time": "18:20"
   },
   {
-   "keyword": "삼성전자",
-   "title": "삼전닉스 반토막에 개미 피눈물…외국인은 언제 팔았길래 - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ydHh1VkVfamdSMmFERFJrNWx2bDRILWdZUWwyaTdOQWo2dk9sZW1aQWtGellVTDRONVN2WTl1RFJxaVl6RWFDSXlrbncwX3RTWHN5VjNwRnZGcExQc2FQNkpJZW5QTTFtc2VaMm44VTIwYkk?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "15:43"
+   "keyword": "통신",
+   "title": "노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임 - 경기일보",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xOHZfcEdqQ3kxRjVFVXUwYjc1Q3FRdlFoV1hrSHFNWXhESmZYRk9wU3c3NWZxRUFyc0Y1WlBTcldhN201NnlpNGtNNHVGcFlFd0FLNnY2a2YxYVk?oc=5",
+   "source": "경기일보</source",
+   "pub_time": "18:34"
   },
   {
-   "keyword": "AI 반도체",
-   "title": "엔비디아에 기술·인력 넘긴 그록… 전직 직원들 “사실상 회사 매각” - IT조선",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rbmg2TF8zSUFLNnJwa2RRU1RfanRScHN4bngwd0JqZlBOSW1lOHNucmRZLXBMSnVBaGE1ZU44a2N2TUNFcTlVbEktY2ttam9aNUpkUVBFZVd4Y3FadWxhNTJ4SFdmZzB3cGNuVzkta0LSAXRBVV95cUxPNEpXQVgtMkliTDdBc1VqaU15cXU4RjZaeU1VR0QxeXVOUWNXSjU3T0ozNWU0NDV3UGlWa1FEUjRkM1lQcGdxUXB4enpFdEdLTkpHdUxLajdPTlBmZ0ZxVjVMc1pQTDh3LWhqb1JTY0lKdWs2eg?oc=5",
-   "source": "IT조선</source",
-   "pub_time": "16:00"
+   "keyword": "유가",
+   "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산 - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YUTZubU1ZNlZfT184emVuZXQ4bkdLZEN3N1Foam90SnZpaTNmMkdfaUtvUEZOVGwzNGdIczhRV1A3ejd5eVNsVXR6aEU5M2hVNlFZRFJndUlRZw?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "18:02"
   },
   {
-   "keyword": "바이오",
-   "title": "인천대, 화이트바이오·글로벌 기술규제 대응 무역인재 양성 - livesnews.com",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JNlZrbE54OVlDdzcyZlNaODlMSGhlcmpidjVTMHJOTWRSVC1PR1JvZXdmZ3pZUUluRXZxNHJjdkx0MEZxY0JScVNYZEpHbzRocGRwS05kNnF4ZHpNUHdKUDBn?oc=5",
-   "source": "livesnews.com</source",
-   "pub_time": "16:15"
+   "keyword": "전쟁",
+   "title": "[2027 신년사] 유럽의 두 얼굴… 전쟁 승리 외친 동유럽·통합 호소한 서유럽 - 천지일보",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBocnZURTJUc3p3anpmb3NXNzNmTGM0cHRTQk1wYjZ0N3o5dTYtNm9rMnlOM3NYMUV1WmxHYUx2anp1U1A4MXg4aHdGRmFlZWhPN3dqYnpCcUtwaW9SM1JTNWNQejdqc3A3d2c?oc=5",
+   "source": "천지일보</source",
+   "pub_time": "18:31"
   },
   {
-   "keyword": "엔비디아",
-   "title": "'-30% 엔비디아' 사방서 곡소리인데...\"더 사라\"는 이유 - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJdUpLbmVBUnNUbURsd0Uxa05WTHo0V2M1eHpWUE5jaHQ3OG9NcmpyZ2NCZjhWTFJGMVg2V0IydmxNWnRBZlJfSzhxQnBMTUdINjU2bnlQZkhxakEyTDVLZjNsOUhVa0hVMEpxOUYzM0U2YkE?oc=5",
-   "source": "마켓인</source",
-   "pub_time": "16:06"
+   "keyword": "부동산",
+   "title": "\"이재명 정부 부동산 정책 100점 만점에 41점\" - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hS1dQVVNxUFJRTXplRjZvQTl5LWFXUU5zVXl6UlVJWDB2dnI2RlF6WGI5Q3EtRkpCS3RpMzFJa3JZYzRVX3BFM1RxbGVSell2blVsSWhPNWtFQQ?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "18:08"
+  },
+  {
+   "keyword": "헬스케어",
+   "title": "손안의 스마트폰, 거제시민의 건강 안전망 - 거제신문",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ucjJJVFlSVGUxVDFUY252cDQ0TkV2UjlmcXNQdWJwbnQ2azlmN3hyNXJDQW56VTV1ZFFWUm1kd0RtcjY4cFA0ekRzSkFFeVNPQ0JCU1pJbk9jNnQxa2p0bUV5SkNndTFXaXBnZmxn?oc=5",
+   "source": "거제신문</source",
+   "pub_time": "17:45"
+  },
+  {
+   "keyword": "SK하이닉스",
+   "title": "새해 삼성닉스 반등 온다?…물린 개미들 주목할 분석 나왔다 - 경기일보",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yVVc3TnljNk5yZEpKNUg5bXdrdEE1R1RDWFhQOFhlQW41VmxWc2lXdzNPZE5TUjZmeWFRS2E5SWlQYjlla3k1MTlkZDk3RTJjM3k0YktCYTUtUlU?oc=5",
+   "source": "경기일보</source",
+   "pub_time": "18:57"
   }
  ]
 }
