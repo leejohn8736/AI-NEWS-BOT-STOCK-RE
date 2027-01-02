@@ -1,76 +1,76 @@
 {
- "saved_at": "2027-01-01T22:06:24.443134+00:00",
- "run": 1017,
+ "saved_at": "2027-01-02T00:06:22.094002+00:00",
+ "run": 1019,
  "articles": [
   {
-   "keyword": "부동산",
-   "title": "[부동산캘린더] 새해 첫주 디에이치 반포124 등 전국 2천83가구 청약 - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxZkVKQVdNbVRqbXB3QVh0enJrd2pQamRpVmlUa2FBVHJMRG9ieHc2UXRtSVR5d1JhRWtpcjRWYTRuNTJYQzA4T214QmpiY2NFSHc?oc=5",
-   "source": "매일경제 마켓</source",
-   "pub_time": "06:05"
+   "keyword": "수혜",
+   "title": "AI 해킹 공포 확산에 보안주 관심…파수·모니터랩 수혜 기대 - 핀포인트뉴스",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MNWNYbkd4R0p2UEFNb1REaGtXWEJoVVE2Ul90VlE0RUY3X3FoZ0VUaloxOVRVZ091MUN5d1Z0RWZzb3huVkFWMEE0QnVoRmtoV3I5UHhoM2FsVThTTlF5Yml5Q0MtVC1BS2pPX1JkUERGanM?oc=5",
+   "source": "핀포인트뉴스</source",
+   "pub_time": "08:17"
   },
   {
-   "keyword": "여행",
-   "title": "버거부터 여행상품까지, 신년 할인 행사 풍성[주말e커머스] - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nUFBVenMtRWUzVVBHYWZEX2tRYmVpMm53S09JZHNvbmp1VXROSDh4OVZ5Z2VPOW9jLTRYeEZwbjJYa3ZrSEZpVmJfcVI1OXlJc01KTlRGVW5wN1VnbXNJNtIBeEFVX3lxTE5vV2RGcnhXeVhIb0tfQ2JRZFNaYWFjYkM4cjJQSXFnN0ZxYk8zbmZhVkhOeWFTWE91Wng2OUk4c1JqQWw2Y2VzdW9VTXRmMmxlMmhYdnk0VGVfOHN4S2s1Z21keU5HeWVjLVo5UmhhNmVjOFNqYzkzMw?oc=5",
-   "source": "뉴시스</source",
-   "pub_time": "06:00"
-  },
-  {
-   "keyword": "항공",
-   "title": "\"너는 때려야 돼\" 대한항공 살리는 마법 서브, '예비 FA' 정한용 '오늘이 가장 싸다' - 스타뉴스",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90aGN2LTZ4WV9zeDNxckp6QUliWFFzRVpZZlZoV1pOUXRhYTBvV3JLUThRLTMyOVZHVGdoRHJzT2JOWDI3RWY4cDN0WUlScHJMLXp6WnJTSzhhdHJQQklSWFZ5OGJvaWVLc1hVclE1eFNfejJUQkE?oc=5",
-   "source": "스타뉴스</source",
-   "pub_time": "06:41"
-  },
-  {
-   "keyword": "인공지능",
-   "title": "아르시 AI, 4260억·2060억 파라미터 오픈웨이트 모델 공개 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pNzY2LWlvUWRiWk5WZUdZNEdINFNvUW5sVktFR1FTZjVDbU95MzMyQWdELXVyblp1Tjk1REotQWxMNlFTWFhNWFdFOFhETVNvYzZPOWY3UUlwSXdmVks2MU1OalRNQQ?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "06:03"
-  },
-  {
-   "keyword": "안보",
-   "title": "트럼프, 새해 첫날부터 안보회의… 이란 공격 임박했나 - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFlGSW9XcWhEUmdpMnpQQzE0NEpJUUNhZnRRTXRjTHhrOFdYOXd2ajlndUNyNTlra3JxQXhpLUNNeFJPSUJHYnB5eXNQWFZmTnZyN25GTWpVZkJ3RG1nd2h3T09oM1lWcFBmQzN1UDA1N0VMQjlHeWZILXR4YUp0am0tRHM?oc=5",
-   "source": "조선일보</source",
-   "pub_time": "05:51"
-  },
-  {
-   "keyword": "2차전지",
-   "title": "[인터뷰] 박세익 체슬리자문 대표 “바이오·소부장·2차전지 주목… 삼전닉스는 박스권” - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjdoRHpjam1UX053UGY5V2loVWsxWXZVQ2hZZVZ1d0pwakxFbWwwN1RWazh2U0hkSjJ6QThfSHVueWg3X1gzSm42Ull4NWpkSnpzQ29zc3Exb1NTU29kbVpLeWc0aXJ5Ny1ZUUJRSEtQNm5HZDkySkN1ckZNLXdOa2dYZjlnZF9G0gGcAUFVX3lxTE1uVG82TlYxODRZZzZsd3RlSTBQbWI5dmVBZjBsenlNVF9vemdianlvMjNhQUhLdS0tVFA5MXRHaklGSFVmSGpWaVlnY3ZZcEg5QkZuWWEzUDY5aFd2MGdQU1ItSjZ0cmlDM2Z1ck9lT2pXSDFjU3dxWWlDWTg5a3JCTXdzUm5qcXB3Nnc5SjJkRDNlU1BWa2hqclhiQQ?oc=5",
-   "source": "Chosunbiz</source",
-   "pub_time": "06:00"
-  },
-  {
-   "keyword": "상장",
-   "title": "[증시 2027 ③] 동전주 숨통, 대주주는 압박… 자본시장 변화는? - IT조선",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44OGF5TUktd09ES2FIcXhRc203YllWbWVGTWF5T2tHd29HbGRtRm1DQjFwMFNyZFhJRUl1ZVFZRGNOeXYwTjVaZHlfZ2NCYWlkRnl0OUc3aFYtT2tFdElVQmIySWZsSU0zeFhOSG4zLU_SAXRBVV95cUxNSWJqN3FRZ05PZGc4ZE9CcDlsWU9GXzZWbWZqTm5tRTM1b210Vk1fUWI1UEJ1dWJESkdYMm5hWEJfZk1BeGxVTVVnQmUtQlBxcDhmNVlxdUxtYTltMkdIZWhaa3ZuWnNEUnV1SVJ0SjdqV0FRaQ?oc=5",
-   "source": "IT조선</source",
-   "pub_time": "06:40"
+   "keyword": "유가",
+   "title": "국제유가 다시 100달러 넘나…트럼프, 이란 공습 재개 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yeVctc2g5YmZYZndZU3RNZWZGaC1CSTlaWGp1M29ramlfdDFfTU5PbW95N1FOdVR6X2F3ZWlqeUdUWWhDTkJscFpqQlBlcS1LMFVlTHdXbmZGeGJ1aXhfNzZaSkhQdEE20gFuQVVfeXFMTWM3dW1QcWhwd3FVZGoyeWRiU0d0LWdrYkVRcTVSZjF0M2RfVzJIYnhQUmhHV0Zqal9qM3BSdmlmOW53djhBMGNsYy1wTEd2RC0tVmJyR2tvTUUxQ3FCMWRuakRaRWphOE16MEdhNmc?oc=5",
+   "source": "머니투데이</source",
+   "pub_time": "08:50"
   },
   {
    "keyword": "AI 반도체",
-   "title": "새해에도 반도체·AI 산업 기대감 ↑…순풍 이어지나 - SBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pYkJvamJKTGNTM1FVM3NWajUwaE1pMlczLWpBaWZiT09TU3F5Y0ZtcFFkdmhjelhsZjJjYnM4TWNJemRkOElFck9GcC1Zb2ZnOXpPa3E0MGcxanRKczdfRXpVMnZYc2t4clHSAWZBVV95cUxOX09ZbVFCaEc2Nkp4WVg2U3lvRVRFU3dnWFBUU3VIMWh3anIzaHF4N3pZQnhnNlVpbFF2cEFXNENkUEtYZ2FReVowR2V1MVFGYVZLVTViYld5N2pUdzZXTnY2eHo5aGc?oc=5",
-   "source": "SBS 뉴스</source",
-   "pub_time": "06:21"
+   "title": "AMD, 차세대 MI450 앞세워 AI 반도체 시장 공략…오픈AI 협력 주목 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Bc0J6YzZmQ2dtSXJTNmxTSVpKUWRfTV85UlljM1pES25jb3pEbFZLNU9jajc5YnNBRTJqZS1UVTNLOVlfd1dQdWVib3FndlgtNTNCeTJ2Wlg2UGtuR3k1SjN1WElfMDg?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "08:41"
+  },
+  {
+   "keyword": "보안",
+   "title": "AI·보안 열풍에 다시 뜨는 SI 기업들…지주사 가치도 '들썩' - 연합인포맥스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KcFRuemRTMWM1cS1McmFUWHdqSUNBRERtVjdFNGozOGJNazhnRmhhMnlRSTdxeGg4dHdLOE1kQnlSeVNQNHV0ZXdSSVJxaENqenJUWW8wTzFIVGZ1T0tnWFE4MzdUTy1MemxJUGZpQ3M?oc=5",
+   "source": "연합인포맥스</source",
+   "pub_time": "08:05"
+  },
+  {
+   "keyword": "바이오",
+   "title": "[헬로 2027] 세계 최초 CDMO 특별법 가동… 한국, 글로벌 바이오 생산기지로 도약할까 - IT조선",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aMFFmbmMzT2N5Ny0xWjlEOFNsZ09HNElLLW1YdlZWSjJVU1htdjRFRDNCMkI1MS1tcGlWTkwzZWNJT19NUmtzcnotMlFtWVprLVJjS1VEbmNhUC1leWNuTlVqSE4tcmg4TXZTQk1XVnHSAXRBVV95cUxPM3dMbFhyVFROWl9qUnl2LVUxbnRNUWNYODBoaWpDRXRpN0ZzYlktcW1pTlVkUTdVOVM1NWszdjFOcW9fTHVXbHBRZzUxZDhaeG9ab2otNnhkS1YzYW1BS214R0E2REFrUjk4WlBTcE1zbGp5Vw?oc=5",
+   "source": "IT조선</source",
+   "pub_time": "08:00"
+  },
+  {
+   "keyword": "방산",
+   "title": "K-방산, 27조 파이프 라인 본계약 시험대…현지화·재무 체질 관건 - 에너지경제신문",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wZml6SnFfYnlESnZoU3hxTmphc2s1eldEcnhEUktobTdjNFJ1cFUxN2tBUVJXQ3UydmFPX1dfUU9vaWtPTk5OS29ZQ0NMMzdHR09PTXR5UGN3MHctTnJzcjNoQQ?oc=5",
+   "source": "에너지경제신문</source",
+   "pub_time": "09:00"
+  },
+  {
+   "keyword": "비트코인",
+   "title": "2027년 1월 비트코인·이더리움…주목 4일 - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aNGVNZXpCN1hKRExjQk9sZFhLUE15aGlWNHZnTzk4U0VjdnBZMmQyU3FuQ0h2WUV2VkxYVlNPbHIwejF2Z1RhbXRYc0VwMXBxT2Y4dW5Fa0Vza3Z4OFpJRkVScDdhSDcwWE5mREIyOA?oc=5",
+   "source": "BeInCrypto</source",
+   "pub_time": "08:36"
+  },
+  {
+   "keyword": "현대차",
+   "title": "[2027 정미년 전망] 시총 90조 증발한 현대차…정의선, CES서 반전 노린다 - 딜사이트",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VNk1WNjZ1OEFkTlpDZjhrVEdxSWMxUXk4WGVmWWMwYWFHQy15Q0p4dnlqaG14Mm9XRDRHNGpTX21jSklnNHpwTEVLT3VRTW8?oc=5",
+   "source": "딜사이트</source",
+   "pub_time": "08:00"
+  },
+  {
+   "keyword": "트럼프 대통령",
+   "title": "\"미국 기세 이제 막 시작됐다\"…트럼프, 새해 첫 메시지 - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Yam84b182bHcxVHlETk8xY2FFX3o5WWx3U3o5WjVkb3oySjZwc3VpRzhWdklLSTFKV1pYaVBrOUZqTE4wUGJhbGlHaktBYnhJWTFadC1mZExiUQ?oc=5",
+   "source": "한국경제</source",
+   "pub_time": "07:39"
   },
   {
    "keyword": "반도체",
-   "title": "새해에도 반도체·AI 산업 기대감 ↑…순풍 이어지나 - SBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pYkJvamJKTGNTM1FVM3NWajUwaE1pMlczLWpBaWZiT09TU3F5Y0ZtcFFkdmhjelhsZjJjYnM4TWNJemRkOElFck9GcC1Zb2ZnOXpPa3E0MGcxanRKczdfRXpVMnZYc2t4clHSAWZBVV95cUxOX09ZbVFCaEc2Nkp4WVg2U3lvRVRFU3dnWFBUU3VIMWh3anIzaHF4N3pZQnhnNlVpbFF2cEFXNENkUEtYZ2FReVowR2V1MVFGYVZLVTViYld5N2pUdzZXTnY2eHo5aGc?oc=5",
-   "source": "SBS 뉴스</source",
-   "pub_time": "06:21"
-  },
-  {
-   "keyword": "통신",
-   "title": "요금제 낮추면 혜택 사라져…최적요금제 어쩌나 - IT조선",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RbGN0M0xQTElLZG5semhKdjZQWlMxaF9LZjNzc2xISmVxTjFSeHVDTHdsN2JPM3NIQmdCNFJDLVh1eDBpajIyT3VmeDVHWFBwRkZrWHJvenBvM3NVTXVleDU4R1h0TFhLbWYzRVltMnXSAXRBVV95cUxQYURsUnZaZ3E0Rjl3UDl5YVdNSmNrbEZrYzZwRC1DNkREemFKSWFObXZuZDlrYjh5WEx4cWVweDNoMElWYmpwVTdDd05abVY5eUVmRDJYdktjMDlIQUtfTmY2Nkdrdi1oOGN5VUVwUGhLQ1FaWg?oc=5",
-   "source": "IT조선</source",
-   "pub_time": "06:00"
+   "title": "AMD, 차세대 MI450 앞세워 AI 반도체 시장 공략…오픈AI 협력 주목 - 제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Bc0J6YzZmQ2dtSXJTNmxTSVpKUWRfTV85UlljM1pES25jb3pEbFZLNU9jajc5YnNBRTJqZS1UVTNLOVlfd1dQdWVib3FndlgtNTNCeTJ2Wlg2UGtuR3k1SjN1WElfMDg?oc=5",
+   "source": "제민일보</source",
+   "pub_time": "08:41"
   }
  ]
 }
