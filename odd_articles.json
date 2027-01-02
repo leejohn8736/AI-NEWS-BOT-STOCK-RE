@@ -1,76 +1,76 @@
 {
- "saved_at": "2027-01-02T12:06:24.140211+00:00",
- "run": 1031,
+ "saved_at": "2027-01-02T14:06:33.618625+00:00",
+ "run": 1033,
  "articles": [
   {
-   "keyword": "자율주행",
-   "title": "새해도 갈 길 먼 정의선⋯ 판매·이익 회복도 미래사업도 '불투명' - 엠투데이",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BRmZBVmh6ZVdJWUxqRk5WMUdjY1RDMGt1R0tHZXphcHY3OGNuV21ETnhqZ3JkbTNEWnItZ05hNTVwZWdyZGNWZUlSaUJoYXRPbjFQRWU0R2xseDBSLUFGVjNucDJ0N2VacXJ3ek9JYw?oc=5",
-   "source": "엠투데이</source",
-   "pub_time": "20:52"
+   "keyword": "생성형 AI",
+   "title": "육군, 국방기술정보 특화 생성형 AI ‘AHAI(아하이)’ 개발 완료해 올해부터 군수지원 혁신 - 문화일보",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rUmNXRjFnaWV2TTU5NUxFS3g4YXAxQlUtVTAzZXBOQ01DeEQxZXljWjRqbkplaG9TQUtJRUZsM3pQTGswOGJQNTFoRm45Z3BO?oc=5",
+   "source": "문화일보</source",
+   "pub_time": "22:35"
   },
   {
-   "keyword": "화장품",
-   "title": "립스틱을 바르거나 화장품을 사용하는 것이 초등학교 2, 3학년 여학생들의 조기 사춘기를 유발할 수 있을까요? - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak4wR0Jha0dzTmRVOUplOGkxNkFrTi11bXFSd0NfUVh4V1g3RXBuS1pFb1p1MGc5ZEdZYzlqeXlSZnNieHJUQm5fdERDSF8xNlBmejYyQ2ROQlRxdXN1bFc1YTFKYXNvT05HdHVvQXJNb1UwVTNqQzdQLXR3aDRQWEx5MTFEalRqUW5hd2dJaWo2UQ?oc=5",
-   "source": "Vietnam.vn</source",
-   "pub_time": "20:06"
+   "keyword": "에너지",
+   "title": "유조선 막고 항만 멈추고…중동 전쟁, 에너지 물류 전면 위협 - 대전일보",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0dmx1REEzR0p2T1BCWGdMYmF6ODc3VWZMaGx3cC1la1JsbElEckhXblc2Y3Ewd0tJLWZJaTJiaC1lczVOZXprWmVQekpvYUJ2bG9KaWFwSFlLcDJObHpjNUpqWG55UDBwMnVNY05NWdIBc0FVX3lxTE5XVl9OVVJzMURld3VVLTVPX1R5U2xhMEF2eDlJZUhzdEstbFBySzJ1NzBiYnVlWnlacERMbk4xaWl5VHZyZnFndHBMcHQ1OTB6TjBNQzdaMnlLbmlRcmxGWjVvWG9WVWJiY1I4T0w0X2tYR2M?oc=5",
+   "source": "대전일보</source",
+   "pub_time": "22:27"
   },
   {
-   "keyword": "반도체",
-   "title": "에머슨, 아시아태평양 성장 전략 공개…한국 성장 동력으로 반도체 산업 주목 - 헬로티",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yRXIxMkxwcFJOcjY1Ry1MMXozc1haV21tSmhWa2VmcEpnVkNmQ1ZfWkF0LVFlLUJBbzNEbUNNVHUyYTdoRWV1N3ZMZ3ZkcUxCdV9yenpVSFFrRmFGanpR?oc=5",
-   "source": "헬로티</source",
-   "pub_time": "19:51"
+   "keyword": "전쟁",
+   "title": "中전문가 \"美·이란, 상대 전쟁 지속 능력 오판 땐 장기 소모전\" - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxU3RDTXBLZWMtUUdYc3BuRGgtUHVFVXl1TTNTS3p2cGxROGgtRGpxS2pRNVJscTBlY0FEN01PXzNXLUc4R1V2VmFjdjEwS2txRklzOEQ2MlhMVXB0UWc?oc=5",
+   "source": "뉴스1</source",
+   "pub_time": "22:08"
   },
   {
-   "keyword": "비트코인",
-   "title": "비트코인, 2027년 반등 기대에도 거시경제·양자컴 리스크 부담 - 블로터",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrdHJPRXZMUDlINEN3S2swT1YxN0swLWhaSm9ZcHRLc3FTM1VKR0NDbnBpV3pmSUdqSU9GUUhCcUZUSURBM0ZLaTBjMERGT3hIcmtTT3lvRlczNmVuZ2Y0SWJtR0h1NWRz0gFsQVVfeXFMTWdUWExrTklMM1UtdkM3Y1V2SFk2SFNSZ2NfRzhKeE1YVjNOSmlDcll3Tl90WTlCNk5reDNScEpZNGU1ejVKbDZzSTEzeVBPM1BPODAxTjdYX1l3OVgwWWZTN0lTLVZvZWctb2ky?oc=5",
-   "source": "블로터</source",
-   "pub_time": "20:00"
+   "keyword": "조선",
+   "title": "윤미라, ‘비누’로 세안한다는데… 피부 장벽 무너질라 - 헬스조선",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KZzN3UllwUVNsUjVocnpmWmdHLUl6MmEzb2todTF4Ui14OHp0VzU4WXpPOVNKQUNCRTVpbHljbzQ5N2RBYWFjWnQyUmVpZ01ybkxfRFhCZGtUT2ZDbkt2SjJyelBtS1BEalZ0bnhNXy1UTkVwUm5iUjIyT0xpNk0?oc=5",
+   "source": "헬스조선</source",
+   "pub_time": "22:00"
   },
   {
-   "keyword": "네이버",
-   "title": "업비트 거래 70%·네이버페이 간편결제 59%, 공정위가 스테이블코인 선점까지 차단했다 - 위키트리",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JVFZtRGNpU0YteEJ0V3BEWXdZTWVUSlU2M3RLZmFHaVQzeE1VUUlZa3VhaWlXWm5YaThsWE9wWUtmZnc0amhWUElIT24yMnRQUTd2TUF3?oc=5",
-   "source": "위키트리</source",
-   "pub_time": "20:02"
+   "keyword": "인공지능",
+   "title": "영화·드라마까지 삼키는 AI…공정이용인가, 저작권 침해인가 - 포쓰저널",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45dUNxOWhqVERKaV9rNERWTlRnbDhFRWxMbDRrNENiSzA1bzNldGpER2FER01aRVViMTlmTGFJVXBsU01KaE9teHJFQXJCcGNvM1NVZXN6em80X3V0anFRV1JnUVQ?oc=5",
+   "source": "포쓰저널</source",
+   "pub_time": "22:07"
   },
   {
-   "keyword": "석유",
-   "title": "중국, 美·이스라엘 이란 공습 규탄…항공·석유 공급망 다시 비상 - OBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9id1N4ZnVjZjBGVFJKYkJmaEFLbkdUSmh3YWV0MlRscFNTVkdmZEo2bUhCSWlsQUlSRzQ2UVlhZm5NX0tHR3FlU181cDdzWFBoeTZRYWdzTG81Q2ZMc0pPR3ZKOFNsSmFKZ0E?oc=5",
-   "source": "OBC 뉴스</source",
-   "pub_time": "20:07"
+   "keyword": "금",
+   "title": "금·은, 2026년 하락폭 사상 최대…2027년 반등할 수 있을까? - PANews",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ya00zaXhFeEJnRS16WEM3aUdRZUM4ZjB2OWcycEoxUXhPRVhEaTNzaS01MXZRY2lPc2FqcmMtVlBSYVp1U1B4VWVsaVRHT2I2b29DaHRXWEZITEZnZnFUbjRvUHBvWl9VWVlpOWk5NERPNU1GT01fTHBMRk5yNm8?oc=5",
+   "source": "PANews</source",
+   "pub_time": "22:33"
   },
   {
-   "keyword": "금리",
-   "title": "국가신용등급, 누가 어떤 기준으로 매기고 왜 금리를 움직일까? - 데일리바이트",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNElGZFZjSUpacVRZdU5GMHBRSzUyU05XWmZvb0JMTDVLRnI3ZkgxSnR6QnBaREtDa084LTlvVzR1UGh2U3VHVVpYZENyU3BNV3RlenlpYU1xdHF4RDVaVXV6ZUdvVFQ3UVgxMDJ2WS11aEswekhXX3YtUVdYdDBwZ1Q2U2NSUkN5SEVYWkZMWWhBMmpNTzdBNVhFaGVGT1ZITTBLUVkwNU1XRVVJYVN4TUQxTk9DcnUxLVRBT1NRZG9EYWRJQ0w5RkZwR21vT3BLRzU0NkM3ZjRmaDloTjN6MkFTSkJyVG1ONk8zOTBmWDBkZUlqaWtISklzTVpCUjJJVHEtdHlQY3FkV2N1?oc=5",
-   "source": "데일리바이트</source",
-   "pub_time": "20:36"
+   "keyword": "화학",
+   "title": "[속보] 이란 \"UAE·사우디 석유화학 시설 공격 개시…추가 공습 땐 더 강력 대응\" - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PWW80UUhyZHBQMWNYcl8xSE5hb1FTb3lGMjNBWW93ZHpJMmhoVTU3RUhBd2pqZno5TmdIZVlhOXBheWJZVGJPSlVKOTUyMHVBT1RjOGQ3QjZDdw?oc=5",
+   "source": "파이낸셜뉴스</source",
+   "pub_time": "22:35"
   },
   {
-   "keyword": "AI",
-   "title": "레딧·구글, AI 데이터 동맹 기로에…연간 6,000만 달러 계약 만료 임박 - 제민일보",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iN1I4amFsWS01QnozemZ5ZXV4VVotWHdMN1I2U190X0J4TlU3a3h6cUNRQTR5aGZBdGhOaWtITF9NVjNGbWNjYzVWZFdKeVMwa3RaWGpuZkgwTE9Wa1NucDFhQXBLQQ?oc=5",
-   "source": "제민일보</source",
-   "pub_time": "19:49"
+   "keyword": "해킹",
+   "title": "고려대, 해킹으로 교직원 연락처·주민번호 등 개인정보 유출돼 - KBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lTnJtT01VYnlTZTN0c05nZ0IzV2JfWG0xQ2xUMU1yRm05SVE0OTY3RDczTXdDWFFvZ2dHczN6Rlk4c0FhLXJ4MUlJWC13bU5weVM3MTZidkZmbTg?oc=5",
+   "source": "KBS 뉴스</source",
+   "pub_time": "22:21"
   },
   {
-   "keyword": "여행",
-   "title": "일본만 가던 여행객들 '중국'으로…새해 여행시장 판 바뀌나 [신용현의 트래블랩] - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBneE5Ybk1OTGNFYTg0R1liNTd6bzl4bkt1emNIV1MwYjNSQ1g0cnFtaHgyM1RiRTFOVC0xclFRQzZkcWRQZ0N4bk5DQ3Q4RzZPc1pKMVFqSTAzQQ?oc=5",
-   "source": "한국경제</source",
-   "pub_time": "21:00"
+   "keyword": "보안",
+   "title": "고려대, 교직원 주민번호·계좌번호 유출... 턴잇인 이어 연말 대학가 보안 ‘경고등’ - 보안뉴스",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wR0R2T1Q5SmNabVVFWWQxcWpxdmY0STFqaldtTXF1RGp1c18zcTRYMGZVbmJYLUxqSXBGelduaS1ibjZoTTBlSmNoT2RqOWp4UU1VWWNKZzN3SGN2WFN6MkMxS01xbEp0VGJv?oc=5",
+   "source": "보안뉴스</source",
+   "pub_time": "22:31"
   },
   {
-   "keyword": "항공",
-   "title": "중국, 美·이스라엘 이란 공습 규탄…항공·석유 공급망 다시 비상 - OBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9id1N4ZnVjZjBGVFJKYkJmaEFLbkdUSmh3YWV0MlRscFNTVkdmZEo2bUhCSWlsQUlSRzQ2UVlhZm5NX0tHR3FlU181cDdzWFBoeTZRYWdzTG81Q2ZMc0pPR3ZKOFNsSmFKZ0E?oc=5",
-   "source": "OBC 뉴스</source",
-   "pub_time": "20:07"
+   "keyword": "의료",
+   "title": "[노동훈의 사례로 본 재택의료] 늙고 아플 때 내 집 침대에 누울 권리…2027년 통합돌봄에 묻다 - 헬스경향",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yRnZaVFVJbk1qS3RjdVFlaFRQcGtidTN3YnlDTlYydjRKS2hLY1hpcm5Zb1RyZmdwRTh1UnB6ZEZkWkQzSm5Dc1BwdmJDeEotU1ViZllkUXpYWTluOS16U3dwZGdoWUZxSURB?oc=5",
+   "source": "헬스경향</source",
+   "pub_time": "22:58"
   }
  ]
 }
